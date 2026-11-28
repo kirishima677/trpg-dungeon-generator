@@ -20,4 +20,3 @@ int main(void){
   printf("],\"outputs\":[");for(int k=0;k<24;k++)printf("%s%"PRIu32,k?",":"",next());printf("]}%s\n",j==0?",":"");
  }printf("]\n");return 0;
 }
-
