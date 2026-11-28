@@ -87,7 +87,7 @@ export function useLibraryEditor<D extends { id: string }, T extends D & Stamp, 
     changeForm: (update: (form: F) => F) => setEntry(value => ({ ...value, form: update(value.form) })),
     request, save, execute,
     retry: () => execute(() => reload()),
-    create: (make: () => D = config.newDraft) => request(() => { open(editing(make())); setNotice(''); }),
+    create: (make: () => D = config.newDraft, dirty = false) => request(() => { open(editing(make(), null, dirty)); setNotice(''); }),
     select: (id: string) => request(async () => {
       const value = await repository.get(id);
       if (!value) throw new Error('ライブラリの項目が削除されています。一覧を再取得してください。');

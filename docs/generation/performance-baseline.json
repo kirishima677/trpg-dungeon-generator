@@ -1,0 +1,87 @@
+{
+  "environment": {
+    "node": "v26.13.1",
+    "platform": "darwin",
+    "arch": "arm64",
+    "storage": "fake-indexeddb; single process",
+    "samples": 3,
+    "statistic": "median; observational, no CI time threshold"
+  },
+  "results": [
+    {
+      "size": "small",
+      "counts": {
+        "pieces": 5,
+        "contents": 6,
+        "roomThemes": 3,
+        "factions": 3,
+        "encounters": 3,
+        "profiles": 10
+      },
+      "snapshotBytes": 24638,
+      "recipeBytes": 51547,
+      "medianMs": {
+        "profileList": 0.802,
+        "profileSave": 0.488,
+        "consistentRead": 0.652,
+        "snapshotNormalization": 1.366,
+        "canonicalSerialization": 0.314,
+        "sha256": 0.053,
+        "catalogs": 0.021,
+        "preflight": 0.916,
+        "recipeExport": 2.064,
+        "recipeImport": 2.462
+      }
+    },
+    {
+      "size": "medium",
+      "counts": {
+        "pieces": 50,
+        "contents": 200,
+        "roomThemes": 25,
+        "factions": 25,
+        "encounters": 25,
+        "profiles": 100
+      },
+      "snapshotBytes": 236393,
+      "recipeBytes": 462293,
+      "medianMs": {
+        "profileList": 4.942,
+        "profileSave": 0.464,
+        "consistentRead": 1.832,
+        "snapshotNormalization": 8.395,
+        "canonicalSerialization": 2.535,
+        "sha256": 0.164,
+        "catalogs": 0.034,
+        "preflight": 32.505,
+        "recipeExport": 13.857,
+        "recipeImport": 16.263
+      }
+    },
+    {
+      "size": "large",
+      "counts": {
+        "pieces": 200,
+        "contents": 1000,
+        "roomThemes": 100,
+        "factions": 100,
+        "encounters": 100,
+        "profiles": 500
+      },
+      "snapshotBytes": 1015827,
+      "recipeBytes": 1945732,
+      "medianMs": {
+        "profileList": 23.654,
+        "profileSave": 0.631,
+        "consistentRead": 6.736,
+        "snapshotNormalization": 32.366,
+        "canonicalSerialization": 9.93,
+        "sha256": 0.62,
+        "catalogs": 0.165,
+        "preflight": 452.465,
+        "recipeExport": 55.012,
+        "recipeImport": 67.542
+      }
+    }
+  ]
+}

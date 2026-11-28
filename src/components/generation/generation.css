@@ -1,0 +1,106 @@
+.generation-editor [hidden] {
+  display: none !important;
+}
+.generation-editor .content-layout {
+  grid-template-columns: 260px minmax(0, 1fr);
+}
+.generation-editor details {
+  margin: 12px 0;
+}
+.generation-editor summary {
+  cursor: pointer;
+  padding: 8px 0;
+  font-weight: 600;
+}
+.generation-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  padding: 12px 0;
+}
+.generation-fields input,
+.generation-fields select {
+  width: 100%;
+  min-width: 0;
+}
+.generation-editor .generation-check {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+}
+.generation-check input {
+  width: auto;
+}
+.generation-editor small {
+  color: #475569;
+  display: block;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.generation-rule {
+  padding: 16px;
+  margin: 12px 0;
+  background: white;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+}
+.generation-reference details {
+  max-height: 240px;
+  overflow: auto;
+}
+.generation-reference button {
+  display: block;
+  margin: 6px 0;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.generation-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 16px 0;
+}
+.generation-result {
+  background: white;
+  border: 1px solid #cbd5e1;
+  padding: 16px;
+  border-radius: 8px;
+}
+.generation-result ul {
+  padding-left: 20px;
+}
+.generation-result li {
+  margin: 12px 0;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.generation-result li[data-severity="error"] {
+  color: #b91c1c;
+}
+.generation-result pre {
+  max-height: 400px;
+  overflow: auto;
+  font-size: 12px;
+}
+.generation-result code {
+  overflow-wrap: anywhere;
+}
+.generation-statistics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.generation-statistics dd {
+  margin: 4px 0;
+  font-weight: 700;
+}
+.generation-override {
+  border-bottom: 1px solid #cbd5e1;
+  padding: 8px;
+}
+@media (max-width: 760px) {
+  .generation-editor .content-layout {
+    grid-template-columns: 1fr;
+  }
+}

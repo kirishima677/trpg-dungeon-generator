@@ -169,7 +169,7 @@ export function Editor() {
       <MenuBar />
 
       {/* Toolbar */}
-      <Toolbar onOpenEncounterEditor={()=>{const opened=openEditorWindow('encounter-editor-window',{encounterEditor:'1'},'popup=yes,width=1200,height=850');setWindowError(opened?'':'Encounter管理を開けませんでした。');}} onOpenEncounterOverview={()=>{cancelConnection();setEncounterOpen(true);}} onOpenFactionSettings={()=>{cancelConnection();setFactionOpen(true);}} onOpenFactionEditor={()=>{const opened=openEditorWindow('faction-editor-window',{factionEditor:'1'},'popup=yes,width=1200,height=850');setWindowError(opened?'':'Faction管理を開けませんでした。ポップアップを許可してください。');}} onOpenPublishing={() => {
+      <Toolbar onOpenGenerationProfileEditor={()=>{const opened=openEditorWindow('generation-profile-editor-window',{generationProfileEditor:'1'},'popup=yes,width=1200,height=850');setWindowError(opened?'':'生成設定を開けませんでした。ポップアップを許可してください。');}} onOpenEncounterEditor={()=>{const opened=openEditorWindow('encounter-editor-window',{encounterEditor:'1'},'popup=yes,width=1200,height=850');setWindowError(opened?'':'Encounter管理を開けませんでした。');}} onOpenEncounterOverview={()=>{cancelConnection();setEncounterOpen(true);}} onOpenFactionSettings={()=>{cancelConnection();setFactionOpen(true);}} onOpenFactionEditor={()=>{const opened=openEditorWindow('faction-editor-window',{factionEditor:'1'},'popup=yes,width=1200,height=850');setWindowError(opened?'':'Faction管理を開けませんでした。ポップアップを許可してください。');}} onOpenPublishing={() => {
         try {
           const current = useDungeonStore.getState().dungeon;
           const provider = publishingProvider.current, request = ++publishRequest.current;
