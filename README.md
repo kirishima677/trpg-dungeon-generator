@@ -17,7 +17,15 @@ Phase 2.5で保存・出力時の全体検証、Snapshotの独立コピー、UI�
 - [Generatorから利用できるAPIと使用例](docs/phase-2-5/interfaces.md)
 - [前後の性能計測](docs/phase-2-5/performance.md)
 
-Phase 3-01でシード付き乱数・抽選・ダイス処理を追加しました。自動生成アルゴリズムは次期開発の対象です。
+Phase 3-02までに、シード付き乱数・抽選・ダイス処理と、生成設定・Recipeによる入力固定／復元・事前検証を追加しました。自動生成アルゴリズムは次期開発の対象です。
+
+## Generation Profile・Recipe
+
+ツールバーの「生成設定」から、部屋数・構造・Room Theme出現数と隣接・素材の重み・配置／通路条件・勢力・Encounter・任意コンテンツ・探索上限を管理できます。標準4設定の複製、検索・タグ、JSON入出力、保存競合と未保存編集の保護に対応します。
+
+「入力の確認・Recipe」では、Dungeon Themeとシードを選び、ライブラリ全体を固定して事前検証します。GM用Recipe JSONは元のライブラリがなくても入力を復元できます。実際の部屋配置・ダンジョン生成はまだ実行しません。既存ダンジョンJSON・Player出版・ZIPへRecipeは追加しません。
+
+設定・API・制限・再現性・検証結果は [Generation Profile・Recipe実装メモ](docs/generation/profiles-and-recipes.md) を参照してください。
 
 ## シード付き乱数・確率処理
 

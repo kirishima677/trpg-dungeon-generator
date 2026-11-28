@@ -5,6 +5,7 @@ import type { DungeonDocument, Piece } from '../model/types';
 import type { ContentDefinition } from '../model/content';
 import type { DungeonTheme } from '../model/dungeonTheme';
 import type { RoomTheme } from '../model/roomTheme';
+import type { GenerationProfile } from '../model/generation/profile';
 
 export interface AppSettings {
   key: string;
@@ -20,6 +21,7 @@ export class DungeonDB extends Dexie {
   encounterTemplates!: Table<EncounterTemplate,string>;
   factionDefinitions!: Table<FactionDefinition,string>;
   roomThemes!: Table<RoomTheme, string>;
+  generationProfiles!: Table<GenerationProfile, string>;
 
   constructor() {
     super('TRPGDungeonDB');
@@ -33,6 +35,7 @@ export class DungeonDB extends Dexie {
     this.version(4).stores({ roomThemes: 'id, name, genre, category, updatedAt' });
     this.version(5).stores({ factionDefinitions: 'id, name, genre, category, updatedAt' });
     this.version(6).stores({encounterTemplates:'id, name, genre, category, updatedAt'});
+    this.version(7).stores({ generationProfiles: 'id, name, updatedAt, *tags' });
   }
 }
 
