@@ -17,7 +17,13 @@ Phase 2.5で保存・出力時の全体検証、Snapshotの独立コピー、UI�
 - [Generatorから利用できるAPIと使用例](docs/phase-2-5/interfaces.md)
 - [前後の性能計測](docs/phase-2-5/performance.md)
 
-自動生成アルゴリズム・乱数シード・重み付き抽選は次期開発の対象です。
+Phase 3-01でシード付き乱数・抽選・ダイス処理を追加しました。自動生成アルゴリズムは次期開発の対象です。
+
+## シード付き乱数・確率処理
+
+`src/model/random`に、UIや保存処理から独立したxoshiro128**、SHA-256によるシード／階層ストリーム導出、状態復元・複製、整数・確率・一様／重み付き抽選・シャッフル・数量・限定ダイス式を用意しています。既存Resolverで候補を抽出した後に利用できます。既存の手動配置や保存形式は変更しません。
+
+[仕様・API・乱数消費・検証結果](docs/random/seeded-random.md)と[性能ベースライン](docs/random/performance-baseline.json)を参照してください。Generation Profile・Recipeと実際の自動配置は今回の対象外です。
 
 ## 機能
 
