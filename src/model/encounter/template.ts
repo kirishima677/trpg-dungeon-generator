@@ -1,3 +1,5 @@
+import {normalizeQuantitySpec} from '../quantity';
+import type {QuantitySpec} from '../quantity';
 import {v4 as uuid} from 'uuid';
 import {normalizeThemeMetadata,themeText,themeDate,checkThemeSize,THEME_LIMITS} from '../dungeonTheme';
 import {CONTENT_KINDS} from '../content';
@@ -19,7 +21,7 @@ export interface EncounterFactionRole {id:string;name:string;required:boolean;bi
 export interface EncounterFactionRelationCondition {roleAId:string;roleBId:string;allowedRelations:FactionRelation['kind'][]}
 export type EncounterContentSource={mode:'fixed';contentId:string}|{mode:'selection';selection:ContentKindSelection};
 export interface EncounterContentEntry {
- id:string;label:string;kind:ContentKind;source:EncounterContentSource;required:boolean;quantity:{min:number;max:number};factionRoleId?:string;
+ id:string;label:string;kind:ContentKind;source:EncounterContentSource;required:boolean;quantity:QuantitySpec;factionRoleId?:string;
  customName:string;publicDescription:string;gmNotes:string;visibility:EntityVisibility;
 }
 export interface EncounterTemplate {
@@ -41,7 +43,7 @@ export function normalizeEncounterDraft(value:unknown):EncounterTemplateDraft {
  const byRole=new Map(roles.map(role=>[role.id,role]));if(byRole.size!==roles.length)throw new Error('Role IDが重複しています。');
  const primaryFactionRoleId=r.primaryFactionRoleId===undefined?undefined:encounterId(r.primaryFactionRoleId);if(primaryFactionRoleId&&!byRole.get(primaryFactionRoleId)?.required)throw new Error('主体Factionには必須Roleを指定してください。');
  const pairs=new Set<string>();const factionRelations=encounterArray(r.factionRelations,ENCOUNTER_LIMITS.relationConditions).map(value=>{const v=selectionRecord(value),[roleAId,roleBId]=[encounterId(v.roleAId),encounterId(v.roleBId)].sort(),pair=JSON.stringify([roleAId,roleBId]);if(roleAId===roleBId||!byRole.get(roleAId)?.required||!byRole.get(roleBId)?.required||pairs.has(pair))throw new Error('勢力間条件には異なる必須Roleの重複しない組を指定してください。');pairs.add(pair);const allowed=encounterArray(v.allowedRelations,6);if(!allowed.length||allowed.some(k=>!RELATION_KINDS.includes(k as FactionRelation['kind'])))throw new Error('許容する勢力関係を1つ以上指定してください。');return {roleAId,roleBId,allowedRelations:[...new Set(allowed)] as FactionRelation['kind'][]};});
- const entries=encounterArray(r.entries,ENCOUNTER_LIMITS.entries).map(value=>{const v=selectionRecord(value),q=selectionRecord(v.quantity),source=selectionRecord(v.source);if(!CONTENT_KINDS.includes(v.kind as ContentKind))throw new Error('EntryのContentKindが不正です。');if(![q.min,q.max].every(n=>Number.isSafeInteger(n)&&(n as number)>=1&&(n as number)<=ENTITY_LIMITS.quantity)||(q.min as number)>(q.max as number))throw new Error('数量範囲は1〜1000000の整数で、最小≤最大にしてください。');
+ const entries=encounterArray(r.entries,ENCOUNTER_LIMITS.entries).map(value=>{const v=selectionRecord(value),q=selectionRecord(v.quantity),source=selectionRecord(v.source);if(!CONTENT_KINDS.includes(v.kind as ContentKind))throw new Error('EntryのContentKindが不正です。');normalizeQuantitySpec(q);
   let contentSource:EncounterContentSource;if(source.mode==='fixed')contentSource={mode:'fixed',contentId:encounterId(source.contentId)};else if(source.mode==='selection')contentSource={mode:'selection',selection:normalizeKindSelection(source.selection)};else throw new Error('素材指定の種別が不正です。');
   const required=bool(v.required),factionRoleId=v.factionRoleId===undefined?undefined:encounterId(v.factionRoleId);if(factionRoleId&&(!['monster','npc'].includes(v.kind as string)||!byRole.has(factionRoleId)||required&&!byRole.get(factionRoleId)!.required))throw new Error('Entryの勢力Role参照が不正です。必須Entryには必須Roleが必要です。');
   const {quantity:_quantity,...edits}=normalizeEntityEdits({...v,quantity:q.min});return {id:encounterId(v.id),label:themeText(v.label,'構成要素名',200,true),kind:v.kind as ContentKind,source:contentSource,required,quantity:{min:q.min as number,max:q.max as number},...(factionRoleId?{factionRoleId}:{}),...edits};

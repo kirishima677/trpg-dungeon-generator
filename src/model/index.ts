@@ -37,3 +37,5 @@ export {duplicateRoomDocument,deleteRoomDocument,deleteEncounterDocument} from '
 export {validateDungeonDocument,assertDungeonDocument} from './dungeonValidation';
 export type {DungeonValidationResult} from './dungeonValidation';
 export type {Diagnostic} from './diagnostic';
+
+export type {QuantitySpec} from './quantity';
