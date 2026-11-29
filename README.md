@@ -17,7 +17,14 @@ Phase 2.5で保存・出力時の全体検証、Snapshotの独立コピー、UI�
 - [Generatorから利用できるAPIと使用例](docs/phase-2-5/interfaces.md)
 - [前後の性能計測](docs/phase-2-5/performance.md)
 
-Phase 3-05までに、シード付き乱数、生成設定・Recipeによる入力固定／復元、Room Composition、Dungeon Graph、Room Placementの各Generatorを追加しました。部屋構成・論理接続・物理配置を生成でき、実際の通路生成は次期開発の対象です。
+Phase 3-06までに、シード付き乱数、生成設定・Recipeによる入力固定／復元、Room Composition、Dungeon Graph、Room Placement、Corridorの各Generatorを追加しました。部屋構成・論理接続・物理配置・通路を生成し、各段階で独立検証します。正式なマップ適用は後続工程です。
+
+## Corridor Generator
+
+Room Placement Planから、最終Connector割り当てと全論理辺の通路を生成します。既存A*・Geometry・Corridor Networkを再利用し、代替経路、経路解除、再割り当て、有界バックトラック、通路合流と秘密通路の分離に対応します。完成後は実際の方向マスクと開口から通常接続の物理到達性を確認します。
+
+非UIで `npx tsx --tsconfig tsconfig.app.json scripts/corridor-generation-smoke.ts` を実行できます。`--json` / `--svg` はGM専用のデバッグ出力です。
+[通路生成のAPI・制約・検証・成功率・性能・後続工程への引き継ぎ](docs/generation/corridor-generation.md)を参照してください。
 
 ## Room Placement Generator
 
