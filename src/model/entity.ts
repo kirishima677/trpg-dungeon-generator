@@ -119,3 +119,8 @@ export function applyEntityCommand(entities: readonly EntityInstance[], rooms: r
   }
   checkEntityLimits(result); return result;
 }
+
+/** Only explicitly public placement descriptions may reach Player projection; never fall back to source metadata. */
+export function explicitPublicDescription(value:Pick<EntityEdits,'visibility'|'publicDescription'>):string|undefined {
+  return value.visibility==='public'&&value.publicDescription.trim()?value.publicDescription:undefined;
+}

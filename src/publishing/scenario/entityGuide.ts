@@ -2,7 +2,7 @@ import {factionDisplayName} from '../../model/factionState';
 import { CONTENT_KINDS } from '../../model/content';
 import type { ContentAttributeValue, ContentKind } from '../../model/content';
 import type {EntityInstance} from '../../model/entity';
-import { entityDisplayName, normalizeEntities } from '../../model/entity';
+import { entityDisplayName, normalizeEntities, explicitPublicDescription } from '../../model/entity';
 import type { DungeonDocument } from '../../model/types';
 import type { ScenarioGuideOptions } from './scenarioGuide';
 
@@ -20,7 +20,7 @@ export function buildEntityGuides(source: DungeonDocument, gm: boolean, options:
   for (const room of source.rooms) {
     const values = entities.filter(e => e.roomId === room.id&&include(e));
     if (!gm) {
-      const descriptions = options.includeRoomDescriptions ? values.filter(e => e.visibility === 'public' && e.publicDescription.trim()).map(e => text(e.publicDescription)) : [];
+      const descriptions = options.includeRoomDescriptions ? values.flatMap(e => {const description=explicitPublicDescription(e);return description===undefined?[]:[text(description)];}) : [];
       if (descriptions.length) byRoom.set(room.id, { entityDescriptions: descriptions });
     } else {
       const groups = CONTENT_KINDS.flatMap(kind => {
