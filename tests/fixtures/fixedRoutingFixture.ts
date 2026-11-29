@@ -1,3 +1,4 @@
+import type { GenerationInputSnapshot } from "../../src/model/generation/snapshot";
 import assert from "node:assert/strict";
 import type {
   Piece,
@@ -62,6 +63,7 @@ export async function fixedRoutingFixture(
   edges: [number, number, GeneratedConnectionType][],
   change?: (p: GenerationProfile) => void,
   seed = "fixed-routing",
+  changeInput?: (input: GenerationInputSnapshot) => void,
 ) {
   const input = compositionFixture(),
     p = input.profileSnapshot;
@@ -96,6 +98,7 @@ export async function fixedRoutingFixture(
     weight: 0,
   }));
   change?.(p);
+  changeInput?.(input);
   input.effectiveSettings = settingsOf(p);
   const c = await buildGenerationContext(
     await createGenerationRecipe(input, seed),
@@ -176,6 +179,7 @@ export function greedyRoutingFixture(
   merge = false,
   seed = "greedy-routing",
   change?: (p: GenerationProfile) => void,
+  changeInput?: (input: GenerationInputSnapshot) => void,
 ) {
   return fixedRoutingFixture(
     5,
@@ -197,5 +201,6 @@ export function greedyRoutingFixture(
       change?.(p);
     },
     seed,
+    changeInput,
   );
 }

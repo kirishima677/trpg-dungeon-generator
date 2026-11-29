@@ -17,7 +17,19 @@ Phase 2.5で保存・出力時の全体検証、Snapshotの独立コピー、UI�
 - [Generatorから利用できるAPIと使用例](docs/phase-2-5/interfaces.md)
 - [前後の性能計測](docs/phase-2-5/performance.md)
 
-Phase 3-06までに、シード付き乱数、生成設定・Recipeによる入力固定／復元、Room Composition、Dungeon Graph、Room Placement、Corridorの各Generatorを追加しました。部屋構成・論理接続・物理配置・通路を生成し、各段階で独立検証します。正式なマップ適用は後続工程です。
+Phase 3-07までに、シード付き乱数、生成設定・Recipeによる入力固定／復元、Room Composition、Dungeon Graph、Room Placement、Corridor、Faction & Territoryの各Generatorを追加しました。部屋構成・論理接続・物理配置・通路・勢力圏を生成し、各段階で独立検証します。正式なマップ適用は後続工程です。
+
+## Faction & Territory Generator
+
+既存のFaction Definitionから勢力を選び、通常通路ネットワーク上に固有起点・支配領域・未支配／係争地域・勢力境界を生成します。秘密通路を通常の領域連結に含めず、Room Theme適合性と設定を独立Validatorで検証します。正式なDocument適用・Entity生成・プレイヤー向け出力は後続工程です。
+
+```sh
+node --import tsx scripts/faction-generation-smoke.ts
+node --import tsx scripts/faction-generation-smoke.ts --svg > /tmp/faction-territories.svg
+node --import tsx scripts/faction-generation-benchmark.ts
+```
+
+[設計・仕様差分・検証・性能測定・Phase 3-08への引き継ぎ](docs/generation/faction-territory-generation.md)
 
 ## Corridor Generator
 
