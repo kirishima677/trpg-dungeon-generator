@@ -198,6 +198,7 @@ test("required adjacency is directional, forbidden symmetric, and same-theme req
       ];
     }),
     "CONFLICTING_ADJACENCY_RULE",
+    "warning",
   );
   has(
     run((p) => {

@@ -26,7 +26,7 @@ export type Feasibility =
   | "READY_FOR_SEARCH"
   | "NOT_EVALUATED";
 export interface GenerationDiagnostic extends Omit<Diagnostic, "context"> {
-  stage: "input-preparation" | "preflight";
+  stage: "input-preparation" | "preflight" | "room-composition";
   state: Feasibility;
   context?: Record<string, string | number>;
 }
@@ -240,6 +240,12 @@ export function preflightGeneration(
     return { pieces, contents, requiredContents: result.requiredContents };
   };
   const rooms: GenerationRoomCandidate[] = [];
+  // Zero-weight targets may be forced by required adjacency in composition.
+  const dependencyTargets = new Set(
+    s.roomComposition.adjacencyRules
+      .filter((r) => r.relation === "required")
+      .map((r) => r.targetRoomThemeId),
+  );
   for (const room of selection.candidates) {
     const rule = rules.find((r) => r.roomThemeId === room.id),
       minCount = rule?.minCount ?? 0,
@@ -248,7 +254,8 @@ export function preflightGeneration(
         effectiveRoomCount.max,
       ),
       weight = rule?.weight ?? s.roomComposition.defaultRoomThemeWeight;
-    if (!maxCount || (!weight && !minCount)) continue;
+    if (!maxCount || (!weight && !minCount && !dependencyTargets.has(room.id)))
+      continue;
     const m = materials(room),
       badRequired = m.requiredContents.filter(
         (r) => r.status !== "resolved" || r.conflict,
@@ -295,7 +302,12 @@ export function preflightGeneration(
   }
   const roomTotal = totalWeight(rooms, "Room Theme（未設定部屋を含む）");
   const capacity = rooms.reduce(
-    (n, r) => n + (r.weight > 0 ? r.maxCount : r.minCount),
+    (n, r) =>
+      n +
+      (r.weight > 0 ||
+      (r.kind === "themed" && dependencyTargets.has(r.theme.id))
+        ? r.maxCount
+        : r.minCount),
     0,
   );
   if (capacity < effectiveRoomCount.min)
@@ -343,20 +355,18 @@ export function preflightGeneration(
           ) === pair,
       )
     )
-      impossible(
+      report(
         "CONFLICTING_ADJACENCY_RULE",
         "同じ部屋テーマの組み合わせに隣接必須と隣接禁止があります。",
+        mandatorySource ? "error" : "warning",
+        mandatorySource ? "PROVEN_IMPOSSIBLE" : "NOT_EVALUATED",
         { ruleId: r.id },
       );
     if (
       mandatorySource &&
       (!source ||
         !target ||
-        target.maxCount <
-          (r.sourceRoomThemeId === r.targetRoomThemeId ? 2 : 1) ||
-        (!target.weight &&
-          target.minCount <
-            (r.sourceRoomThemeId === r.targetRoomThemeId ? 2 : 1)))
+        target.maxCount < (r.sourceRoomThemeId === r.targetRoomThemeId ? 2 : 1))
     )
       impossible(
         "ADJACENCY_TARGET_UNAVAILABLE",
