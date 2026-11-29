@@ -1,0 +1,23 @@
+flowchart TD
+  %% Conditions are authoritative. Optional edges under ANY are alternatives, not conjunctive requirements.
+  n0["clue-0001 / clue"]
+  n1["clue-0002 / clue"]
+  n2["event-0001 / event"]
+  n3["event-0002 / event"]
+  n4["event-0003 / event"]
+  n5["hook-0001 / hook"]
+  n6["objective-0001 / objective"]
+  n7["objective-0002 / objective"]
+  n8["objective-0003 / objective"]
+  n9["resolution-0001 / resolution"]
+  n10["resolution-0002 / resolution"]
+  n11["resolution-0003 / resolution"]
+  n12["resolution-0004 / resolution"]
+  n0 -.->|informational| n6
+  n0 -.->|OR alternative| n6
+  n1 -.->|informational| n6
+  n1 -.->|OR alternative| n6
+  n5 -.->|informational| n6
+  n6 -->|required| n9
+  n7 -.->|OR alternative| n10
+  n8 -.->|OR alternative| n10

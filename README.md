@@ -17,7 +17,24 @@ Phase 2.5で保存・出力時の全体検証、Snapshotの独立コピー、UI�
 - [Generatorから利用できるAPIと使用例](docs/phase-2-5/interfaces.md)
 - [前後の性能計測](docs/phase-2-5/performance.md)
 
-Phase 3-08までに、シード付き乱数、生成設定・Recipeによる入力固定／復元、Room Composition、Dungeon Graph、Room Placement、Corridor、Faction & Territory、Encounter & Entityの各Generatorを追加しました。部屋構成・論理接続・物理配置・通路・勢力圏・EncounterとEntityを生成し、各段階で独立検証します。正式なマップ適用は後続工程です。
+Phase 3-09までに、シード付き乱数、生成設定・Recipeによる入力固定／復元、Room Composition、Dungeon Graph、Room Placement、Corridor、Faction & Territory、Encounter & Entityの各GeneratorとScenario Composerを追加しました。部屋構成・論理接続・物理配置・通路・勢力圏・EncounterとEntity・シナリオ構成を生成し、各段階で独立検証します。正式なマップ適用は後続工程です。
+
+## Scenario Composer
+
+確定済みの部屋・勢力・Encounter・Entityを参照し、主要／副次目的、手掛かり、進行条件、終了条件、全部屋のGuideを構成します。既存の事実とGMへの提案を分け、通常通路上の到達性とAND／OR条件を検証します。GM向けMarkdownと、明示的な公開説明だけを使うプレイヤー向けBriefingを別々に出力できます。
+
+```sh
+node --import tsx scripts/scenario-composer-smoke.ts
+node --import tsx scripts/scenario-composer-smoke.ts --gm > /tmp/scenario-gm.md
+node --import tsx scripts/scenario-composer-smoke.ts --player > /tmp/scenario-player.md
+node --import tsx scripts/scenario-composer-smoke.ts --mermaid
+node --import tsx scripts/scenario-composer-smoke.ts --ruins
+node --import tsx scripts/scenario-composer-smoke.ts --empty
+node --import tsx scripts/scenario-composer-benchmark.ts
+```
+
+現在は非UIの生成・出力APIです。保存済みシナリオの上書き、Document適用、生成画面への組み込みは後続工程です。
+[仕様・API・情報分離・検証・性能・後続工程への引き継ぎ](docs/generation/scenario-composer.md)と、[GMサンプル](docs/generation/scenario-sample-gm.md)／[Playerサンプル](docs/generation/scenario-sample-player.md)を参照してください。
 
 ## Encounter & Entity Generator
 

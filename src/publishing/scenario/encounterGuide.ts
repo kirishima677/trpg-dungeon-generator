@@ -1,6 +1,6 @@
 import type {DungeonDocument} from '../../model/types';
 import {normalizeEncounters,encounterDisplayName,encounterDiagnostics} from '../../model/encounter/state';
-import {normalizeEntities} from '../../model/entity';
+import {normalizeEntities,explicitPublicDescription} from '../../model/entity';
 import {factionDisplayName} from '../../model/factionState';
 import {buildEntityGuides} from './entityGuide';
 import type {RoomEntityGuide} from './entityGuide';
@@ -10,7 +10,7 @@ export interface RoomEncounterGuide {encounters?:GuideEncounter[];encounterDescr
 /** Player descriptions are extracted independently of Entity public descriptions and contain no association. */
 export function buildEncounterGuides(source:DungeonDocument,gm:boolean,options:ScenarioGuideOptions,text:(v:string)=>string) {
  const entities=normalizeEntities(source.entities,source.rooms),encounters=normalizeEncounters(source.encounters,source.rooms,source.factions??[],entities),byRoom=new Map<string,RoomEncounterGuide>();
- for(const room of source.rooms){const values=encounters.filter(e=>e.roomId===room.id);if(!gm){const descriptions=options.includeRoomDescriptions?values.filter(e=>e.visibility==='public'&&e.publicDescription.trim()).map(e=>text(e.publicDescription)):[];if(descriptions.length)byRoom.set(room.id,{encounterDescriptions:descriptions});continue;}
+ for(const room of source.rooms){const values=encounters.filter(e=>e.roomId===room.id);if(!gm){const descriptions=options.includeRoomDescriptions?values.flatMap(e=>{const description=explicitPublicDescription(e);return description===undefined?[]:[text(description)];}):[];if(descriptions.length)byRoom.set(room.id,{encounterDescriptions:descriptions});continue;}
   const projected:GuideEncounter[]=values.map(e=>{
    const members=entities.filter(v=>v.origin?.type==='encounter'&&v.origin.encounterInstanceId===e.id),groups=buildEntityGuides({...source,entities:members},true,options,text).get(room.id);
    return {name:text(encounterDisplayName(e)),bindings:e.factionBindings.map(b=>({role:text(e.encounterSnapshot.factionRoles.find(r=>r.id===b.roleId)!.name),name:text(b.factionId?factionDisplayName(source.factions.find(f=>f.id===b.factionId)!):'未割り当て')})),...groups,
