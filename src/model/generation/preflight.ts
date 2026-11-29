@@ -26,7 +26,7 @@ export type Feasibility =
   | "READY_FOR_SEARCH"
   | "NOT_EVALUATED";
 export interface GenerationDiagnostic extends Omit<Diagnostic, "context"> {
-  stage: "input-preparation" | "preflight" | "room-composition" | "dungeon-graph" | "room-placement" | "corridor-generation" | "faction-generation";
+  stage: "input-preparation" | "preflight" | "room-composition" | "dungeon-graph" | "room-placement" | "corridor-generation" | "faction-generation" | "encounter-entity-generation";
   state: Feasibility;
   context?: Record<string, string | number>;
 }
@@ -579,14 +579,15 @@ export function preflightGeneration(
     }
     encounters = encounters.filter((v) => v.weight > 0);
     if (!totalWeight(encounters, "Encounter"))
-      impossible("ZERO_TOTAL_WEIGHT", "有効なEncounter候補の合計重みが0です。");
+      report("ZERO_TOTAL_WEIGHT", "有効なEncounter候補の合計重みが0です。任意Encounter枠はスキップされます。", "warning", "NOT_EVALUATED");
     if (
       !s.encounters.allowRepeatedTemplates &&
       encounters.length < s.encounters.encountersPerSelectedRoom.min
     )
-      impossible(
+      report(
         "INSUFFICIENT_ENCOUNTER_CANDIDATES",
-        "同じ部屋で重複を許可しないEncounter数を確保できません。",
+        "同じ部屋の希望Encounter数に対して候補が不足しています。任意枠の不足を記録します。",
+        "warning", "NOT_EVALUATED",
       );
   }
   report(
