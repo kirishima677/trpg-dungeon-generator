@@ -9,9 +9,17 @@ export type GridSearchResult =
   | { status: 'success'; cells: GridPosition[]; exploredNodes: number }
   | { status: 'unreachable' | 'limit-exceeded'; exploredNodes: number };
 
+export type AStarWorkEvent = 'inspect' | 'expand' | 'neighbor' | 'queue';
+
 export interface SearchOptions {
   bounds?: GridBounds;
   maxExploredNodes?: number;
+  /** Optional generation controls. Defaults preserve manual routing. */
+  maxPathCells?: number;
+  neighborOrder?: readonly GridPosition[];
+  onWork?: (event: AStarWorkEvent) => void;
+  /** External instrumentation only; the router never reads a clock. */
+  onQueueSpan?: (phase: 'start' | 'end') => void;
 }
 
 interface SearchNode {
@@ -26,34 +34,49 @@ interface SearchNode {
 /** Deterministic binary min-heap: f, then h, then insertion order. */
 class OpenNodes {
   private nodes: SearchNode[] = [];
+  private readonly onWork?: SearchOptions['onWork'];
+  private readonly onQueueSpan?: SearchOptions['onQueueSpan'];
+  constructor(onWork?: SearchOptions['onWork'], onQueueSpan?: SearchOptions['onQueueSpan']) {
+    this.onWork = onWork;
+    this.onQueueSpan = onQueueSpan;
+  }
   get size() { return this.nodes.length; }
   private before(a: SearchNode, b: SearchNode) {
+    this.onWork?.('queue');
     return a.g + a.h < b.g + b.h || (a.g + a.h === b.g + b.h
       && (a.h < b.h || (a.h === b.h && a.order < b.order)));
   }
   push(node: SearchNode) {
-    this.nodes.push(node);
-    let index = this.nodes.length - 1;
-    while (index > 0) {
-      const parent = Math.floor((index - 1) / 2);
-      if (!this.before(this.nodes[index], this.nodes[parent])) break;
-      [this.nodes[index], this.nodes[parent]] = [this.nodes[parent], this.nodes[index]];
-      index = parent;
-    }
+    this.onQueueSpan?.('start');
+    try {
+      this.onWork?.('queue');
+      this.nodes.push(node);
+      let index = this.nodes.length - 1;
+      while (index > 0) {
+        const parent = Math.floor((index - 1) / 2);
+        if (!this.before(this.nodes[index], this.nodes[parent])) break;
+        [this.nodes[index], this.nodes[parent]] = [this.nodes[parent], this.nodes[index]];
+        index = parent;
+      }
+    } finally { this.onQueueSpan?.('end'); }
   }
   pop(): SearchNode {
-    const first = this.nodes[0], last = this.nodes.pop()!;
-    if (this.nodes.length === 0) return first;
-    this.nodes[0] = last;
-    let index = 0;
-    while (index * 2 + 1 < this.nodes.length) {
-      let child = index * 2 + 1;
-      if (child + 1 < this.nodes.length && this.before(this.nodes[child + 1], this.nodes[child])) child++;
-      if (!this.before(this.nodes[child], this.nodes[index])) break;
-      [this.nodes[index], this.nodes[child]] = [this.nodes[child], this.nodes[index]];
-      index = child;
-    }
-    return first;
+    this.onQueueSpan?.('start');
+    try {
+      this.onWork?.('queue');
+      const first = this.nodes[0], last = this.nodes.pop()!;
+      if (this.nodes.length === 0) return first;
+      this.nodes[0] = last;
+      let index = 0;
+      while (index * 2 + 1 < this.nodes.length) {
+        let child = index * 2 + 1;
+        if (child + 1 < this.nodes.length && this.before(this.nodes[child + 1], this.nodes[child])) child++;
+        if (!this.before(this.nodes[child], this.nodes[index])) break;
+        [this.nodes[index], this.nodes[child]] = [this.nodes[child], this.nodes[index]];
+        index = child;
+      }
+      return first;
+    } finally { this.onQueueSpan?.('end'); }
   }
 }
 
@@ -82,6 +105,14 @@ export function searchBounds(start: GridPosition, goal: GridPosition, grid: Occu
 export function aStarRoute(
   start: GridPosition, goal: GridPosition, grid: OccupancyGrid, options: SearchOptions = {},
 ): GridSearchResult {
+  options.onWork?.('inspect');
+  const neighbors = options.neighborOrder ?? NEIGHBORS;
+  const maxPathCells = options.maxPathCells ?? Infinity;
+  if (neighbors.length !== 4 || new Set(neighbors.map(p => `${p.x},${p.y}`)).size !== 4
+    || neighbors.some(p => !NEIGHBORS.some(d => d.x === p.x && d.y === p.y))
+    || (maxPathCells !== Infinity && (!Number.isSafeInteger(maxPathCells) || maxPathCells < 1)))
+    return { status: 'limit-exceeded', exploredNodes: 0 };
+  if (distance(start, goal) + 1 > maxPathCells) return { status: 'unreachable', exploredNodes: 0 };
   if (![start.x, start.y, goal.x, goal.y].every(Number.isSafeInteger)
     || grid.isOccupied(start) || grid.isOccupied(goal)) return { status: 'unreachable', exploredNodes: 0 };
   const bounds = options.bounds ?? searchBounds(start, goal, grid);
@@ -92,28 +123,34 @@ export function aStarRoute(
     || bounds.maxY - bounds.minY + 1 > MAX_SEARCH_SPAN_CELLS) return { status: 'limit-exceeded', exploredNodes: 0 };
   const requested = options.maxExploredNodes ?? MAX_EXPLORED_NODES;
   const maxNodes = Number.isFinite(requested) ? Math.min(Math.max(0, requested), MAX_EXPLORED_NODES) : MAX_EXPLORED_NODES;
-  const open = new OpenNodes();
+  const open = new OpenNodes(options.onWork, options.onQueueSpan);
   const best = new Map<string, number>([[keyOf(start), 0]]);
   const closed = new Set<string>();
   let order = 0, exploredNodes = 0, reachedBoundary = false;
   open.push({ position: { ...start }, key: keyOf(start), g: 0, h: distance(start, goal), order: order++, parent: null });
   while (open.size > 0) {
+    options.onWork?.('inspect');
     const current = open.pop();
     if (closed.has(current.key) || current.g !== best.get(current.key)) continue;
     if (exploredNodes >= maxNodes) return { status: 'limit-exceeded', exploredNodes };
+    options.onWork?.('expand');
     exploredNodes++;
     if (current.position.x === goal.x && current.position.y === goal.y) {
       const cells: GridPosition[] = [];
-      for (let node: SearchNode | null = current; node; node = node.parent) cells.push(node.position);
+      for (let node: SearchNode | null = current; node; node = node.parent) {
+        options.onWork?.('inspect');
+        cells.push(node.position);
+      }
       return { status: 'success', cells: cells.reverse(), exploredNodes };
     }
     closed.add(current.key);
-    for (const delta of NEIGHBORS) {
+    for (const delta of neighbors) {
+      options.onWork?.('neighbor');
       const position = { x: current.position.x + delta.x, y: current.position.y + delta.y };
       if (grid.isOccupied(position)) continue;
       if (!within(position, bounds)) { reachedBoundary = true; continue; }
       const key = keyOf(position), g = current.g + 1;
-      if (closed.has(key) || g >= (best.get(key) ?? Infinity)) continue;
+      if (g + distance(position, goal) + 1 > maxPathCells || closed.has(key) || g >= (best.get(key) ?? Infinity)) continue;
       best.set(key, g);
       open.push({ position, key, g, h: distance(position, goal), order: order++, parent: current });
     }
