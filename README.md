@@ -17,7 +17,20 @@ Phase 2.5で保存・出力時の全体検証、Snapshotの独立コピー、UI�
 - [Generatorから利用できるAPIと使用例](docs/phase-2-5/interfaces.md)
 - [前後の性能計測](docs/phase-2-5/performance.md)
 
-Phase 3-07までに、シード付き乱数、生成設定・Recipeによる入力固定／復元、Room Composition、Dungeon Graph、Room Placement、Corridor、Faction & Territoryの各Generatorを追加しました。部屋構成・論理接続・物理配置・通路・勢力圏を生成し、各段階で独立検証します。正式なマップ適用は後続工程です。
+Phase 3-08までに、シード付き乱数、生成設定・Recipeによる入力固定／復元、Room Composition、Dungeon Graph、Room Placement、Corridor、Faction & Territory、Encounter & Entityの各Generatorを追加しました。部屋構成・論理接続・物理配置・通路・勢力圏・EncounterとEntityを生成し、各段階で独立検証します。正式なマップ適用は後続工程です。
+
+## Encounter & Entity Generator
+
+Room Themeの必須Content、Encounter TemplateとFaction Roleに基づくEntity、Kind別の任意Contentを生成します。由来・数量・所属・容量を独立Validatorで検証し、GM用JSON／SVG／部屋レポートを出力できます。正式なDocument適用・永続化・プレイヤー向け出力は後続工程です。
+
+```sh
+node --import tsx scripts/encounter-generation-smoke.ts
+node --import tsx scripts/encounter-generation-smoke.ts --svg > /tmp/encounter-entities.svg
+node --import tsx scripts/encounter-generation-smoke.ts --report
+node --import tsx scripts/encounter-generation-benchmark.ts
+```
+
+[仕様差分・アルゴリズム・検証・性能測定・後続工程への引き継ぎ](docs/generation/encounter-entity-generation.md)
 
 ## Faction & Territory Generator
 

@@ -268,14 +268,14 @@ test("encounter candidates statically resolve entries, preserve required content
       p.encounters.enabled = true;
       s.contents = [];
     }),
-    "ZERO_TOTAL_WEIGHT",
+    "ZERO_TOTAL_WEIGHT", "warning",
   );
   has(
     run((p) => {
       p.encounters.enabled = true;
       p.encounters.encountersPerSelectedRoom = { min: 2, max: 2 };
     }),
-    "INSUFFICIENT_ENCOUNTER_CANDIDATES",
+    "INSUFFICIENT_ENCOUNTER_CANDIDATES", "warning",
   );
 });
 test("eligible total weights are bounded independently of each valid individual weight", () => {

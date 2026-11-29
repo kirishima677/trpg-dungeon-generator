@@ -1,7 +1,10 @@
 import {intersectById} from '../selectionSets';
 import type {Diagnostic} from '../diagnostic';
 import type {SelectionWarning} from '../themeSelection';
-import type {DungeonDocument} from '../types';
+import type {DungeonDocument,Piece} from '../types';
+import type {DungeonTheme} from '../dungeonTheme';
+import type {RoomTheme} from '../roomTheme';
+import type {FactionRelation,RoomFactionAssignment} from '../factionState';
 import type {ContentDefinition} from '../content';
 import type {FactionInstance} from '../factionState';
 import {resolveContentSelection,resolveEncounterSelection,resolveFactionSelection,resolveDungeonThemeSelection,resolveRoomThemeSelection,emptyContentSelection} from '../themeSelection';
@@ -14,20 +17,36 @@ export interface FactionRoleBinding {roleId:string;factionId?:string}
 export interface EncounterContext {dungeon:DungeonDocument;roomId:string;contents:readonly ContentDefinition[];successfulConnectionIds?:ReadonlySet<string>}
 export interface ResolvedEncounterEntry {entry:EncounterContentEntry;candidates:ContentDefinition[];choices:ContentDefinition[]}
 const samePair=(a:string,b:string,x:string,y:string)=>a===x&&b===y||a===y&&b===x;
-function relation(d:DungeonDocument,a:string,b:string) {return d.factionRelations.find(r=>samePair(a,b,r.factionAId,r.factionBId))?.kind??'unknown';}
+function relation(d:{factionRelations:readonly Pick<FactionRelation,'factionAId'|'factionBId'|'kind'>[]},a:string,b:string) {return d.factionRelations.find(r=>samePair(a,b,r.factionAId,r.factionBId))?.kind??'unknown';}
 /** Reuses existing derived successful routes; the Resolver never performs routing. */
 export function connectedRoomCount(context:EncounterContext):number|undefined {
  if(!context.successfulConnectionIds)return undefined;
  return new Set(context.dungeon.connections.filter(c=>context.successfulConnectionIds!.has(c.id)&&(c.fromRoomId===context.roomId||c.toRoomId===context.roomId)).map(c=>c.fromRoomId===context.roomId?c.toRoomId:c.fromRoomId)).size;
 }
+export type EncounterFactionReference = Pick<FactionInstance,'id'|'factionSnapshot'>;
+/** Read-only facts shared by manual placement and generation; no synthetic Document/Instance is needed. */
+export interface EncounterResolutionFacts<F extends EncounterFactionReference=FactionInstance> {
+ room?:{id:string;piece:Pick<Piece,'cells'>;roomTheme?:{themeSnapshot:RoomTheme}};
+ dungeonTheme?:DungeonTheme;
+ factions:readonly F[];
+ roomControl?:Pick<RoomFactionAssignment,'status'|'controllingFactionId'|'contestingFactionIds'>;
+ factionRelations:readonly Pick<FactionRelation,'factionAId'|'factionBId'|'kind'>[];
+ connectedRoomCount?:number;
+ contents:readonly ContentDefinition[];
+}
 export function resolveEncounter(template:EncounterTemplateDraft,context?:EncounterContext,bindings:readonly FactionRoleBinding[]=[],standaloneContents:readonly ContentDefinition[]=[]) {
- const diagnostics:EncounterDiagnostic[]=[],errors:string[]=[],warnings:string[]=[],d=context?.dungeon,room=d?.rooms.find(r=>r.id===context?.roomId),bindingMap=new Map(bindings.map(b=>[b.roleId,b.factionId]));
+ const room=context?.dungeon.rooms.find(r=>r.id===context.roomId);
+ return resolveEncounterFacts(template,context?{room,dungeonTheme:context.dungeon.theme?.themeSnapshot,factions:context.dungeon.factions,roomControl:context.dungeon.roomFactionAssignments.find(a=>a.roomId===room?.id),factionRelations:context.dungeon.factionRelations,connectedRoomCount:connectedRoomCount(context),contents:context.contents}:undefined,bindings,standaloneContents);
+}
+export function resolveEncounterFacts<F extends EncounterFactionReference=FactionInstance>(template:EncounterTemplateDraft,context?:EncounterResolutionFacts<F>,bindings:readonly FactionRoleBinding[]=[],standaloneContents:readonly ContentDefinition[]=[],tick:(units?:number)=>void=()=>{}) {
+ tick();
+ const diagnostics:EncounterDiagnostic[]=[],errors:string[]=[],warnings:string[]=[],d=context?{theme:context.dungeonTheme?{themeSnapshot:context.dungeonTheme}:undefined,factions:context.factions,factionRelations:context.factionRelations}:undefined,room=context?.room,bindingMap=new Map(bindings.map(b=>[b.roleId,b.factionId]));
  const report=(code:EncounterDiagnosticCode,message:string,severity:EncounterDiagnostic['severity'],category:EncounterDiagnostic['category'],context:EncounterDiagnostic['context']={})=>{diagnostics.push({code,message,severity,category,context:{...(room?{roomId:room.id}:{}),...context}});(severity==='error'?errors:warnings).push(message);};
  const error=(code:EncounterDiagnosticCode,message:string,category:EncounterDiagnostic['category']='reference',context?:EncounterDiagnostic['context'])=>report(code,message,'error',category,context);
  const warn=(code:EncounterDiagnosticCode,message:string,category:EncounterDiagnostic['category']='condition',context?:EncounterDiagnostic['context'])=>report(code,message,'warning',category,context);
  if(context&&!room)error('room-missing','対象の部屋がありません。');if(bindingMap.size!==bindings.length||bindings.some(b=>!template.factionRoles.some(r=>r.id===b.roleId)))error('binding-invalid','Role Bindingが重複または不正です。','structure');
  const assigned=bindings.flatMap(b=>b.factionId?[b.factionId]:[]);if(new Set(assigned).size!==assigned.length)error('binding-duplicate-faction','異なるRoleへ同じ勢力は割り当てられません。','structure');
- const control=d?.roomFactionAssignments.find(a=>a.roomId===room?.id),status=control?.status??'unclaimed';
+ const control=context?.roomControl,status=control?.status??'unclaimed';
  if(room&&d){
   const a=template.applicability,dt=d.theme?.themeSnapshot,rt=room.roomTheme?.themeSnapshot;
   if(dt?!resolveDungeonThemeSelection(a.dungeonThemeSelection,[dt]).candidates.length:a.dungeonThemeSelection.mode!=='all'||a.dungeonThemeSelection.excludeDungeonThemeIds.length>0||a.dungeonThemeSelection.tags.noneOf.length>0)warn('dungeon-theme-condition','Dungeon Theme適用条件に一致しません。');
@@ -35,13 +54,16 @@ export function resolveEncounter(template:EncounterTemplateDraft,context?:Encoun
   if(dt&&!resolveEncounterSelection(dt.encounterSelection,[template]).candidates.length)warn('dungeon-encounter-policy','Dungeon ThemeのEncounter候補外です。');
   if(rt&&!resolveEncounterSelection(rt.encounterSelection,[template]).candidates.length)warn('room-encounter-policy','Room ThemeのEncounter候補外です。');
   if(a.allowedControlStatuses.length&&!a.allowedControlStatuses.includes(status))warn('control-condition','部屋の支配状態が適用条件と一致しません。');
+  tick(room.piece.cells.length);
   const cells=new Set(room.piece.cells.map(c=>`${c.x},${c.y}`)).size;
   if(a.minRoomCells!==undefined&&cells<a.minRoomCells||a.maxRoomCells!==undefined&&cells>a.maxRoomCells)warn('room-cells-condition','部屋の占有セル数が条件範囲外です。');
-  const neighbors=connectedRoomCount(context!);if(a.minConnectedRooms!==undefined||a.maxConnectedRooms!==undefined){if(neighbors===undefined)error('connections-unevaluated','接続条件の判定未完了です。正常な経路の情報が必要です。','evaluation');else if(a.minConnectedRooms!==undefined&&neighbors<a.minConnectedRooms||a.maxConnectedRooms!==undefined&&neighbors>a.maxConnectedRooms)warn('connections-condition','正常な経路で直接接続した部屋数が条件範囲外です。');}
+  const neighbors=context!.connectedRoomCount;if(a.minConnectedRooms!==undefined||a.maxConnectedRooms!==undefined){if(neighbors===undefined)error('connections-unevaluated','接続条件の判定未完了です。正常な経路の情報が必要です。','evaluation');else if(a.minConnectedRooms!==undefined&&neighbors<a.minConnectedRooms||a.maxConnectedRooms!==undefined&&neighbors>a.maxConnectedRooms)warn('connections-condition','正常な経路で直接接続した部屋数が条件範囲外です。');}
  }
  const factionRoles=template.factionRoles.map(role=>{
+  tick();
   const choices=[...(d?.factions??[])].sort((a,b)=>a.id<b.id?-1:a.id>b.id?1:0);
   const candidates=choices.filter(f=>{
+   tick();
    const matches=resolveFactionSelection(role.factionSelection,[f.factionSnapshot]).candidates.length>0;
    const location=role.bindingType==='any-faction'||role.bindingType==='room-controller'&&control?.controllingFactionId===f.id||role.bindingType==='room-contender'&&!!control?.contestingFactionIds.includes(f.id);
    const primary=role.id!==template.primaryFactionRoleId||resolveEncounterSelection(f.factionSnapshot.encounterSelection,[template]).candidates.length>0;
@@ -53,9 +75,10 @@ export function resolveEncounter(template:EncounterTemplateDraft,context?:Encoun
   if(faction&&!candidates.some(f=>f.id===faction.id))warn('role-condition',`Role「${role.name}」の割り当てが勢力候補・部屋条件・主体のEncounter候補外です。`,'condition',{roleId:role.id,factionId});
   return {role,candidates,choices,faction};
  });
- if(d)for(const condition of template.factionRelations){const a=bindingMap.get(condition.roleAId),b=bindingMap.get(condition.roleBId);if(a&&b&&!condition.allowedRelations.includes(relation(d,a,b)))warn('faction-relation-condition',`勢力間関係の条件に一致しません（${template.factionRoles.find(r=>r.id===condition.roleAId)!.name} / ${template.factionRoles.find(r=>r.id===condition.roleBId)!.name}）。`);}
+ if(d)for(const condition of template.factionRelations){tick();const a=bindingMap.get(condition.roleAId),b=bindingMap.get(condition.roleBId);if(a&&b&&!condition.allowedRelations.includes(relation(d,a,b)))warn('faction-relation-condition',`勢力間関係の条件に一致しません（${template.factionRoles.find(r=>r.id===condition.roleAId)!.name} / ${template.factionRoles.find(r=>r.id===condition.roleBId)!.name}）。`);}
  const conditionWarnings=[...warnings];
  const contents=context?.contents??standaloneContents,entries:ResolvedEncounterEntry[]=template.entries.map(entry=>{
+  tick(1+(contents.length+1)*48);
   const choices=contents.filter(c=>c.kind===entry.kind&&(entry.source.mode!=='fixed'||c.id===entry.source.contentId)).slice().sort((a,b)=>a.id<b.id?-1:a.id>b.id?1:0);
   const policy=entry.source.mode==='fixed'?{mode:'explicit' as const,includeContentIds:[entry.source.contentId],excludeContentIds:[],tags:{allOf:[],anyOf:[],noneOf:[]}}:entry.source.selection;
   const own=resolveContentSelection({...emptyContentSelection(),[entry.kind]:policy},contents);own.warnings.forEach(w=>warn(`selection-${w.code}`,`${entry.label}: ${w.message}`,'material',{entryId:entry.id}));
