@@ -17,7 +17,14 @@ Phase 2.5で保存・出力時の全体検証、Snapshotの独立コピー、UI�
 - [Generatorから利用できるAPIと使用例](docs/phase-2-5/interfaces.md)
 - [前後の性能計測](docs/phase-2-5/performance.md)
 
-Phase 3-03までに、シード付き乱数、生成設定・Recipeによる入力固定／復元、部屋の種類・数量・構造候補を決めるRoom Composition Generatorを追加しました。接続グラフや物理配置は次期開発の対象です。
+Phase 3-04までに、シード付き乱数、生成設定・Recipeによる入力固定／復元、Room Composition Generator、Dungeon Graph Generatorを追加しました。部屋構成と論理接続を生成でき、物理配置・通路生成は次期開発の対象です。
+
+## Dungeon Graph Generator
+
+Room Composition Planから、通常接続で連結した単純無向グラフを生成します。必須・禁止隣接、次数・追加接続数、同一Piece・回転内でのConnector同時割り当て可否を確認し、候補を後続の配置工程へ引き継ぎます。Topology Styleは有界探索の候補順序に反映します。
+
+非UIで `npx tsx --tsconfig tsconfig.app.json scripts/dungeon-graph-smoke.ts` を実行できます。`--json` / `--dot` / `--svg` はGM向けのデバッグ出力です。
+[Graph実装メモ・API・性能・後続工程の責務](docs/generation/dungeon-graph.md)を参照してください。
 
 ## Room Composition Generator
 
