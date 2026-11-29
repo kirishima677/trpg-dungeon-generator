@@ -9,6 +9,20 @@ export function canAssignConnectors(
   connectors: readonly Pick<PlannedConnector, "id" | "connectionTypes">[],
   tick: GraphTick = () => {},
 ): boolean {
+  return canMatchDistinctRequirements(
+    requirements,
+    connectors,
+    (requirement, connector) => connector.connectionTypes.includes(requirement),
+    tick,
+  );
+}
+/** Shared augmenting-path engine; Placement restricts each edge's port domain. */
+export function canMatchDistinctRequirements<L, R extends { id: string }>(
+  requirements: readonly L[],
+  connectors: readonly R[],
+  accepts: (requirement: L, connector: R) => boolean,
+  tick: GraphTick = () => {},
+): boolean {
   if (
     requirements.length > connectors.length ||
     connectors.length > 1024 ||
@@ -26,10 +40,7 @@ export function canAssignConnectors(
     tick();
     for (let right = 0; right < connectors.length; right++) {
       tick();
-      if (
-        seen.has(right) ||
-        !connectors[right].connectionTypes.includes(requirements[left])
-      )
+      if (seen.has(right) || !accepts(requirements[left], connectors[right]))
         continue;
       seen.add(right);
       if (owner[right] === -1 || augment(owner[right], seen)) {

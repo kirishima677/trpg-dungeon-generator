@@ -17,7 +17,14 @@ Phase 2.5で保存・出力時の全体検証、Snapshotの独立コピー、UI�
 - [Generatorから利用できるAPIと使用例](docs/phase-2-5/interfaces.md)
 - [前後の性能計測](docs/phase-2-5/performance.md)
 
-Phase 3-04までに、シード付き乱数、生成設定・Recipeによる入力固定／復元、Room Composition Generator、Dungeon Graph Generatorを追加しました。部屋構成と論理接続を生成でき、物理配置・通路生成は次期開発の対象です。
+Phase 3-05までに、シード付き乱数、生成設定・Recipeによる入力固定／復元、Room Composition、Dungeon Graph、Room Placementの各Generatorを追加しました。部屋構成・論理接続・物理配置を生成でき、実際の通路生成は次期開発の対象です。
+
+## Room Placement Generator
+
+Dungeon Graph Planから、各部屋のPiece・回転・整数グリッド座標を決めます。実セルによる衝突・間隔、Connectorの閉塞・距離下限・全体割り当て、空き領域の連結性を確認し、候補と参考割り当てを後続の通路生成へ渡します。
+
+非UIで `npx tsx --tsconfig tsconfig.app.json scripts/room-placement-smoke.ts` を実行できます。`--json` / `--svg` はGM向けデバッグ、`--svg --clearance` は間隔領域も表示します。
+[Placement実装メモ・Geometry・探索・検証・性能・引き継ぎ](docs/generation/room-placement.md)を参照してください。
 
 ## Dungeon Graph Generator
 
