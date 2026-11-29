@@ -23,6 +23,8 @@ function snapshot(value: unknown): ContentDefinition {
   if (new TextEncoder().encode(JSON.stringify(content)).length > ENTITY_LIMITS.snapshotBytes) throw new Error('Content Snapshotは256 KiBまでです。');
   return content;
 }
+/** Pure snapshot validation shared by generation; allocates no Entity ID. */
+export { snapshot as normalizeEntityContentSnapshot };
 export function normalizeEntityEdits(value: unknown): EntityEdits {
   if (!value || typeof value !== 'object' || Array.isArray(value)) throw new Error('Entityの編集内容が不正です。');
   const raw = value as Record<string, unknown>;

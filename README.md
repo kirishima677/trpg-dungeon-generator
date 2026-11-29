@@ -17,7 +17,14 @@ Phase 2.5で保存・出力時の全体検証、Snapshotの独立コピー、UI�
 - [Generatorから利用できるAPIと使用例](docs/phase-2-5/interfaces.md)
 - [前後の性能計測](docs/phase-2-5/performance.md)
 
-Phase 3-02までに、シード付き乱数・抽選・ダイス処理と、生成設定・Recipeによる入力固定／復元・事前検証を追加しました。自動生成アルゴリズムは次期開発の対象です。
+Phase 3-03までに、シード付き乱数、生成設定・Recipeによる入力固定／復元、部屋の種類・数量・構造候補を決めるRoom Composition Generatorを追加しました。接続グラフや物理配置は次期開発の対象です。
+
+## Room Composition Generator
+
+Generation Contextから、必須出現数・重み・隣接依存・構造上の必要条件を満たす部屋構成Planを生成します。Piece・回転は候補として維持し、有界探索、バックトラック、再試行、共有処理予算、独立したPlan検証に対応します。
+
+今回は非UIの生成工程です。`npx tsx --tsconfig tsconfig.app.json scripts/room-composition-smoke.ts`でRecipeの作成から構成生成・復元まで確認できます。
+公開API・乱数パス・予算・検証結果・後続工程への引き継ぎは [Room Composition実装メモ](docs/generation/room-composition.md) を参照してください。
 
 ## Generation Profile・Recipe
 
@@ -31,7 +38,7 @@ Phase 3-02までに、シード付き乱数・抽選・ダイス処理と、生�
 
 `src/model/random`に、UIや保存処理から独立したxoshiro128**、SHA-256によるシード／階層ストリーム導出、状態復元・複製、整数・確率・一様／重み付き抽選・シャッフル・数量・限定ダイス式を用意しています。既存Resolverで候補を抽出した後に利用できます。既存の手動配置や保存形式は変更しません。
 
-[仕様・API・乱数消費・検証結果](docs/random/seeded-random.md)と[性能ベースライン](docs/random/performance-baseline.json)を参照してください。Generation Profile・Recipeと実際の自動配置は今回の対象外です。
+[仕様・API・乱数消費・検証結果](docs/random/seeded-random.md)と[性能ベースライン](docs/random/performance-baseline.json)を参照してください。
 
 ## 機能
 

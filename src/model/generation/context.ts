@@ -7,6 +7,12 @@ import type { GenerationDiagnostic, GenerationPreflight } from "./preflight";
 import type { GenerationInputSnapshot } from "./snapshot";
 import { deepFreeze } from "./canonical";
 import { GenerationInputError } from "./errors";
+const preparedContexts = new WeakSet<object>();
+/** Contexts are runtime products; restore serialized input through the Recipe builder. */
+export const isGenerationContext = (
+  value: unknown,
+): value is GenerationContext =>
+  !!value && typeof value === "object" && preparedContexts.has(value);
 
 /** Closure-backed map: freezing a native Map alone does not disable set/delete/clear. */
 function readonlyIndex<T extends { id: string }>(
@@ -121,6 +127,7 @@ export async function buildGenerationContext(
     preflight,
     diagnostics: preflight.diagnostics,
   });
+  preparedContexts.add(context);
   return deepFreeze({
     status: "ready",
     context,
