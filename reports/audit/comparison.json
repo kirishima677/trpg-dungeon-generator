@@ -1,0 +1,3314 @@
+{
+  "schemaVersion": 1,
+  "measuredAt": "2026-11-30T07:05:16.303Z",
+  "comparisonKind": "same-commit repeat (not a post-refactor regression verdict)",
+  "directories": {
+    "before": "reports/audit",
+    "after": "node_modules/.cache/codebase-audit/static-repeat"
+  },
+  "before": "211d2218f24e4244bb0134c2b7437443150abf3f",
+  "after": "211d2218f24e4244bb0134c2b7437443150abf3f",
+  "warnings": [
+    "Environment or lockfile differs; timings are observations, not a regression verdict"
+  ],
+  "metrics": {
+    "files": {
+      "before": 630,
+      "after": 630,
+      "delta": 0
+    },
+    "giantProductionFiles": {
+      "before": 8,
+      "after": 8,
+      "delta": 0
+    },
+    "exports": {
+      "before": 1780,
+      "after": 1780,
+      "delta": 0
+    },
+    "productionSloc": {
+      "before": 36356,
+      "after": 36356,
+      "delta": 0
+    },
+    "testSloc": {
+      "before": 19294,
+      "after": 19294,
+      "delta": 0
+    },
+    "productionCC": {
+      "before": 2.653269916765755,
+      "after": 2.653269916765755,
+      "delta": 0
+    },
+    "productionCCMax": {
+      "before": 177,
+      "after": 177,
+      "delta": 0
+    },
+    "runtimeCycles": {
+      "before": 0,
+      "after": 0,
+      "delta": 0
+    },
+    "unusedExportCandidates": {
+      "before": 274,
+      "after": 274,
+      "delta": 0
+    },
+    "productionDuplicateTokensPct": {
+      "before": 3.7499210056827295,
+      "after": 3.7499210056827295,
+      "delta": 0
+    },
+    "bundleRaw": {
+      "before": 1628766,
+      "after": null,
+      "delta": null
+    }
+  },
+  "coverage": {
+    "before": {
+      "authoredLineCoverage": null,
+      "authoredBranchCoverage": null,
+      "authoredFunctionCoverage": null,
+      "statementCoverage": null,
+      "reason": "Native Node + tsx reports multiple instrumented module URLs for the same source path. Generated helpers and nonuniform branch layouts prevent a proven authored-branch merge. No duplicated native percentage is advertised as production coverage.",
+      "sourceCodeFiles": 337,
+      "uniqueReportedPaths": 315,
+      "instrumentedModuleUrls": 1227,
+      "duplicatePathOccurrences": 912,
+      "missingPaths": [
+        "src/App.tsx",
+        "src/components/connections/ConnectorPoints.tsx",
+        "src/components/content/ContentEditorWindow.tsx",
+        "src/components/editor/Editor.tsx",
+        "src/components/editor/SavedDungeonWindow.tsx",
+        "src/components/encounters/EncounterTemplateEditorWindow.tsx",
+        "src/components/factions/FactionEditorWindow.tsx",
+        "src/components/generation/GenerationProfileEditorWindow.tsx",
+        "src/components/generation/workspace/GenerationWorkspaceWindow.tsx",
+        "src/components/markdown/MarkdownEasyMDE.tsx",
+        "src/components/markdown/MarkdownEditorWindow.tsx",
+        "src/components/pieceEditor/PieceEditorWindow.tsx",
+        "src/components/pieces/PiecePlacementGhost.tsx",
+        "src/components/publishing/PublishingWindow.tsx",
+        "src/components/sidebar/PieceSidebar.tsx",
+        "src/components/sidebar/RoomList.tsx",
+        "src/components/themes/RoomThemeEditorWindow.tsx",
+        "src/components/themes/ThemeEditorWindow.tsx",
+        "src/components/toolbar/Toolbar.tsx",
+        "src/components/ui/MenuBar.tsx",
+        "src/components/ui/PropertiesPanel.tsx",
+        "src/main.tsx"
+      ]
+    },
+    "after": null
+  },
+  "timings": {
+    "before": [
+      {
+        "name": "typecheck",
+        "command": [
+          "npx",
+          "tsc",
+          "-b",
+          "--force"
+        ],
+        "exitCode": 0,
+        "error": null,
+        "elapsedMs": 2883.0384999999997,
+        "log": "node_modules/.cache/codebase-audit/typecheck.log"
+      },
+      {
+        "name": "lint",
+        "command": [
+          "npm",
+          "run",
+          "lint"
+        ],
+        "exitCode": 0,
+        "error": null,
+        "elapsedMs": 185.45033300000023,
+        "log": "node_modules/.cache/codebase-audit/lint.log"
+      },
+      {
+        "name": "tests",
+        "command": [
+          "node",
+          "--import",
+          "tsx",
+          "--test",
+          "--test-reporter=./scripts/audit/test-reporter.mjs",
+          "tests/*.test.ts"
+        ],
+        "exitCode": 0,
+        "error": null,
+        "elapsedMs": 16446.35025,
+        "log": "node_modules/.cache/codebase-audit/tests.log"
+      },
+      {
+        "name": "build",
+        "command": [
+          "npm",
+          "run",
+          "build"
+        ],
+        "exitCode": 0,
+        "error": null,
+        "elapsedMs": 3193.954667000002,
+        "log": "node_modules/.cache/codebase-audit/build.log"
+      },
+      {
+        "name": "diff-check",
+        "command": [
+          "git",
+          "diff",
+          "--check"
+        ],
+        "exitCode": 0,
+        "error": null,
+        "elapsedMs": 7.372166000001016,
+        "log": "node_modules/.cache/codebase-audit/diff-check.log"
+      }
+    ],
+    "after": null,
+    "generationBefore": [
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-0",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 13.84254199999998,
+        "phases": {
+          "context": 4.3619580000000155,
+          "generation": 175.40995799999996,
+          "assembly": 10.118375000000015
+        },
+        "stageMs": {
+          "composition": 7.098957999999982,
+          "graph": 14.273875000000032,
+          "placement": 20.87520900000004,
+          "routing": 24.016125000000102,
+          "faction": 20.112666999999988,
+          "encounter-entity": 25.65887500000008,
+          "scenario": 28.076209000000063,
+          "integrated-validation": 33.586374999999975,
+          "document-assembly": 3.0164170000000468,
+          "document-validation": 6.9721250000000055
+        },
+        "totalMs": 210.47195799999997,
+        "work": 173226,
+        "retries": 0,
+        "processHeapUsed": 41880256
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-1",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 5.516624999999976,
+        "phases": {
+          "context": 3.0127089999999725,
+          "generation": 139.28720800000008,
+          "assembly": 6.104333999999994
+        },
+        "stageMs": {
+          "composition": 3.3862080000000105,
+          "graph": 8.710374999999999,
+          "placement": 13.606583999999998,
+          "routing": 17.018417,
+          "faction": 16.086750000000052,
+          "encounter-entity": 22.417332999999985,
+          "scenario": 27.67483299999992,
+          "integrated-validation": 29.54733299999998,
+          "document-assembly": 1.382208999999989,
+          "document-validation": 4.701165999999944
+        },
+        "totalMs": 160.45775000000003,
+        "work": 155692,
+        "retries": 0,
+        "processHeapUsed": 51388216
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-2",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.750667000000021,
+        "phases": {
+          "context": 3.020249999999919,
+          "generation": 139.245583,
+          "assembly": 6.283958999999982
+        },
+        "stageMs": {
+          "composition": 3.437208000000055,
+          "graph": 8.899666000000025,
+          "placement": 13.91158299999995,
+          "routing": 16.17800000000011,
+          "faction": 19.941874999999982,
+          "encounter-entity": 18.866499999999974,
+          "scenario": 27.161624999999958,
+          "integrated-validation": 30.094666000000075,
+          "document-assembly": 1.9532920000000331,
+          "document-validation": 4.298416999999972
+        },
+        "totalMs": 159.45941700000003,
+        "work": 133668,
+        "retries": 0,
+        "processHeapUsed": 40695728
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-3",
+        "status": "budget-exceeded",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 5.142291999999998,
+        "phases": {
+          "context": 3.0394999999999754,
+          "generation": 150.476541
+        },
+        "stageMs": {
+          "composition": 4.056375000000003,
+          "graph": 10.176707999999962,
+          "placement": 43.08099900000002,
+          "routing": 91.79737500000033
+        },
+        "totalMs": 158.96337499999993,
+        "work": 400003,
+        "retries": 5,
+        "processHeapUsed": 48623248
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-4",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.765958999999839,
+        "phases": {
+          "context": 2.96879100000001,
+          "generation": 159.69558299999994,
+          "assembly": 6.745208999999932
+        },
+        "stageMs": {
+          "composition": 4.074082999999973,
+          "graph": 11.500125000000025,
+          "placement": 17.662874999999985,
+          "routing": 19.301125000000184,
+          "faction": 19.66104100000007,
+          "encounter-entity": 24.162708000000066,
+          "scenario": 26.7025000000001,
+          "integrated-validation": 35.785709,
+          "document-assembly": 1.4757079999999405,
+          "document-validation": 5.253582999999935
+        },
+        "totalMs": 182.18379200000004,
+        "work": 188425,
+        "retries": 0,
+        "processHeapUsed": 82607976
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-5",
+        "status": "budget-exceeded",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 5.141374999999925,
+        "phases": {
+          "context": 2.9804169999999885,
+          "generation": 134.41866600000003
+        },
+        "stageMs": {
+          "composition": 4.079582999999957,
+          "graph": 8.863749999999982,
+          "placement": 37.33591799999999,
+          "routing": 83.15733399999999
+        },
+        "totalMs": 142.8337919999999,
+        "work": 400003,
+        "retries": 5,
+        "processHeapUsed": 81254120
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-6",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.570165999999972,
+        "phases": {
+          "context": 2.59637500000008,
+          "generation": 107.02541700000006,
+          "assembly": 4.464375000000018
+        },
+        "stageMs": {
+          "composition": 2.2806250000001,
+          "graph": 5.435958000000028,
+          "placement": 9.926416000000017,
+          "routing": 29.219042000000172,
+          "faction": 10.799833000000035,
+          "encounter-entity": 12.870666999999912,
+          "scenario": 15.814582999999857,
+          "integrated-validation": 19.988207999999986,
+          "document-assembly": 1.0388330000000678,
+          "document-validation": 3.410583000000088
+        },
+        "totalMs": 122.72854099999995,
+        "work": 183028,
+        "retries": 1,
+        "processHeapUsed": 85486344
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-7",
+        "status": "budget-exceeded",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.436832999999979,
+        "phases": {
+          "context": 2.538583000000017,
+          "generation": 141.52158299999996
+        },
+        "stageMs": {
+          "composition": 3.5726250000000164,
+          "graph": 9.000125000000025,
+          "placement": 39.246083000000226,
+          "routing": 88.92449999999963
+        },
+        "totalMs": 148.74516700000004,
+        "work": 400003,
+        "retries": 5,
+        "processHeapUsed": 51870800
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-8",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.498874999999998,
+        "phases": {
+          "context": 2.62758400000007,
+          "generation": 160.465917,
+          "assembly": 5.124791999999843
+        },
+        "stageMs": {
+          "composition": 2.977542000000085,
+          "graph": 7.714165999999977,
+          "placement": 23.75633300000004,
+          "routing": 47.45929200000023,
+          "faction": 13.632749999999987,
+          "encounter-entity": 17.08533299999999,
+          "scenario": 20.32358299999987,
+          "integrated-validation": 26.726707999999917,
+          "document-assembly": 1.2864999999999327,
+          "document-validation": 3.8176249999999072
+        },
+        "totalMs": 178.45629099999996,
+        "work": 323265,
+        "retries": 2,
+        "processHeapUsed": 45901824
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-9",
+        "status": "budget-exceeded",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.573624999999993,
+        "phases": {
+          "context": 2.72787500000004,
+          "generation": 127.45883300000014
+        },
+        "stageMs": {
+          "composition": 3.2168329999999514,
+          "graph": 8.86245800000006,
+          "placement": 38.81920799999989,
+          "routing": 75.74658400000021
+        },
+        "totalMs": 135.0329999999999,
+        "work": 400003,
+        "retries": 5,
+        "processHeapUsed": 47311568
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-10",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.415124999999989,
+        "phases": {
+          "context": 2.684708000000228,
+          "generation": 83.45766600000024,
+          "assembly": 4.3205840000000535
+        },
+        "stageMs": {
+          "composition": 2.0534999999999854,
+          "graph": 5.917750000000069,
+          "placement": 8.823917000000165,
+          "routing": 9.274916999999732,
+          "faction": 10.075542000000041,
+          "encounter-entity": 12.151417000000038,
+          "scenario": 14.970916000000216,
+          "integrated-validation": 19.585250000000087,
+          "document-assembly": 0.9573749999999563,
+          "document-validation": 3.3441250000000764
+        },
+        "totalMs": 99.22900000000027,
+        "work": 105933,
+        "retries": 0,
+        "processHeapUsed": 68099064
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-11",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.495875000000069,
+        "phases": {
+          "context": 2.5736249999999927,
+          "generation": 163.92754100000002,
+          "assembly": 6.909874999999829
+        },
+        "stageMs": {
+          "composition": 4.266374999999698,
+          "graph": 11.098500000000058,
+          "placement": 16.629167000000052,
+          "routing": 18.906458000000384,
+          "faction": 19.271875000000364,
+          "encounter-entity": 23.249832999999853,
+          "scenario": 30.151624999999967,
+          "integrated-validation": 39.64720800000032,
+          "document-assembly": 1.5470000000000255,
+          "document-validation": 5.340957999999773
+        },
+        "totalMs": 185.6816249999997,
+        "work": 191694,
+        "retries": 0,
+        "processHeapUsed": 36716000
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-12",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.20049999999992,
+        "phases": {
+          "context": 2.5229589999999007,
+          "generation": 176.80295800000022,
+          "assembly": 5.24941600000011
+        },
+        "stageMs": {
+          "composition": 3.364375000000109,
+          "graph": 8.779708000000028,
+          "placement": 27.501416999999947,
+          "routing": 52.629375999999866,
+          "faction": 15.338874999999916,
+          "encounter-entity": 18.346792000000278,
+          "scenario": 21.727332999999817,
+          "integrated-validation": 28.130833999999595,
+          "document-assembly": 1.2191670000001977,
+          "document-validation": 4.009957999999642
+        },
+        "totalMs": 195.87754099999984,
+        "work": 329578,
+        "retries": 2,
+        "processHeapUsed": 55499160
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-13",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.289959000000181,
+        "phases": {
+          "context": 2.7145839999998316,
+          "generation": 125.8346660000002,
+          "assembly": 4.048999999999978
+        },
+        "stageMs": {
+          "composition": 2.087500000000091,
+          "graph": 5.80016599999999,
+          "placement": 8.712541999999758,
+          "routing": 48.29795899999999,
+          "faction": 10.804290999999921,
+          "encounter-entity": 13.124166999999943,
+          "scenario": 15.795208999999886,
+          "integrated-validation": 20.562041000000136,
+          "document-assembly": 1.0055419999998776,
+          "document-validation": 3.0196670000000267
+        },
+        "totalMs": 141.1624999999999,
+        "work": 251551,
+        "retries": 1,
+        "processHeapUsed": 62888600
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-14",
+        "status": "budget-exceeded",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.608791999999994,
+        "phases": {
+          "context": 2.5791250000002037,
+          "generation": 116.87454099999968
+        },
+        "stageMs": {
+          "composition": 2.3483329999999114,
+          "graph": 7.137165999999979,
+          "placement": 31.139791999999943,
+          "routing": 75.46220799999946
+        },
+        "totalMs": 124.28854199999978,
+        "work": 400003,
+        "retries": 5,
+        "processHeapUsed": 63189064
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-15",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.323165999999674,
+        "phases": {
+          "context": 2.492416999999932,
+          "generation": 85.02754200000027,
+          "assembly": 3.7221669999998994
+        },
+        "stageMs": {
+          "composition": 2.0895000000000437,
+          "graph": 5.896291999999903,
+          "placement": 8.996542000000318,
+          "routing": 9.985875000000306,
+          "faction": 10.25670799999989,
+          "encounter-entity": 12.631332999999813,
+          "scenario": 15.0385839999999,
+          "integrated-validation": 19.59183299999995,
+          "document-assembly": 1.0593330000001515,
+          "document-validation": 2.6487080000001697
+        },
+        "totalMs": 99.67624999999998,
+        "work": 105982,
+        "retries": 0,
+        "processHeapUsed": 76700032
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-16",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.393416999999772,
+        "phases": {
+          "context": 2.39908400000013,
+          "generation": 159.239458,
+          "assembly": 6.743083000000297
+        },
+        "stageMs": {
+          "composition": 4.07445800000005,
+          "graph": 10.87066700000014,
+          "placement": 16.49345799999992,
+          "routing": 20.307667000000038,
+          "faction": 23.122749999999996,
+          "encounter-entity": 23.10287500000004,
+          "scenario": 26.429833000000144,
+          "integrated-validation": 34.22087499999998,
+          "document-assembly": 1.6460839999999735,
+          "document-validation": 5.079541000000063
+        },
+        "totalMs": 180.43870900000002,
+        "work": 176926,
+        "retries": 0,
+        "processHeapUsed": 57334952
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-17",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.485333000000082,
+        "phases": {
+          "context": 2.548334000000068,
+          "generation": 189.91191600000002,
+          "assembly": 6.2356249999998
+        },
+        "stageMs": {
+          "composition": 3.2533339999999953,
+          "graph": 8.757583000000068,
+          "placement": 28.224666999999954,
+          "routing": 55.3585420000004,
+          "faction": 17.901666000000205,
+          "encounter-entity": 20.67479100000037,
+          "scenario": 22.99158299999999,
+          "integrated-validation": 31.953209000000243,
+          "document-assembly": 1.521208999999999,
+          "document-validation": 4.6965000000000146
+        },
+        "totalMs": 209.86166700000012,
+        "work": 335816,
+        "retries": 2,
+        "processHeapUsed": 43480096
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-18",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.654291999999714,
+        "phases": {
+          "context": 2.8122910000001866,
+          "generation": 90.18254200000001,
+          "assembly": 4.471292000000176
+        },
+        "stageMs": {
+          "composition": 2.3899999999998727,
+          "graph": 6.544791000000259,
+          "placement": 9.623459000000366,
+          "routing": 10.534458000000086,
+          "faction": 10.838583000000199,
+          "encounter-entity": 13.279457999999977,
+          "scenario": 16.138958000000002,
+          "integrated-validation": 19.91300000000001,
+          "document-assembly": 1.0252499999996871,
+          "document-validation": 3.4323749999998654
+        },
+        "totalMs": 106.42566699999998,
+        "work": 105845,
+        "retries": 0,
+        "processHeapUsed": 66437000
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-19",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 5.33829199999991,
+        "phases": {
+          "context": 5.2970000000000255,
+          "generation": 153.14066700000012,
+          "assembly": 4.778249999999844
+        },
+        "stageMs": {
+          "composition": 4.169499999999971,
+          "graph": 10.702584000000115,
+          "placement": 22.20224999999982,
+          "routing": 47.53479199999947,
+          "faction": 12.01458300000013,
+          "encounter-entity": 14.914124999999785,
+          "scenario": 17.55049999999983,
+          "integrated-validation": 23.017915999999786,
+          "document-assembly": 1.350416000000223,
+          "document-validation": 3.4130840000002536
+        },
+        "totalMs": 173.49862500000017,
+        "work": 293727,
+        "retries": 2,
+        "processHeapUsed": 68857456
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-20",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.762165999999979,
+        "phases": {
+          "context": 2.605833999999959,
+          "generation": 96.16991700000017,
+          "assembly": 4.259583999999904
+        },
+        "stageMs": {
+          "composition": 2.587582999999995,
+          "graph": 6.537249999999858,
+          "placement": 10.347749999999905,
+          "routing": 11.07895899999994,
+          "faction": 11.294458000000304,
+          "encounter-entity": 13.996542000000318,
+          "scenario": 17.17258300000003,
+          "integrated-validation": 22.543041000000358,
+          "document-assembly": 1.0960829999999078,
+          "document-validation": 3.1515839999997297
+        },
+        "totalMs": 112.89899999999989,
+        "work": 113210,
+        "retries": 0,
+        "processHeapUsed": 48523432
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-21",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.3398339999998825,
+        "phases": {
+          "context": 2.610291999999845,
+          "generation": 232.20366700000022,
+          "assembly": 7.094375000000127
+        },
+        "stageMs": {
+          "composition": 3.916541999999936,
+          "graph": 11.696916999999758,
+          "placement": 34.92616700000053,
+          "routing": 64.76770799999986,
+          "faction": 19.676166000000194,
+          "encounter-entity": 27.137084000000414,
+          "scenario": 32.21645800000033,
+          "integrated-validation": 37.06612499999983,
+          "document-assembly": 1.5693750000000364,
+          "document-validation": 5.51320799999985
+        },
+        "totalMs": 254.31620899999962,
+        "work": 405567,
+        "retries": 2,
+        "processHeapUsed": 45504312
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-22",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.429874999999811,
+        "phases": {
+          "context": 2.814958999999817,
+          "generation": 83.605458,
+          "assembly": 3.909375000000182
+        },
+        "stageMs": {
+          "composition": 2.0182910000003176,
+          "graph": 5.64954200000011,
+          "placement": 8.918083999999908,
+          "routing": 9.684041999999863,
+          "faction": 10.206709000000046,
+          "encounter-entity": 12.146125000000211,
+          "scenario": 15.181875000000218,
+          "integrated-validation": 19.18908300000021,
+          "document-assembly": 1.087582999999995,
+          "document-validation": 2.8120420000000195
+        },
+        "totalMs": 98.85737499999959,
+        "work": 101086,
+        "retries": 0,
+        "processHeapUsed": 62327528
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-23",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.438333000000057,
+        "phases": {
+          "context": 2.4301660000000993,
+          "generation": 117.06545799999958,
+          "assembly": 4.706583999999566
+        },
+        "stageMs": {
+          "composition": 2.883542000000034,
+          "graph": 7.823957999999948,
+          "placement": 11.890625,
+          "routing": 13.40783300000021,
+          "faction": 14.015999999999622,
+          "encounter-entity": 18.170874999999796,
+          "scenario": 20.654083000000355,
+          "integrated-validation": 27.61474999999973,
+          "document-assembly": 1.226582999999664,
+          "document-validation": 3.467416999999841
+        },
+        "totalMs": 134.44541600000002,
+        "work": 146538,
+        "retries": 0,
+        "processHeapUsed": 58644576
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-24",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.584500000000844,
+        "phases": {
+          "context": 2.5270000000000437,
+          "generation": 90.33379199999945,
+          "assembly": 4.107458999999835
+        },
+        "stageMs": {
+          "composition": 2.098291999999674,
+          "graph": 5.728415999999925,
+          "placement": 8.802542000000358,
+          "routing": 10.123207999999977,
+          "faction": 11.894666000000143,
+          "encounter-entity": 14.01995799999986,
+          "scenario": 16.425666000000092,
+          "integrated-validation": 20.592709000000468,
+          "document-assembly": 1.0219159999996918,
+          "document-validation": 3.073583000000326
+        },
+        "totalMs": 105.91008300000067,
+        "work": 102383,
+        "retries": 0,
+        "processHeapUsed": 74006856
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-25",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.373207999999977,
+        "phases": {
+          "context": 2.62237499999992,
+          "generation": 88.31320899999992,
+          "assembly": 4.0680410000004485
+        },
+        "stageMs": {
+          "composition": 2.35412499999984,
+          "graph": 5.862790999999561,
+          "placement": 9.056375000000116,
+          "routing": 10.353041999999732,
+          "faction": 10.627707999999984,
+          "encounter-entity": 13.118875000000116,
+          "scenario": 15.68304100000023,
+          "integrated-validation": 20.661041000000296,
+          "document-assembly": 0.972541000000092,
+          "document-validation": 3.0843340000001263
+        },
+        "totalMs": 103.44562500000029,
+        "work": 112344,
+        "retries": 0,
+        "processHeapUsed": 66618608
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-26",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.509958999999981,
+        "phases": {
+          "context": 2.411290999999437,
+          "generation": 85.76900000000023,
+          "assembly": 4.262957999999344
+        },
+        "stageMs": {
+          "composition": 2.1657079999995403,
+          "graph": 5.585791999999856,
+          "placement": 9.197000000000116,
+          "routing": 9.668625000000247,
+          "faction": 10.155999999999949,
+          "encounter-entity": 12.791416000000027,
+          "scenario": 15.438250000000153,
+          "integrated-validation": 20.129249999999956,
+          "document-assembly": 1.0201250000000073,
+          "document-validation": 3.231459000000541
+        },
+        "totalMs": 100.9795839999997,
+        "work": 101825,
+        "retries": 0,
+        "processHeapUsed": 69028240
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-27",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.529583999999886,
+        "phases": {
+          "context": 2.6085000000002765,
+          "generation": 161.24283399999968,
+          "assembly": 7.270999999999731
+        },
+        "stageMs": {
+          "composition": 4.231457999999293,
+          "graph": 11.262541000000056,
+          "placement": 16.870083999999224,
+          "routing": 18.040874999999687,
+          "faction": 17.995042000000467,
+          "encounter-entity": 22.671875,
+          "scenario": 25.86962500000027,
+          "integrated-validation": 43.646082999999635,
+          "document-assembly": 1.8919169999999212,
+          "document-validation": 5.363374999999905
+        },
+        "totalMs": 183.0560000000005,
+        "work": 172045,
+        "retries": 0,
+        "processHeapUsed": 51764424
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-28",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.51837500000056,
+        "phases": {
+          "context": 2.928666000000703,
+          "generation": 124.71825000000081,
+          "assembly": 5.343333000000712
+        },
+        "stageMs": {
+          "composition": 3.199040999999852,
+          "graph": 9.15941599999951,
+          "placement": 14.038708000000042,
+          "routing": 14.599416999999448,
+          "faction": 14.914832999999817,
+          "encounter-entity": 18.32299999999941,
+          "scenario": 21.44220899999982,
+          "integrated-validation": 28.400915999999597,
+          "document-assembly": 1.2836669999996957,
+          "document-validation": 4.047375000000102
+        },
+        "totalMs": 143.77337500000067,
+        "work": 142628,
+        "retries": 0,
+        "processHeapUsed": 71253064
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-29",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.455541000000267,
+        "phases": {
+          "context": 2.396916999999121,
+          "generation": 116.67641600000024,
+          "assembly": 3.905959000000621
+        },
+        "stageMs": {
+          "composition": 2.3193750000000364,
+          "graph": 5.491125000000466,
+          "placement": 8.583958000000166,
+          "routing": 42.341583000000355,
+          "faction": 10.240415999999641,
+          "encounter-entity": 12.326250000000073,
+          "scenario": 15.114042000000154,
+          "integrated-validation": 19.566625000000386,
+          "document-assembly": 1.0186250000006112,
+          "document-validation": 2.876916999999594
+        },
+        "totalMs": 131.72720800000025,
+        "work": 225208,
+        "retries": 1,
+        "processHeapUsed": 62939400
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-30",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.1884170000003,
+        "phases": {
+          "context": 2.5512079999998605,
+          "generation": 111.57545899999968,
+          "assembly": 4.9858329999997295
+        },
+        "stageMs": {
+          "composition": 2.877875000000131,
+          "graph": 7.800792000000001,
+          "placement": 12.154457999999977,
+          "routing": 13.021165999999539,
+          "faction": 13.268875000000662,
+          "encounter-entity": 16.379500000000007,
+          "scenario": 19.521208000000115,
+          "integrated-validation": 25.945582999999715,
+          "document-assembly": 1.270542000000205,
+          "document-validation": 3.706540999999561
+        },
+        "totalMs": 128.9797920000001,
+        "work": 134997,
+        "retries": 0,
+        "processHeapUsed": 68815480
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-31",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.308541999999761,
+        "phases": {
+          "context": 2.638958000000457,
+          "generation": 199.0283330000002,
+          "assembly": 6.134958000000552
+        },
+        "stageMs": {
+          "composition": 3.742500000000291,
+          "graph": 9.998082999999497,
+          "placement": 33.16662499999984,
+          "routing": 58.96129199999996,
+          "faction": 17.299458000000413,
+          "encounter-entity": 21.192000000000007,
+          "scenario": 23.3065830000005,
+          "integrated-validation": 30.591583000000355,
+          "document-assembly": 1.6775420000003578,
+          "document-validation": 4.445458000000144
+        },
+        "totalMs": 219.22908299999926,
+        "work": 344842,
+        "retries": 2,
+        "processHeapUsed": 43686624
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-32",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.39941700000054,
+        "phases": {
+          "context": 2.547125000000051,
+          "generation": 124.76737500000036,
+          "assembly": 5.768167000000176
+        },
+        "stageMs": {
+          "composition": 2.898833999999624,
+          "graph": 8.063374999999724,
+          "placement": 13.897667000000183,
+          "routing": 14.553458999999748,
+          "faction": 15.212207999999919,
+          "encounter-entity": 17.88995900000009,
+          "scenario": 21.100124999999935,
+          "integrated-validation": 30.47241700000086,
+          "document-assembly": 1.3371250000000146,
+          "document-validation": 4.4149170000000595
+        },
+        "totalMs": 143.65354200000002,
+        "work": 137391,
+        "retries": 0,
+        "processHeapUsed": 49941640
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-33",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.7190419999997175,
+        "phases": {
+          "context": 3.383082999999715,
+          "generation": 132.1952080000001,
+          "assembly": 5.814000000000306
+        },
+        "stageMs": {
+          "composition": 4.178332999999839,
+          "graph": 9.223500000000058,
+          "placement": 13.751459000000068,
+          "routing": 14.57483400000001,
+          "faction": 14.86645800000042,
+          "encounter-entity": 18.339375000000473,
+          "scenario": 24.949208,
+          "integrated-validation": 31.426000000000386,
+          "document-assembly": 1.485500000000684,
+          "document-validation": 4.315500000000611
+        },
+        "totalMs": 152.34791700000005,
+        "work": 145036,
+        "retries": 0,
+        "processHeapUsed": 34123072
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-34",
+        "status": "budget-exceeded",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.042459000000235,
+        "phases": {
+          "context": 2.5079579999992347,
+          "generation": 158.820917
+        },
+        "stageMs": {
+          "composition": 3.930916000000252,
+          "graph": 11.279709000000366,
+          "placement": 36.410124999999425,
+          "routing": 105.9565419999999
+        },
+        "totalMs": 165.68970900000022,
+        "work": 400003,
+        "retries": 5,
+        "processHeapUsed": 49541312
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-35",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.533083000000261,
+        "phases": {
+          "context": 2.7519579999998314,
+          "generation": 142.8712919999998,
+          "assembly": 6.529125000000022
+        },
+        "stageMs": {
+          "composition": 3.726749999999811,
+          "graph": 10.1215830000001,
+          "placement": 15.050666999999521,
+          "routing": 17.338666999999987,
+          "faction": 17.830667000000176,
+          "encounter-entity": 21.17766699999993,
+          "scenario": 24.53558299999986,
+          "integrated-validation": 32.46150000000034,
+          "document-assembly": 1.401915999999801,
+          "document-validation": 5.117583999999624
+        },
+        "totalMs": 163.84408299999996,
+        "work": 181982,
+        "retries": 0,
+        "processHeapUsed": 44663168
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-36",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.263500000000022,
+        "phases": {
+          "context": 2.3885419999996884,
+          "generation": 81.59970800000065,
+          "assembly": 3.952709000000141
+        },
+        "stageMs": {
+          "composition": 2.038292000000183,
+          "graph": 5.758499999999913,
+          "placement": 8.487291999999798,
+          "routing": 9.241541999999754,
+          "faction": 9.833916999999929,
+          "encounter-entity": 12.105790999999954,
+          "scenario": 14.626750000000357,
+          "integrated-validation": 18.82483300000058,
+          "document-assembly": 0.9452500000006694,
+          "document-validation": 2.997875000000022
+        },
+        "totalMs": 96.30366700000013,
+        "work": 100671,
+        "retries": 0,
+        "processHeapUsed": 63424784
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-37",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.438916999999492,
+        "phases": {
+          "context": 2.4630000000006476,
+          "generation": 171.06179200000042,
+          "assembly": 4.578625000000102
+        },
+        "stageMs": {
+          "composition": 2.2782080000006317,
+          "graph": 6.607458999999835,
+          "placement": 20.005458999999064,
+          "routing": 67.76516600000014,
+          "faction": 11.840624999999818,
+          "encounter-entity": 14.567542000000685,
+          "scenario": 21.497292000000016,
+          "integrated-validation": 25.778416999999536,
+          "document-assembly": 1.3752080000003843,
+          "document-validation": 3.192250000000058
+        },
+        "totalMs": 187.5024169999997,
+        "work": 304524,
+        "retries": 2,
+        "processHeapUsed": 64693424
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-38",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.341707999999926,
+        "phases": {
+          "context": 2.48700000000008,
+          "generation": 113.17354199999954,
+          "assembly": 4.796999999999571
+        },
+        "stageMs": {
+          "composition": 3.108624999999847,
+          "graph": 7.682499999999891,
+          "placement": 11.946375000000444,
+          "routing": 13.417540999999801,
+          "faction": 13.650042000000212,
+          "encounter-entity": 16.875500000000102,
+          "scenario": 19.961207999999715,
+          "integrated-validation": 25.91291700000056,
+          "document-assembly": 1.1009579999999914,
+          "document-validation": 3.6875
+        },
+        "totalMs": 130.46687500000007,
+        "work": 145494,
+        "retries": 0,
+        "processHeapUsed": 45512256
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-39",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.110625000000255,
+        "phases": {
+          "context": 2.4800829999994676,
+          "generation": 145.5917500000005,
+          "assembly": 5.872457999999824
+        },
+        "stageMs": {
+          "composition": 3.626083000000108,
+          "graph": 9.868541999999252,
+          "placement": 15.078499999999622,
+          "routing": 16.76075000000037,
+          "faction": 16.941374999999425,
+          "encounter-entity": 20.13666699999976,
+          "scenario": 23.429959000000053,
+          "integrated-validation": 39.14345899999989,
+          "document-assembly": 1.4155000000000655,
+          "document-validation": 4.4465000000000146
+        },
+        "totalMs": 164.92470800000046,
+        "work": 175020,
+        "retries": 0,
+        "processHeapUsed": 73444056
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-40",
+        "status": "budget-exceeded",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.341875000000073,
+        "phases": {
+          "context": 2.470666000000165,
+          "generation": 170.12854200000038
+        },
+        "stageMs": {
+          "composition": 3.667500000000473,
+          "graph": 10.406041000000187,
+          "placement": 34.2252069999995,
+          "routing": 120.62512500000048
+        },
+        "totalMs": 177.26120900000024,
+        "work": 400003,
+        "retries": 5,
+        "processHeapUsed": 67652512
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-41",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.763208000000304,
+        "phases": {
+          "context": 2.4927920000000086,
+          "generation": 99.25995799999964,
+          "assembly": 4.759082999999919
+        },
+        "stageMs": {
+          "composition": 2.75945800000045,
+          "graph": 6.7268749999993815,
+          "placement": 10.454083999999966,
+          "routing": 11.543666999999914,
+          "faction": 11.997583000000304,
+          "encounter-entity": 14.726958000000195,
+          "scenario": 17.465666999999485,
+          "integrated-validation": 22.955665999999837,
+          "document-assembly": 1.0636249999997744,
+          "document-validation": 3.6844579999997222
+        },
+        "totalMs": 116.02379099999962,
+        "work": 117319,
+        "retries": 0,
+        "processHeapUsed": 71795960
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-42",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.566082999999708,
+        "phases": {
+          "context": 2.4154170000001614,
+          "generation": 125.79333299999962,
+          "assembly": 5.097874999999476
+        },
+        "stageMs": {
+          "composition": 3.4443329999994603,
+          "graph": 9.234542000000147,
+          "placement": 13.880291999999827,
+          "routing": 14.983124999999745,
+          "faction": 14.962749999999687,
+          "encounter-entity": 18.600500000000466,
+          "scenario": 21.472917000000052,
+          "integrated-validation": 28.565417000000707,
+          "document-assembly": 1.2301659999993717,
+          "document-validation": 3.858041000000412
+        },
+        "totalMs": 144.04520799999955,
+        "work": 151486,
+        "retries": 0,
+        "processHeapUsed": 70630936
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-43",
+        "status": "budget-exceeded",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.411166000000776,
+        "phases": {
+          "context": 2.383375000000342,
+          "generation": 151.99554199999966
+        },
+        "stageMs": {
+          "composition": 3.7649170000004233,
+          "graph": 9.795874999999796,
+          "placement": 45.83258399999977,
+          "routing": 91.56324899999981
+        },
+        "totalMs": 159.08220800000072,
+        "work": 400003,
+        "retries": 5,
+        "processHeapUsed": 54950328
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-44",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.324292000000241,
+        "phases": {
+          "context": 2.6826249999994616,
+          "generation": 117.82791599999928,
+          "assembly": 4.968082999999751
+        },
+        "stageMs": {
+          "composition": 3.155749999999898,
+          "graph": 8.007917000000816,
+          "placement": 12.524916999999732,
+          "routing": 14.125374999999622,
+          "faction": 14.024207999999817,
+          "encounter-entity": 17.742459000000053,
+          "scenario": 20.204875000000357,
+          "integrated-validation": 27.346833000000515,
+          "document-assembly": 1.304041999999754,
+          "document-validation": 3.6506250000002183
+        },
+        "totalMs": 135.59970900000008,
+        "work": 141686,
+        "retries": 0,
+        "processHeapUsed": 57094296
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-45",
+        "status": "budget-exceeded",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.480333999999857,
+        "phases": {
+          "context": 2.876749999999447,
+          "generation": 140.11412499999915
+        },
+        "stageMs": {
+          "composition": 3.1769580000000133,
+          "graph": 10.243583000000399,
+          "placement": 42.919958999998926,
+          "routing": 82.73120899999958
+        },
+        "totalMs": 147.85450000000037,
+        "work": 400003,
+        "retries": 6,
+        "processHeapUsed": 52168472
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-46",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 5.012749999999869,
+        "phases": {
+          "context": 2.626625000000786,
+          "generation": 132.87816600000042,
+          "assembly": 5.510916000000179
+        },
+        "stageMs": {
+          "composition": 3.6493749999999636,
+          "graph": 9.292374999999993,
+          "placement": 14.078416000000288,
+          "routing": 15.622207999999773,
+          "faction": 15.991791999999805,
+          "encounter-entity": 21.81995899999947,
+          "scenario": 22.53216599999996,
+          "integrated-validation": 29.12987499999963,
+          "document-assembly": 1.4043750000000728,
+          "document-validation": 4.092208000000028
+        },
+        "totalMs": 152.34799999999996,
+        "work": 143908,
+        "retries": 0,
+        "processHeapUsed": 38768720
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-47",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.260957999999846,
+        "phases": {
+          "context": 2.5137919999997393,
+          "generation": 86.46920899999986,
+          "assembly": 3.9438749999999345
+        },
+        "stageMs": {
+          "composition": 2.1672090000001845,
+          "graph": 5.871041000000332,
+          "placement": 8.788249999999607,
+          "routing": 9.585959000000003,
+          "faction": 10.623000000000502,
+          "encounter-entity": 12.668916000000536,
+          "scenario": 15.970167000000401,
+          "integrated-validation": 19.96441699999923,
+          "document-assembly": 0.9021670000001905,
+          "document-validation": 3.0326249999998254
+        },
+        "totalMs": 101.21500000000015,
+        "work": 99517,
+        "retries": 0,
+        "processHeapUsed": 61987016
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-48",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.907040999999481,
+        "phases": {
+          "context": 2.5504589999991367,
+          "generation": 121.93095900000026,
+          "assembly": 5.234042000000045
+        },
+        "stageMs": {
+          "composition": 3.1258749999997235,
+          "graph": 8.067833000000064,
+          "placement": 12.925207999999657,
+          "routing": 14.493250000000444,
+          "faction": 14.51416700000027,
+          "encounter-entity": 18.15308300000015,
+          "scenario": 22.228041999999732,
+          "integrated-validation": 27.72991700000057,
+          "document-assembly": 1.1441249999998035,
+          "document-validation": 4.07825000000048
+        },
+        "totalMs": 140.45166599999993,
+        "work": 144486,
+        "retries": 0,
+        "processHeapUsed": 61484664
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-49",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.512499999999818,
+        "phases": {
+          "context": 2.5451249999996435,
+          "generation": 100.67441699999927,
+          "assembly": 4.472582999999759
+        },
+        "stageMs": {
+          "composition": 2.5542500000001382,
+          "graph": 6.952792000000045,
+          "placement": 10.509000000000015,
+          "routing": 12.120208000000275,
+          "faction": 11.753332999999657,
+          "encounter-entity": 14.946332999999868,
+          "scenario": 17.848125000000437,
+          "integrated-validation": 23.323584000000665,
+          "document-assembly": 0.9865409999993062,
+          "document-validation": 3.4759579999999914
+        },
+        "totalMs": 117.01362499999959,
+        "work": 120243,
+        "retries": 0,
+        "processHeapUsed": 73560312
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-50",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.546417000000474,
+        "phases": {
+          "context": 2.4510410000002594,
+          "generation": 211.9697500000002,
+          "assembly": 5.5691249999999854
+        },
+        "stageMs": {
+          "composition": 3.4897909999999683,
+          "graph": 9.22400000000016,
+          "placement": 33.92979100000048,
+          "routing": 76.472541000001,
+          "faction": 16.360624999999345,
+          "encounter-entity": 19.60741599999983,
+          "scenario": 22.78283400000055,
+          "integrated-validation": 29.264375000000655,
+          "document-assembly": 1.4217500000004293,
+          "document-validation": 4.133500000000822
+        },
+        "totalMs": 231.19229200000063,
+        "work": 340304,
+        "retries": 2,
+        "processHeapUsed": 47746168
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-51",
+        "status": "budget-exceeded",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.759750000000167,
+        "phases": {
+          "context": 3.1825419999995574,
+          "generation": 148.2522089999993
+        },
+        "stageMs": {
+          "composition": 2.6229590000002645,
+          "graph": 7.353291999999783,
+          "placement": 32.07995800000026,
+          "routing": 105.05920700000024
+        },
+        "totalMs": 156.46349999999984,
+        "work": 400003,
+        "retries": 5,
+        "processHeapUsed": 61720552
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-52",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.792499999999563,
+        "phases": {
+          "context": 2.6787079999994603,
+          "generation": 101.26449999999932,
+          "assembly": 4.14049999999952
+        },
+        "stageMs": {
+          "composition": 3.0665829999998095,
+          "graph": 7.153874999999971,
+          "placement": 10.862332999999126,
+          "routing": 11.403582999999344,
+          "faction": 12.165041000000201,
+          "encounter-entity": 15.021624999999403,
+          "scenario": 17.820082999998704,
+          "integrated-validation": 23.087750000000597,
+          "document-assembly": 1.080500000000029,
+          "document-validation": 3.049208999998882
+        },
+        "totalMs": 118.06224999999904,
+        "work": 114464,
+        "retries": 0,
+        "processHeapUsed": 49124224
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-53",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.455041999999594,
+        "phases": {
+          "context": 3.5995829999992566,
+          "generation": 115.23083299999962,
+          "assembly": 5.008916999999201
+        },
+        "stageMs": {
+          "composition": 5.44800000000032,
+          "graph": 10.754125000001295,
+          "placement": 11.84112500000083,
+          "routing": 14.337541000000783,
+          "faction": 12.914292000001296,
+          "encounter-entity": 15.59795800000029,
+          "scenario": 19.033540999998877,
+          "integrated-validation": 24.38470799999959,
+          "document-assembly": 1.3392919999987498,
+          "document-validation": 3.6548750000001746
+        },
+        "totalMs": 133.31437499999993,
+        "work": 140721,
+        "retries": 0,
+        "processHeapUsed": 65456000
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-54",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.663833000000523,
+        "phases": {
+          "context": 2.7397089999994932,
+          "generation": 100.76429199999984,
+          "assembly": 4.259957999998733
+        },
+        "stageMs": {
+          "composition": 2.8502500000013242,
+          "graph": 6.921707999999853,
+          "placement": 10.43195900000137,
+          "routing": 11.304290999998557,
+          "faction": 11.777000000000044,
+          "encounter-entity": 15.060124999999971,
+          "scenario": 17.863125000001673,
+          "integrated-validation": 23.92633399999977,
+          "document-assembly": 1.0927500000016153,
+          "document-validation": 3.1557919999995647
+        },
+        "totalMs": 117.45166600000084,
+        "work": 118277,
+        "retries": 0,
+        "processHeapUsed": 47195992
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-55",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.379499999999098,
+        "phases": {
+          "context": 2.778374999999869,
+          "generation": 206.31141699999898,
+          "assembly": 5.916791999999987
+        },
+        "stageMs": {
+          "composition": 3.7302080000008573,
+          "graph": 10.389250000000175,
+          "placement": 30.200457999997525,
+          "routing": 58.82833400000163,
+          "faction": 22.520667000000685,
+          "encounter-entity": 23.843832999998995,
+          "scenario": 24.046416999999565,
+          "integrated-validation": 31.943042000000787,
+          "document-assembly": 1.451082999999926,
+          "document-validation": 4.450208999998722
+        },
+        "totalMs": 226.50120799999968,
+        "work": 357052,
+        "retries": 2,
+        "processHeapUsed": 63488392
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-56",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.6411669999997684,
+        "phases": {
+          "context": 2.4563750000015716,
+          "generation": 89.39483300000029,
+          "assembly": 3.771792000001369
+        },
+        "stageMs": {
+          "composition": 2.3856249999989814,
+          "graph": 6.420291000000361,
+          "placement": 9.193332999999257,
+          "routing": 10.301374999999098,
+          "faction": 10.447125000000597,
+          "encounter-entity": 13.16229199999907,
+          "scenario": 15.964832999999999,
+          "integrated-validation": 20.89045900000019,
+          "document-assembly": 0.9666670000005979,
+          "document-validation": 2.7932920000002923
+        },
+        "totalMs": 104.56275000000096,
+        "work": 103628,
+        "retries": 0,
+        "processHeapUsed": 76415432
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-57",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.568624999999884,
+        "phases": {
+          "context": 2.737209000000803,
+          "generation": 98.0191249999989,
+          "assembly": 4.045834000000468
+        },
+        "stageMs": {
+          "composition": 2.590749999999389,
+          "graph": 7.085542000000714,
+          "placement": 10.10766700000022,
+          "routing": 11.150417000000743,
+          "faction": 11.7690419999999,
+          "encounter-entity": 14.494458000001032,
+          "scenario": 17.080959000000803,
+          "integrated-validation": 23.08637500000077,
+          "document-assembly": 1.02691699999923,
+          "document-validation": 3.006959000000279
+        },
+        "totalMs": 114.07158399999935,
+        "work": 109131,
+        "retries": 0,
+        "processHeapUsed": 84644480
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-58",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 6.405833999999231,
+        "phases": {
+          "context": 5.618457999999009,
+          "generation": 162.8299160000006,
+          "assembly": 6.421791999999186
+        },
+        "stageMs": {
+          "composition": 6.911917000001267,
+          "graph": 13.908707999999024,
+          "placement": 17.896709000000556,
+          "routing": 18.831500000000233,
+          "faction": 19.740458999998737,
+          "encounter-entity": 24.043250000000626,
+          "scenario": 26.400666999999885,
+          "integrated-validation": 34.16004200000134,
+          "document-assembly": 1.7894169999999576,
+          "document-validation": 4.617374999999811
+        },
+        "totalMs": 188.9395000000004,
+        "work": 173661,
+        "retries": 0,
+        "processHeapUsed": 55011480
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-59",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.254290999999284,
+        "phases": {
+          "context": 2.5725000000002183,
+          "generation": 197.12379200000032,
+          "assembly": 5.754417000000103
+        },
+        "stageMs": {
+          "composition": 3.689249999999447,
+          "graph": 10.126333000000159,
+          "placement": 30.47162599999865,
+          "routing": 57.7078760000004,
+          "faction": 17.073457999998936,
+          "encounter-entity": 20.24120799999946,
+          "scenario": 23.89600000000064,
+          "integrated-validation": 32.988624999999956,
+          "document-assembly": 1.3751250000004802,
+          "document-validation": 4.367291000000478
+        },
+        "totalMs": 217.0398329999989,
+        "work": 364214,
+        "retries": 2,
+        "processHeapUsed": 71909288
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-60",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.68383299999914,
+        "phases": {
+          "context": 2.5249170000006416,
+          "generation": 119.894624999999,
+          "assembly": 5.287167000000409
+        },
+        "stageMs": {
+          "composition": 3.1642080000001442,
+          "graph": 8.069541999999274,
+          "placement": 12.297542000000249,
+          "routing": 13.3315419999999,
+          "faction": 13.389415999999983,
+          "encounter-entity": 16.659167000001617,
+          "scenario": 19.839874999999665,
+          "integrated-validation": 32.3744999999999,
+          "document-assembly": 1.39520900000025,
+          "document-validation": 3.878208000000086
+        },
+        "totalMs": 138.8025409999991,
+        "work": 131236,
+        "retries": 0,
+        "processHeapUsed": 47491576
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-61",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.645750000001499,
+        "phases": {
+          "context": 2.840541999999914,
+          "generation": 92.2036250000001,
+          "assembly": 4.4308750000000146
+        },
+        "stageMs": {
+          "composition": 2.195666000001438,
+          "graph": 6.246124999999665,
+          "placement": 9.37079199999971,
+          "routing": 10.103209000000788,
+          "faction": 11.133791000000201,
+          "encounter-entity": 13.30449999999837,
+          "scenario": 17.520833999999013,
+          "integrated-validation": 21.675750000000335,
+          "document-assembly": 1.0534169999991718,
+          "document-validation": 3.363792000000103
+        },
+        "totalMs": 108.57454200000029,
+        "work": 109926,
+        "retries": 0,
+        "processHeapUsed": 66607000
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-62",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.695209000001341,
+        "phases": {
+          "context": 2.3989160000000993,
+          "generation": 104.86791600000106,
+          "assembly": 4.6712919999990845
+        },
+        "stageMs": {
+          "composition": 2.676832999999533,
+          "graph": 7.056500000000597,
+          "placement": 10.90454200000022,
+          "routing": 12.42870799999946,
+          "faction": 13.102750000000015,
+          "encounter-entity": 15.32445799999914,
+          "scenario": 18.665084000000206,
+          "integrated-validation": 24.056000000000495,
+          "document-assembly": 1.0571250000011787,
+          "document-validation": 3.6010839999999007
+        },
+        "totalMs": 121.75708400000076,
+        "work": 121579,
+        "retries": 0,
+        "processHeapUsed": 68705168
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-63",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.401291999998648,
+        "phases": {
+          "context": 2.5091250000004948,
+          "generation": 160.2729589999999,
+          "assembly": 4.845832999999402
+        },
+        "stageMs": {
+          "composition": 2.949416999999812,
+          "graph": 8.133624999998574,
+          "placement": 24.39441699999952,
+          "routing": 48.699374000001626,
+          "faction": 13.471208000000843,
+          "encounter-entity": 16.72870800000055,
+          "scenario": 19.544083000000683,
+          "integrated-validation": 25.524833999999828,
+          "document-assembly": 1.1499169999988226,
+          "document-validation": 3.685790999999881
+        },
+        "totalMs": 177.597667,
+        "work": 324109,
+        "retries": 2,
+        "processHeapUsed": 78896568
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-64",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.539833999999246,
+        "phases": {
+          "context": 2.430207999999766,
+          "generation": 217.35779100000036,
+          "assembly": 5.986915999999837
+        },
+        "stageMs": {
+          "composition": 3.457791000000725,
+          "graph": 9.044667000000118,
+          "placement": 26.99395800000093,
+          "routing": 80.33341700000165,
+          "faction": 15.795458000000508,
+          "encounter-entity": 22.88391700000102,
+          "scenario": 27.26141599999937,
+          "integrated-validation": 30.798041000000012,
+          "document-assembly": 1.5125000000007276,
+          "document-validation": 4.451917000000321
+        },
+        "totalMs": 236.63870899999893,
+        "work": 344048,
+        "retries": 2,
+        "processHeapUsed": 65635464
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-65",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.419583999999304,
+        "phases": {
+          "context": 2.4830830000009882,
+          "generation": 157.26866599999994,
+          "assembly": 6.29083300000093
+        },
+        "stageMs": {
+          "composition": 4.485666999999012,
+          "graph": 11.375165999999808,
+          "placement": 16.871041000000332,
+          "routing": 18.52545899999859,
+          "faction": 18.989041999999245,
+          "encounter-entity": 23.325666999999157,
+          "scenario": 26.883207999999286,
+          "integrated-validation": 36.09674999999879,
+          "document-assembly": 1.4632500000006985,
+          "document-validation": 4.816208000000188
+        },
+        "totalMs": 178.5916249999991,
+        "work": 179060,
+        "retries": 0,
+        "processHeapUsed": 61727888
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-66",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.689958000000843,
+        "phases": {
+          "context": 2.567041000000245,
+          "generation": 149.58083299999998,
+          "assembly": 6.046667000000525
+        },
+        "stageMs": {
+          "composition": 3.873708999999508,
+          "graph": 10.629499999999098,
+          "placement": 16.113915999998426,
+          "routing": 18.098665999999866,
+          "faction": 18.026708999999755,
+          "encounter-entity": 22.05633300000045,
+          "scenario": 25.95220800000061,
+          "integrated-validation": 34.10279199999968,
+          "document-assembly": 1.3620420000006561,
+          "document-validation": 4.671583000001192
+        },
+        "totalMs": 170.46875,
+        "work": 179065,
+        "retries": 0,
+        "processHeapUsed": 47111832
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-67",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.259500000000116,
+        "phases": {
+          "context": 2.4552500000008877,
+          "generation": 150.55649999999878,
+          "assembly": 6.021082999999635
+        },
+        "stageMs": {
+          "composition": 3.5624170000010054,
+          "graph": 10.44891699999971,
+          "placement": 15.474374999999782,
+          "routing": 16.920125000000553,
+          "faction": 17.792875000001004,
+          "encounter-entity": 24.668084000000817,
+          "scenario": 29.254625000001397,
+          "integrated-validation": 31.62199999999939,
+          "document-assembly": 1.483208999999988,
+          "document-validation": 4.52508300000045
+        },
+        "totalMs": 170.38604099999975,
+        "work": 156981,
+        "retries": 0,
+        "processHeapUsed": 42334000
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-68",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.275042000001122,
+        "phases": {
+          "context": 2.567416999998386,
+          "generation": 116.0674999999992,
+          "assembly": 4.919749999999112
+        },
+        "stageMs": {
+          "composition": 3.143916999999419,
+          "graph": 8.182041000000027,
+          "placement": 12.338541999999507,
+          "routing": 14.033250000000407,
+          "faction": 14.022291999999652,
+          "encounter-entity": 17.04333299999962,
+          "scenario": 20.108749999999418,
+          "integrated-validation": 26.562416000000667,
+          "document-assembly": 1.112291000001278,
+          "document-validation": 3.795957999998791
+        },
+        "totalMs": 133.57029200000034,
+        "work": 136871,
+        "retries": 0,
+        "processHeapUsed": 56127824
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-69",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.431042000000161,
+        "phases": {
+          "context": 2.445499999999811,
+          "generation": 99.80729099999917,
+          "assembly": 4.5506659999991825
+        },
+        "stageMs": {
+          "composition": 2.6052080000008573,
+          "graph": 7.100500000000466,
+          "placement": 10.664082999999664,
+          "routing": 11.504667000001064,
+          "faction": 12.06787500000064,
+          "encounter-entity": 14.974041999999827,
+          "scenario": 17.569499999999607,
+          "integrated-validation": 22.681832999998733,
+          "document-assembly": 1.1149579999982961,
+          "document-validation": 3.4240410000002157
+        },
+        "totalMs": 116.22637500000019,
+        "work": 123685,
+        "retries": 0,
+        "processHeapUsed": 68932640
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-70",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.439583999999741,
+        "phases": {
+          "context": 2.4008340000000317,
+          "generation": 112.3227910000005,
+          "assembly": 4.6981250000008
+        },
+        "stageMs": {
+          "composition": 3.184040999998615,
+          "graph": 8.102750000000015,
+          "placement": 12.329708999999639,
+          "routing": 13.24895800000013,
+          "faction": 13.467416999999841,
+          "encounter-entity": 16.480084000000716,
+          "scenario": 19.294457999998485,
+          "integrated-validation": 25.581374999999753,
+          "document-assembly": 1.151291999998648,
+          "document-validation": 3.535791000000245
+        },
+        "totalMs": 129.39920899999925,
+        "work": 130800,
+        "retries": 0,
+        "processHeapUsed": 80703456
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-71",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.430333000000246,
+        "phases": {
+          "context": 2.46862499999952,
+          "generation": 97.24162499999875,
+          "assembly": 4.122207999998864
+        },
+        "stageMs": {
+          "composition": 2.555540999999721,
+          "graph": 6.975958000000901,
+          "placement": 10.05212500000016,
+          "routing": 11.22283299999981,
+          "faction": 11.638708000000406,
+          "encounter-entity": 14.246082999999999,
+          "scenario": 17.17583299999933,
+          "integrated-validation": 22.763750000000073,
+          "document-assembly": 1.072291000000405,
+          "document-validation": 3.040208000000348
+        },
+        "totalMs": 113.39737500000047,
+        "work": 112975,
+        "retries": 0,
+        "processHeapUsed": 56100536
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-72",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.282583000000159,
+        "phases": {
+          "context": 2.5981250000004366,
+          "generation": 85.12075000000004,
+          "assembly": 3.7174160000013217
+        },
+        "stageMs": {
+          "composition": 2.224333000000115,
+          "graph": 5.879833999999391,
+          "placement": 8.703999999999724,
+          "routing": 9.554915999999139,
+          "faction": 10.24487500000032,
+          "encounter-entity": 12.129084000000148,
+          "scenario": 15.194916000000376,
+          "integrated-validation": 20.587916000000405,
+          "document-assembly": 1.1687910000000556,
+          "document-validation": 2.5383330000004207
+        },
+        "totalMs": 99.86949999999888,
+        "work": 101062,
+        "retries": 0,
+        "processHeapUsed": 79430128
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-73",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.456540999999561,
+        "phases": {
+          "context": 2.459791999999652,
+          "generation": 105.90350000000035,
+          "assembly": 5.264791999999943
+        },
+        "stageMs": {
+          "composition": 2.6749999999992724,
+          "graph": 6.628166999998939,
+          "placement": 10.438041999999768,
+          "routing": 10.76654199999939,
+          "faction": 14.225916999999754,
+          "encounter-entity": 18.072916000000987,
+          "scenario": 17.960417000000234,
+          "integrated-validation": 24.513457999999446,
+          "document-assembly": 1.291917000000467,
+          "document-validation": 3.9588329999987764
+        },
+        "totalMs": 123.02870799999982,
+        "work": 113603,
+        "retries": 0,
+        "processHeapUsed": 60600112
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-74",
+        "status": "budget-exceeded",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.685625000000073,
+        "phases": {
+          "context": 2.6290419999986625,
+          "generation": 113.02812500000073
+        },
+        "stageMs": {
+          "composition": 2.6532920000008744,
+          "graph": 7.246832999999242,
+          "placement": 31.268042000001515,
+          "routing": 70.41270799999984
+        },
+        "totalMs": 120.57824999999866,
+        "work": 400003,
+        "retries": 5,
+        "processHeapUsed": 63857808
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-75",
+        "status": "budget-exceeded",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.258208000001105,
+        "phases": {
+          "context": 2.5782080000008136,
+          "generation": 205.33129199999894
+        },
+        "stageMs": {
+          "composition": 4.065375000000131,
+          "graph": 11.128709000000526,
+          "placement": 33.77674999999908,
+          "routing": 91.61337600000115,
+          "faction": 20.96508300000096,
+          "encounter-entity": 25.140000000001237,
+          "scenario": 17.834332999998878
+        },
+        "totalMs": 212.44300000000112,
+        "work": 450003,
+        "retries": 4,
+        "processHeapUsed": 57982768
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-76",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.181540999999925,
+        "phases": {
+          "context": 2.5420840000006137,
+          "generation": 122.44408400000066,
+          "assembly": 5.032666999999492
+        },
+        "stageMs": {
+          "composition": 2.8132499999992433,
+          "graph": 8.05158400000073,
+          "placement": 11.969957999999679,
+          "routing": 13.257125000000087,
+          "faction": 13.971584000000803,
+          "encounter-entity": 16.940833999999086,
+          "scenario": 27.576084000000264,
+          "integrated-validation": 27.212917000000743,
+          "document-assembly": 1.2842499999987922,
+          "document-validation": 3.7375840000004246
+        },
+        "totalMs": 139.9148329999989,
+        "work": 143540,
+        "retries": 0,
+        "processHeapUsed": 58323424
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-77",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.429292000000714,
+        "phases": {
+          "context": 2.4911659999997937,
+          "generation": 171.00429199999962,
+          "assembly": 4.552458000000115
+        },
+        "stageMs": {
+          "composition": 2.936874999999418,
+          "graph": 7.957082999999329,
+          "placement": 24.26800000000003,
+          "routing": 56.3587920000009,
+          "faction": 13.842542000000321,
+          "encounter-entity": 16.420665999999983,
+          "scenario": 21.02954200000022,
+          "integrated-validation": 27.45849999999882,
+          "document-assembly": 1.0947910000013508,
+          "document-validation": 3.4477499999993597
+        },
+        "totalMs": 188.4505420000005,
+        "work": 339569,
+        "retries": 2,
+        "processHeapUsed": 59453136
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-78",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.3834160000005795,
+        "phases": {
+          "context": 2.5499999999992724,
+          "generation": 140.81987499999923,
+          "assembly": 5.881374999999025
+        },
+        "stageMs": {
+          "composition": 3.6113750000004075,
+          "graph": 9.74225000000115,
+          "placement": 14.439875000000029,
+          "routing": 16.2081249999992,
+          "faction": 17.838958000000275,
+          "encounter-entity": 21.682875000000422,
+          "scenario": 24.30199999999968,
+          "integrated-validation": 32.39916699999958,
+          "document-assembly": 1.3612909999992553,
+          "document-validation": 4.508041999999477
+        },
+        "totalMs": 160.91491599999972,
+        "work": 163978,
+        "retries": 0,
+        "processHeapUsed": 74178488
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-79",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 7.206333000000086,
+        "phases": {
+          "context": 8.731584000001021,
+          "generation": 105.30654099999992,
+          "assembly": 4.500167000000147
+        },
+        "stageMs": {
+          "composition": 4.603457999999591,
+          "graph": 9.55999999999949,
+          "placement": 11.018792000000758,
+          "routing": 11.825290999999197,
+          "faction": 12.202957999999853,
+          "encounter-entity": 14.74066700000003,
+          "scenario": 17.75591700000041,
+          "integrated-validation": 22.59349999999904,
+          "document-assembly": 1.1767079999990528,
+          "document-validation": 3.313000000000102
+        },
+        "totalMs": 130.47733300000073,
+        "work": 114446,
+        "retries": 0,
+        "processHeapUsed": 66788656
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-80",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.292207999998936,
+        "phases": {
+          "context": 2.4442920000001322,
+          "generation": 100.253999999999,
+          "assembly": 4.759749999999258
+        },
+        "stageMs": {
+          "composition": 2.1665830000001733,
+          "graph": 5.718582999999853,
+          "placement": 8.895666999998866,
+          "routing": 13.032583000000159,
+          "faction": 12.4029589999991,
+          "encounter-entity": 15.63116700000137,
+          "scenario": 18.858666000000085,
+          "integrated-validation": 22.91137499999968,
+          "document-assembly": 1.0664579999993293,
+          "document-validation": 3.680500000000393
+        },
+        "totalMs": 116.38299999999981,
+        "work": 134296,
+        "retries": 0,
+        "processHeapUsed": 62184056
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-81",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.559374999998909,
+        "phases": {
+          "context": 2.5461250000007567,
+          "generation": 128.16758400000072,
+          "assembly": 5.4284579999985
+        },
+        "stageMs": {
+          "composition": 3.464125000000422,
+          "graph": 8.967249999999694,
+          "placement": 13.670333000000028,
+          "routing": 14.552417000000787,
+          "faction": 14.883959000000687,
+          "encounter-entity": 18.219499999999243,
+          "scenario": 23.998499999999694,
+          "integrated-validation": 29.742041999999856,
+          "document-assembly": 1.2642500000001746,
+          "document-validation": 4.151499999999942
+        },
+        "totalMs": 147.64049999999952,
+        "work": 144930,
+        "retries": 0,
+        "processHeapUsed": 75590392
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-82",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.5292499999995925,
+        "phases": {
+          "context": 2.545165999999881,
+          "generation": 103.00791700000082,
+          "assembly": 4.5402500000000146
+        },
+        "stageMs": {
+          "composition": 2.568583000000217,
+          "graph": 6.938666000000012,
+          "placement": 10.722375000001193,
+          "routing": 12.207542000000103,
+          "faction": 12.48358300000109,
+          "encounter-entity": 15.378917000000001,
+          "scenario": 18.25366600000052,
+          "integrated-validation": 23.832124999998996,
+          "document-assembly": 1.0756249999994907,
+          "document-validation": 3.4542920000003505
+        },
+        "totalMs": 119.76524999999856,
+        "work": 137707,
+        "retries": 0,
+        "processHeapUsed": 80109016
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-83",
+        "status": "budget-exceeded",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.502416999999696,
+        "phases": {
+          "context": 2.5466249999990396,
+          "generation": 120.39533299999857
+        },
+        "stageMs": {
+          "composition": 2.5275000000001455,
+          "graph": 6.573167000000467,
+          "placement": 34.80762499999946,
+          "routing": 74.19316599999911
+        },
+        "totalMs": 127.7583340000001,
+        "work": 400003,
+        "retries": 5,
+        "processHeapUsed": 36190328
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-84",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.654207999999926,
+        "phases": {
+          "context": 2.7130830000005517,
+          "generation": 88.54441600000064,
+          "assembly": 4.124416000000565
+        },
+        "stageMs": {
+          "composition": 2.215041999999812,
+          "graph": 6.069499999999607,
+          "placement": 8.868333000000348,
+          "routing": 9.606832999999824,
+          "faction": 11.09216699999888,
+          "encounter-entity": 13.292583000000377,
+          "scenario": 16.092792000001282,
+          "integrated-validation": 20.449667000000773,
+          "document-assembly": 1.05645800000093,
+          "document-validation": 3.0558750000000146
+        },
+        "totalMs": 104.2025420000009,
+        "work": 105348,
+        "retries": 0,
+        "processHeapUsed": 56321360
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-85",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.614790999999968,
+        "phases": {
+          "context": 2.674290999999357,
+          "generation": 147.9722499999989,
+          "assembly": 5.288415999999415
+        },
+        "stageMs": {
+          "composition": 3.4201670000002196,
+          "graph": 9.02704199999971,
+          "placement": 13.723833000000013,
+          "routing": 34.65099999999984,
+          "faction": 15.699749999999767,
+          "encounter-entity": 19.082750000001397,
+          "scenario": 22.34020800000144,
+          "integrated-validation": 29.320042000001195,
+          "document-assembly": 1.2136250000003201,
+          "document-validation": 4.064083000001119
+        },
+        "totalMs": 167.0667910000011,
+        "work": 228385,
+        "retries": 1,
+        "processHeapUsed": 58733568
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-86",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.363374999998996,
+        "phases": {
+          "context": 2.5492920000015147,
+          "generation": 116.71962499999972,
+          "assembly": 4.584124999999403
+        },
+        "stageMs": {
+          "composition": 2.8302089999997406,
+          "graph": 7.702957999999853,
+          "placement": 11.598332999999911,
+          "routing": 12.661416000000827,
+          "faction": 13.43670899999961,
+          "encounter-entity": 16.16870800000106,
+          "scenario": 23.053875000001426,
+          "integrated-validation": 28.660249999998996,
+          "document-assembly": 1.185124999999971,
+          "document-validation": 3.3872919999994338
+        },
+        "totalMs": 133.83499999999913,
+        "work": 127396,
+        "retries": 0,
+        "processHeapUsed": 42996464
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-87",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.347125000000233,
+        "phases": {
+          "context": 2.727042000000438,
+          "generation": 112.3622919999998,
+          "assembly": 5.419499999999971
+        },
+        "stageMs": {
+          "composition": 3.0084589999987656,
+          "graph": 8.01733299999978,
+          "placement": 11.981374999999389,
+          "routing": 12.860459000001356,
+          "faction": 13.343041000000085,
+          "encounter-entity": 16.437832999999955,
+          "scenario": 19.37554199999977,
+          "integrated-validation": 26.728125000001455,
+          "document-assembly": 1.5361250000005384,
+          "document-validation": 3.8690409999999247
+        },
+        "totalMs": 131.25637499999903,
+        "work": 134935,
+        "retries": 0,
+        "processHeapUsed": 49818488
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-88",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.321041999999579,
+        "phases": {
+          "context": 2.758417000000918,
+          "generation": 122.86504099999911,
+          "assembly": 5.11712499999885
+        },
+        "stageMs": {
+          "composition": 3.299083999998402,
+          "graph": 9.062917000001107,
+          "placement": 13.687874999999622,
+          "routing": 14.251458000000639,
+          "faction": 14.782916000000114,
+          "encounter-entity": 18.235999999998967,
+          "scenario": 20.728833000001032,
+          "integrated-validation": 28.152500000000146,
+          "document-assembly": 1.3188329999993584,
+          "document-validation": 3.7876669999986916
+        },
+        "totalMs": 141.1789170000011,
+        "work": 140056,
+        "retries": 0,
+        "processHeapUsed": 68864184
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-89",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.451750000000175,
+        "phases": {
+          "context": 2.5177500000008877,
+          "generation": 147.98241600000074,
+          "assembly": 4.148958999998285
+        },
+        "stageMs": {
+          "composition": 2.548791999999594,
+          "graph": 6.769124999998894,
+          "placement": 20.65312499999891,
+          "routing": 45.072290000000066,
+          "faction": 11.80212500000016,
+          "encounter-entity": 14.574666999998954,
+          "scenario": 17.03770799999984,
+          "integrated-validation": 28.66412499999933,
+          "document-assembly": 1.1095420000001468,
+          "document-validation": 3.0304159999996045
+        },
+        "totalMs": 164.99858399999903,
+        "work": 301415,
+        "retries": 2,
+        "processHeapUsed": 35711096
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-90",
+        "status": "budget-exceeded",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.160874999999578,
+        "phases": {
+          "context": 2.50591600000007,
+          "generation": 119.35300000000097
+        },
+        "stageMs": {
+          "composition": 2.908916999998837,
+          "graph": 8.07116700000006,
+          "placement": 36.1043750000008,
+          "routing": 71.10029099999883
+        },
+        "totalMs": 126.30912499999977,
+        "work": 400003,
+        "retries": 5,
+        "processHeapUsed": 59172936
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-91",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.460750000000189,
+        "phases": {
+          "context": 2.540458999999828,
+          "generation": 83.22545900000114,
+          "assembly": 3.4666660000002594
+        },
+        "stageMs": {
+          "composition": 2.342957999999271,
+          "graph": 5.647999999999229,
+          "placement": 9.032917000000452,
+          "routing": 9.34583399999974,
+          "faction": 9.95195799999965,
+          "encounter-entity": 12.281417000000147,
+          "scenario": 14.522417000000132,
+          "integrated-validation": 19.474625000000742,
+          "document-assembly": 0.9179170000006707,
+          "document-validation": 2.5395840000001044
+        },
+        "totalMs": 98.01112499999908,
+        "work": 96534,
+        "retries": 0,
+        "processHeapUsed": 44063584
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-92",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.083042000000205,
+        "phases": {
+          "context": 2.5351670000000013,
+          "generation": 217.47704200000044,
+          "assembly": 6.134625000000597
+        },
+        "stageMs": {
+          "composition": 3.5984580000003916,
+          "graph": 10.110875000000306,
+          "placement": 30.359958000000915,
+          "routing": 69.55266699999993,
+          "faction": 16.8681660000002,
+          "encounter-entity": 20.70824999999968,
+          "scenario": 32.53595800000039,
+          "integrated-validation": 32.75475000000006,
+          "document-assembly": 1.488083000000188,
+          "document-validation": 4.634500000000116
+        },
+        "totalMs": 237.29433400000016,
+        "work": 377576,
+        "retries": 2,
+        "processHeapUsed": 74433840
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-93",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.579916000000594,
+        "phases": {
+          "context": 2.536292000000685,
+          "generation": 124.89216599999963,
+          "assembly": 3.7866659999999683
+        },
+        "stageMs": {
+          "composition": 2.3897089999991294,
+          "graph": 5.446249999999054,
+          "placement": 17.381626000000324,
+          "routing": 39.751376000000164,
+          "faction": 10.107874999999694,
+          "encounter-entity": 12.67120900000009,
+          "scenario": 16.040750000000116,
+          "integrated-validation": 20.1875,
+          "document-assembly": 0.9671249999992142,
+          "document-validation": 2.8103329999994457
+        },
+        "totalMs": 140.2325409999994,
+        "work": 288464,
+        "retries": 2,
+        "processHeapUsed": 76782448
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-94",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.409041999999317,
+        "phases": {
+          "context": 2.4212079999997513,
+          "generation": 84.12854100000004,
+          "assembly": 3.9077500000003056
+        },
+        "stageMs": {
+          "composition": 2.292750000000524,
+          "graph": 5.625958000000537,
+          "placement": 8.951583000000028,
+          "routing": 9.561665999999605,
+          "faction": 9.937167000000045,
+          "encounter-entity": 12.297625000001062,
+          "scenario": 15.4012500000008,
+          "integrated-validation": 19.47112500000003,
+          "document-assembly": 0.9544159999986732,
+          "document-validation": 2.9435410000005504
+        },
+        "totalMs": 99.17299999999886,
+        "work": 102742,
+        "retries": 0,
+        "processHeapUsed": 70022256
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-95",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.35083399999894,
+        "phases": {
+          "context": 2.391874999999345,
+          "generation": 104.52266700000109,
+          "assembly": 4.476208000000042
+        },
+        "stageMs": {
+          "composition": 2.4220840000016324,
+          "graph": 6.554540999999517,
+          "placement": 10.327708000000712,
+          "routing": 11.153709000000163,
+          "faction": 14.051959000000352,
+          "encounter-entity": 18.19379200000003,
+          "scenario": 18.21716600000036,
+          "integrated-validation": 22.98108300000058,
+          "document-assembly": 1.2000840000000608,
+          "document-validation": 3.2655000000013388
+        },
+        "totalMs": 120.42670899999939,
+        "work": 113738,
+        "retries": 0,
+        "processHeapUsed": 57782088
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-96",
+        "status": "budget-exceeded",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.320792000000438,
+        "phases": {
+          "context": 2.4074579999996786,
+          "generation": 171.6817919999994
+        },
+        "stageMs": {
+          "composition": 4.327833000001192,
+          "graph": 11.145833000000493,
+          "placement": 41.12520900000163,
+          "routing": 114.26329199999782
+        },
+        "totalMs": 178.72437499999978,
+        "work": 400003,
+        "retries": 5,
+        "processHeapUsed": 50454552
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-97",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.260250000001179,
+        "phases": {
+          "context": 2.639000000001033,
+          "generation": 125.60812500000065,
+          "assembly": 5.362417000000278
+        },
+        "stageMs": {
+          "composition": 3.250332999999955,
+          "graph": 9.341749999999593,
+          "placement": 13.27704199999971,
+          "routing": 14.794334000000163,
+          "faction": 15.246166999999332,
+          "encounter-entity": 18.757417000000714,
+          "scenario": 21.94037500000013,
+          "integrated-validation": 28.365125000000262,
+          "document-assembly": 1.213500000001659,
+          "document-validation": 4.1368750000001455
+        },
+        "totalMs": 144.15554200000042,
+        "work": 145183,
+        "retries": 0,
+        "processHeapUsed": 46047840
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-98",
+        "status": "success",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.222750000000815,
+        "phases": {
+          "context": 2.5392919999994774,
+          "generation": 132.5595830000002,
+          "assembly": 5.403041000001394
+        },
+        "stageMs": {
+          "composition": 3.309957999999824,
+          "graph": 8.86554200000137,
+          "placement": 13.562791000000288,
+          "routing": 14.578832999999577,
+          "faction": 18.150417000000743,
+          "encounter-entity": 22.538375000000087,
+          "scenario": 22.107332999999926,
+          "integrated-validation": 28.66450000000077,
+          "document-assembly": 1.3539160000000265,
+          "document-validation": 4.036417000001165
+        },
+        "totalMs": 150.95608300000094,
+        "work": 153008,
+        "retries": 0,
+        "processHeapUsed": 61604376
+      },
+      {
+        "label": "phase3-10-fixed100",
+        "seed": "placement-corpus-99",
+        "status": "budget-exceeded",
+        "requestedRooms": {
+          "min": 5,
+          "max": 10
+        },
+        "prepareMs": 4.487750000000233,
+        "phases": {
+          "context": 2.4902920000004087,
+          "generation": 136.60154200000034
+        },
+        "stageMs": {
+          "composition": 3.030457999999271,
+          "graph": 7.9658330000002024,
+          "placement": 36.90791700000045,
+          "routing": 87.8886659999971
+        },
+        "totalMs": 143.85762500000055,
+        "work": 400003,
+        "retries": 5,
+        "processHeapUsed": 50542184
+      },
+      {
+        "label": "size-1",
+        "seed": "city-1-0",
+        "status": "success",
+        "requestedRooms": {
+          "min": 1,
+          "max": 1
+        },
+        "prepareMs": 2.077624999999898,
+        "phases": {
+          "context": 1.0849579999994603,
+          "generation": 25.565291999999317,
+          "assembly": 1.8257089999988239
+        },
+        "stageMs": {
+          "composition": 0.4375,
+          "graph": 1.0294580000008864,
+          "placement": 1.4426670000011654,
+          "routing": 1.5782920000001468,
+          "faction": 2.120999999999185,
+          "encounter-entity": 4.687167000000045,
+          "scenario": 6.359749999999622,
+          "integrated-validation": 7.43920799999978,
+          "document-assembly": 0.7155000000002474,
+          "document-validation": 1.0986250000005384
+        },
+        "totalMs": 31.98320799999965,
+        "work": 10791,
+        "retries": 0,
+        "processHeapUsed": 41284824
+      },
+      {
+        "label": "size-8",
+        "seed": "city-8-0",
+        "status": "success",
+        "requestedRooms": {
+          "min": 8,
+          "max": 8
+        },
+        "prepareMs": 3.093249999999898,
+        "phases": {
+          "context": 1.833667000000787,
+          "generation": 480.7059169999993,
+          "assembly": 5.25133299999834
+        },
+        "stageMs": {
+          "composition": 2.7175420000003214,
+          "graph": 5.1116669999992155,
+          "placement": 49.79774999999972,
+          "routing": 50.95616599999994,
+          "faction": 59.8184999999994,
+          "encounter-entity": 82.67933300000004,
+          "scenario": 112.11095800000112,
+          "integrated-validation": 116.73970799999915,
+          "document-assembly": 1.392707999999402,
+          "document-validation": 3.845792000000074
+        },
+        "totalMs": 496.23254199999974,
+        "work": 1942471,
+        "retries": 0,
+        "processHeapUsed": 43419192
+      },
+      {
+        "label": "size-32",
+        "seed": "city-32-0",
+        "status": "budget-exceeded",
+        "requestedRooms": {
+          "min": 32,
+          "max": 32
+        },
+        "prepareMs": 2.6324169999988953,
+        "phases": {
+          "context": 1.2543750000004366,
+          "generation": 1044.3180409999986
+        },
+        "stageMs": {
+          "composition": 6.452540999998746,
+          "graph": 20.178916000000754,
+          "placement": 234.33845700000165,
+          "routing": 782.5566259999978
+        },
+        "totalMs": 1048.5727499999975,
+        "work": 8000003,
+        "retries": 5,
+        "processHeapUsed": 90947224
+      },
+      {
+        "label": "size-96",
+        "seed": "city-96-0",
+        "status": "budget-exceeded",
+        "requestedRooms": {
+          "min": 96,
+          "max": 96
+        },
+        "prepareMs": 2.806292000001122,
+        "phases": {
+          "context": 1.402249999999185,
+          "generation": 1331.8710829999982
+        },
+        "stageMs": {
+          "composition": 20.327500000003056,
+          "graph": 64.4086669999997,
+          "placement": 512.7612909999989,
+          "routing": 733.3614999999954
+        },
+        "totalMs": 1336.385000000002,
+        "work": 8000003,
+        "retries": 3,
+        "processHeapUsed": 102467232
+      },
+      {
+        "label": "size-200",
+        "seed": "city-200-0",
+        "status": "budget-exceeded",
+        "requestedRooms": {
+          "min": 200,
+          "max": 200
+        },
+        "prepareMs": 2.416291999998066,
+        "phases": {
+          "context": 1.6391250000015134,
+          "generation": 1383.5472499999996
+        },
+        "stageMs": {
+          "composition": 46.66279199999917,
+          "graph": 345.942417000002,
+          "placement": 989.8077090000006
+        },
+        "totalMs": 1387.757207999999,
+        "work": 8000002,
+        "retries": 4,
+        "processHeapUsed": 132088640
+      }
+    ],
+    "generationAfter": null
+  },
+  "generation": {
+    "before": "9f33e72f5db513db41499e2ee15f64f25fdc3dad337f74a2d9d8449522fcf871",
+    "after": null,
+    "equal": null
+  },
+  "limitations": [
+    "candidate counts and token duplicates do not prove removability or semantic duplication",
+    "comparison never changes golden inputs or reports; missing metrics remain null"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "commit": "211d2218f24e4244bb0134c2b7437443150abf3f",
+  "measuredAt": "2026-11-30T07:05:16.454535+00:00",
+  "method": "independent second invocation from the same immutable Git blobs; measuredAt removed recursively, keys sorted for stable digest",
+  "reports": [
+    {
+      "report": "metrics.json",
+      "equal": true,
+      "stableSha256": "ef12300e65ee0253636cd52672ce8767d55a79d650b22321265ad147dfbdc4fa"
+    },
+    {
+      "report": "symbols.json",
+      "equal": true,
+      "stableSha256": "cbc8367911180ba203410ab70bb6f5ed2b1b714f6b33f0fe0846ebe9db327e9f"
+    },
+    {
+      "report": "complexity.json",
+      "equal": true,
+      "stableSha256": "af508e78ca5bd632d23061c840d889dbfe7d1672fb93da6313ea2c013cafbd4b"
+    },
+    {
+      "report": "dependencies.json",
+      "equal": true,
+      "stableSha256": "e74cdb507fe0a36742b14f47c052459f77cee2b11526d32664babbadab7effe5"
+    },
+    {
+      "report": "duplicates.json",
+      "equal": true,
+      "stableSha256": "75b17712587c72e7f0aba2bc2326fa55e6e8ecfb058ee07cd3dbc9f7948c68d0"
+    },
+    {
+      "report": "history.json",
+      "equal": true,
+      "stableSha256": "8c2a1e900af57def9a84473817fc68a69758827b6ff4d3b1066ad7152d552700"
+    },
+    {
+      "report": "packages.json",
+      "equal": true,
+      "stableSha256": "e542b082c43987622c53e4a9e06685f5edc1c4d9a57428a1d1b4ff020ced0509"
+    }
+  ],
+  "equal": true
+}

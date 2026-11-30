@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "commit": "211d2218f24e4244bb0134c2b7437443150abf3f",
+  "measuredAt": "2026-11-30T06:45:35.717Z",
+  "toolVersions": {
+    "node": "v26.13.1",
+    "typescript": "6.0.3",
+    "method": "codebase-audit-v1"
+  },
+  "source": "existing tests in the verified working tree",
+  "suites": [
+    "tests/contentMigration.test.ts",
+    "tests/themeMigration.test.ts",
+    "tests/roomThemeMigration.test.ts",
+    "tests/roomInformation.test.ts",
+    "tests/dungeonValidation.test.ts",
+    "tests/dungeonCommands.test.ts",
+    "tests/integratedAssembly.test.ts",
+    "tests/integratedPersistence.test.ts",
+    "tests/integratedRouting.test.ts",
+    "tests/integratedPrivacy.test.ts",
+    "tests/integratedScenario.test.ts",
+    "tests/scenarioPrivacy.test.ts",
+    "tests/package.test.ts",
+    "tests/publishing.test.ts"
+  ],
+  "result": {
+    "schemaVersion": 1,
+    "summary": {
+      "success": true,
+      "counts": {
+        "tests": 129,
+        "failed": 0,
+        "passed": 129,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "topLevel": 129,
+        "suites": 0
+      },
+      "duration_ms": 1520.427125
+    },
+    "coverage": null,
+    "slowTests": [
+      {
+        "name": "generated Documents retain private Snapshots for GM while Player Markdown, SVG, HTML, ZIP and manifest exclude private source and persistent IDs",
+        "durationMs": 456.35875,
+        "file": "tests/integratedPrivacy.test.ts"
+      },
+      {
+        "name": "castle, faction-free ruins and empty exploration assemble into schema 1.8 Documents with exact geometry and typed references after JSON round-trip",
+        "durationMs": 353.475,
+        "file": "tests/integratedAssembly.test.ts"
+      },
+      {
+        "name": "preview generation leaves repositories and current editor/Markdown/history unchanged; explicit apply atomically creates a new editable Document",
+        "durationMs": 298.062084,
+        "file": "tests/integratedPersistence.test.ts"
+      },
+      {
+        "name": "independent integrated validation rejects mixed identities, attempts, geometry, facts, derived statistics and public data",
+        "durationMs": 227.126,
+        "file": "tests/integratedAssembly.test.ts"
+      },
+      {
+        "name": "integrated complete package checks every file and PNG drawing input",
+        "durationMs": 217.435667,
+        "file": "tests/integratedScenario.test.ts"
+      },
+      {
+        "name": "room edits invalidate incompatible fixed routes, metadata edits retain them, and Undo/Redo restores the complete Connection payload",
+        "durationMs": 182.781,
+        "file": "tests/integratedRouting.test.ts"
+      },
+      {
+        "name": "package generation preserves repositories, document, history and JSON schema",
+        "durationMs": 174.116042,
+        "file": "tests/package.test.ts"
+      },
+      {
+        "name": "Recipe replay after deleting source libraries reproduces every Plan, attempt path, deterministic report and both Markdown documents",
+        "durationMs": 158.294,
+        "file": "tests/integratedAssembly.test.ts"
+      },
+      {
+        "name": "integrated player package checks every file and PNG drawing input",
+        "durationMs": 134.344083,
+        "file": "tests/integratedScenario.test.ts"
+      },
+      {
+        "name": "generated Markdown is a literal, deterministic input compatible with the existing Editor and publication sanitizer",
+        "durationMs": 131.913125,
+        "file": "tests/scenarioPrivacy.test.ts"
+      },
+      {
+        "name": "all player artifact types use existing renderers and whole unzipped package excludes secrets",
+        "durationMs": 117.115792,
+        "file": "tests/package.test.ts"
+      },
+      {
+        "name": "direct Connection geometry and openings remain direct through Document Assembly",
+        "durationMs": 101.45425,
+        "file": "tests/integratedRouting.test.ts"
+      },
+      {
+        "name": "complete ZIP restores existing project and Piece JSON without repository lookup",
+        "durationMs": 96.442583,
+        "file": "tests/package.test.ts"
+      },
+      {
+        "name": "optional-generated Entity groups preserve their explicit generation rule and slot across schema 1.8 round-trip",
+        "durationMs": 60.713916,
+        "file": "tests/integratedAssembly.test.ts"
+      },
+      {
+        "name": "a generator that resolves competing routes keeps those exact paths through assembly, import and the existing scene resolver",
+        "durationMs": 56.5765,
+        "file": "tests/integratedRouting.test.ts"
+      },
+      {
+        "name": "selected library snapshot and manual quantities carry into CSV and piece sheets; player names remain generic",
+        "durationMs": 50.751542,
+        "file": "tests/package.test.ts"
+      },
+      {
+        "name": "uncompressed total limit is independent of ZIP size",
+        "durationMs": 47.599666,
+        "file": "tests/package.test.ts"
+      },
+      {
+        "name": "v3 to v4 adds roomThemes without rewriting old Dungeon/Theme/Entity/Content/Piece/Markdown/settings bytes",
+        "durationMs": 42.658583,
+        "file": "tests/roomThemeMigration.test.ts"
+      },
+      {
+        "name": "non-UI integrated workflow builds all models, saves/reopens and restores from JSON without any libraries",
+        "durationMs": 42.552334,
+        "file": "tests/integratedScenario.test.ts"
+      },
+      {
+        "name": "Document semantic comparison detects changed quantities, Snapshot, affiliations, origins, masks, routes and Markdown",
+        "durationMs": 41.201292,
+        "file": "tests/integratedAssembly.test.ts"
+      },
+      {
+        "name": "domain compound commands do not mutate inputs, preserve strong references and match Store Undo/Redo",
+        "durationMs": 38.826083,
+        "file": "tests/dungeonCommands.test.ts"
+      },
+      {
+        "name": "Phase 3-11 service prepares one transaction Snapshot, generates from exported Recipe after source deletion and applies without Store access",
+        "durationMs": 38.298417,
+        "file": "tests/integratedPersistence.test.ts"
+      },
+      {
+        "name": "incomplete routing/materials require explicit permission; invalid print/packing always fails",
+        "durationMs": 37.59175,
+        "file": "tests/package.test.ts"
+      },
+      {
+        "name": "cancellation during asynchronous ZIP compression terminates without a result",
+        "durationMs": 36.148416,
+        "file": "tests/package.test.ts"
+      },
+      {
+        "name": "capture is synchronous and immutable even if original document/settings change during generation",
+        "durationMs": 35.925958,
+        "file": "tests/package.test.ts"
+      },
+      {
+        "name": "unresolved player routes stop the job unless acknowledged, with no excluded secret IDs in warnings",
+        "durationMs": 33.6825,
+        "file": "tests/package.test.ts"
+      },
+      {
+        "name": "progress covers all phases; cancellation at a safe boundary never reaches ZIP and supports retry",
+        "durationMs": 32.446292,
+        "file": "tests/package.test.ts"
+      },
+      {
+        "name": "GM Mermaid labels use only validated internal node keys and mark OR alternatives; SVG annotations never introduce Entity coordinates",
+        "durationMs": 32.386375,
+        "file": "tests/scenarioPrivacy.test.ts"
+      },
+      {
+        "name": "v2 to latest adds theme tables while Dungeon/Entity/Piece/Content/Markdown/settings survive byte-for-byte",
+        "durationMs": 32.088167,
+        "file": "tests/themeMigration.test.ts"
+      },
+      {
+        "name": "private Scenario changes cannot affect Player titles, headings, metadata, links or counts; no empty private placeholders are emitted",
+        "durationMs": 31.060458,
+        "file": "tests/scenarioPrivacy.test.ts"
+      }
+    ],
+    "failures": []
+  },
+  "scope": [
+    "legacy import/migration",
+    "export/import round trip",
+    "indexedDB create/rollback/reload",
+    "geometry/fixed routes",
+    "faction/encounter/entity references",
+    "origin/snapshot/markdown",
+    "Undo/Redo commands",
+    "GM/Player projections and package exports"
+  ]
+}

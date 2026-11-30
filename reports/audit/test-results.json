@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "summary": {
+    "success": true,
+    "counts": {
+      "tests": 1287,
+      "failed": 0,
+      "passed": 1287,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "topLevel": 1287,
+      "suites": 0
+    },
+    "duration_ms": 16395.11475
+  },
+  "coverage": null,
+  "slowTests": [
+    {
+      "name": "fixed prior 100 seeds include full Scenario validation and both Markdown projections with explicit upstream denominators",
+      "durationMs": 10982.1095,
+      "file": "tests/scenarioOracle.test.ts"
+    },
+    {
+      "name": "prior fixed 100 seed strings report actual Encounter reach separately, and every successful Plan satisfies independent group/origin checks",
+      "durationMs": 10829.714417,
+      "file": "tests/encounterGenerationOracle.test.ts"
+    },
+    {
+      "name": "fixed 100 upstream seeds: Faction reach and success denominators are reported separately and all successes satisfy independent invariants",
+      "durationMs": 8965.285625,
+      "file": "tests/factionGenerationOracle.test.ts"
+    },
+    {
+      "name": "Phase 3-05 fixed 100 seeds: every successful full pipeline satisfies independent path/mask invariants",
+      "durationMs": 8863.531667,
+      "file": "tests/corridorGenerationOracle.test.ts"
+    },
+    {
+      "name": "100 fixed seeds preserve all graph invariants, candidate feasibility and constraints",
+      "durationMs": 4319.255,
+      "file": "tests/dungeonGraphOracle.test.ts"
+    },
+    {
+      "name": "100 fixed-seed composition/graph/placement pipelines maintain every final invariant",
+      "durationMs": 4243.983916,
+      "file": "tests/roomPlacementOracle.test.ts"
+    },
+    {
+      "name": "styles change statistical tendencies while preserving the same hard constraints",
+      "durationMs": 3575.34375,
+      "file": "tests/dungeonGraphOracle.test.ts"
+    },
+    {
+      "name": "missing live-window responses deny deletion and release the integrity lock",
+      "durationMs": 2504.711417,
+      "file": "tests/pieceEditor.test.ts"
+    },
+    {
+      "name": "256 fixed sample Seeds preserve all Plan invariants and report repeatable generation metrics",
+      "durationMs": 2503.788625,
+      "file": "tests/roomCompositionProperties.test.ts"
+    },
+    {
+      "name": "2–6 rooms / 1–3 Factions agree with exhaustive subset, seed and control reference under all flags",
+      "durationMs": 1886.813208,
+      "file": "tests/factionGenerationOracle.test.ts"
+    },
+    {
+      "name": "tiny exhaustive Role/Content/Quantity/capacity reference agrees with accepted Encounters and safe required-capacity proofs",
+      "durationMs": 1866.688125,
+      "file": "tests/encounterGenerationOracle.test.ts"
+    },
+    {
+      "name": "fresh processes generate castle, ruins and bare Documents without React, Store, DOM or IndexedDB, with identical Recipe replay",
+      "durationMs": 1639.714042,
+      "file": "tests/integratedSmoke.test.ts"
+    },
+    {
+      "name": "512 fixed Seeds produce the unconstrained 60:30:10 selection distribution",
+      "durationMs": 1623.468959,
+      "file": "tests/roomCompositionProperties.test.ts"
+    },
+    {
+      "name": "200 feasible rooms retain hard invariants and independent validation at the existing map/system upper bound",
+      "durationMs": 1504.128416,
+      "file": "tests/factionGenerationExtra.test.ts"
+    },
+    {
+      "name": "360 tiny count/graph enumerations find no false impossibility proof",
+      "durationMs": 1483.866042,
+      "file": "tests/roomCompositionProperties.test.ts"
+    },
+    {
+      "name": "real Workers preserve nonrectangular geometry, secret links, factions and encounters across transfer",
+      "durationMs": 1238.198208,
+      "file": "tests/generationWorker.test.ts"
+    },
+    {
+      "name": "200-room feasible layout routes every edge within the existing 512×512 upper bound",
+      "durationMs": 1235.242,
+      "file": "tests/corridorGeneration.test.ts"
+    },
+    {
+      "name": "generated Documents retain private Snapshots for GM while Player Markdown, SVG, HTML, ZIP and manifest exclude private source and persistent IDs",
+      "durationMs": 1229.740916,
+      "file": "tests/integratedPrivacy.test.ts"
+    },
+    {
+      "name": "non-UI castle, faction-free ruins and bare exploration smoke replay every upstream Plan and both Markdown outputs in new processes",
+      "durationMs": 1130.224458,
+      "file": "tests/scenarioSmoke.test.ts"
+    },
+    {
+      "name": "compact, balanced and spread-out produce distinct statistical placement tendencies under the same hard settings",
+      "durationMs": 837.646958,
+      "file": "tests/roomPlacementOracle.test.ts"
+    },
+    {
+      "name": "real routing failure recovers with Placement 1 while Composition/Graph checkpoints are retained, then replays the exact successful path",
+      "durationMs": 771.274625,
+      "file": "tests/integratedRetryRegression.test.ts"
+    },
+    {
+      "name": "required placement atomically rejects dungeon-total without changes or history",
+      "durationMs": 698.317,
+      "file": "tests/roomThemeState.test.ts"
+    },
+    {
+      "name": "small maps (4–8 cells each side, 1–4 rooms) agree with exhaustive geometry reference for impossibility proofs",
+      "durationMs": 698.108791,
+      "file": "tests/roomPlacementOracle.test.ts"
+    },
+    {
+      "name": "4–6 cell maps agree with exhaustive pair/simple-path reference, including safe proofs and secret separation",
+      "durationMs": 588.544334,
+      "file": "tests/corridorGenerationOracle.test.ts"
+    },
+    {
+      "name": "castle, faction-free ruins and empty exploration assemble into schema 1.8 Documents with exact geometry and typed references after JSON round-trip",
+      "durationMs": 566.1575,
+      "file": "tests/integratedAssembly.test.ts"
+    },
+    {
+      "name": "independent Validator rejects reference, text, condition, guide, visibility, identity and statistic tampering without RNG",
+      "durationMs": 461.657958,
+      "file": "tests/scenarioValidation.test.ts"
+    },
+    {
+      "name": "Player projection removes private room labels, IDs, factions, entity counts, secret links and annotations",
+      "durationMs": 453.073042,
+      "file": "tests/generationWorkspaceUi.test.ts"
+    },
+    {
+      "name": "independent validator rejects primary and derived Plan corruptions without RNG or input mutation",
+      "durationMs": 444.165041,
+      "file": "tests/encounterGenerationValidation.test.ts"
+    },
+    {
+      "name": "non-UI full Recipe pipeline generates all three origins, exports GM artifacts and reproduces every Plan in a new process",
+      "durationMs": 412.416042,
+      "file": "tests/encounterGenerationSmoke.test.ts"
+    },
+    {
+      "name": "preview generation leaves repositories and current editor/Markdown/history unchanged; explicit apply atomically creates a new editable Document",
+      "durationMs": 399.097958,
+      "file": "tests/integratedPersistence.test.ts"
+    }
+  ],
+  "failures": []
+}

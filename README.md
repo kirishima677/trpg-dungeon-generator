@@ -29,6 +29,14 @@ Phase 3-10までに、シード付き乱数、生成設定・Recipeによる入�
 - [本番ビルドの実Worker・1〜200部屋の描画計測・既知の制限](docs/generation/generation-ui-performance.md)
 - ブラウザ検証: `npx playwright install chromium` の後に `npm run test:e2e`
 
+## 構造監査・アーキテクチャ資料
+
+Phase 3.5-01で、Phase 3-11までの全コードベースを監査しました。製品コードや生成アルゴリズムは変更していません。
+
+- [アーキテクチャ索引・コード読解と変更ガイド](docs/architecture/README.md)
+- [監査結果・実測規模・Finding・後続リファクタリング計画](docs/audits/phase-3.5/README.md)
+- [再実行可能な分析ツール・Golden比較手順](docs/development/codebase-audit-tools.md)
+
 ## Integrated Dungeon Generator
 
 Recipeから全Generatorを順に実行し、失敗原因に応じた再試行と共有予算を管理します。成功済みの上流Planを再利用し、部屋・通路・勢力・Encounter・Entity・Scenarioを含むDungeonDocumentを構築します。生成と保存は別のAPIで、現在編集中のダンジョンを変更しません。
@@ -531,6 +539,8 @@ npm test         # 接続・経路・通路セル／描画・履歴・互換性�
 ```
 
 ## データモデル
+
+以下は初期の概略例です。現行の固定経路・Encounter等を含む型と保存契約は、[Domain Model](docs/architecture/domain-model.md)と実コードを参照してください。
 
 ```typescript
 // コネクター（接続口）

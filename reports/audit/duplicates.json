@@ -1,0 +1,1869 @@
+{
+  "schemaVersion": 1,
+  "commit": "211d2218f24e4244bb0134c2b7437443150abf3f",
+  "measuredAt": "2026-11-30T06:52:30.721Z",
+  "toolVersions": {
+    "node": "v26.13.1",
+    "typescript": "6.0.3",
+    "method": "codebase-audit-v1"
+  },
+  "source": "immutable git blobs; working tree and untracked files are excluded",
+  "results": [
+    {
+      "scope": "Production Source",
+      "windowTokens": 50,
+      "totalTokens": 205711,
+      "coveredTokens": 7714,
+      "duplicateTokenPercent": 3.7499210056827295,
+      "matchedWindows": 2288,
+      "examples": [
+        {
+          "from": {
+            "path": "src/components/connections/ConnectionRenderer.tsx",
+            "line": 13
+          },
+          "to": {
+            "path": "src/components/connections/CorridorNetworkRenderer.tsx",
+            "line": 10
+          },
+          "tokenStart": 73,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/components/content/useContentLibrary.ts",
+            "line": 23
+          },
+          "to": {
+            "path": "src/components/encounters/useEncounterLibrary.ts",
+            "line": 17
+          },
+          "tokenStart": 250,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/components/content/ContentEditor.tsx",
+            "line": 52
+          },
+          "to": {
+            "path": "src/components/entities/ContentSelectionDialog.tsx",
+            "line": 21
+          },
+          "tokenStart": 421,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/components/encounters/RoomEncounterPanel.tsx",
+            "line": 18
+          },
+          "to": {
+            "path": "src/components/factions/DungeonFactionPanel.tsx",
+            "line": 21
+          },
+          "tokenStart": 248,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/components/encounters/useEncounterLibrary.ts",
+            "line": 7
+          },
+          "to": {
+            "path": "src/components/factions/useFactionLibrary.ts",
+            "line": 7
+          },
+          "tokenStart": 66,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/components/encounters/useEncounterLibrary.ts",
+            "line": 10
+          },
+          "to": {
+            "path": "src/components/factions/useFactionLibrary.ts",
+            "line": 10
+          },
+          "tokenStart": 116,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/components/encounters/useEncounterLibrary.ts",
+            "line": 12
+          },
+          "to": {
+            "path": "src/components/factions/useFactionLibrary.ts",
+            "line": 12
+          },
+          "tokenStart": 166,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/components/encounters/useEncounterLibrary.ts",
+            "line": 16
+          },
+          "to": {
+            "path": "src/components/factions/useFactionLibrary.ts",
+            "line": 16
+          },
+          "tokenStart": 238,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/components/factions/DungeonFactionSelection.tsx",
+            "line": 12
+          },
+          "to": {
+            "path": "src/components/themes/DungeonRoomThemeSelection.tsx",
+            "line": 12
+          },
+          "tokenStart": 102,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/components/factions/DungeonFactionSelection.tsx",
+            "line": 14
+          },
+          "to": {
+            "path": "src/components/themes/DungeonRoomThemeSelection.tsx",
+            "line": 14
+          },
+          "tokenStart": 195,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/components/factions/DungeonFactionSelection.tsx",
+            "line": 15
+          },
+          "to": {
+            "path": "src/components/themes/DungeonRoomThemeSelection.tsx",
+            "line": 15
+          },
+          "tokenStart": 245,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/components/factions/DungeonFactionSelection.tsx",
+            "line": 16
+          },
+          "to": {
+            "path": "src/components/themes/DungeonRoomThemeSelection.tsx",
+            "line": 16
+          },
+          "tokenStart": 310,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/components/factions/DungeonFactionSelection.tsx",
+            "line": 17
+          },
+          "to": {
+            "path": "src/components/themes/DungeonRoomThemeSelection.tsx",
+            "line": 17
+          },
+          "tokenStart": 360,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/components/factions/DungeonFactionSelection.tsx",
+            "line": 21
+          },
+          "to": {
+            "path": "src/components/themes/DungeonRoomThemeSelection.tsx",
+            "line": 21
+          },
+          "tokenStart": 477,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/components/factions/DungeonFactionSelection.tsx",
+            "line": 22
+          },
+          "to": {
+            "path": "src/components/themes/DungeonRoomThemeSelection.tsx",
+            "line": 22
+          },
+          "tokenStart": 580,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/components/factions/DungeonFactionSelection.tsx",
+            "line": 23
+          },
+          "to": {
+            "path": "src/components/themes/DungeonRoomThemeSelection.tsx",
+            "line": 23
+          },
+          "tokenStart": 692,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/components/factions/DungeonFactionSelection.tsx",
+            "line": 26
+          },
+          "to": {
+            "path": "src/components/themes/DungeonRoomThemeSelection.tsx",
+            "line": 26
+          },
+          "tokenStart": 818,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/components/themes/DungeonThemePanel.tsx",
+            "line": 17
+          },
+          "to": {
+            "path": "src/components/themes/RoomThemePanel.tsx",
+            "line": 28
+          },
+          "tokenStart": 491,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/components/themes/RoomThemePreview.tsx",
+            "line": 21
+          },
+          "to": {
+            "path": "src/components/themes/ThemeCandidatePreview.tsx",
+            "line": 20
+          },
+          "tokenStart": 401,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/components/themes/RoomThemePreview.tsx",
+            "line": 22
+          },
+          "to": {
+            "path": "src/components/themes/ThemeCandidatePreview.tsx",
+            "line": 22
+          },
+          "tokenStart": 451,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/components/content/ContentEditor.tsx",
+            "line": 36
+          },
+          "to": {
+            "path": "src/components/themes/ThemeEditorWorkbench.tsx",
+            "line": 52
+          },
+          "tokenStart": 1096,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/components/content/ContentEditor.tsx",
+            "line": 38
+          },
+          "to": {
+            "path": "src/components/themes/ThemeEditorWorkbench.tsx",
+            "line": 53
+          },
+          "tokenStart": 1146,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/components/encounters/useEncounterLibrary.ts",
+            "line": 7
+          },
+          "to": {
+            "path": "src/components/themes/useRoomThemeLibrary.ts",
+            "line": 7
+          },
+          "tokenStart": 66,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/components/encounters/useEncounterLibrary.ts",
+            "line": 10
+          },
+          "to": {
+            "path": "src/components/themes/useRoomThemeLibrary.ts",
+            "line": 10
+          },
+          "tokenStart": 116,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/components/encounters/useEncounterLibrary.ts",
+            "line": 12
+          },
+          "to": {
+            "path": "src/components/themes/useRoomThemeLibrary.ts",
+            "line": 12
+          },
+          "tokenStart": 166,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/components/encounters/useEncounterLibrary.ts",
+            "line": 16
+          },
+          "to": {
+            "path": "src/components/themes/useRoomThemeLibrary.ts",
+            "line": 16
+          },
+          "tokenStart": 238,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/components/encounters/useEncounterLibrary.ts",
+            "line": 7
+          },
+          "to": {
+            "path": "src/components/themes/useThemeLibrary.ts",
+            "line": 7
+          },
+          "tokenStart": 66,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/components/encounters/useEncounterLibrary.ts",
+            "line": 10
+          },
+          "to": {
+            "path": "src/components/themes/useThemeLibrary.ts",
+            "line": 10
+          },
+          "tokenStart": 116,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/components/encounters/useEncounterLibrary.ts",
+            "line": 12
+          },
+          "to": {
+            "path": "src/components/themes/useThemeLibrary.ts",
+            "line": 12
+          },
+          "tokenStart": 166,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/components/encounters/useEncounterLibrary.ts",
+            "line": 16
+          },
+          "to": {
+            "path": "src/components/themes/useThemeLibrary.ts",
+            "line": 16
+          },
+          "tokenStart": 238,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/components/encounters/EncounterTemplatePreview.tsx",
+            "line": 13
+          },
+          "to": {
+            "path": "src/components/ui/PropertiesPanel.tsx",
+            "line": 19
+          },
+          "tokenStart": 216,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/content/contentForm.ts",
+            "line": 16
+          },
+          "to": {
+            "path": "src/generation/profileForm.ts",
+            "line": 51
+          },
+          "tokenStart": 298,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/dungeonTheme.ts",
+            "line": 17
+          },
+          "to": {
+            "path": "src/model/entity.ts",
+            "line": 18
+          },
+          "tokenStart": 217,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/runtime.ts",
+            "line": 53
+          },
+          "to": {
+            "path": "src/model/generation/encounters/runtime.ts",
+            "line": 46
+          },
+          "tokenStart": 226,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/runtime.ts",
+            "line": 62
+          },
+          "to": {
+            "path": "src/model/generation/encounters/runtime.ts",
+            "line": 55
+          },
+          "tokenStart": 276,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/runtime.ts",
+            "line": 71
+          },
+          "to": {
+            "path": "src/model/generation/encounters/runtime.ts",
+            "line": 64
+          },
+          "tokenStart": 326,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/runtime.ts",
+            "line": 81
+          },
+          "to": {
+            "path": "src/model/generation/encounters/runtime.ts",
+            "line": 74
+          },
+          "tokenStart": 376,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/runtime.ts",
+            "line": 121
+          },
+          "to": {
+            "path": "src/model/generation/encounters/runtime.ts",
+            "line": 116
+          },
+          "tokenStart": 595,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/runtime.ts",
+            "line": 135
+          },
+          "to": {
+            "path": "src/model/generation/encounters/runtime.ts",
+            "line": 130
+          },
+          "tokenStart": 654,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/runtime.ts",
+            "line": 141
+          },
+          "to": {
+            "path": "src/model/generation/encounters/runtime.ts",
+            "line": 136
+          },
+          "tokenStart": 704,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/runtime.ts",
+            "line": 150
+          },
+          "to": {
+            "path": "src/model/generation/encounters/runtime.ts",
+            "line": 145
+          },
+          "tokenStart": 783,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/validation.ts",
+            "line": 144
+          },
+          "to": {
+            "path": "src/model/generation/encounters/validation.ts",
+            "line": 563
+          },
+          "tokenStart": 3668,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/validation.ts",
+            "line": 158
+          },
+          "to": {
+            "path": "src/model/generation/encounters/validation.ts",
+            "line": 577
+          },
+          "tokenStart": 3733,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/encounters/debugExport.ts",
+            "line": 55
+          },
+          "to": {
+            "path": "src/model/generation/factions/debugExport.ts",
+            "line": 90
+          },
+          "tokenStart": 676,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/debugExport.ts",
+            "line": 155
+          },
+          "to": {
+            "path": "src/model/generation/factions/debugExport.ts",
+            "line": 95
+          },
+          "tokenStart": 757,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/encounters/generator.ts",
+            "line": 42
+          },
+          "to": {
+            "path": "src/model/generation/factions/generator.ts",
+            "line": 35
+          },
+          "tokenStart": 200,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/runtime.ts",
+            "line": 53
+          },
+          "to": {
+            "path": "src/model/generation/factions/runtime.ts",
+            "line": 49
+          },
+          "tokenStart": 238,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/runtime.ts",
+            "line": 62
+          },
+          "to": {
+            "path": "src/model/generation/factions/runtime.ts",
+            "line": 58
+          },
+          "tokenStart": 288,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/runtime.ts",
+            "line": 71
+          },
+          "to": {
+            "path": "src/model/generation/factions/runtime.ts",
+            "line": 67
+          },
+          "tokenStart": 338,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/runtime.ts",
+            "line": 81
+          },
+          "to": {
+            "path": "src/model/generation/factions/runtime.ts",
+            "line": 77
+          },
+          "tokenStart": 388,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/runtime.ts",
+            "line": 121
+          },
+          "to": {
+            "path": "src/model/generation/factions/runtime.ts",
+            "line": 120
+          },
+          "tokenStart": 607,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/runtime.ts",
+            "line": 135
+          },
+          "to": {
+            "path": "src/model/generation/factions/runtime.ts",
+            "line": 134
+          },
+          "tokenStart": 666,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/runtime.ts",
+            "line": 141
+          },
+          "to": {
+            "path": "src/model/generation/factions/runtime.ts",
+            "line": 140
+          },
+          "tokenStart": 716,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/runtime.ts",
+            "line": 150
+          },
+          "to": {
+            "path": "src/model/generation/factions/runtime.ts",
+            "line": 149
+          },
+          "tokenStart": 795,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/validation.ts",
+            "line": 144
+          },
+          "to": {
+            "path": "src/model/generation/factions/validation.ts",
+            "line": 253
+          },
+          "tokenStart": 1469,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/validation.ts",
+            "line": 158
+          },
+          "to": {
+            "path": "src/model/generation/factions/validation.ts",
+            "line": 267
+          },
+          "tokenStart": 1534,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/runtime.ts",
+            "line": 58
+          },
+          "to": {
+            "path": "src/model/generation/graph/runtime.ts",
+            "line": 48
+          },
+          "tokenStart": 253,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/runtime.ts",
+            "line": 67
+          },
+          "to": {
+            "path": "src/model/generation/graph/runtime.ts",
+            "line": 57
+          },
+          "tokenStart": 303,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/runtime.ts",
+            "line": 77
+          },
+          "to": {
+            "path": "src/model/generation/graph/runtime.ts",
+            "line": 67
+          },
+          "tokenStart": 353,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/runtime.ts",
+            "line": 135
+          },
+          "to": {
+            "path": "src/model/generation/graph/runtime.ts",
+            "line": 103
+          },
+          "tokenStart": 552,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/runtime.ts",
+            "line": 141
+          },
+          "to": {
+            "path": "src/model/generation/graph/runtime.ts",
+            "line": 109
+          },
+          "tokenStart": 602,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/runtime.ts",
+            "line": 150
+          },
+          "to": {
+            "path": "src/model/generation/graph/runtime.ts",
+            "line": 118
+          },
+          "tokenStart": 681,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/runtime.ts",
+            "line": 54
+          },
+          "to": {
+            "path": "src/model/generation/placement/runtime.ts",
+            "line": 50
+          },
+          "tokenStart": 253,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/runtime.ts",
+            "line": 63
+          },
+          "to": {
+            "path": "src/model/generation/placement/runtime.ts",
+            "line": 59
+          },
+          "tokenStart": 303,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/runtime.ts",
+            "line": 71
+          },
+          "to": {
+            "path": "src/model/generation/placement/runtime.ts",
+            "line": 67
+          },
+          "tokenStart": 353,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/runtime.ts",
+            "line": 82
+          },
+          "to": {
+            "path": "src/model/generation/placement/runtime.ts",
+            "line": 78
+          },
+          "tokenStart": 403,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/runtime.ts",
+            "line": 121
+          },
+          "to": {
+            "path": "src/model/generation/placement/runtime.ts",
+            "line": 117
+          },
+          "tokenStart": 622,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/runtime.ts",
+            "line": 135
+          },
+          "to": {
+            "path": "src/model/generation/placement/runtime.ts",
+            "line": 131
+          },
+          "tokenStart": 681,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/runtime.ts",
+            "line": 141
+          },
+          "to": {
+            "path": "src/model/generation/placement/runtime.ts",
+            "line": 137
+          },
+          "tokenStart": 731,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/runtime.ts",
+            "line": 150
+          },
+          "to": {
+            "path": "src/model/generation/placement/runtime.ts",
+            "line": 146
+          },
+          "tokenStart": 810,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/validation.ts",
+            "line": 144
+          },
+          "to": {
+            "path": "src/model/generation/placement/validation.ts",
+            "line": 212
+          },
+          "tokenStart": 1148,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/validation.ts",
+            "line": 158
+          },
+          "to": {
+            "path": "src/model/generation/placement/validation.ts",
+            "line": 226
+          },
+          "tokenStart": 1213,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/encounters/generator.ts",
+            "line": 1
+          },
+          "to": {
+            "path": "src/model/generation/scenario/composer.ts",
+            "line": 1
+          },
+          "tokenStart": 0,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/runtime.ts",
+            "line": 53
+          },
+          "to": {
+            "path": "src/model/generation/scenario/runtime.ts",
+            "line": 44
+          },
+          "tokenStart": 218,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/runtime.ts",
+            "line": 62
+          },
+          "to": {
+            "path": "src/model/generation/scenario/runtime.ts",
+            "line": 53
+          },
+          "tokenStart": 268,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/runtime.ts",
+            "line": 71
+          },
+          "to": {
+            "path": "src/model/generation/scenario/runtime.ts",
+            "line": 62
+          },
+          "tokenStart": 318,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/runtime.ts",
+            "line": 81
+          },
+          "to": {
+            "path": "src/model/generation/scenario/runtime.ts",
+            "line": 72
+          },
+          "tokenStart": 368,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/runtime.ts",
+            "line": 121
+          },
+          "to": {
+            "path": "src/model/generation/scenario/runtime.ts",
+            "line": 112
+          },
+          "tokenStart": 581,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/runtime.ts",
+            "line": 135
+          },
+          "to": {
+            "path": "src/model/generation/scenario/runtime.ts",
+            "line": 126
+          },
+          "tokenStart": 640,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/runtime.ts",
+            "line": 141
+          },
+          "to": {
+            "path": "src/model/generation/scenario/runtime.ts",
+            "line": 132
+          },
+          "tokenStart": 690,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/corridors/runtime.ts",
+            "line": 150
+          },
+          "to": {
+            "path": "src/model/generation/scenario/runtime.ts",
+            "line": 141
+          },
+          "tokenStart": 769,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/generation/encounters/validation.ts",
+            "line": 55
+          },
+          "to": {
+            "path": "src/model/generation/scenario/validation.ts",
+            "line": 57
+          },
+          "tokenStart": 292,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/publishing/pieceSheet/renderer.ts",
+            "line": 30
+          },
+          "to": {
+            "path": "src/publishing/print/printDocument.ts",
+            "line": 79
+          },
+          "tokenStart": 1156,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/publishing/scenario/encounterGuide.ts",
+            "line": 13
+          },
+          "to": {
+            "path": "src/publishing/scenario/entityGuide.ts",
+            "line": 21
+          },
+          "tokenStart": 251,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/publishing/pieceSheet/renderer.ts",
+            "line": 30
+          },
+          "to": {
+            "path": "src/publishing/scenario/scenarioHtmlRenderer.ts",
+            "line": 50
+          },
+          "tokenStart": 1272,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "src/model/dungeonValidation.ts",
+            "line": 22
+          },
+          "to": {
+            "path": "src/utils/exportImport.ts",
+            "line": 48
+          },
+          "tokenStart": 379,
+          "tokens": 50
+        }
+      ],
+      "limitations": [
+        "cross-file exact token windows only; identifiers and literals preserved",
+        "not jscpd or a semantic duplication measure; short/intra-file clones are omitted",
+        "examples capped at 100; total union coverage includes all matched windows"
+      ]
+    },
+    {
+      "scope": "Test Source",
+      "windowTokens": 50,
+      "totalTokens": 107847,
+      "coveredTokens": 5986,
+      "duplicateTokenPercent": 5.55045573822174,
+      "matchedWindows": 1925,
+      "examples": [
+        {
+          "from": {
+            "path": "tests/corridorGenerationSmoke.test.ts",
+            "line": 9
+          },
+          "to": {
+            "path": "tests/encounterGenerationSmoke.test.ts",
+            "line": 9
+          },
+          "tokenStart": 53,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/contentEditor.test.ts",
+            "line": 11
+          },
+          "to": {
+            "path": "tests/encounterUi.test.ts",
+            "line": 7
+          },
+          "tokenStart": 56,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/contentEditor.test.ts",
+            "line": 14
+          },
+          "to": {
+            "path": "tests/encounterUi.test.ts",
+            "line": 8
+          },
+          "tokenStart": 106,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/contentEditor.test.ts",
+            "line": 17
+          },
+          "to": {
+            "path": "tests/encounterUi.test.ts",
+            "line": 8
+          },
+          "tokenStart": 177,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/contentEditor.test.ts",
+            "line": 32
+          },
+          "to": {
+            "path": "tests/encounterUi.test.ts",
+            "line": 15
+          },
+          "tokenStart": 460,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/contentEditor.test.ts",
+            "line": 133
+          },
+          "to": {
+            "path": "tests/encounterUi.test.ts",
+            "line": 20
+          },
+          "tokenStart": 725,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/contentEditor.test.ts",
+            "line": 11
+          },
+          "to": {
+            "path": "tests/entityUi.test.ts",
+            "line": 8
+          },
+          "tokenStart": 62,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/contentEditor.test.ts",
+            "line": 14
+          },
+          "to": {
+            "path": "tests/entityUi.test.ts",
+            "line": 11
+          },
+          "tokenStart": 112,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/contentEditor.test.ts",
+            "line": 17
+          },
+          "to": {
+            "path": "tests/entityUi.test.ts",
+            "line": 13
+          },
+          "tokenStart": 162,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/contentEditor.test.ts",
+            "line": 128
+          },
+          "to": {
+            "path": "tests/entityUi.test.ts",
+            "line": 24
+          },
+          "tokenStart": 343,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/contentEditor.test.ts",
+            "line": 131
+          },
+          "to": {
+            "path": "tests/entityUi.test.ts",
+            "line": 27
+          },
+          "tokenStart": 426,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/contentEditor.test.ts",
+            "line": 132
+          },
+          "to": {
+            "path": "tests/entityUi.test.ts",
+            "line": 28
+          },
+          "tokenStart": 476,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/contentEditor.test.ts",
+            "line": 135
+          },
+          "to": {
+            "path": "tests/entityUi.test.ts",
+            "line": 31
+          },
+          "tokenStart": 526,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/encounterGenerationValidation.test.ts",
+            "line": 431
+          },
+          "to": {
+            "path": "tests/factionGenerationExtra.test.ts",
+            "line": 66
+          },
+          "tokenStart": 452,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/corridorGenerationSmoke.test.ts",
+            "line": 9
+          },
+          "to": {
+            "path": "tests/factionGenerationSmoke.test.ts",
+            "line": 9
+          },
+          "tokenStart": 53,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/encounterState.test.ts",
+            "line": 23
+          },
+          "to": {
+            "path": "tests/factionState.test.ts",
+            "line": 27
+          },
+          "tokenStart": 769,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/contentEditor.test.ts",
+            "line": 11
+          },
+          "to": {
+            "path": "tests/factionUi.test.ts",
+            "line": 14
+          },
+          "tokenStart": 111,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/contentEditor.test.ts",
+            "line": 14
+          },
+          "to": {
+            "path": "tests/factionUi.test.ts",
+            "line": 15
+          },
+          "tokenStart": 161,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/encounterUi.test.ts",
+            "line": 8
+          },
+          "to": {
+            "path": "tests/factionUi.test.ts",
+            "line": 15
+          },
+          "tokenStart": 211,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/encounterUi.test.ts",
+            "line": 13
+          },
+          "to": {
+            "path": "tests/factionUi.test.ts",
+            "line": 20
+          },
+          "tokenStart": 440,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/contentEditor.test.ts",
+            "line": 32
+          },
+          "to": {
+            "path": "tests/factionUi.test.ts",
+            "line": 22
+          },
+          "tokenStart": 520,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/encounterUi.test.ts",
+            "line": 16
+          },
+          "to": {
+            "path": "tests/factionUi.test.ts",
+            "line": 23
+          },
+          "tokenStart": 571,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/encounterUi.test.ts",
+            "line": 17
+          },
+          "to": {
+            "path": "tests/factionUi.test.ts",
+            "line": 24
+          },
+          "tokenStart": 621,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/encounterUi.test.ts",
+            "line": 18
+          },
+          "to": {
+            "path": "tests/factionUi.test.ts",
+            "line": 25
+          },
+          "tokenStart": 671,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/encounterUi.test.ts",
+            "line": 19
+          },
+          "to": {
+            "path": "tests/factionUi.test.ts",
+            "line": 26
+          },
+          "tokenStart": 721,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/encounterUi.test.ts",
+            "line": 20
+          },
+          "to": {
+            "path": "tests/factionUi.test.ts",
+            "line": 27
+          },
+          "tokenStart": 771,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/encounterUi.test.ts",
+            "line": 20
+          },
+          "to": {
+            "path": "tests/factionUi.test.ts",
+            "line": 27
+          },
+          "tokenStart": 821,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/encounterUi.test.ts",
+            "line": 21
+          },
+          "to": {
+            "path": "tests/factionUi.test.ts",
+            "line": 28
+          },
+          "tokenStart": 871,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/encounterUi.test.ts",
+            "line": 22
+          },
+          "to": {
+            "path": "tests/factionUi.test.ts",
+            "line": 29
+          },
+          "tokenStart": 921,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/corridorGeneration.test.ts",
+            "line": 23
+          },
+          "to": {
+            "path": "tests/roomPlacement.test.ts",
+            "line": 29
+          },
+          "tokenStart": 140,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/corridorGeneration.test.ts",
+            "line": 29
+          },
+          "to": {
+            "path": "tests/roomPlacement.test.ts",
+            "line": 72
+          },
+          "tokenStart": 628,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/corridorGenerationCore.test.ts",
+            "line": 195
+          },
+          "to": {
+            "path": "tests/roomPlacementConnectors.test.ts",
+            "line": 199
+          },
+          "tokenStart": 1753,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/dungeonGraphSmoke.test.ts",
+            "line": 15
+          },
+          "to": {
+            "path": "tests/roomPlacementSmoke.test.ts",
+            "line": 16
+          },
+          "tokenStart": 85,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/entityPublishing.test.ts",
+            "line": 14
+          },
+          "to": {
+            "path": "tests/roomThemePublishing.test.ts",
+            "line": 16
+          },
+          "tokenStart": 111,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/contentEditor.test.ts",
+            "line": 11
+          },
+          "to": {
+            "path": "tests/roomThemeUi.test.ts",
+            "line": 14
+          },
+          "tokenStart": 106,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/contentEditor.test.ts",
+            "line": 14
+          },
+          "to": {
+            "path": "tests/roomThemeUi.test.ts",
+            "line": 15
+          },
+          "tokenStart": 156,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/encounterUi.test.ts",
+            "line": 8
+          },
+          "to": {
+            "path": "tests/roomThemeUi.test.ts",
+            "line": 15
+          },
+          "tokenStart": 206,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/contentEditor.test.ts",
+            "line": 32
+          },
+          "to": {
+            "path": "tests/roomThemeUi.test.ts",
+            "line": 23
+          },
+          "tokenStart": 522,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/factionUi.test.ts",
+            "line": 23
+          },
+          "to": {
+            "path": "tests/roomThemeUi.test.ts",
+            "line": 24
+          },
+          "tokenStart": 572,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/encounterUi.test.ts",
+            "line": 17
+          },
+          "to": {
+            "path": "tests/roomThemeUi.test.ts",
+            "line": 25
+          },
+          "tokenStart": 622,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/encounterUi.test.ts",
+            "line": 18
+          },
+          "to": {
+            "path": "tests/roomThemeUi.test.ts",
+            "line": 26
+          },
+          "tokenStart": 672,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/encounterUi.test.ts",
+            "line": 19
+          },
+          "to": {
+            "path": "tests/roomThemeUi.test.ts",
+            "line": 27
+          },
+          "tokenStart": 722,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/encounterUi.test.ts",
+            "line": 20
+          },
+          "to": {
+            "path": "tests/roomThemeUi.test.ts",
+            "line": 28
+          },
+          "tokenStart": 772,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/encounterUi.test.ts",
+            "line": 20
+          },
+          "to": {
+            "path": "tests/roomThemeUi.test.ts",
+            "line": 28
+          },
+          "tokenStart": 822,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/corridorGenerationSmoke.test.ts",
+            "line": 9
+          },
+          "to": {
+            "path": "tests/scenarioSmoke.test.ts",
+            "line": 10
+          },
+          "tokenStart": 75,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/roomThemeMigration.test.ts",
+            "line": 10
+          },
+          "to": {
+            "path": "tests/themeMigration.test.ts",
+            "line": 8
+          },
+          "tokenStart": 46,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/roomThemeMigration.test.ts",
+            "line": 12
+          },
+          "to": {
+            "path": "tests/themeMigration.test.ts",
+            "line": 10
+          },
+          "tokenStart": 107,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/roomThemeMigration.test.ts",
+            "line": 13
+          },
+          "to": {
+            "path": "tests/themeMigration.test.ts",
+            "line": 11
+          },
+          "tokenStart": 175,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/roomThemeState.test.ts",
+            "line": 29
+          },
+          "to": {
+            "path": "tests/themePersistence.test.ts",
+            "line": 30
+          },
+          "tokenStart": 441,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/roomThemeState.test.ts",
+            "line": 32
+          },
+          "to": {
+            "path": "tests/themePersistence.test.ts",
+            "line": 37
+          },
+          "tokenStart": 621,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/roomThemePublishing.test.ts",
+            "line": 10
+          },
+          "to": {
+            "path": "tests/themePublishing.test.ts",
+            "line": 9
+          },
+          "tokenStart": 60,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/entityPublishing.test.ts",
+            "line": 15
+          },
+          "to": {
+            "path": "tests/themePublishing.test.ts",
+            "line": 16
+          },
+          "tokenStart": 110,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/roomThemePublishing.test.ts",
+            "line": 31
+          },
+          "to": {
+            "path": "tests/themePublishing.test.ts",
+            "line": 28
+          },
+          "tokenStart": 392,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/roomThemePublishing.test.ts",
+            "line": 32
+          },
+          "to": {
+            "path": "tests/themePublishing.test.ts",
+            "line": 29
+          },
+          "tokenStart": 442,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/roomThemePublishing.test.ts",
+            "line": 32
+          },
+          "to": {
+            "path": "tests/themePublishing.test.ts",
+            "line": 30
+          },
+          "tokenStart": 492,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/roomThemePublishing.test.ts",
+            "line": 32
+          },
+          "to": {
+            "path": "tests/themePublishing.test.ts",
+            "line": 31
+          },
+          "tokenStart": 577,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/contentEditor.test.ts",
+            "line": 11
+          },
+          "to": {
+            "path": "tests/themeUi.test.ts",
+            "line": 14
+          },
+          "tokenStart": 110,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/contentEditor.test.ts",
+            "line": 14
+          },
+          "to": {
+            "path": "tests/themeUi.test.ts",
+            "line": 17
+          },
+          "tokenStart": 160,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/encounterUi.test.ts",
+            "line": 8
+          },
+          "to": {
+            "path": "tests/themeUi.test.ts",
+            "line": 19
+          },
+          "tokenStart": 210,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/roomThemeUi.test.ts",
+            "line": 31
+          },
+          "to": {
+            "path": "tests/themeUi.test.ts",
+            "line": 33
+          },
+          "tokenStart": 716,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/entityUi.test.ts",
+            "line": 24
+          },
+          "to": {
+            "path": "tests/themeUi.test.ts",
+            "line": 34
+          },
+          "tokenStart": 796,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/contentEditor.test.ts",
+            "line": 129
+          },
+          "to": {
+            "path": "tests/themeUi.test.ts",
+            "line": 35
+          },
+          "tokenStart": 846,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/contentEditor.test.ts",
+            "line": 133
+          },
+          "to": {
+            "path": "tests/themeUi.test.ts",
+            "line": 37
+          },
+          "tokenStart": 964,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/contentEditor.test.ts",
+            "line": 65
+          },
+          "to": {
+            "path": "tests/themeUi.test.ts",
+            "line": 43
+          },
+          "tokenStart": 1266,
+          "tokens": 50
+        },
+        {
+          "from": {
+            "path": "tests/pieceSheetPreview.test.ts",
+            "line": 6
+          },
+          "to": {
+            "path": "tests/windowLoading.test.ts",
+            "line": 3
+          },
+          "tokenStart": 20,
+          "tokens": 50
+        }
+      ],
+      "limitations": [
+        "cross-file exact token windows only; identifiers and literals preserved",
+        "not jscpd or a semantic duplication measure; short/intra-file clones are omitted",
+        "examples capped at 100; total union coverage includes all matched windows"
+      ]
+    },
+    {
+      "scope": "Test Fixture",
+      "windowTokens": 50,
+      "totalTokens": 7479,
+      "coveredTokens": 0,
+      "duplicateTokenPercent": 0,
+      "matchedWindows": 0,
+      "examples": [],
+      "limitations": [
+        "cross-file exact token windows only; identifiers and literals preserved",
+        "not jscpd or a semantic duplication measure; short/intra-file clones are omitted",
+        "examples capped at 100; total union coverage includes all matched windows"
+      ]
+    }
+  ]
+}

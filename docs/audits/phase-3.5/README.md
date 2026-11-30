@@ -1,0 +1,43 @@
+# Phase 3.5-01 監査索引
+
+対象: `211d221`、2026-11-30。As-Isの確認と後続案を分けます。関連: [監査索引](README.md)、[Finding](findings.md)、[Architecture](../../architecture/README.md)。
+
+最初に[Executive Summary](executive-summary.md)を参照してください。今回は調査・分析・文書化であり、製品のrefactorや発見した不具合の修正を混在させません。
+
+| 内容 | 資料 |
+|---|---|
+| 全体規模、分類、言語、分布、工程別増加 | [codebase-metrics](codebase-metrics.md) |
+| CC、認知的負荷の補助指標、token重複、型・コメント | [complexity-duplication](complexity-duplication.md) |
+| import/外部依存、SCC、結合、matrix、unused候補 | [dependency-analysis](dependency-analysis.md) |
+| Domain、Application、Repository、Frontend、Worker、Security、Testの確認範囲 | [subsystem-audit](subsystem-audit.md) |
+| 実測の品質・生成・描画・保存・Bundle | [performance-baseline](performance-baseline.md) |
+| 一意ID、重要度、確信度、根拠、影響・案・検証 | [findings](findings.md) / [findings.json](../../../reports/audit/findings.json) |
+| 02〜06の対象、手順、完了、PR単位 | [refactoring-roadmap](refactoring-roadmap.md) |
+| 決定性、互換性、保存・公開の保護 | [invariants-and-compatibility](invariants-and-compatibility.md) |
+| 未評価と測定限界 | [limitations](limitations.md) |
+| 開発者の読解・設計資料 | [Architecture Index](../../architecture/README.md) |
+| 実行方法・出力schema・比較 | [Audit Tools](../../development/codebase-audit-tools.md) |
+
+## 仕様の完了条件との対応
+
+| 条件群 | 対応成果物・状態 |
+|---|---|
+| 全tracked分類・LOC・分布・大きなファイル・履歴 | metrics/historyと規模資料。分類は排他的で、総数/履歴純増の整合も検査 |
+| AST関数・型・CC・認知的負荷・重複・dead候補 | symbols/complexity/duplicates/dependencies。正式Cognitiveは未測定、unusedは候補 |
+| 依存・SCC・matrix・package・license | dependencies/packages/npm audit/outdated。取得日時と適用範囲を記録 |
+| ArchitectureとGenerator全段階 | Architecture索引、Module Catalog、型/ライフサイクル/Geometry/Generation/保存/UI/Worker/公開/Test/Error/変更ガイド |
+| 固定Seed・Golden・Work・互換性 | 105ケースhash、100 Seedの分母、再実行一致、互換性subset129件 |
+| 品質・性能・Bundle | 基準Node 1,287、E2E4、type/build/lint、単発生成・Preview実測、raw/gzip/Brotli |
+| Coverage | Native実行済みだがauthored率未確定。未達をnullと理由で開示。後続AUDIT-005 |
+| 再利用ツール・比較 | TypeScript/Node、default cache出力、tracked基準保護、明示Golden capture/check |
+| Findingと後続計画 | IDごとのseverity/confidence/effort/risk/changeKind、02〜06の具体案 |
+| 既存機能の保護 | Source/既存Fixture/E2E/lock/型設定の差分なしを最終検証。既存tests期待値の変更・削除なし |
+| 図/リンク/参照 | ローカルfile target、実Symbol/Path調査、Mermaid parser検証。remote/全anchorは未評価 |
+
+文書数や図数だけで完了とせず、基準と限界を一緒に参照します。最終検証結果は[validation.json](../../../reports/audit/validation.json)です。
+
+## 最終確認
+
+追加した監査テスト7件を含む`npm test`は1,294件成功。製品・監査ツールの型検査、lint、本番build、diff checkも成功しました。[最終実行記録](../../../reports/audit/final-verification.json)と[図・リンク・JSONの検証](../../../reports/audit/validation.json)を参照してください。元の1,287件の品質基準、E2E4件、互換性subset129件はそれぞれの実行記録へ分けています。
+
+[静的分析の独立再実行](../../../reports/audit/static-reproducibility.json)は7種の集計が一致し、[105ケースの生成再実行](../../../reports/audit/generation-comparison.json)もhashが完全一致しています。正式なsource CoverageとCognitive Complexityの欠測は、完了した測定と区別して開示しています。

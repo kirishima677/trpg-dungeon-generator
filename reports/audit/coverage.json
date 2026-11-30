@@ -1,0 +1,4950 @@
+{
+  "schemaVersion": 1,
+  "status": "partial",
+  "summary": {
+    "success": true,
+    "counts": {
+      "tests": 1287,
+      "failed": 0,
+      "passed": 1287,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "topLevel": 1287,
+      "suites": 0
+    },
+    "duration_ms": 23462.167666
+  },
+  "normalized": {
+    "authoredLineCoverage": null,
+    "authoredBranchCoverage": null,
+    "authoredFunctionCoverage": null,
+    "statementCoverage": null,
+    "reason": "Native Node + tsx reports multiple instrumented module URLs for the same source path. Generated helpers and nonuniform branch layouts prevent a proven authored-branch merge. No duplicated native percentage is advertised as production coverage.",
+    "sourceCodeFiles": 337,
+    "uniqueReportedPaths": 315,
+    "instrumentedModuleUrls": 1227,
+    "duplicatePathOccurrences": 912,
+    "missingPaths": [
+      "src/App.tsx",
+      "src/components/connections/ConnectorPoints.tsx",
+      "src/components/content/ContentEditorWindow.tsx",
+      "src/components/editor/Editor.tsx",
+      "src/components/editor/SavedDungeonWindow.tsx",
+      "src/components/encounters/EncounterTemplateEditorWindow.tsx",
+      "src/components/factions/FactionEditorWindow.tsx",
+      "src/components/generation/GenerationProfileEditorWindow.tsx",
+      "src/components/generation/workspace/GenerationWorkspaceWindow.tsx",
+      "src/components/markdown/MarkdownEasyMDE.tsx",
+      "src/components/markdown/MarkdownEditorWindow.tsx",
+      "src/components/pieceEditor/PieceEditorWindow.tsx",
+      "src/components/pieces/PiecePlacementGhost.tsx",
+      "src/components/publishing/PublishingWindow.tsx",
+      "src/components/sidebar/PieceSidebar.tsx",
+      "src/components/sidebar/RoomList.tsx",
+      "src/components/themes/RoomThemeEditorWindow.tsx",
+      "src/components/themes/ThemeEditorWindow.tsx",
+      "src/components/toolbar/Toolbar.tsx",
+      "src/components/ui/MenuBar.tsx",
+      "src/components/ui/PropertiesPanel.tsx",
+      "src/main.tsx"
+    ]
+  },
+  "nativeTotals": {
+    "totalLineCount": 175727,
+    "totalBranchCount": 25189,
+    "totalFunctionCount": 12924,
+    "coveredLineCount": 121749,
+    "coveredBranchCount": 19666,
+    "coveredFunctionCount": 9017,
+    "coveredLinePercent": 69.28303561774798,
+    "coveredBranchPercent": 78.07376235658423,
+    "coveredFunctionPercent": 69.76942123181678
+  },
+  "files": [
+    {
+      "path": "src/application/generation/assembly/assembler.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        184
+      ],
+      "nativeLinePercentRange": [
+        42.391304347826086,
+        94.56521739130434
+      ],
+      "nativeBranchPercentRange": [
+        52.17391304347826,
+        100
+      ]
+    },
+    {
+      "path": "src/application/generation/assembly/document.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        224
+      ],
+      "nativeLinePercentRange": [
+        42.857142857142854,
+        96.875
+      ],
+      "nativeBranchPercentRange": [
+        50,
+        100
+      ]
+    },
+    {
+      "path": "src/application/generation/assembly/idMapping.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        106
+      ],
+      "nativeLinePercentRange": [
+        34.90566037735849,
+        99.05660377358491
+      ],
+      "nativeBranchPercentRange": [
+        77.77777777777779,
+        100
+      ]
+    },
+    {
+      "path": "src/application/generation/assembly/index.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        11
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/application/generation/assembly/types.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        57
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/application/generation/assembly/validation.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        121
+      ],
+      "nativeLinePercentRange": [
+        35.53719008264463,
+        87.60330578512396
+      ],
+      "nativeBranchPercentRange": [
+        53.84615384615385,
+        100
+      ]
+    },
+    {
+      "path": "src/application/generation/generationService.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        309
+      ],
+      "nativeLinePercentRange": [
+        45.9546925566343,
+        92.55663430420712
+      ],
+      "nativeBranchPercentRange": [
+        22.22222222222222,
+        100
+      ]
+    },
+    {
+      "path": "src/application/generation/index.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        16
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/application/generation/prepareGeneration.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        62
+      ],
+      "nativeLinePercentRange": [
+        53.2258064516129,
+        90.32258064516128
+      ],
+      "nativeBranchPercentRange": [
+        87.5,
+        100
+      ]
+    },
+    {
+      "path": "src/application/generation/transferredCandidate.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        86
+      ],
+      "nativeLinePercentRange": [
+        16.27906976744186,
+        91.86046511627907
+      ],
+      "nativeBranchPercentRange": [
+        83.33333333333334,
+        100
+      ]
+    },
+    {
+      "path": "src/application/generation/transferValidation.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        221
+      ],
+      "nativeLinePercentRange": [
+        26.244343891402718,
+        84.61538461538461
+      ],
+      "nativeBranchPercentRange": [
+        62.5,
+        100
+      ]
+    },
+    {
+      "path": "src/components/canvas/GridCanvas.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        167
+      ],
+      "nativeLinePercentRange": [
+        86.82634730538922,
+        86.82634730538922
+      ],
+      "nativeBranchPercentRange": [
+        80,
+        80
+      ]
+    },
+    {
+      "path": "src/components/connections/ConnectionRenderer.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        82
+      ],
+      "nativeLinePercentRange": [
+        96.34146341463415,
+        96.34146341463415
+      ],
+      "nativeBranchPercentRange": [
+        85.18518518518519,
+        85.18518518518519
+      ]
+    },
+    {
+      "path": "src/components/connections/CorridorNetworkRenderer.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        71
+      ],
+      "nativeLinePercentRange": [
+        76.05633802816901,
+        76.05633802816901
+      ],
+      "nativeBranchPercentRange": [
+        71.42857142857143,
+        71.42857142857143
+      ]
+    },
+    {
+      "path": "src/components/connections/CorridorRenderer.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        38
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/components/connections/useConnectionScene.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        8
+      ],
+      "nativeLinePercentRange": [
+        12.5,
+        12.5
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/components/content/ContentEditor.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        102
+      ],
+      "nativeLinePercentRange": [
+        88.23529411764706,
+        88.23529411764706
+      ],
+      "nativeBranchPercentRange": [
+        93.44262295081968,
+        93.44262295081968
+      ]
+    },
+    {
+      "path": "src/components/content/ContentFields.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        40
+      ],
+      "nativeLinePercentRange": [
+        92.5,
+        92.5
+      ],
+      "nativeBranchPercentRange": [
+        90.47619047619048,
+        90.47619047619048
+      ]
+    },
+    {
+      "path": "src/components/content/useContentEditor.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        19
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/components/content/useContentLibrary.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        27
+      ],
+      "nativeLinePercentRange": [
+        81.48148148148148,
+        81.48148148148148
+      ],
+      "nativeBranchPercentRange": [
+        70,
+        70
+      ]
+    },
+    {
+      "path": "src/components/encounters/EncounterApplication.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        24
+      ],
+      "nativeLinePercentRange": [
+        95.83333333333334,
+        95.83333333333334
+      ],
+      "nativeBranchPercentRange": [
+        89.47368421052632,
+        89.47368421052632
+      ]
+    },
+    {
+      "path": "src/components/encounters/EncounterOverview.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        5
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/components/encounters/EncounterSelectionEditor.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        10
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        66.66666666666666,
+        66.66666666666666
+      ]
+    },
+    {
+      "path": "src/components/encounters/EncounterTemplateEditor.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        28
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        88.23529411764706,
+        88.23529411764706
+      ]
+    },
+    {
+      "path": "src/components/encounters/EncounterTemplateFields.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        43
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        85.8974358974359,
+        85.8974358974359
+      ]
+    },
+    {
+      "path": "src/components/encounters/EncounterTemplatePreview.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        19
+      ],
+      "nativeLinePercentRange": [
+        94.73684210526315,
+        94.73684210526315
+      ],
+      "nativeBranchPercentRange": [
+        77.27272727272727,
+        77.27272727272727
+      ]
+    },
+    {
+      "path": "src/components/encounters/LibraryPolicyEditor.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        14
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        70.58823529411765,
+        70.58823529411765
+      ]
+    },
+    {
+      "path": "src/components/encounters/RoomEncounterPanel.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        40
+      ],
+      "nativeLinePercentRange": [
+        95,
+        95
+      ],
+      "nativeBranchPercentRange": [
+        79.72972972972973,
+        79.72972972972973
+      ]
+    },
+    {
+      "path": "src/components/encounters/useEncounterLibrary.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        21
+      ],
+      "nativeLinePercentRange": [
+        95.23809523809523,
+        95.23809523809523
+      ],
+      "nativeBranchPercentRange": [
+        77.77777777777779,
+        77.77777777777779
+      ]
+    },
+    {
+      "path": "src/components/entities/ContentSelectionDialog.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        37
+      ],
+      "nativeLinePercentRange": [
+        94.5945945945946,
+        94.5945945945946
+      ],
+      "nativeBranchPercentRange": [
+        94.44444444444444,
+        94.44444444444444
+      ]
+    },
+    {
+      "path": "src/components/entities/EntityEditor.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        53
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        82.35294117647058,
+        82.35294117647058
+      ]
+    },
+    {
+      "path": "src/components/entities/RoomEntityPanel.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        79
+      ],
+      "nativeLinePercentRange": [
+        92.40506329113924,
+        92.40506329113924
+      ],
+      "nativeBranchPercentRange": [
+        91.30434782608695,
+        91.30434782608695
+      ]
+    },
+    {
+      "path": "src/components/factions/DungeonFactionPanel.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        86
+      ],
+      "nativeLinePercentRange": [
+        98.83720930232558,
+        98.83720930232558
+      ],
+      "nativeBranchPercentRange": [
+        93.23308270676691,
+        93.23308270676691
+      ]
+    },
+    {
+      "path": "src/components/factions/DungeonFactionSelection.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        32
+      ],
+      "nativeLinePercentRange": [
+        78.125,
+        78.125
+      ],
+      "nativeBranchPercentRange": [
+        40,
+        40
+      ]
+    },
+    {
+      "path": "src/components/factions/FactionEditor.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        32
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        95,
+        95
+      ]
+    },
+    {
+      "path": "src/components/factions/FactionOverlay.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        8
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        85.71428571428571,
+        85.71428571428571
+      ]
+    },
+    {
+      "path": "src/components/factions/RoomFactionPanel.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        17
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        89.47368421052632,
+        89.47368421052632
+      ]
+    },
+    {
+      "path": "src/components/factions/useFactionLibrary.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        21
+      ],
+      "nativeLinePercentRange": [
+        95.23809523809523,
+        95.23809523809523
+      ],
+      "nativeBranchPercentRange": [
+        75,
+        75
+      ]
+    },
+    {
+      "path": "src/components/generation/GenerationPreview.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        392
+      ],
+      "nativeLinePercentRange": [
+        96.68367346938776,
+        96.68367346938776
+      ],
+      "nativeBranchPercentRange": [
+        80.3030303030303,
+        80.3030303030303
+      ]
+    },
+    {
+      "path": "src/components/generation/GenerationProfileEditor.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        519
+      ],
+      "nativeLinePercentRange": [
+        99.22928709055877,
+        99.22928709055877
+      ],
+      "nativeBranchPercentRange": [
+        92.85714285714286,
+        92.85714285714286
+      ]
+    },
+    {
+      "path": "src/components/generation/ProfileFields.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        522
+      ],
+      "nativeLinePercentRange": [
+        99.80842911877394,
+        99.80842911877394
+      ],
+      "nativeBranchPercentRange": [
+        88.73239436619718,
+        88.73239436619718
+      ]
+    },
+    {
+      "path": "src/components/generation/useGenerationMaterials.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        109
+      ],
+      "nativeLinePercentRange": [
+        98.1651376146789,
+        98.1651376146789
+      ],
+      "nativeBranchPercentRange": [
+        85.71428571428571,
+        85.71428571428571
+      ]
+    },
+    {
+      "path": "src/components/generation/workspace/GenerationDetails.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        410
+      ],
+      "nativeLinePercentRange": [
+        68.04878048780488,
+        68.04878048780488
+      ],
+      "nativeBranchPercentRange": [
+        71.15384615384616,
+        71.15384615384616
+      ]
+    },
+    {
+      "path": "src/components/generation/workspace/GenerationMap.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        203
+      ],
+      "nativeLinePercentRange": [
+        75.86206896551724,
+        75.86206896551724
+      ],
+      "nativeBranchPercentRange": [
+        90,
+        90
+      ]
+    },
+    {
+      "path": "src/components/generation/workspace/GenerationPreviewPanel.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        224
+      ],
+      "nativeLinePercentRange": [
+        94.64285714285714,
+        94.64285714285714
+      ],
+      "nativeBranchPercentRange": [
+        90,
+        90
+      ]
+    },
+    {
+      "path": "src/components/generation/workspace/GenerationSettings.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        323
+      ],
+      "nativeLinePercentRange": [
+        85.13931888544892,
+        85.13931888544892
+      ],
+      "nativeBranchPercentRange": [
+        73.52941176470588,
+        73.52941176470588
+      ]
+    },
+    {
+      "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        541
+      ],
+      "nativeLinePercentRange": [
+        83.3641404805915,
+        83.3641404805915
+      ],
+      "nativeBranchPercentRange": [
+        56.14035087719298,
+        56.14035087719298
+      ]
+    },
+    {
+      "path": "src/components/library/useLibraryEditor.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        130
+      ],
+      "nativeLinePercentRange": [
+        92.3076923076923,
+        92.3076923076923
+      ],
+      "nativeBranchPercentRange": [
+        86.02150537634408,
+        86.02150537634408
+      ]
+    },
+    {
+      "path": "src/components/pieces/PlacedRoomSvg.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        174
+      ],
+      "nativeLinePercentRange": [
+        80.45977011494253,
+        80.45977011494253
+      ],
+      "nativeBranchPercentRange": [
+        57.692307692307686,
+        57.692307692307686
+      ]
+    },
+    {
+      "path": "src/components/pieces/RoomLabel.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        28
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        96.66666666666667,
+        96.66666666666667
+      ]
+    },
+    {
+      "path": "src/components/pieces/usePieceLibrary.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        21
+      ],
+      "nativeLinePercentRange": [
+        4.761904761904762,
+        4.761904761904762
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/components/publishing/PackagePanel.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        91
+      ],
+      "nativeLinePercentRange": [
+        95.6043956043956,
+        95.6043956043956
+      ],
+      "nativeBranchPercentRange": [
+        81.81818181818183,
+        81.81818181818183
+      ]
+    },
+    {
+      "path": "src/components/publishing/PieceSheetPanel.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        124
+      ],
+      "nativeLinePercentRange": [
+        95.16129032258065,
+        95.16129032258065
+      ],
+      "nativeBranchPercentRange": [
+        73.49397590361446,
+        73.49397590361446
+      ]
+    },
+    {
+      "path": "src/components/publishing/PrintPreview.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        15
+      ],
+      "nativeLinePercentRange": [
+        40,
+        40
+      ],
+      "nativeBranchPercentRange": [
+        80,
+        80
+      ]
+    },
+    {
+      "path": "src/components/publishing/PrintSettings.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        34
+      ],
+      "nativeLinePercentRange": [
+        94.11764705882352,
+        94.11764705882352
+      ],
+      "nativeBranchPercentRange": [
+        78.94736842105263,
+        78.94736842105263
+      ]
+    },
+    {
+      "path": "src/components/publishing/PublishingWorkspace.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        86
+      ],
+      "nativeLinePercentRange": [
+        95.34883720930233,
+        95.34883720930233
+      ],
+      "nativeBranchPercentRange": [
+        86.88524590163934,
+        86.88524590163934
+      ]
+    },
+    {
+      "path": "src/components/publishing/ScenarioGuidePreview.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        9
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/components/publishing/ScenarioGuideSettings.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        16
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/components/publishing/usePieceSheetPreview.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        21
+      ],
+      "nativeLinePercentRange": [
+        95.23809523809523,
+        95.23809523809523
+      ],
+      "nativeBranchPercentRange": [
+        95.45454545454545,
+        95.45454545454545
+      ]
+    },
+    {
+      "path": "src/components/publishing/usePublicationActions.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        31
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        94.73684210526315,
+        94.73684210526315
+      ]
+    },
+    {
+      "path": "src/components/publishing/usePublicationController.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        54
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        76.47058823529412,
+        76.47058823529412
+      ]
+    },
+    {
+      "path": "src/components/publishing/usePublicationOutput.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        43
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        89.0909090909091,
+        89.0909090909091
+      ]
+    },
+    {
+      "path": "src/components/publishing/usePublicationSettings.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        35
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        90.47619047619048,
+        90.47619047619048
+      ]
+    },
+    {
+      "path": "src/components/publishing/usePublicationSnapshot.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        21
+      ],
+      "nativeLinePercentRange": [
+        85.71428571428571,
+        85.71428571428571
+      ],
+      "nativeBranchPercentRange": [
+        66.66666666666666,
+        66.66666666666666
+      ]
+    },
+    {
+      "path": "src/components/themes/DungeonRoomThemeSelection.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        32
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        70.83333333333334,
+        70.83333333333334
+      ]
+    },
+    {
+      "path": "src/components/themes/DungeonThemePanel.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        68
+      ],
+      "nativeLinePercentRange": [
+        98.52941176470588,
+        98.52941176470588
+      ],
+      "nativeBranchPercentRange": [
+        85.1063829787234,
+        85.1063829787234
+      ]
+    },
+    {
+      "path": "src/components/themes/PolicyEditor.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        49
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        89.28571428571429,
+        89.28571428571429
+      ]
+    },
+    {
+      "path": "src/components/themes/RoomThemeEditor.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        27
+      ],
+      "nativeLinePercentRange": [
+        96.29629629629629,
+        96.29629629629629
+      ],
+      "nativeBranchPercentRange": [
+        90.9090909090909,
+        90.9090909090909
+      ]
+    },
+    {
+      "path": "src/components/themes/RoomThemeFields.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        41
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        83.87096774193549,
+        83.87096774193549
+      ]
+    },
+    {
+      "path": "src/components/themes/RoomThemePanel.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        90
+      ],
+      "nativeLinePercentRange": [
+        97.77777777777777,
+        97.77777777777777
+      ],
+      "nativeBranchPercentRange": [
+        86.72566371681415,
+        86.72566371681415
+      ]
+    },
+    {
+      "path": "src/components/themes/RoomThemePreview.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        28
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        81.81818181818183,
+        81.81818181818183
+      ]
+    },
+    {
+      "path": "src/components/themes/ThemeCandidatePreview.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        26
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        71.42857142857143,
+        71.42857142857143
+      ]
+    },
+    {
+      "path": "src/components/themes/ThemeEditor.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        18
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/components/themes/ThemeEditorWorkbench.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        102
+      ],
+      "nativeLinePercentRange": [
+        98.0392156862745,
+        98.0392156862745
+      ],
+      "nativeBranchPercentRange": [
+        93.33333333333333,
+        93.33333333333333
+      ]
+    },
+    {
+      "path": "src/components/themes/useRoomThemeEditor.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        13
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/components/themes/useRoomThemeLibrary.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        21
+      ],
+      "nativeLinePercentRange": [
+        95.23809523809523,
+        95.23809523809523
+      ],
+      "nativeBranchPercentRange": [
+        77.77777777777779,
+        77.77777777777779
+      ]
+    },
+    {
+      "path": "src/components/themes/useThemeEditor.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        13
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/components/themes/useThemeLibrary.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        21
+      ],
+      "nativeLinePercentRange": [
+        95.23809523809523,
+        95.23809523809523
+      ],
+      "nativeBranchPercentRange": [
+        77.77777777777779,
+        77.77777777777779
+      ]
+    },
+    {
+      "path": "src/components/themes/useThemeMaterials.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        37
+      ],
+      "nativeLinePercentRange": [
+        83.78378378378379,
+        83.78378378378379
+      ],
+      "nativeBranchPercentRange": [
+        80,
+        80
+      ]
+    },
+    {
+      "path": "src/components/ui/RoomInformationForm.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        44
+      ],
+      "nativeLinePercentRange": [
+        77.27272727272727,
+        77.27272727272727
+      ],
+      "nativeBranchPercentRange": [
+        85.71428571428571,
+        85.71428571428571
+      ]
+    },
+    {
+      "path": "src/components/WindowLoader.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        30
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/content/contentEvents.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        10
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        60,
+        60
+      ]
+    },
+    {
+      "path": "src/content/contentForm.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        27
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        94.73684210526315,
+        94.73684210526315
+      ]
+    },
+    {
+      "path": "src/content/contentJson.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        54
+      ],
+      "nativeLinePercentRange": [
+        22.22222222222222,
+        98.14814814814815
+      ],
+      "nativeBranchPercentRange": [
+        96.61016949152543,
+        100
+      ]
+    },
+    {
+      "path": "src/content/contentSearch.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        7
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/db/db.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        42
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/db/index.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        2
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/editor/collision/collisionDetection.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        21
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/editor/connectors/connectionGeometry.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        52
+      ],
+      "nativeLinePercentRange": [
+        57.692307692307686,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        81.81818181818183,
+        100
+      ]
+    },
+    {
+      "path": "src/editor/connectors/connectorLogic.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        77
+      ],
+      "nativeLinePercentRange": [
+        9.090909090909092,
+        9.090909090909092
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/editor/connectors/corridor/cellShapes.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        27
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/editor/connectors/corridor/connectionScene.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        87
+      ],
+      "nativeLinePercentRange": [
+        44.827586206896555,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        68.75,
+        100
+      ]
+    },
+    {
+      "path": "src/editor/connectors/corridor/corridorGeometry.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        72
+      ],
+      "nativeLinePercentRange": [
+        45.83333333333333,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        57.14285714285714,
+        100
+      ]
+    },
+    {
+      "path": "src/editor/connectors/corridor/corridorNetwork.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        70
+      ],
+      "nativeLinePercentRange": [
+        54.285714285714285,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        60,
+        100
+      ]
+    },
+    {
+      "path": "src/editor/connectors/corridor/corridorShape.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        15
+      ],
+      "nativeLinePercentRange": [
+        60,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/editor/connectors/corridor/directions.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        10
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/editor/connectors/routing/aStarRouter.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        163
+      ],
+      "nativeLinePercentRange": [
+        41.104294478527606,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        71.875,
+        98.18181818181819
+      ]
+    },
+    {
+      "path": "src/editor/connectors/routing/connectionRouter.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        53
+      ],
+      "nativeLinePercentRange": [
+        60.37735849056604,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        50,
+        100
+      ]
+    },
+    {
+      "path": "src/editor/connectors/routing/obstacleAvoidingRouter.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        38
+      ],
+      "nativeLinePercentRange": [
+        57.89473684210527,
+        97.36842105263158
+      ],
+      "nativeBranchPercentRange": [
+        94.11764705882352,
+        100
+      ]
+    },
+    {
+      "path": "src/editor/connectors/routing/occupancyGrid.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        79
+      ],
+      "nativeLinePercentRange": [
+        55.69620253164557,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        75,
+        100
+      ]
+    },
+    {
+      "path": "src/editor/connectors/routing/orthogonalRouter.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        87
+      ],
+      "nativeLinePercentRange": [
+        42.5287356321839,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/editor/connectors/routing/routeUtils.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        60
+      ],
+      "nativeLinePercentRange": [
+        35,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        82.85714285714286,
+        100
+      ]
+    },
+    {
+      "path": "src/editor/connectors/routing/types.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        10
+      ],
+      "nativeLinePercentRange": [
+        80,
+        80
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/editor/editorWindows.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        13
+      ],
+      "nativeLinePercentRange": [
+        46.15384615384615,
+        46.15384615384615
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/editor/grid.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        6
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/editor/markdown/events.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        23
+      ],
+      "nativeLinePercentRange": [
+        39.130434782608695,
+        39.130434782608695
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/editor/markdown/markdownRender.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        16
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/editor/markdown/markdownWindow.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        7
+      ],
+      "nativeLinePercentRange": [
+        0,
+        0
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/editor/pieces/pieceDefinition.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        97
+      ],
+      "nativeLinePercentRange": [
+        17.525773195876287,
+        98.96907216494846
+      ],
+      "nativeBranchPercentRange": [
+        57.14285714285714,
+        100
+      ]
+    },
+    {
+      "path": "src/editor/pieces/pieceEvents.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        10
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        60,
+        60
+      ]
+    },
+    {
+      "path": "src/editor/pieces/pieceJson.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        14
+      ],
+      "nativeLinePercentRange": [
+        92.85714285714286,
+        92.85714285714286
+      ],
+      "nativeBranchPercentRange": [
+        85.71428571428571,
+        85.71428571428571
+      ]
+    },
+    {
+      "path": "src/editor/pieces/pieceReferences.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        71
+      ],
+      "nativeLinePercentRange": [
+        90.14084507042254,
+        90.14084507042254
+      ],
+      "nativeBranchPercentRange": [
+        81.57894736842105,
+        81.57894736842105
+      ]
+    },
+    {
+      "path": "src/editor/rooms/roomLabel.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        19
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/encounters/encounterEvents.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        9
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        60,
+        60
+      ]
+    },
+    {
+      "path": "src/encounters/encounterForm.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        19
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        91.30434782608695,
+        91.30434782608695
+      ]
+    },
+    {
+      "path": "src/encounters/encounterJson.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        31
+      ],
+      "nativeLinePercentRange": [
+        96.7741935483871,
+        96.7741935483871
+      ],
+      "nativeBranchPercentRange": [
+        84.61538461538461,
+        84.61538461538461
+      ]
+    },
+    {
+      "path": "src/factions/factionEvents.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        9
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        60,
+        60
+      ]
+    },
+    {
+      "path": "src/factions/factionForm.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        14
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/factions/factionJson.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        31
+      ],
+      "nativeLinePercentRange": [
+        96.7741935483871,
+        96.7741935483871
+      ],
+      "nativeBranchPercentRange": [
+        89.28571428571429,
+        89.28571428571429
+      ]
+    },
+    {
+      "path": "src/factions/factionOverlay.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        14
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        93.33333333333333,
+        93.33333333333333
+      ]
+    },
+    {
+      "path": "src/generation/profileEvents.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        16
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        60,
+        60
+      ]
+    },
+    {
+      "path": "src/generation/profileForm.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        107
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        97.82608695652173,
+        97.82608695652173
+      ]
+    },
+    {
+      "path": "src/generation/profileJson.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        64
+      ],
+      "nativeLinePercentRange": [
+        92.1875,
+        92.1875
+      ],
+      "nativeBranchPercentRange": [
+        88.88888888888889,
+        88.88888888888889
+      ]
+    },
+    {
+      "path": "src/generation/worker/client.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        222
+      ],
+      "nativeLinePercentRange": [
+        93.69369369369369,
+        93.69369369369369
+      ],
+      "nativeBranchPercentRange": [
+        86,
+        86
+      ]
+    },
+    {
+      "path": "src/generation/worker/generation.worker.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        10
+      ],
+      "nativeLinePercentRange": [
+        0,
+        0
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/generation/worker/handler.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        67
+      ],
+      "nativeLinePercentRange": [
+        1.4925373134328357,
+        88.05970149253731
+      ],
+      "nativeBranchPercentRange": [
+        62.5,
+        100
+      ]
+    },
+    {
+      "path": "src/generation/worker/protocol.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        131
+      ],
+      "nativeLinePercentRange": [
+        38.16793893129771,
+        89.31297709923665
+      ],
+      "nativeBranchPercentRange": [
+        79.3103448275862,
+        100
+      ]
+    },
+    {
+      "path": "src/generation/workspace/labels.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        20
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/generation/workspace/preview.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        212
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        94.02985074626866,
+        94.02985074626866
+      ]
+    },
+    {
+      "path": "src/generation/workspace/store.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        444
+      ],
+      "nativeLinePercentRange": [
+        90.990990990991,
+        90.990990990991
+      ],
+      "nativeBranchPercentRange": [
+        68.36734693877551,
+        68.36734693877551
+      ]
+    },
+    {
+      "path": "src/model/connections.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        66
+      ],
+      "nativeLinePercentRange": [
+        30.303030303030305,
+        98.48484848484848
+      ],
+      "nativeBranchPercentRange": [
+        58.82352941176471,
+        100
+      ]
+    },
+    {
+      "path": "src/model/content.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        86
+      ],
+      "nativeLinePercentRange": [
+        32.55813953488372,
+        97.67441860465115
+      ],
+      "nativeBranchPercentRange": [
+        50,
+        100
+      ]
+    },
+    {
+      "path": "src/model/diagnostic.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        8
+      ],
+      "nativeLinePercentRange": [
+        87.5,
+        87.5
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/model/dungeonCommands.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        42
+      ],
+      "nativeLinePercentRange": [
+        95.23809523809523,
+        95.23809523809523
+      ],
+      "nativeBranchPercentRange": [
+        92.5,
+        92.5
+      ]
+    },
+    {
+      "path": "src/model/dungeonFactory.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        26
+      ],
+      "nativeLinePercentRange": [
+        42.30769230769231,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        50,
+        100
+      ]
+    },
+    {
+      "path": "src/model/dungeonSchema.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        2
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/model/dungeonTheme.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        67
+      ],
+      "nativeLinePercentRange": [
+        53.73134328358209,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        57.14285714285714,
+        100
+      ]
+    },
+    {
+      "path": "src/model/dungeonValidation.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        77
+      ],
+      "nativeLinePercentRange": [
+        45.45454545454545,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        21.052631578947366,
+        100
+      ]
+    },
+    {
+      "path": "src/model/encounter/application.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        51
+      ],
+      "nativeLinePercentRange": [
+        98.0392156862745,
+        98.0392156862745
+      ],
+      "nativeBranchPercentRange": [
+        82.43243243243244,
+        82.43243243243244
+      ]
+    },
+    {
+      "path": "src/model/encounter/resolver.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        120
+      ],
+      "nativeLinePercentRange": [
+        27.500000000000004,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        50.943396226415096,
+        100
+      ]
+    },
+    {
+      "path": "src/model/encounter/state.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        34
+      ],
+      "nativeLinePercentRange": [
+        29.411764705882355,
+        97.05882352941177
+      ],
+      "nativeBranchPercentRange": [
+        50,
+        100
+      ]
+    },
+    {
+      "path": "src/model/encounter/template.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        58
+      ],
+      "nativeLinePercentRange": [
+        44.827586206896555,
+        98.27586206896551
+      ],
+      "nativeBranchPercentRange": [
+        38.70967741935484,
+        100
+      ]
+    },
+    {
+      "path": "src/model/entity.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        130
+      ],
+      "nativeLinePercentRange": [
+        32.30769230769231,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        42.22222222222222,
+        100
+      ]
+    },
+    {
+      "path": "src/model/faction.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        32
+      ],
+      "nativeLinePercentRange": [
+        65.625,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        66.66666666666666,
+        100
+      ]
+    },
+    {
+      "path": "src/model/factionResolver.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        51
+      ],
+      "nativeLinePercentRange": [
+        27.450980392156865,
+        94.11764705882352
+      ],
+      "nativeBranchPercentRange": [
+        68.75,
+        100
+      ]
+    },
+    {
+      "path": "src/model/factionState.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        92
+      ],
+      "nativeLinePercentRange": [
+        25,
+        93.47826086956522
+      ],
+      "nativeBranchPercentRange": [
+        36,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/canonical.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        62
+      ],
+      "nativeLinePercentRange": [
+        70.96774193548387,
+        98.38709677419355
+      ],
+      "nativeBranchPercentRange": [
+        70.73170731707317,
+        96
+      ]
+    },
+    {
+      "path": "src/model/generation/composition/candidates.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        324
+      ],
+      "nativeLinePercentRange": [
+        48.148148148148145,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        57.14285714285714,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/composition/feasibility.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        336
+      ],
+      "nativeLinePercentRange": [
+        32.44047619047619,
+        93.15476190476191
+      ],
+      "nativeBranchPercentRange": [
+        57.14285714285714,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/composition/generator.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        296
+      ],
+      "nativeLinePercentRange": [
+        37.5,
+        97.2972972972973
+      ],
+      "nativeBranchPercentRange": [
+        27.77777777777778,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/composition/index.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        24
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/composition/plan.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        106
+      ],
+      "nativeLinePercentRange": [
+        42.45283018867924,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        73.68421052631578,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/composition/runtime.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        119
+      ],
+      "nativeLinePercentRange": [
+        42.857142857142854,
+        98.31932773109243
+      ],
+      "nativeBranchPercentRange": [
+        57.14285714285714,
+        96.875
+      ]
+    },
+    {
+      "path": "src/model/generation/composition/state.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        208
+      ],
+      "nativeLinePercentRange": [
+        28.846153846153843,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        44.44444444444444,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/composition/types.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        172
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/composition/validation.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        189
+      ],
+      "nativeLinePercentRange": [
+        22.75132275132275,
+        91.53439153439153
+      ],
+      "nativeBranchPercentRange": [
+        26.08695652173913,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/context.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        136
+      ],
+      "nativeLinePercentRange": [
+        53.67647058823529,
+        97.79411764705883
+      ],
+      "nativeBranchPercentRange": [
+        66.66666666666666,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/corridors/debugExport.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        179
+      ],
+      "nativeLinePercentRange": [
+        17.318435754189945,
+        98.32402234636871
+      ],
+      "nativeBranchPercentRange": [
+        94.11764705882352,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/corridors/generator.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        293
+      ],
+      "nativeLinePercentRange": [
+        35.49488054607509,
+        96.58703071672356
+      ],
+      "nativeBranchPercentRange": [
+        23.52941176470588,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/corridors/geometry.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        123
+      ],
+      "nativeLinePercentRange": [
+        28.455284552845526,
+        82.92682926829268
+      ],
+      "nativeBranchPercentRange": [
+        52.94117647058824,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/corridors/index.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        28
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/corridors/model.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        154
+      ],
+      "nativeLinePercentRange": [
+        54.54545454545454,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        80,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/corridors/network.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        337
+      ],
+      "nativeLinePercentRange": [
+        33.82789317507419,
+        99.70326409495549
+      ],
+      "nativeBranchPercentRange": [
+        33.33333333333333,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/corridors/occupancy.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        187
+      ],
+      "nativeLinePercentRange": [
+        36.898395721925134,
+        90.37433155080214
+      ],
+      "nativeBranchPercentRange": [
+        74.07407407407408,
+        92.45283018867924
+      ]
+    },
+    {
+      "path": "src/model/generation/corridors/paths.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        133
+      ],
+      "nativeLinePercentRange": [
+        36.09022556390977,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        75,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/corridors/plan.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        136
+      ],
+      "nativeLinePercentRange": [
+        21.323529411764707,
+        94.11764705882352
+      ],
+      "nativeBranchPercentRange": [
+        27.27272727272727,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/corridors/runtime.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        169
+      ],
+      "nativeLinePercentRange": [
+        39.64497041420118,
+        94.0828402366864
+      ],
+      "nativeBranchPercentRange": [
+        52.17391304347826,
+        93.18181818181817
+      ]
+    },
+    {
+      "path": "src/model/generation/corridors/state.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        158
+      ],
+      "nativeLinePercentRange": [
+        38.607594936708864,
+        94.9367088607595
+      ],
+      "nativeBranchPercentRange": [
+        75,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/corridors/types.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        170
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/corridors/validation.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        170
+      ],
+      "nativeLinePercentRange": [
+        29.411764705882355,
+        78.82352941176471
+      ],
+      "nativeBranchPercentRange": [
+        26.666666666666668,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/encounters/debugExport.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        108
+      ],
+      "nativeLinePercentRange": [
+        28.703703703703702,
+        99.07407407407408
+      ],
+      "nativeBranchPercentRange": [
+        81.25,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/encounters/generator.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        175
+      ],
+      "nativeLinePercentRange": [
+        39.42857142857143,
+        98.28571428571429
+      ],
+      "nativeBranchPercentRange": [
+        30.76923076923077,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/encounters/index.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        29
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/encounters/model.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        261
+      ],
+      "nativeLinePercentRange": [
+        48.275862068965516,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        52.38095238095239,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/encounters/plan.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        256
+      ],
+      "nativeLinePercentRange": [
+        30.46875,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        93.33333333333333,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/encounters/runtime.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        164
+      ],
+      "nativeLinePercentRange": [
+        40.853658536585364,
+        90.2439024390244
+      ],
+      "nativeBranchPercentRange": [
+        52,
+        87.17948717948718
+      ]
+    },
+    {
+      "path": "src/model/generation/encounters/search.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        671
+      ],
+      "nativeLinePercentRange": [
+        40.98360655737705,
+        95.97615499254843
+      ],
+      "nativeBranchPercentRange": [
+        50,
+        95.45454545454545
+      ]
+    },
+    {
+      "path": "src/model/generation/encounters/types.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        221
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/encounters/validation.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        589
+      ],
+      "nativeLinePercentRange": [
+        27.504244482173174,
+        93.54838709677419
+      ],
+      "nativeBranchPercentRange": [
+        28.125,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/errors.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        9
+      ],
+      "nativeLinePercentRange": [
+        55.55555555555556,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        75,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/factions/debugExport.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        120
+      ],
+      "nativeLinePercentRange": [
+        22.5,
+        97.5
+      ],
+      "nativeBranchPercentRange": [
+        96.42857142857143,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/factions/generator.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        170
+      ],
+      "nativeLinePercentRange": [
+        31.76470588235294,
+        99.41176470588235
+      ],
+      "nativeBranchPercentRange": [
+        28.57142857142857,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/factions/index.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        28
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/factions/model.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        291
+      ],
+      "nativeLinePercentRange": [
+        45.017182130584196,
+        96.56357388316151
+      ],
+      "nativeBranchPercentRange": [
+        58.333333333333336,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/factions/plan.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        239
+      ],
+      "nativeLinePercentRange": [
+        30.962343096234306,
+        99.581589958159
+      ],
+      "nativeBranchPercentRange": [
+        38.46153846153847,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/factions/runtime.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        168
+      ],
+      "nativeLinePercentRange": [
+        39.285714285714285,
+        91.66666666666666
+      ],
+      "nativeBranchPercentRange": [
+        50,
+        86.8421052631579
+      ]
+    },
+    {
+      "path": "src/model/generation/factions/search.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        486
+      ],
+      "nativeLinePercentRange": [
+        32.098765432098766,
+        95.47325102880659
+      ],
+      "nativeBranchPercentRange": [
+        55.55555555555556,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/factions/types.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        159
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/factions/validation.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        279
+      ],
+      "nativeLinePercentRange": [
+        23.655913978494624,
+        92.831541218638
+      ],
+      "nativeBranchPercentRange": [
+        25.925925925925924,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/graph/connectorMatching.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        77
+      ],
+      "nativeLinePercentRange": [
+        58.44155844155844,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        62.5,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/graph/debugExport.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        76
+      ],
+      "nativeLinePercentRange": [
+        21.052631578947366,
+        93.42105263157895
+      ],
+      "nativeBranchPercentRange": [
+        57.14285714285714,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/graph/generator.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        411
+      ],
+      "nativeLinePercentRange": [
+        34.79318734793188,
+        90.75425790754258
+      ],
+      "nativeBranchPercentRange": [
+        30,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/graph/graphUtils.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        194
+      ],
+      "nativeLinePercentRange": [
+        33.50515463917525,
+        97.9381443298969
+      ],
+      "nativeBranchPercentRange": [
+        54.54545454545454,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/graph/index.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        32
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/graph/input.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        96
+      ],
+      "nativeLinePercentRange": [
+        38.54166666666667,
+        93.75
+      ],
+      "nativeBranchPercentRange": [
+        63.63636363636363,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/graph/model.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        218
+      ],
+      "nativeLinePercentRange": [
+        48.1651376146789,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        66.66666666666666,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/graph/plan.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        105
+      ],
+      "nativeLinePercentRange": [
+        29.523809523809526,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/graph/runtime.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        141
+      ],
+      "nativeLinePercentRange": [
+        41.843971631205676,
+        86.52482269503547
+      ],
+      "nativeBranchPercentRange": [
+        52.63157894736842,
+        87.09677419354838
+      ]
+    },
+    {
+      "path": "src/model/generation/graph/scoring.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        53
+      ],
+      "nativeLinePercentRange": [
+        32.075471698113205,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        55.55555555555556,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/graph/state.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        179
+      ],
+      "nativeLinePercentRange": [
+        40.22346368715084,
+        95.53072625698324
+      ],
+      "nativeBranchPercentRange": [
+        75,
+        95
+      ]
+    },
+    {
+      "path": "src/model/generation/graph/types.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        166
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/graph/validation.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        235
+      ],
+      "nativeLinePercentRange": [
+        14.042553191489363,
+        84.68085106382979
+      ],
+      "nativeBranchPercentRange": [
+        26.31578947368421,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/integrated/checkpoints.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        109
+      ],
+      "nativeLinePercentRange": [
+        49.54128440366973,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        75,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/integrated/debug.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        68
+      ],
+      "nativeLinePercentRange": [
+        25,
+        25
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/integrated/generator.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        146
+      ],
+      "nativeLinePercentRange": [
+        38.35616438356164,
+        78.76712328767124
+      ],
+      "nativeBranchPercentRange": [
+        28.57142857142857,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/integrated/index.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        31
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/integrated/pipeline.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        177
+      ],
+      "nativeLinePercentRange": [
+        24.858757062146893,
+        88.13559322033898
+      ],
+      "nativeBranchPercentRange": [
+        47.05882352941176,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/integrated/retry.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        125
+      ],
+      "nativeLinePercentRange": [
+        55.2,
+        92.80000000000001
+      ],
+      "nativeBranchPercentRange": [
+        92.5,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/integrated/runtime.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        197
+      ],
+      "nativeLinePercentRange": [
+        47.71573604060914,
+        95.43147208121827
+      ],
+      "nativeBranchPercentRange": [
+        66.66666666666666,
+        94.5945945945946
+      ]
+    },
+    {
+      "path": "src/model/generation/integrated/stages.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        60
+      ],
+      "nativeLinePercentRange": [
+        68.33333333333333,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/integrated/types.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        169
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/integrated/validation.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        210
+      ],
+      "nativeLinePercentRange": [
+        38.57142857142858,
+        97.61904761904762
+      ],
+      "nativeBranchPercentRange": [
+        63.1578947368421,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/placement/assignment.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        121
+      ],
+      "nativeLinePercentRange": [
+        47.107438016528924,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        57.14285714285714,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/placement/candidates.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        201
+      ],
+      "nativeLinePercentRange": [
+        37.3134328358209,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        44.73684210526316,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/placement/connectors.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        257
+      ],
+      "nativeLinePercentRange": [
+        42.023346303501945,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        65,
+        96.62921348314607
+      ]
+    },
+    {
+      "path": "src/model/generation/placement/debugExport.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        160
+      ],
+      "nativeLinePercentRange": [
+        18.75,
+        96.875
+      ],
+      "nativeBranchPercentRange": [
+        85.29411764705883,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/placement/generator.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        302
+      ],
+      "nativeLinePercentRange": [
+        45.6953642384106,
+        95.03311258278146
+      ],
+      "nativeBranchPercentRange": [
+        37.93103448275862,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/placement/index.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        36
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/placement/model.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        300
+      ],
+      "nativeLinePercentRange": [
+        40.666666666666664,
+        92
+      ],
+      "nativeBranchPercentRange": [
+        70.96774193548387,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/placement/occupancy.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        144
+      ],
+      "nativeLinePercentRange": [
+        33.33333333333333,
+        93.75
+      ],
+      "nativeBranchPercentRange": [
+        74.28571428571429,
+        95.23809523809523
+      ]
+    },
+    {
+      "path": "src/model/generation/placement/plan.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        108
+      ],
+      "nativeLinePercentRange": [
+        30.555555555555557,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        50,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/placement/runtime.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        165
+      ],
+      "nativeLinePercentRange": [
+        38.78787878787879,
+        93.93939393939394
+      ],
+      "nativeBranchPercentRange": [
+        55.55555555555556,
+        92.6829268292683
+      ]
+    },
+    {
+      "path": "src/model/generation/placement/state.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        158
+      ],
+      "nativeLinePercentRange": [
+        37.34177215189873,
+        93.67088607594937
+      ],
+      "nativeBranchPercentRange": [
+        50,
+        92.85714285714286
+      ]
+    },
+    {
+      "path": "src/model/generation/placement/types.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        184
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/placement/validation.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        238
+      ],
+      "nativeLinePercentRange": [
+        27.73109243697479,
+        82.35294117647058
+      ],
+      "nativeBranchPercentRange": [
+        43.47826086956522,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/preflight.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        619
+      ],
+      "nativeLinePercentRange": [
+        20.516962843295637,
+        98.54604200323102
+      ],
+      "nativeBranchPercentRange": [
+        37.5,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/profile.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        769
+      ],
+      "nativeLinePercentRange": [
+        83.4850455136541,
+        97.65929778933679
+      ],
+      "nativeBranchPercentRange": [
+        53.191489361702125,
+        93.63636363636364
+      ]
+    },
+    {
+      "path": "src/model/generation/recipe.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        186
+      ],
+      "nativeLinePercentRange": [
+        30.64516129032258,
+        97.84946236559139
+      ],
+      "nativeBranchPercentRange": [
+        41.17647058823529,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/request.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        99
+      ],
+      "nativeLinePercentRange": [
+        64.64646464646465,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        83.33333333333334,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/scenario/composer.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        334
+      ],
+      "nativeLinePercentRange": [
+        39.52095808383233,
+        94.311377245509
+      ],
+      "nativeBranchPercentRange": [
+        51.85185185185185,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/scenario/conditions.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        333
+      ],
+      "nativeLinePercentRange": [
+        27.627627627627625,
+        94.5945945945946
+      ],
+      "nativeBranchPercentRange": [
+        70.58823529411765,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/scenario/index.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        47
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/scenario/model.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        246
+      ],
+      "nativeLinePercentRange": [
+        45.52845528455284,
+        99.59349593495935
+      ],
+      "nativeBranchPercentRange": [
+        66.66666666666666,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/scenario/narrative.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        337
+      ],
+      "nativeLinePercentRange": [
+        19.287833827893174,
+        97.62611275964392
+      ],
+      "nativeBranchPercentRange": [
+        71.42857142857143,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/scenario/plan.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        317
+      ],
+      "nativeLinePercentRange": [
+        23.65930599369085,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        69.23076923076923,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/scenario/projection.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        220
+      ],
+      "nativeLinePercentRange": [
+        5.909090909090909,
+        98.18181818181819
+      ],
+      "nativeBranchPercentRange": [
+        83.33333333333334,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/scenario/render.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        178
+      ],
+      "nativeLinePercentRange": [
+        24.719101123595504,
+        96.06741573033707
+      ],
+      "nativeBranchPercentRange": [
+        55.55555555555556,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/scenario/runtime.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        160
+      ],
+      "nativeLinePercentRange": [
+        39.375,
+        97.5
+      ],
+      "nativeBranchPercentRange": [
+        60.71428571428571,
+        92.6829268292683
+      ]
+    },
+    {
+      "path": "src/model/generation/scenario/templates.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        248
+      ],
+      "nativeLinePercentRange": [
+        60.88709677419355,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        73.33333333333333,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/scenario/types.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        321
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/scenario/validation.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        502
+      ],
+      "nativeLinePercentRange": [
+        16.533864541832667,
+        85.85657370517929
+      ],
+      "nativeBranchPercentRange": [
+        40.78947368421053,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/snapshot.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        134
+      ],
+      "nativeLinePercentRange": [
+        42.53731343283582,
+        97.76119402985076
+      ],
+      "nativeBranchPercentRange": [
+        70.83333333333334,
+        100
+      ]
+    },
+    {
+      "path": "src/model/generation/workBudget.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        57
+      ],
+      "nativeLinePercentRange": [
+        35.08771929824561,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        64.28571428571429,
+        100
+      ]
+    },
+    {
+      "path": "src/model/index.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        41
+      ],
+      "nativeLinePercentRange": [
+        80.48780487804879,
+        80.48780487804879
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/model/normalizeDungeon.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        64
+      ],
+      "nativeLinePercentRange": [
+        64.0625,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        44.44444444444444,
+        100
+      ]
+    },
+    {
+      "path": "src/model/pieceLibrary.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        93
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/model/quantity.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        8
+      ],
+      "nativeLinePercentRange": [
+        75,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        80,
+        100
+      ]
+    },
+    {
+      "path": "src/model/random/contracts.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        17
+      ],
+      "nativeLinePercentRange": [
+        94.11764705882352,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        66.66666666666666,
+        100
+      ]
+    },
+    {
+      "path": "src/model/random/dice.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        41
+      ],
+      "nativeLinePercentRange": [
+        43.90243902439025,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        96,
+        100
+      ]
+    },
+    {
+      "path": "src/model/random/index.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        12
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/model/random/quantity.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        10
+      ],
+      "nativeLinePercentRange": [
+        90,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        75,
+        100
+      ]
+    },
+    {
+      "path": "src/model/random/sampling.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        40
+      ],
+      "nativeLinePercentRange": [
+        32.5,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        50,
+        100
+      ]
+    },
+    {
+      "path": "src/model/random/seed.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        43
+      ],
+      "nativeLinePercentRange": [
+        34.883720930232556,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        53.333333333333336,
+        100
+      ]
+    },
+    {
+      "path": "src/model/random/weightedSampling.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        25
+      ],
+      "nativeLinePercentRange": [
+        48,
+        96
+      ],
+      "nativeBranchPercentRange": [
+        65.21739130434783,
+        100
+      ]
+    },
+    {
+      "path": "src/model/random/xoshiro128ss.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        24
+      ],
+      "nativeLinePercentRange": [
+        50,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        75,
+        100
+      ]
+    },
+    {
+      "path": "src/model/roomInformation.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        61
+      ],
+      "nativeLinePercentRange": [
+        44.26229508196721,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        45.83333333333333,
+        100
+      ]
+    },
+    {
+      "path": "src/model/roomTheme.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        70
+      ],
+      "nativeLinePercentRange": [
+        45.714285714285715,
+        98.57142857142858
+      ],
+      "nativeBranchPercentRange": [
+        50,
+        100
+      ]
+    },
+    {
+      "path": "src/model/roomThemePlacement.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        37
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        93.93939393939394,
+        93.93939393939394
+      ]
+    },
+    {
+      "path": "src/model/roomThemeResolver.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        74
+      ],
+      "nativeLinePercentRange": [
+        31.08108108108108,
+        98.64864864864865
+      ],
+      "nativeBranchPercentRange": [
+        35,
+        100
+      ]
+    },
+    {
+      "path": "src/model/selectionSets.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        5
+      ],
+      "nativeLinePercentRange": [
+        80,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/model/themeSelection.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        123
+      ],
+      "nativeLinePercentRange": [
+        39.83739837398374,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        60,
+        100
+      ]
+    },
+    {
+      "path": "src/model/types.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        126
+      ],
+      "nativeLinePercentRange": [
+        70.63492063492063,
+        70.63492063492063
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/publishing/exporters.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        72
+      ],
+      "nativeLinePercentRange": [
+        97.22222222222221,
+        97.22222222222221
+      ],
+      "nativeBranchPercentRange": [
+        94.87179487179486,
+        94.87179487179486
+      ]
+    },
+    {
+      "path": "src/publishing/mapBounds.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        28
+      ],
+      "nativeLinePercentRange": [
+        96.42857142857143,
+        96.42857142857143
+      ],
+      "nativeBranchPercentRange": [
+        91.66666666666666,
+        91.66666666666666
+      ]
+    },
+    {
+      "path": "src/publishing/package/artifactGenerator.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        92
+      ],
+      "nativeLinePercentRange": [
+        93.47826086956522,
+        93.47826086956522
+      ],
+      "nativeBranchPercentRange": [
+        92,
+        92
+      ]
+    },
+    {
+      "path": "src/publishing/package/buildPackage.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        59
+      ],
+      "nativeLinePercentRange": [
+        98.30508474576271,
+        98.30508474576271
+      ],
+      "nativeBranchPercentRange": [
+        96.15384615384616,
+        96.15384615384616
+      ]
+    },
+    {
+      "path": "src/publishing/package/packageFiles.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        65
+      ],
+      "nativeLinePercentRange": [
+        96.92307692307692,
+        96.92307692307692
+      ],
+      "nativeBranchPercentRange": [
+        96.7741935483871,
+        96.7741935483871
+      ]
+    },
+    {
+      "path": "src/publishing/package/packagePlan.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        109
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        97.5609756097561,
+        97.5609756097561
+      ]
+    },
+    {
+      "path": "src/publishing/package/zipBuilder.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        64
+      ],
+      "nativeLinePercentRange": [
+        93.75,
+        93.75
+      ],
+      "nativeBranchPercentRange": [
+        85.1063829787234,
+        85.1063829787234
+      ]
+    },
+    {
+      "path": "src/publishing/pieceSheet/artwork.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        33
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        94.11764705882352,
+        94.11764705882352
+      ]
+    },
+    {
+      "path": "src/publishing/pieceSheet/inventory.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        148
+      ],
+      "nativeLinePercentRange": [
+        97.97297297297297,
+        97.97297297297297
+      ],
+      "nativeBranchPercentRange": [
+        93.02325581395348,
+        93.02325581395348
+      ]
+    },
+    {
+      "path": "src/publishing/pieceSheet/layout.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        135
+      ],
+      "nativeLinePercentRange": [
+        97.77777777777777,
+        97.77777777777777
+      ],
+      "nativeBranchPercentRange": [
+        92.92929292929293,
+        92.92929292929293
+      ]
+    },
+    {
+      "path": "src/publishing/pieceSheet/renderer.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        47
+      ],
+      "nativeLinePercentRange": [
+        97.87234042553192,
+        97.87234042553192
+      ],
+      "nativeBranchPercentRange": [
+        84.61538461538461,
+        84.61538461538461
+      ]
+    },
+    {
+      "path": "src/publishing/print/browserPrint.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        63
+      ],
+      "nativeLinePercentRange": [
+        96.82539682539682,
+        96.82539682539682
+      ],
+      "nativeBranchPercentRange": [
+        91.66666666666666,
+        91.66666666666666
+      ]
+    },
+    {
+      "path": "src/publishing/print/printDocument.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        105
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        92.15686274509804,
+        92.15686274509804
+      ]
+    },
+    {
+      "path": "src/publishing/print/printLayout.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        90
+      ],
+      "nativeLinePercentRange": [
+        92.22222222222223,
+        92.22222222222223
+      ],
+      "nativeBranchPercentRange": [
+        95.8904109589041,
+        95.8904109589041
+      ]
+    },
+    {
+      "path": "src/publishing/print/printProfile.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        51
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/publishing/publicationIssues.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        33
+      ],
+      "nativeLinePercentRange": [
+        96.96969696969697,
+        96.96969696969697
+      ],
+      "nativeBranchPercentRange": [
+        91.30434782608695,
+        91.30434782608695
+      ]
+    },
+    {
+      "path": "src/publishing/publicationSession.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        109
+      ],
+      "nativeLinePercentRange": [
+        99.08256880733946,
+        99.08256880733946
+      ],
+      "nativeBranchPercentRange": [
+        87.3015873015873,
+        87.3015873015873
+      ]
+    },
+    {
+      "path": "src/publishing/publishDocumentBuilder.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        114
+      ],
+      "nativeLinePercentRange": [
+        99.12280701754386,
+        99.12280701754386
+      ],
+      "nativeBranchPercentRange": [
+        93.93939393939394,
+        93.93939393939394
+      ]
+    },
+    {
+      "path": "src/publishing/publishMapGeometry.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        41
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/publishing/PublishMapRenderer.tsx",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        45
+      ],
+      "nativeLinePercentRange": [
+        97.77777777777777,
+        97.77777777777777
+      ],
+      "nativeBranchPercentRange": [
+        92.15686274509804,
+        92.15686274509804
+      ]
+    },
+    {
+      "path": "src/publishing/publishProfile.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        27
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/publishing/publishSnapshot.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        10
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/publishing/scenario/encounterGuide.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        22
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        96.55172413793103,
+        96.55172413793103
+      ]
+    },
+    {
+      "path": "src/publishing/scenario/entityGuide.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        44
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/publishing/scenario/factionGuide.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        23
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        90.74074074074075,
+        90.74074074074075
+      ]
+    },
+    {
+      "path": "src/publishing/scenario/scenarioGuide.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        72
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        85.18518518518519,
+        85.18518518518519
+      ]
+    },
+    {
+      "path": "src/publishing/scenario/scenarioGuideBuilder.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        28
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        95.45454545454545,
+        95.45454545454545
+      ]
+    },
+    {
+      "path": "src/publishing/scenario/scenarioHtmlRenderer.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        67
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        95.0354609929078,
+        95.0354609929078
+      ]
+    },
+    {
+      "path": "src/publishing/scenario/scenarioPreviewHtml.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        6
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/publishing/scenario/scenarioStyles.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        29
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/publishing/snapshotChannel.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        31
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        93.75,
+        93.75
+      ]
+    },
+    {
+      "path": "src/repository/contentRepository.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        21
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/repository/definitionRepository.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        52
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        97.91666666666666,
+        97.91666666666666
+      ]
+    },
+    {
+      "path": "src/repository/dungeonRepository.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        99
+      ],
+      "nativeLinePercentRange": [
+        94.94949494949495,
+        94.94949494949495
+      ],
+      "nativeBranchPercentRange": [
+        89.47368421052632,
+        89.47368421052632
+      ]
+    },
+    {
+      "path": "src/repository/encounterRepository.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        21
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/repository/factionRepository.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        21
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/repository/generationInputReader.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        101
+      ],
+      "nativeLinePercentRange": [
+        97.02970297029702,
+        97.02970297029702
+      ],
+      "nativeBranchPercentRange": [
+        95.83333333333334,
+        95.83333333333334
+      ]
+    },
+    {
+      "path": "src/repository/generationProfileRepository.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        55
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/repository/pieceRepository.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        71
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/repository/roomThemeRepository.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        21
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/repository/themeRepository.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        21
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/store/dungeonStore.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        432
+      ],
+      "nativeLinePercentRange": [
+        97.45370370370371,
+        97.45370370370371
+      ],
+      "nativeBranchPercentRange": [
+        87.85714285714286,
+        87.85714285714286
+      ]
+    },
+    {
+      "path": "src/store/index.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        2
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/themes/roomThemeEvents.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        9
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        60,
+        60
+      ]
+    },
+    {
+      "path": "src/themes/roomThemeForm.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        29
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/themes/roomThemeJson.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        30
+      ],
+      "nativeLinePercentRange": [
+        96.66666666666667,
+        96.66666666666667
+      ],
+      "nativeBranchPercentRange": [
+        93.10344827586206,
+        93.10344827586206
+      ]
+    },
+    {
+      "path": "src/themes/themeEvents.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        9
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        60,
+        60
+      ]
+    },
+    {
+      "path": "src/themes/themeForm.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        45
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/themes/themeJson.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        30
+      ],
+      "nativeLinePercentRange": [
+        96.66666666666667,
+        96.66666666666667
+      ],
+      "nativeBranchPercentRange": [
+        93.10344827586206,
+        93.10344827586206
+      ]
+    },
+    {
+      "path": "src/themes/themeSearch.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        6
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "path": "src/utils/exportImport.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        70
+      ],
+      "nativeLinePercentRange": [
+        84.28571428571429,
+        84.28571428571429
+      ],
+      "nativeBranchPercentRange": [
+        78.26086956521739,
+        78.26086956521739
+      ]
+    },
+    {
+      "path": "src/utils/geometry.ts",
+      "moduleUrlCopies": 7,
+      "lineCounts": [
+        136
+      ],
+      "nativeLinePercentRange": [
+        56.61764705882353,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        97.61904761904762,
+        100
+      ]
+    },
+    {
+      "path": "src/utils/stringList.ts",
+      "moduleUrlCopies": 1,
+      "lineCounts": [
+        21
+      ],
+      "nativeLinePercentRange": [
+        100,
+        100
+      ],
+      "nativeBranchPercentRange": [
+        100,
+        100
+      ]
+    }
+  ],
+  "slowTests": [
+    {
+      "name": "prior fixed 100 seed strings report actual Encounter reach separately, and every successful Plan satisfies independent group/origin checks",
+      "durationMs": 16002.305542,
+      "file": "tests/encounterGenerationOracle.test.ts"
+    },
+    {
+      "name": "fixed prior 100 seeds include full Scenario validation and both Markdown projections with explicit upstream denominators",
+      "durationMs": 14962.2055,
+      "file": "tests/scenarioOracle.test.ts"
+    },
+    {
+      "name": "Phase 3-05 fixed 100 seeds: every successful full pipeline satisfies independent path/mask invariants",
+      "durationMs": 13415.735458,
+      "file": "tests/corridorGenerationOracle.test.ts"
+    },
+    {
+      "name": "fixed 100 upstream seeds: Faction reach and success denominators are reported separately and all successes satisfy independent invariants",
+      "durationMs": 13337.14025,
+      "file": "tests/factionGenerationOracle.test.ts"
+    },
+    {
+      "name": "100 fixed-seed composition/graph/placement pipelines maintain every final invariant",
+      "durationMs": 5978.796708,
+      "file": "tests/roomPlacementOracle.test.ts"
+    },
+    {
+      "name": "100 fixed seeds preserve all graph invariants, candidate feasibility and constraints",
+      "durationMs": 5632.89575,
+      "file": "tests/dungeonGraphOracle.test.ts"
+    },
+    {
+      "name": "styles change statistical tendencies while preserving the same hard constraints",
+      "durationMs": 5564.788333,
+      "file": "tests/dungeonGraphOracle.test.ts"
+    },
+    {
+      "name": "256 fixed sample Seeds preserve all Plan invariants and report repeatable generation metrics",
+      "durationMs": 3384.008375,
+      "file": "tests/roomCompositionProperties.test.ts"
+    },
+    {
+      "name": "missing live-window responses deny deletion and release the integrity lock",
+      "durationMs": 2504.004959,
+      "file": "tests/pieceEditor.test.ts"
+    },
+    {
+      "name": "2–6 rooms / 1–3 Factions agree with exhaustive subset, seed and control reference under all flags",
+      "durationMs": 2397.838708,
+      "file": "tests/factionGenerationOracle.test.ts"
+    },
+    {
+      "name": "tiny exhaustive Role/Content/Quantity/capacity reference agrees with accepted Encounters and safe required-capacity proofs",
+      "durationMs": 2341.666292,
+      "file": "tests/encounterGenerationOracle.test.ts"
+    },
+    {
+      "name": "200 feasible rooms retain hard invariants and independent validation at the existing map/system upper bound",
+      "durationMs": 2287.19225,
+      "file": "tests/factionGenerationExtra.test.ts"
+    },
+    {
+      "name": "360 tiny count/graph enumerations find no false impossibility proof",
+      "durationMs": 2087.400084,
+      "file": "tests/roomCompositionProperties.test.ts"
+    },
+    {
+      "name": "fresh processes generate castle, ruins and bare Documents without React, Store, DOM or IndexedDB, with identical Recipe replay",
+      "durationMs": 2069.286666,
+      "file": "tests/integratedSmoke.test.ts"
+    },
+    {
+      "name": "200-room feasible layout routes every edge within the existing 512×512 upper bound",
+      "durationMs": 1985.347167,
+      "file": "tests/corridorGeneration.test.ts"
+    },
+    {
+      "name": "512 fixed Seeds produce the unconstrained 60:30:10 selection distribution",
+      "durationMs": 1924.497958,
+      "file": "tests/roomCompositionProperties.test.ts"
+    },
+    {
+      "name": "generated Documents retain private Snapshots for GM while Player Markdown, SVG, HTML, ZIP and manifest exclude private source and persistent IDs",
+      "durationMs": 1702.172917,
+      "file": "tests/integratedPrivacy.test.ts"
+    },
+    {
+      "name": "non-UI castle, faction-free ruins and bare exploration smoke replay every upstream Plan and both Markdown outputs in new processes",
+      "durationMs": 1672.541167,
+      "file": "tests/scenarioSmoke.test.ts"
+    },
+    {
+      "name": "real Workers preserve nonrectangular geometry, secret links, factions and encounters across transfer",
+      "durationMs": 1499.908959,
+      "file": "tests/generationWorker.test.ts"
+    },
+    {
+      "name": "compact, balanced and spread-out produce distinct statistical placement tendencies under the same hard settings",
+      "durationMs": 1117.755083,
+      "file": "tests/roomPlacementOracle.test.ts"
+    },
+    {
+      "name": "real routing failure recovers with Placement 1 while Composition/Graph checkpoints are retained, then replays the exact successful path",
+      "durationMs": 1022.906,
+      "file": "tests/integratedRetryRegression.test.ts"
+    },
+    {
+      "name": "small maps (4–8 cells each side, 1–4 rooms) agree with exhaustive geometry reference for impossibility proofs",
+      "durationMs": 1004.358291,
+      "file": "tests/roomPlacementOracle.test.ts"
+    },
+    {
+      "name": "castle, faction-free ruins and empty exploration assemble into schema 1.8 Documents with exact geometry and typed references after JSON round-trip",
+      "durationMs": 836.321416,
+      "file": "tests/integratedAssembly.test.ts"
+    },
+    {
+      "name": "required placement atomically rejects dungeon-total without changes or history",
+      "durationMs": 819.487458,
+      "file": "tests/roomThemeState.test.ts"
+    },
+    {
+      "name": "4–6 cell maps agree with exhaustive pair/simple-path reference, including safe proofs and secret separation",
+      "durationMs": 767.321667,
+      "file": "tests/corridorGenerationOracle.test.ts"
+    },
+    {
+      "name": "independent Validator rejects reference, text, condition, guide, visibility, identity and statistic tampering without RNG",
+      "durationMs": 756.356916,
+      "file": "tests/scenarioValidation.test.ts"
+    },
+    {
+      "name": "non-UI Recipe→Composition→Graph→Placement→Corridors smoke replays all plans in a fresh process",
+      "durationMs": 584.25375,
+      "file": "tests/corridorGenerationSmoke.test.ts"
+    },
+    {
+      "name": "non-UI Request/Recipe/Composition/Graph pipeline runs and replays in a fresh process",
+      "durationMs": 579.154375,
+      "file": "tests/dungeonGraphSmoke.test.ts"
+    },
+    {
+      "name": "preview generation leaves repositories and current editor/Markdown/history unchanged; explicit apply atomically creates a new editable Document",
+      "durationMs": 533.204209,
+      "file": "tests/integratedPersistence.test.ts"
+    },
+    {
+      "name": "non-UI full Recipe pipeline generates all three origins, exports GM artifacts and reproduces every Plan in a new process",
+      "durationMs": 528.106917,
+      "file": "tests/encounterGenerationSmoke.test.ts"
+    }
+  ],
+  "raw": "node_modules/.cache/codebase-audit/coverage.log (not committed)",
+  "limitations": [
+    "nativeTotals describe instrumented URLs, not unique authored source",
+    "test files, dependencies and audit scripts were filtered by --test-coverage-include=src/**",
+    "missing source paths are not silently reported as 0% covered",
+    "no existing coverage infrastructure or package is replaced in this audit"
+  ]
+}

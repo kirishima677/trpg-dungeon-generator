@@ -1,0 +1,642 @@
+{
+  "version": "0.1.0",
+  "name": "trpg-dungeon-generator",
+  "dependencies": {
+    "@playwright/test": {
+      "version": "1.65.1",
+      "resolved": "https://registry.npmjs.org/@playwright/test/-/test-1.65.1.tgz",
+      "overridden": false,
+      "dependencies": {
+        "playwright": {
+          "version": "1.65.1",
+          "resolved": "https://registry.npmjs.org/playwright/-/playwright-1.65.1.tgz",
+          "overridden": false,
+          "dependencies": {
+            "playwright-core": {
+              "version": "1.65.1",
+              "resolved": "https://registry.npmjs.org/playwright-core/-/playwright-core-1.65.1.tgz",
+              "overridden": false
+            }
+          }
+        }
+      }
+    },
+    "@types/node": {
+      "version": "24.13.3",
+      "resolved": "https://registry.npmjs.org/@types/node/-/node-24.13.3.tgz",
+      "overridden": false,
+      "dependencies": {
+        "undici-types": {
+          "version": "7.18.2",
+          "resolved": "https://registry.npmjs.org/undici-types/-/undici-types-7.18.2.tgz",
+          "overridden": false
+        }
+      }
+    },
+    "@types/react-dom": {
+      "version": "19.2.3",
+      "resolved": "https://registry.npmjs.org/@types/react-dom/-/react-dom-19.2.3.tgz",
+      "overridden": false,
+      "dependencies": {
+        "@types/react": {
+          "version": "19.2.17"
+        }
+      }
+    },
+    "@types/react": {
+      "version": "19.2.17",
+      "resolved": "https://registry.npmjs.org/@types/react/-/react-19.2.17.tgz",
+      "overridden": false,
+      "dependencies": {
+        "csstype": {
+          "version": "3.2.3",
+          "resolved": "https://registry.npmjs.org/csstype/-/csstype-3.2.3.tgz",
+          "overridden": false
+        }
+      }
+    },
+    "@types/uuid": {
+      "version": "10.0.0",
+      "resolved": "https://registry.npmjs.org/@types/uuid/-/uuid-10.0.0.tgz",
+      "overridden": false
+    },
+    "@vitejs/plugin-react": {
+      "version": "6.0.3",
+      "resolved": "https://registry.npmjs.org/@vitejs/plugin-react/-/plugin-react-6.0.3.tgz",
+      "overridden": false,
+      "dependencies": {
+        "@rolldown/plugin-babel": {},
+        "@rolldown/pluginutils": {
+          "version": "1.0.1",
+          "resolved": "https://registry.npmjs.org/@rolldown/pluginutils/-/pluginutils-1.0.1.tgz",
+          "overridden": false
+        },
+        "babel-plugin-react-compiler": {},
+        "vite": {
+          "version": "8.3.8"
+        }
+      }
+    },
+    "dexie-react-hooks": {
+      "version": "1.1.7",
+      "resolved": "https://registry.npmjs.org/dexie-react-hooks/-/dexie-react-hooks-1.1.7.tgz",
+      "overridden": false,
+      "dependencies": {
+        "@types/react": {
+          "version": "19.2.17"
+        },
+        "dexie": {
+          "version": "4.4.4"
+        },
+        "react": {
+          "version": "19.2.7"
+        }
+      }
+    },
+    "dexie": {
+      "version": "4.4.4",
+      "resolved": "https://registry.npmjs.org/dexie/-/dexie-4.4.4.tgz",
+      "overridden": false
+    },
+    "dompurify": {
+      "version": "3.5.0",
+      "resolved": "https://registry.npmjs.org/dompurify/-/dompurify-3.5.0.tgz",
+      "overridden": false,
+      "dependencies": {
+        "@types/trusted-types": {
+          "version": "2.0.7",
+          "resolved": "https://registry.npmjs.org/@types/trusted-types/-/trusted-types-2.0.7.tgz",
+          "overridden": false
+        }
+      }
+    },
+    "easymde": {
+      "version": "2.21.0",
+      "resolved": "https://registry.npmjs.org/easymde/-/easymde-2.21.0.tgz",
+      "overridden": false,
+      "dependencies": {
+        "@types/codemirror": {
+          "version": "5.60.17",
+          "resolved": "https://registry.npmjs.org/@types/codemirror/-/codemirror-5.60.17.tgz",
+          "overridden": false,
+          "dependencies": {
+            "@types/tern": {
+              "version": "0.23.9",
+              "resolved": "https://registry.npmjs.org/@types/tern/-/tern-0.23.9.tgz",
+              "overridden": false,
+              "dependencies": {
+                "@types/estree": {
+                  "version": "1.0.9",
+                  "resolved": "https://registry.npmjs.org/@types/estree/-/estree-1.0.9.tgz",
+                  "overridden": false
+                }
+              }
+            }
+          }
+        },
+        "@types/marked": {
+          "version": "4.3.2",
+          "resolved": "https://registry.npmjs.org/@types/marked/-/marked-4.3.2.tgz",
+          "overridden": false
+        },
+        "codemirror-spell-checker": {
+          "version": "1.1.2",
+          "resolved": "https://registry.npmjs.org/codemirror-spell-checker/-/codemirror-spell-checker-1.1.2.tgz",
+          "overridden": false,
+          "dependencies": {
+            "typo-js": {
+              "version": "1.3.2",
+              "resolved": "https://registry.npmjs.org/typo-js/-/typo-js-1.3.2.tgz",
+              "overridden": false
+            }
+          }
+        },
+        "codemirror": {
+          "version": "5.65.21",
+          "resolved": "https://registry.npmjs.org/codemirror/-/codemirror-5.65.21.tgz",
+          "overridden": false
+        },
+        "marked": {
+          "version": "4.3.0",
+          "resolved": "https://registry.npmjs.org/marked/-/marked-4.3.0.tgz",
+          "overridden": false
+        }
+      }
+    },
+    "fake-indexeddb": {
+      "version": "6.2.5",
+      "resolved": "https://registry.npmjs.org/fake-indexeddb/-/fake-indexeddb-6.2.5.tgz",
+      "overridden": false
+    },
+    "fflate": {
+      "version": "0.8.3",
+      "resolved": "https://registry.npmjs.org/fflate/-/fflate-0.8.3.tgz",
+      "overridden": false
+    },
+    "jsdom": {
+      "version": "31.0.1",
+      "resolved": "https://registry.npmjs.org/jsdom/-/jsdom-31.0.1.tgz",
+      "overridden": false,
+      "dependencies": {
+        "@exodus/bytes": {
+          "version": "1.16.0",
+          "resolved": "https://registry.npmjs.org/@exodus/bytes/-/bytes-1.16.0.tgz",
+          "overridden": false,
+          "dependencies": {
+            "@noble/hashes": {}
+          }
+        },
+        "@napi-rs/canvas": {},
+        "bcp-47-match": {
+          "version": "2.0.3",
+          "resolved": "https://registry.npmjs.org/bcp-47-match/-/bcp-47-match-2.0.3.tgz",
+          "overridden": false
+        },
+        "bcp-47": {
+          "version": "2.1.2",
+          "resolved": "https://registry.npmjs.org/bcp-47/-/bcp-47-2.1.2.tgz",
+          "overridden": false,
+          "dependencies": {
+            "is-alphabetical": {
+              "version": "2.0.1",
+              "resolved": "https://registry.npmjs.org/is-alphabetical/-/is-alphabetical-2.0.1.tgz",
+              "overridden": false
+            },
+            "is-alphanumerical": {
+              "version": "2.0.1",
+              "resolved": "https://registry.npmjs.org/is-alphanumerical/-/is-alphanumerical-2.0.1.tgz",
+              "overridden": false,
+              "dependencies": {
+                "is-alphabetical": {
+                  "version": "2.0.1"
+                },
+                "is-decimal": {
+                  "version": "2.0.1"
+                }
+              }
+            },
+            "is-decimal": {
+              "version": "2.0.1",
+              "resolved": "https://registry.npmjs.org/is-decimal/-/is-decimal-2.0.1.tgz",
+              "overridden": false
+            }
+          }
+        },
+        "data-urls": {
+          "version": "8.0.0",
+          "resolved": "https://registry.npmjs.org/data-urls/-/data-urls-8.0.0.tgz",
+          "overridden": false,
+          "dependencies": {
+            "whatwg-mimetype": {
+              "version": "5.0.0"
+            },
+            "whatwg-url": {
+              "version": "17.3.0"
+            }
+          }
+        },
+        "decimal.js": {
+          "version": "10.6.0",
+          "resolved": "https://registry.npmjs.org/decimal.js/-/decimal.js-10.6.0.tgz",
+          "overridden": false
+        },
+        "html-encoding-sniffer": {
+          "version": "7.0.0",
+          "resolved": "https://registry.npmjs.org/html-encoding-sniffer/-/html-encoding-sniffer-7.0.0.tgz",
+          "overridden": false,
+          "dependencies": {
+            "@exodus/bytes": {
+              "version": "1.16.0"
+            }
+          }
+        },
+        "is-potential-custom-element-name": {
+          "version": "1.0.1",
+          "resolved": "https://registry.npmjs.org/is-potential-custom-element-name/-/is-potential-custom-element-name-1.0.1.tgz",
+          "overridden": false
+        },
+        "lru-cache": {
+          "version": "11.5.3",
+          "resolved": "https://registry.npmjs.org/lru-cache/-/lru-cache-11.5.3.tgz",
+          "overridden": false
+        },
+        "parse5-parser-stream": {
+          "version": "8.1.1",
+          "resolved": "https://registry.npmjs.org/parse5-parser-stream/-/parse5-parser-stream-8.1.1.tgz",
+          "overridden": false,
+          "dependencies": {
+            "parse5": {
+              "version": "8.1.1"
+            }
+          }
+        },
+        "parse5": {
+          "version": "8.1.1",
+          "resolved": "https://registry.npmjs.org/parse5/-/parse5-8.1.1.tgz",
+          "overridden": false,
+          "dependencies": {
+            "entities": {
+              "version": "9.0.0",
+              "resolved": "https://registry.npmjs.org/entities/-/entities-9.0.0.tgz",
+              "overridden": false
+            }
+          }
+        },
+        "saxes": {
+          "version": "6.0.0",
+          "resolved": "https://registry.npmjs.org/saxes/-/saxes-6.0.0.tgz",
+          "overridden": false,
+          "dependencies": {
+            "xmlchars": {
+              "version": "2.2.0",
+              "resolved": "https://registry.npmjs.org/xmlchars/-/xmlchars-2.2.0.tgz",
+              "overridden": false
+            }
+          }
+        },
+        "tough-cookie": {
+          "version": "6.1.0",
+          "resolved": "https://registry.npmjs.org/tough-cookie/-/tough-cookie-6.1.0.tgz",
+          "overridden": false,
+          "dependencies": {
+            "tldts": {
+              "version": "7.6.0",
+              "resolved": "https://registry.npmjs.org/tldts/-/tldts-7.6.0.tgz",
+              "overridden": false,
+              "dependencies": {
+                "tldts-core": {
+                  "version": "7.6.0",
+                  "resolved": "https://registry.npmjs.org/tldts-core/-/tldts-core-7.6.0.tgz",
+                  "overridden": false
+                }
+              }
+            }
+          }
+        },
+        "undici": {
+          "version": "8.13.1",
+          "resolved": "https://registry.npmjs.org/undici/-/undici-8.13.1.tgz",
+          "overridden": false
+        },
+        "w3c-xmlserializer": {
+          "version": "6.0.0",
+          "resolved": "https://registry.npmjs.org/w3c-xmlserializer/-/w3c-xmlserializer-6.0.0.tgz",
+          "overridden": false,
+          "dependencies": {
+            "xml-name-validator": {
+              "version": "5.0.0"
+            }
+          }
+        },
+        "webidl-conversions": {
+          "version": "8.0.1",
+          "resolved": "https://registry.npmjs.org/webidl-conversions/-/webidl-conversions-8.0.1.tgz",
+          "overridden": false
+        },
+        "whatwg-mimetype": {
+          "version": "5.0.0",
+          "resolved": "https://registry.npmjs.org/whatwg-mimetype/-/whatwg-mimetype-5.0.0.tgz",
+          "overridden": false
+        },
+        "whatwg-url": {
+          "version": "17.3.0",
+          "resolved": "https://registry.npmjs.org/whatwg-url/-/whatwg-url-17.3.0.tgz",
+          "overridden": false,
+          "dependencies": {
+            "@exodus/bytes": {
+              "version": "1.16.0"
+            },
+            "tr46": {
+              "version": "7.0.0",
+              "resolved": "https://registry.npmjs.org/tr46/-/tr46-7.0.0.tgz",
+              "overridden": false,
+              "dependencies": {
+                "punycode": {
+                  "version": "2.3.1",
+                  "resolved": "https://registry.npmjs.org/punycode/-/punycode-2.3.1.tgz",
+                  "overridden": false
+                }
+              }
+            },
+            "webidl-conversions": {
+              "version": "8.0.1"
+            }
+          }
+        },
+        "xml-name-validator": {
+          "version": "5.0.0",
+          "resolved": "https://registry.npmjs.org/xml-name-validator/-/xml-name-validator-5.0.0.tgz",
+          "overridden": false
+        }
+      }
+    },
+    "marked": {
+      "version": "18.0.6",
+      "resolved": "https://registry.npmjs.org/marked/-/marked-18.0.6.tgz",
+      "overridden": false
+    },
+    "oxlint": {
+      "version": "1.74.0",
+      "resolved": "https://registry.npmjs.org/oxlint/-/oxlint-1.74.0.tgz",
+      "overridden": false,
+      "dependencies": {
+        "@oxlint/binding-android-arm-eabi": {},
+        "@oxlint/binding-android-arm64": {},
+        "@oxlint/binding-darwin-arm64": {
+          "version": "1.74.0",
+          "resolved": "https://registry.npmjs.org/@oxlint/binding-darwin-arm64/-/binding-darwin-arm64-1.74.0.tgz",
+          "overridden": false
+        },
+        "@oxlint/binding-darwin-x64": {},
+        "@oxlint/binding-freebsd-x64": {},
+        "@oxlint/binding-linux-arm-gnueabihf": {},
+        "@oxlint/binding-linux-arm-musleabihf": {},
+        "@oxlint/binding-linux-arm64-gnu": {},
+        "@oxlint/binding-linux-arm64-musl": {},
+        "@oxlint/binding-linux-ppc64-gnu": {},
+        "@oxlint/binding-linux-riscv64-gnu": {},
+        "@oxlint/binding-linux-riscv64-musl": {},
+        "@oxlint/binding-linux-s390x-gnu": {},
+        "@oxlint/binding-linux-x64-gnu": {},
+        "@oxlint/binding-linux-x64-musl": {},
+        "@oxlint/binding-openharmony-arm64": {},
+        "@oxlint/binding-win32-arm64-msvc": {},
+        "@oxlint/binding-win32-ia32-msvc": {},
+        "@oxlint/binding-win32-x64-msvc": {},
+        "oxlint-tsgolint": {},
+        "vite-plus": {}
+      }
+    },
+    "react-dom": {
+      "version": "19.2.7",
+      "resolved": "https://registry.npmjs.org/react-dom/-/react-dom-19.2.7.tgz",
+      "overridden": false,
+      "dependencies": {
+        "react": {
+          "version": "19.2.7"
+        },
+        "scheduler": {
+          "version": "0.27.0",
+          "resolved": "https://registry.npmjs.org/scheduler/-/scheduler-0.27.0.tgz",
+          "overridden": false
+        }
+      }
+    },
+    "react": {
+      "version": "19.2.7",
+      "resolved": "https://registry.npmjs.org/react/-/react-19.2.7.tgz",
+      "overridden": false
+    },
+    "tsx": {
+      "version": "4.23.15",
+      "resolved": "https://registry.npmjs.org/tsx/-/tsx-4.23.15.tgz",
+      "overridden": false,
+      "dependencies": {
+        "esbuild": {
+          "version": "0.28.2",
+          "resolved": "https://registry.npmjs.org/esbuild/-/esbuild-0.28.2.tgz",
+          "overridden": false,
+          "dependencies": {
+            "@esbuild/aix-ppc64": {},
+            "@esbuild/android-arm": {},
+            "@esbuild/android-arm64": {},
+            "@esbuild/android-x64": {},
+            "@esbuild/darwin-arm64": {
+              "version": "0.28.2",
+              "resolved": "https://registry.npmjs.org/@esbuild/darwin-arm64/-/darwin-arm64-0.28.2.tgz",
+              "overridden": false
+            },
+            "@esbuild/darwin-x64": {},
+            "@esbuild/freebsd-arm64": {},
+            "@esbuild/freebsd-x64": {},
+            "@esbuild/linux-arm": {},
+            "@esbuild/linux-arm64": {},
+            "@esbuild/linux-ia32": {},
+            "@esbuild/linux-loong64": {},
+            "@esbuild/linux-mips64el": {},
+            "@esbuild/linux-ppc64": {},
+            "@esbuild/linux-riscv64": {},
+            "@esbuild/linux-s390x": {},
+            "@esbuild/linux-x64": {},
+            "@esbuild/netbsd-arm64": {},
+            "@esbuild/netbsd-x64": {},
+            "@esbuild/openbsd-arm64": {},
+            "@esbuild/openbsd-x64": {},
+            "@esbuild/openharmony-arm64": {},
+            "@esbuild/sunos-x64": {},
+            "@esbuild/win32-arm64": {},
+            "@esbuild/win32-ia32": {},
+            "@esbuild/win32-x64": {}
+          }
+        },
+        "fsevents": {
+          "version": "2.3.3",
+          "resolved": "https://registry.npmjs.org/fsevents/-/fsevents-2.3.3.tgz",
+          "overridden": false
+        }
+      }
+    },
+    "typescript": {
+      "version": "6.0.3",
+      "resolved": "https://registry.npmjs.org/typescript/-/typescript-6.0.3.tgz",
+      "overridden": false
+    },
+    "uuid": {
+      "version": "11.1.1",
+      "resolved": "https://registry.npmjs.org/uuid/-/uuid-11.1.1.tgz",
+      "overridden": false
+    },
+    "vite": {
+      "version": "8.3.8",
+      "resolved": "https://registry.npmjs.org/vite/-/vite-8.3.8.tgz",
+      "overridden": false,
+      "dependencies": {
+        "@types/node": {
+          "version": "24.13.3"
+        },
+        "@vitejs/devtools": {},
+        "esbuild": {
+          "version": "0.28.2"
+        },
+        "fsevents": {
+          "version": "2.3.3"
+        },
+        "jiti": {},
+        "less": {},
+        "lightningcss": {
+          "version": "1.33.0",
+          "resolved": "https://registry.npmjs.org/lightningcss/-/lightningcss-1.33.0.tgz",
+          "overridden": false,
+          "dependencies": {
+            "detect-libc": {
+              "version": "2.1.2",
+              "resolved": "https://registry.npmjs.org/detect-libc/-/detect-libc-2.1.2.tgz",
+              "overridden": false
+            },
+            "lightningcss-android-arm64": {},
+            "lightningcss-darwin-arm64": {
+              "version": "1.33.0",
+              "resolved": "https://registry.npmjs.org/lightningcss-darwin-arm64/-/lightningcss-darwin-arm64-1.33.0.tgz",
+              "overridden": false
+            },
+            "lightningcss-darwin-x64": {},
+            "lightningcss-freebsd-x64": {},
+            "lightningcss-linux-arm-gnueabihf": {},
+            "lightningcss-linux-arm64-gnu": {},
+            "lightningcss-linux-arm64-musl": {},
+            "lightningcss-linux-x64-gnu": {},
+            "lightningcss-linux-x64-musl": {},
+            "lightningcss-win32-arm64-msvc": {},
+            "lightningcss-win32-x64-msvc": {}
+          }
+        },
+        "picomatch": {
+          "version": "4.0.7",
+          "resolved": "https://registry.npmjs.org/picomatch/-/picomatch-4.0.7.tgz",
+          "overridden": false
+        },
+        "postcss": {
+          "version": "8.5.33",
+          "resolved": "https://registry.npmjs.org/postcss/-/postcss-8.5.33.tgz",
+          "overridden": false,
+          "dependencies": {
+            "nanoid": {
+              "version": "3.3.20",
+              "resolved": "https://registry.npmjs.org/nanoid/-/nanoid-3.3.20.tgz",
+              "overridden": false
+            },
+            "picocolors": {
+              "version": "1.1.1",
+              "resolved": "https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz",
+              "overridden": false
+            },
+            "source-map-js": {
+              "version": "1.2.4",
+              "resolved": "https://registry.npmjs.org/source-map-js/-/source-map-js-1.2.4.tgz",
+              "overridden": false
+            }
+          }
+        },
+        "rolldown": {
+          "version": "1.2.19",
+          "resolved": "https://registry.npmjs.org/rolldown/-/rolldown-1.2.19.tgz",
+          "overridden": false,
+          "dependencies": {
+            "@oxc-project/types": {
+              "version": "0.156.0",
+              "resolved": "https://registry.npmjs.org/@oxc-project/types/-/types-0.156.0.tgz",
+              "overridden": false
+            },
+            "@rolldown/binding-android-arm-eabi": {},
+            "@rolldown/binding-android-arm64": {},
+            "@rolldown/binding-darwin-arm64": {
+              "version": "1.2.19",
+              "resolved": "https://registry.npmjs.org/@rolldown/binding-darwin-arm64/-/binding-darwin-arm64-1.2.19.tgz",
+              "overridden": false
+            },
+            "@rolldown/binding-darwin-x64": {},
+            "@rolldown/binding-freebsd-x64": {},
+            "@rolldown/binding-linux-arm-gnueabihf": {},
+            "@rolldown/binding-linux-arm64-gnu": {},
+            "@rolldown/binding-linux-arm64-musl": {},
+            "@rolldown/binding-linux-ppc64-gnu": {},
+            "@rolldown/binding-linux-s390x-gnu": {},
+            "@rolldown/binding-linux-x64-gnu": {},
+            "@rolldown/binding-linux-x64-musl": {},
+            "@rolldown/binding-openharmony-arm64": {},
+            "@rolldown/binding-wasm32-wasi": {},
+            "@rolldown/binding-win32-arm64-msvc": {},
+            "@rolldown/binding-win32-x64-msvc": {},
+            "@rolldown/pluginutils": {
+              "version": "1.0.1"
+            }
+          }
+        },
+        "sass-embedded": {},
+        "sass": {},
+        "stylus": {},
+        "sugarss": {},
+        "terser": {},
+        "tinyglobby": {
+          "version": "0.2.17",
+          "resolved": "https://registry.npmjs.org/tinyglobby/-/tinyglobby-0.2.17.tgz",
+          "overridden": false,
+          "dependencies": {
+            "fdir": {
+              "version": "6.5.0",
+              "resolved": "https://registry.npmjs.org/fdir/-/fdir-6.5.0.tgz",
+              "overridden": false,
+              "dependencies": {
+                "picomatch": {
+                  "version": "4.0.7"
+                }
+              }
+            },
+            "picomatch": {
+              "version": "4.0.7"
+            }
+          }
+        },
+        "tsx": {
+          "version": "4.23.15"
+        },
+        "yaml": {}
+      }
+    },
+    "zustand": {
+      "version": "5.0.14",
+      "resolved": "https://registry.npmjs.org/zustand/-/zustand-5.0.14.tgz",
+      "overridden": false,
+      "dependencies": {
+        "@types/react": {
+          "version": "19.2.17"
+        },
+        "immer": {},
+        "react": {
+          "version": "19.2.7"
+        },
+        "use-sync-external-store": {}
+      }
+    }
+  }
+}
