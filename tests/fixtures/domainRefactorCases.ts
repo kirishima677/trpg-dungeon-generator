@@ -37,7 +37,7 @@ const preflightCases: PreflightCase[] = [
   ]; } },
   { id: 'excluded-required', change(p, s) { s.dungeonThemeSnapshot = themeFixture(); s.dungeonThemeSnapshot.roomThemeSelection.mode = 'none'; p.roomComposition.roomThemeRules = [{ id: 'r', roomThemeId: roomId, minCount: 1, weight: 1 }]; } },
   { id: 'no-pieces', change(p) { p.placement.defaultPieceWeight = 0; } },
-  { id: 'rotation-and-bounds', change(p, s) { p.placement.allowedRotations = [90]; s.roomThemes[0].pieceConstraints = { minWidth: 6 }; p.scale.maxMapWidthCells = 3; } },
+  { id: 'rotation-and-bounds', change(p, s) { p.placement.allowedRotations = [90]; const room = s.roomThemes.find(t => t.id === roomId); assert.ok(room); room.pieceConstraints = { minWidth: 6 }; p.scale.maxMapWidthCells = 3; } },
   { id: 'weight-overflow', change(p) { p.placement.defaultPieceWeight = 2 ** 32; p.roomComposition.defaultRoomThemeWeight = 2 ** 32; p.roomComposition.allowUnthemedRooms = true; p.roomComposition.unthemedRoomWeight = 2 ** 32; } },
   { id: 'optional-content-zero', change(p) { p.contents.generateOptionalContents = true; for (const kind of CONTENT_KINDS) Object.assign(p.contents.optionalContentsByKind[kind], { enabled: true, chancePerRoom: 1, defaultWeight: 0 }); } },
   { id: 'unresolved-required-content', change(_p, s) { s.contents = []; } },
@@ -100,7 +100,7 @@ const validationCases: ValidationCase[] = [
   { id: 'missing-required', make: p => ({ ...p, entities: p.entities.filter(e => e.origin.kind !== 'room-theme-required') }) },
   { id: 'decision-contradiction', make: p => ({ ...p, encounterDecisions: p.encounterDecisions.map(d => ({ ...d, chanceSelected: false })) }) },
   { id: 'optional-decision-contradiction', make: p => ({ ...p, optionalDecisions: p.optionalDecisions.map(d => ({ ...d, chanceSelected: false })) }) },
-  { id: 'invalid-skip', make: p => ({ ...p, skippedEntries: [{ encounterKey: p.encounters[0].key, entryId: 'missing', reason: 'capacity' }] }) },
+  { id: 'invalid-skip', make: p => { const [encounter] = p.encounters; assert.ok(encounter); return { ...p, skippedEntries: [{ encounterKey: encounter.key, entryId: 'missing', reason: 'capacity' }] }; } },
   { id: 'derived-statistics', make: p => ({ ...p, statistics: { ...p.statistics, totalQuantity: p.statistics.totalQuantity + 1 } }) },
   { id: 'malformed-null', make: () => null },
   { id: 'malformed-object', make: () => ({}) },
@@ -115,7 +115,9 @@ const validationCases: ValidationCase[] = [
 export async function characterizeEncounterValidation() {
   const fixture = await encounterLineFixture(3, input => {
     for (const theme of input.roomThemes) theme.requiredContents = [{ id: 'required', contentId: 'content-object', expectedKind: 'object', quantity: 2, customName: 'required', publicDescription: '', gmNotes: '', visibility: 'gm-only' }];
-    input.encounters[0].entries.push(generationEntry('extra', 'event', false));
+    const [encounter] = input.encounters;
+    assert.ok(encounter);
+    encounter.entries.push(generationEntry('extra', 'event', false));
     input.profileSnapshot.contents.generateOptionalContents = true;
     for (const kind of CONTENT_KINDS) Object.assign(input.profileSnapshot.contents.optionalContentsByKind[kind], { enabled: true, chancePerRoom: 1, groupsPerSelectedRoom: { min: 1, max: 1 }, quantityPerGroup: { min: 1, max: 1 } });
   }, 'domain-refactor-characterization');
