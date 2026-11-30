@@ -1,0 +1,32 @@
+name: Performance Audit
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: .node-version
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm run quality:gate -- --group regression
+      - run: npm run test:e2e
+      - run: npm run analyze:bundle
+      - if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: performance-audit-${{ github.sha }}
+          path: |
+            node_modules/.cache/quality/
+            !node_modules/.cache/quality/codeql-database/**
+            !node_modules/.cache/quality/codeql-fixture-database/**
+            !node_modules/.cache/quality/*-raw/**
+            test-results/
+          retention-days: 14
+          include-hidden-files: true
