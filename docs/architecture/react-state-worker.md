@@ -1,6 +1,6 @@
 # React・State・Workerの構成
 
-対象: 現行TRPG Dungeon Editor。調査基準: `211d221`（2026-11-30）。以下はAs-Isです。改善案は[監査Finding](../audits/phase-3.5/findings.md)へ分離します。
+対象: 現行TRPG Dungeon Editor。調査基準: `211d221`（2026-11-30）。生成Workspaceは同基準、通常保存はPhase 3.5-03で更新。[Document保存の状態遷移](document-persistence.md)を参照してください。
 
 主要な画面構成は次のとおりです。Routerライブラリではなくquery parameterで切り替えます。完全な小HelperまでのTreeではありません。
 
@@ -27,7 +27,8 @@ flowchart TD
 | `useDungeonStore` | Document、選択、編集モード、表示、接続操作、undoStack/redoStack。Domain commandでDocumentを変更し履歴へ積む。最大50履歴。表示だけの変更は保存データとは別 |
 | `createGenerationWorkspace` / vanilla Zustand | Profile Form、revision、Seed、Theme、Recipe、job、進捗、候補2件、軽量履歴20件、Apply状態。Editor Storeを更新しない |
 | React local state / hooks | 管理画面Draft、検索、タブ、map viewBox、表示レイヤー、選択部屋。`useLibraryEditor`が定義管理の共有手順を担当 |
-| Repository | 保存済みDocument/Definitions。Storeの現在値と常に同一ではない |
+| Editing Session | draft参照、読込Revision、編集epoch、dirty、saving/failed/conflict/deleted。保存完了は追加編集を置換しない |
+| Repository | 保存済みDocument/Definitions。Document CASとAtomic transactionを保証。Storeとは常に同一ではない |
 
 通常Editorは`useShallow`等で必要な値を選びます。生成WorkspaceとSettingsはStore全体を購読します。Geometryは候補とレイヤーをキーにmemo化される一方、進捗で親UIが更新される構造は残っています。実害のFPS低下は未測定で、[AUDIT-003/004](../audits/phase-3.5/findings.md)に静的根拠と計測課題を分けて記録しました。
 

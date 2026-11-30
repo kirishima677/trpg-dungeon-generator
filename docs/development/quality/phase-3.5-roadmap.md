@@ -6,7 +6,7 @@ Phase 3.5-02で品質基盤を先行する利用者の仕様に合わせた計�
 |---|---|---|---|
 | 3.5-01 | 構造監査・定量分析 | 実施済み | 元commitの基準を履歴として保持 |
 | 3.5-02 | 静的解析・CI・Coverage・ADR・文書 | 旧05の品質基盤部分を先行 | 検出fixture、正確な分母、失敗を隠さないgate、再実行手順 |
-| 3.5-03 | Lost Update独立修正 | 旧03のAUDIT-001 | 通常構造保存の競合検出、未保存編集保護、Markdown/Apply分離の回帰 |
+| 3.5-03 | Lost Update独立修正 | 旧03のAUDIT-001 | [実装・検証記録](../../audits/phase-3.5/lost-update-results.md)。原子的CAS、未保存編集保護、Markdown/Apply分離の回帰 |
 | 3.5-04 | Domain・Generator整理 | 旧02 | AUDIT-002/008、診断順・Work・乱数・独立Validatorを維持 |
 | 3.5-05 | Application・Repository整理 | 旧03の責務整理部分 | 必要な境界だけ整理、保存/Assembly/互換性/rollback維持 |
 | 3.5-06 | React・Store・Worker整理 | 旧04 | AUDIT-003/004/013/014、Window寿命と大規模実測、公開分離維持 |
@@ -14,6 +14,6 @@ Phase 3.5-02で品質基盤を先行する利用者の仕様に合わせた計�
 | 3.5-08 | 全体回帰・定量比較 | 旧06 | 全Golden/互換性/公開/Worker、同条件品質・性能比較、未達開示 |
 | Phase 4 | 実用評価・UX・Library | 後続 | 実測と利用者の優先順位に基づく |
 
-AUDIT-001は構造revision/CAS、transaction、別Window、Markdown部分保存、競合通知、再試行、未保存編集を一つの正当性修正として検討します。本工程では修正しません。
+AUDIT-001は新Phase 3.5-03でDocument CAS、原子的transaction、別Window、Markdown部分保存、競合通知、再試行、未保存編集の保護を実装しました。[対応状態](../../audits/phase-3.5/finding-status.md)と回帰結果を確認してから3.5-04へ進みます。
 
 後続工程では`quality:gate`、必要な個別解析、Before/After、関連ADR、Documentation Policyを使います。Generatorの意味が変わった差をrefactorとして隠さず、Coverageの率だけを上げるための無意味なテストや期待値の自動更新を行いません。

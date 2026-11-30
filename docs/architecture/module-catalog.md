@@ -461,3 +461,15 @@ Path: `src/components/`。files 99 / SLOC 8190。
 ## 品質基盤の開発用ディレクトリ
 
 Phase 3.5-02で追加した`scripts/quality`はTool実行・正規化・比較・文書検証、`tools/quality/configs`はプロジェクト設定、`tools/quality/fixtures`は隔離した検出用の正例/負例です。`.github/workflows`と`docs/adr`が継続運用を支えます。上記のProduction分類と基準数値へ混入させません。[品質基盤の案内](../development/quality/README.md)を参照してください。
+
+## Phase 3.5-03の保存関連追加
+
+上記の数量は旧監査commitの値です。今回の差分数量は[検証結果](../audits/phase-3.5/lost-update-results.md)を参照してください。
+
+| Module | 現行の責務・入口 | 検証 |
+|---|---|---|
+| Repository / Database | dungeonPersistenceの契約、createDungeonRepositoryの原子的CAS、dungeonEventsのMetadata通知、DungeonDB v8の移行 | dungeonConcurrency / dungeonMigration / integratedPersistence |
+| Application / Editor.Support | createEditingSessionのsingle flight・epoch・追加編集保護、mainPersistenceのStore接続 | editingSession / dungeonSaveUi |
+| Presentation | PersistenceNoticeとSavedDungeonPreview、MenuBar/Markdownの再読込・退避、useDungeonChangesとbeforeunload | dungeonSaveUi / e2e persistence |
+
+[契約と依存方向](document-persistence.md)に従い、DomainやWorkerへ永続化実装を追加しません。

@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "observedAt": "2026-11-30T22:00:00.942277+00:00",
+  "beforeRef": "0894a98415f66ff93074fb9611a5116d2a693e2a",
+  "afterCodeRef": "c48a327259ede0e8378d62543ffd82fd34323c4c",
+  "environment": {
+    "node": "v26.13.1",
+    "platform": "darwin",
+    "arch": "arm64"
+  },
+  "definitions": {
+    "sloc": "nonblank, non-comment-only physical lines for code languages; mixed comment/code lines count as code",
+    "testScope": "Test Source includes Node tests and E2E source, excludes Test Fixture",
+    "coverage": "Istanbul AST before TypeScript lowering",
+    "memory": "No retained/peak memory measurement; migration row iteration bounds application batch size, not a measured memory guarantee"
+  },
+  "metrics": {
+    "productionSloc": {
+      "before": 36356,
+      "after": 36665,
+      "delta": 309
+    },
+    "testSloc": {
+      "before": 19513,
+      "after": 20206,
+      "delta": 693
+    },
+    "coverage.lines": {
+      "before": {
+        "total": 11900,
+        "covered": 10290,
+        "skipped": 0,
+        "pct": 86.47
+      },
+      "after": {
+        "total": 12078,
+        "covered": 10478,
+        "skipped": 0,
+        "pct": 86.75
+      },
+      "percentagePointDelta": 0.28
+    },
+    "coverage.branches": {
+      "before": {
+        "total": 11766,
+        "covered": 9400,
+        "skipped": 0,
+        "pct": 79.89
+      },
+      "after": {
+        "total": 11951,
+        "covered": 9540,
+        "skipped": 0,
+        "pct": 79.82
+      },
+      "percentagePointDelta": -0.07
+    },
+    "coverage.functions": {
+      "before": {
+        "total": 4205,
+        "covered": 3398,
+        "skipped": 0,
+        "pct": 80.8
+      },
+      "after": {
+        "total": 4264,
+        "covered": 3456,
+        "skipped": 0,
+        "pct": 81.05
+      },
+      "percentagePointDelta": 0.25
+    },
+    "coverage.statements": {
+      "before": {
+        "total": 16066,
+        "covered": 13571,
+        "skipped": 0,
+        "pct": 84.47
+      },
+      "after": {
+        "total": 16307,
+        "covered": 13797,
+        "skipped": 0,
+        "pct": 84.6
+      },
+      "percentagePointDelta": 0.13
+    },
+    "nodeTests": {
+      "before": 1294,
+      "after": 1321,
+      "delta": 27
+    },
+    "e2eCases": {
+      "before": 4,
+      "after": 7,
+      "delta": 3
+    },
+    "runtimeScc": {
+      "before": 0,
+      "after": 0,
+      "delta": 0
+    },
+    "newMandatoryFindings": {
+      "before": 0,
+      "after": 0,
+      "delta": 0
+    },
+    "resolvedAuditFindings": {
+      "before": 0,
+      "after": 1,
+      "ids": [
+        "AUDIT-001"
+      ]
+    }
+  }
+}

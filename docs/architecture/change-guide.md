@@ -33,6 +33,7 @@
 | Scenario Template | `scenario/templates.ts`, narrative/conditions/projection | GM/Player PreviewとMarkdown | 目的・到達性・依存・GM裁定、公開Briefing、決定的Markdown |
 | Inspector・UI項目 | Preview model、Component、Store selector | Main Store全体購読を増やさない。Playerモデルも検討 | read-only、選択解除、狭い画面、公開DOM、render計測。見た目だけならschema不要 |
 | Export形式 | publishing output generator/Projection/profile | Publishing UI、ZIP options/manifest | GM/Player全出力、ファイル名、制限、旧JSON復元。JSONと公開成果物を分ける |
+| Document保存・競合 | `dungeonPersistence.ts`, `dungeonRepository.ts`, `editingSession.ts` | MenuBar、Markdown、StoreのloadedRevision/epoch、Metadata通知 | 同時接続、部分保存、削除/ABA、保存中編集、旧writer隔離、Migration。[保存契約](document-persistence.md) |
 | IndexedDB Schema | `db/db.ts`, Repository、Normalizer/Import | library/Document管理全画面 | migration・原子性・CAS・既存Snapshot。DB版とDocument版を混同しない |
 | Worker Message | protocol、client、handler、transfer validator | UI state/progress/cancel、production Worker bundle | 通信版、clone、stale job、bad shape、StrictMode、terminate。実Worker E2E必須 |
 

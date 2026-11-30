@@ -43,3 +43,23 @@ fake-indexeddbの隔離DBへDocument `lost-update-regression`、部屋`room`を�
 読込状態に対応する永続化Revisionを保持せず、Repositoryが無条件更新を受け付ける。transactionの有無だけでは古いSnapshotを識別できない。構造保存、同一Markdown保存、削除後の更新が対象である。Repositoryの原子的な比較更新、新規作成と更新の分離、編集セッション側の保存基準・非同期結果・競合状態の管理を修正範囲とする。
 
 採用方針はDocument単位のOpaque Revision TokenとCAS。MetadataはDomain Documentから分離し、全体・部分保存とも古いRevisionを拒否する。異なるフィールドの自動Mergeは行わず、競合時に最新保存内容とローカル編集をそれぞれ保持する。詳細な契約・代替案・Migration・検証は実装とADRへ追記する。
+
+## 追加調査と実装への反映
+
+修正commitは`eafa189`（Repository/DB）と`5f81e30`（Application/UI）。当初のMetadata store追加だけでは、旧版Dexieが新版DBを再接続しCASを迂回できることが分かった。旧物理storeを廃止して正本を移し、さらに旧版のSchema repairが旧storeを再作成する実挙動もテストした。旧画面の書込を必ず拒否できるとは報告せず、新版正本へ影響しないことを確認した。
+
+修正前のred testは欠けたAPIやMockによる失敗ではない。修正後は読込時RevisionをA/Bの編集へ明示的に関連付け、Bの拒否とAの保存内容・Revision不変を検証する。従来の直列serializationテストには各操作の期待Revisionを追加し、旧DB版の期待値を8へ更新した。競合テストでは保存直前の最新Tokenへ付け替えない。旧audit probeも現行契約を使い、競合を実測して返す。
+
+## 実践ケースとSkill候補
+
+リポジトリに`.agents/skills`、`.codex/skills`の既存管理基盤はない。本件は事例記録を成果物とし、汎用Skillは作成しない。一事例だけで再利用性を断定しない。
+
+| 候補 | 実際に有効だった手順 | 再利用前の課題 |
+|---|---|---|
+| bug-investigation | 元Findingとcommit固定、保存順序を制御した最小再現、仮説と不成立理由、製品修正前のred test | DB以外の不具合でも再現・根拠の粒度が適切か検証 |
+| bug-fix | 確定原因から契約・回帰を先行、最小の実装、UIの編集保護、互換性/Golden/文書を同時検証 | 性能やUIのみの不具合へ過剰な手順を要求しない |
+| data-integrity-investigation | 全書込経路と作成/更新/削除の区別、二接続の実DB、compare/writeの同一transaction、ABA、upgrade rollback、旧writer評価 | Dexie固有のrepairを一般的DB挙動と混同しない。HTTP条件付き更新等でも評価 |
+| concurrency-investigation | 単一instanceのMutexに依存しない再現、single flightとepochを別に検証、通知を欠落させたE2E | 汎用ロックSkillにせず上記の観点として蓄積 |
+| regression-investigation | 旧期待値の意味を区別、必要な契約変更だけ適応、Goldenと品質Baselineの無断更新をしない | 別の原因・失敗パターンで同件数置換や検出力を再確認 |
+
+プロジェクト固有情報はStore/DB/store名/JSON版、永続化固有情報はCAS/commit/ABA/upgrade、汎用手順は再現・仮説・反証・最小修正・独立回帰である。全コードの再監査や2,950件の一括修正は不要だった。専用解析は型/Lint・依存・Coverage・SASTを使い、コード読解と実行証拠で判断した。次回は異なる不具合を通して、調査と修正の責務分離が有効かを追加検証する。

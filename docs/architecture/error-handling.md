@@ -11,7 +11,7 @@
 | Worker | `GenerationWorkerError` | 起動不可/timeout、load/runtime、clone、protocol/result不正をDomain failureと区別。terminateして再実行可能 |
 | Apply | `ApplyGenerationResult` | save-failed、conflict、cancelled、invalid-candidate。候補を維持。commit済み保存をcancelledへ戻さない |
 | Library Repository | CAS不一致の例外 | 別窓の更新・削除を通知。編集中Draftを保持し再確認 |
-| Document保存 | `saveMainEditorSnapshot` / `saveMarkdown` | 部分保存で異なる編集領域を保護。ただし同一構造の複数Editor競合は未検出 |
+| Document保存 | `DungeonPersistenceError` / 編集セッション | conflictとnot-foundを区別。storage例外は別。未保存編集を保持し、確認付き再読込／別IDコピー／Exportで復旧 |
 | Import | `parseDungeonJson` / `parseRecipeJson` / library parser | サイズ・重複key・版・参照を拒否し、既存Documentへ部分適用しない |
 | UI | `WindowLoadBoundary`, local error, ReportPanel | ロード失敗は再読み込み、生成失敗は診断と設定確認、保存失敗は再保存を案内 |
 

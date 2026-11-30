@@ -700,3 +700,11 @@ IndexedDBを扱いやすくするORM。
 - [ ] Tauri版
 
 - [ ] プラグイン対応
+
+## 複数画面の保存競合
+
+同じダンジョンの古い画面からの上書きを防ぎ、競合時には編集内容を保持します。最新内容の確認、破棄確認付き再読込、別ダンジョンへのコピー保存で復旧できます。
+
+- [利用者向けの保存・競合・旧画面の原稿回収手順](docs/document-conflicts.md)
+- [保存契約・DB移行・状態遷移](docs/architecture/document-persistence.md)
+- [調査と検証結果](docs/audits/phase-3.5/lost-update-results.md)

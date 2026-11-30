@@ -26,7 +26,7 @@ flowchart LR
 | Assembly | `assembleDungeonDocument`が新しいIDを割当 | 定義ID/Instance IDを分離。PlanとDocumentの意味比較 |
 | Candidate | Applicationが保持する凍結結果 | Worker clone後は意味検証してローカル保存能力を復元。自動保存しない |
 | Apply / 保存 | Main側ApplicationとRepository | Document全体をcreate-only transactionで一括保存 |
-| Editor | StoreのDocumentコピーと最大50履歴 | 手動操作で編集。変更内容は明示保存。通常編集の競合保護はFinding参照 |
+| Editor | StoreのDocumentコピーと最大50履歴 | 手動操作で編集。変更内容は明示保存。通常編集は読込時Revisionを保持し、全体・本文保存をCASで保護。[保存契約](document-persistence.md)参照 |
 | Project Export | `buildExportEnvelope` | 現行Document全体を検証してJSON化。GM専用情報を含む |
 | Publication | audienceごとのallowlist model | 秘密通路・非公開情報を抽出段階で除去。rendererへ原本全体を渡さない経路を使用 |
 
