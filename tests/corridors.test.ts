@@ -330,7 +330,7 @@ test('JSON and IndexedDB regenerate corridors and preserve manually placed corri
   assert.equal(envelope.schemaVersion, SCHEMA_VERSION);
   const imported = parseImport(JSON.parse(JSON.stringify(envelope))).dungeon;
   assert.deepEqual(cellsOf(scene(imported.rooms, imported.connections), before.connections[0].id), expected);
-  await dungeonRepository.saveMainEditorSnapshot(before);
+  await dungeonRepository.saveMainEditorSnapshot(before, (await dungeonRepository.loadVersioned((before).id))?.revision ?? null);
   const loaded = await dungeonRepository.load(before.id);
   assert.ok(loaded);
   assert.deepEqual(cellsOf(scene(loaded.rooms, loaded.connections), before.connections[0].id), expected);

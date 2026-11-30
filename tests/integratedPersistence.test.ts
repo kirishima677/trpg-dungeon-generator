@@ -43,7 +43,7 @@ test("preview generation leaves repositories and current editor/Markdown/history
   assert.equal(await db.pieceLibrary.count(), 0);
   const loaded = (await dungeonRepository.load(c.document.id))!;
   loaded.rooms[0].information.gmNotes = "edited";
-  await dungeonRepository.saveMainEditorSnapshot(loaded);
+  await dungeonRepository.saveMainEditorSnapshot(loaded, (await dungeonRepository.loadVersioned((loaded).id))?.revision ?? null);
   assert.equal(
     (await dungeonRepository.load(c.document.id))!.markdown,
     c.scenarioDocuments.gmMarkdown,
@@ -55,7 +55,7 @@ test("transaction abort after writing rolls back every row and preserves the Can
   const broken = {
     async createGenerated(d: typeof c.document) {
       calls++;
-      return db.transaction("rw", db.dungeons, async () => {
+      return db.transaction("rw", db.dungeons, db.dungeonRevisions, async () => {
         await dungeonRepository.createGenerated(d);
         throw Error("abort after add");
       });
@@ -105,7 +105,7 @@ test("create-only Repository distinguishes identical retransmission from an ID c
   await dungeonRepository.saveMarkdown(
     c.document.id,
     "NEWER MANUAL MARKDOWN",
-    compositionTimestamp,
+    compositionTimestamp, (await dungeonRepository.loadVersioned(c.document.id))?.revision ?? ''
   );
   assert.equal(
     (await applyGeneratedDungeon(c, dungeonRepository)).status,

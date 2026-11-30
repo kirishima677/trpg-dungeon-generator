@@ -41,3 +41,7 @@
 追加した監査テスト7件を含む`npm test`は1,294件成功。製品・監査ツールの型検査、lint、本番build、diff checkも成功しました。[最終実行記録](../../../reports/audit/final-verification.json)と[図・リンク・JSONの検証](../../../reports/audit/validation.json)を参照してください。元の1,287件の品質基準、E2E4件、互換性subset129件はそれぞれの実行記録へ分けています。
 
 [静的分析の独立再実行](../../../reports/audit/static-reproducibility.json)は7種の集計が一致し、[105ケースの生成再実行](../../../reports/audit/generation-comparison.json)もhashが完全一致しています。正式なsource CoverageとCognitive Complexityの欠測は、完了した測定と区別して開示しています。
+
+## 後続工程の対応状態
+
+この資料と元FindingはPhase 3.5-01時点の履歴です。AUDIT-001の後続修正は[Finding対応状態](finding-status.md)、[原因調査](lost-update-investigation.md)、[修正・検証結果](lost-update-results.md)へ記録しています。過去の測定値や監査原文を現在の結果で置換していません。

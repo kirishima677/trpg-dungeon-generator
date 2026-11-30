@@ -23,6 +23,7 @@ import { createRoomThemeAssignment } from '../model/roomTheme';
 import type { RoomTheme } from '../model/roomTheme';
 import type { ContentDefinition } from '../model/content';
 import { prepareRequiredPlacement, requiredPlacementRevision } from '../model/roomThemePlacement';
+import type { DungeonRevision } from '../repository/dungeonPersistence';
 
 const MAX_HISTORY = 50;
 
@@ -42,6 +43,8 @@ export type EditorMode = 'select' | 'place' | 'delete' | 'connect';
 
 export interface DungeonStore {
   dungeon: DungeonDocument;
+  loadedRevision: DungeonRevision | null;
+  persistenceEpoch: number;
   selectedRoomId: string | null;
   selectedConnectionId: string | null;
   pendingConnector: ConnectorEndpoint | null;
@@ -59,7 +62,7 @@ export interface DungeonStore {
   redoStack: DungeonDocument[];
 
   // ── Dungeon actions ───────────────────────────────────────────────────────
-  setDungeon: (dungeon: DungeonDocumentInput) => void;
+  setDungeon: (dungeon: DungeonDocumentInput, revision?: DungeonRevision | null) => void;
   newDungeon: () => void;
   applyEncounter:(plan:EncounterApplicationPlan,contents:readonly ContentDefinition[],successfulConnectionIds?:ReadonlySet<string>)=>string|null;
   editEncounter:(id:string,edits:EncounterEdits)=>string|null;
@@ -117,6 +120,8 @@ function touch(dungeon: DungeonDocument): DungeonDocument {
 
 export const useDungeonStore = create<DungeonStore>((set, get) => ({
   dungeon: createDungeonDocument(),
+  loadedRevision: null,
+  persistenceEpoch: 0,
   selectedRoomId: null,
   selectedConnectionId: null,
   pendingConnector: null,
@@ -138,10 +143,12 @@ export const useDungeonStore = create<DungeonStore>((set, get) => ({
   },
 
   // ── Dungeon ───────────────────────────────────────────────────────────────
-  setDungeon(dungeon) {
+  setDungeon(dungeon, revision = null) {
     if (pieceReferencesFrozen()) throw new Error('ピースの参照確認中です。もう一度操作してください。');
     set({
       dungeon: assertDungeonDocument(dungeon),
+      loadedRevision: revision,
+      persistenceEpoch: get().persistenceEpoch + 1,
       selectedRoomId: null,
       selectedConnectionId: null,
       pendingConnector: null,
@@ -155,6 +162,8 @@ export const useDungeonStore = create<DungeonStore>((set, get) => ({
   newDungeon() {
     set({
       dungeon: createDungeonDocument(),
+      loadedRevision: null,
+      persistenceEpoch: get().persistenceEpoch + 1,
       selectedRoomId: null,
       selectedConnectionId: null,
       pendingConnector: null,

@@ -1,28 +1,32 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { dungeonRepository } from '../../repository/dungeonRepository';
-import {
-  MARKDOWN_CHANNEL_NAME,
-  type MarkdownSavedEvent,
-} from '../../editor/markdown/events';
+import { createEditingSession, type SaveStatus } from '../../application/persistence/editingSession';
+import { DungeonPersistenceError } from '../../repository/dungeonPersistence';
+import type { DungeonDocument } from '../../model/types';
+import { PersistenceNotice, SavedDungeonPreview } from '../editor/PersistenceNotice';
+import { useDungeonChanges, useUnsavedChanges } from '../editor/useDungeonChanges';
 import { renderMarkdownToHtml } from '../../editor/markdown/markdownRender';
 import { MarkdownEasyMDE } from './MarkdownEasyMDE';
 import './markdownEditorWindow.css';
 
 type ViewMode = 'edit' | 'preview' | 'split';
-type SaveStatus = 'saved' | 'saving' | 'unsaved' | 'failed';
 const PRINT_BLOB_URL_REVOKE_TIMEOUT_MS = 60_000;
 const PRINT_WINDOW_READY_TIMEOUT_MS = 5_000;
 
 function statusLabel(status: SaveStatus): string {
   switch (status) {
-    case 'saved':
+    case 'clean':
       return 'Saved';
     case 'saving':
       return 'Saving...';
-    case 'unsaved':
+    case 'dirty':
       return 'Unsaved changes';
     case 'failed':
       return 'Save failed';
+    case 'conflict':
+      return 'Conflict — edits retained';
+    case 'deleted':
+      return 'Deleted — edits retained';
   }
 }
 
@@ -101,13 +105,21 @@ function buildPrintDocumentHtml(title: string, bodyHtml: string, lang: string): 
 
 export function MarkdownEditorWindow() {
   const importFileRef = useRef<HTMLInputElement | null>(null);
-  const channelRef = useRef<BroadcastChannel | null>(null);
+  const targetRef = useRef<string | null>(null);
+  const [session] = useState(() => createEditingSession('', null, async (draft, revision) => {
+    if (!targetRef.current || !revision) throw new DungeonPersistenceError('not-found');
+    const saved = await dungeonRepository.saveMarkdown(targetRef.current, draft, new Date().toISOString(), revision);
+    return { draft: saved.document.markdown, revision: saved.revision };
+  }));
+  const editing = React.useSyncExternalStore(session.subscribe, session.getSnapshot);
+  const markdown = editing.draft;
+  const saveStatus = editing.status;
+  useUnsavedChanges(editing.dirty || saveStatus === 'saving');
+  const setMarkdown = React.useCallback((value: string) => session.edit(value), [session]);
+  const [latestPreview, setLatestPreview] = useState<DungeonDocument | null>(null);
 
   const [dungeonId, setDungeonId] = useState<string | null>(null);
   const [dungeonName, setDungeonName] = useState('');
-  const [markdown, setMarkdown] = useState('');
-  const [savedMarkdown, setSavedMarkdown] = useState('');
-  const [saveStatus, setSaveStatus] = useState<SaveStatus>('saved');
   const [actionMessage, setActionMessage] = useState<string | null>(null);
   const [mode, setMode] = useState<ViewMode>('edit');
   const [loading, setLoading] = useState(true);
@@ -121,14 +133,6 @@ export function MarkdownEditorWindow() {
   };
 
   useEffect(() => {
-    channelRef.current = new BroadcastChannel(MARKDOWN_CHANNEL_NAME);
-    return () => {
-      channelRef.current?.close();
-      channelRef.current = null;
-    };
-  }, []);
-
-  useEffect(() => {
     const params = new URLSearchParams(window.location.search);
     const id = params.get('dungeonId');
     if (!id) {
@@ -138,31 +142,28 @@ export function MarkdownEditorWindow() {
     }
 
     setDungeonId(id);
+    targetRef.current = id;
+    const lifecycle = new AbortController();
 
     void (async () => {
       try {
-        const dungeon = await dungeonRepository.load(id);
+        const saved = await dungeonRepository.loadVersioned(id);
+        if (lifecycle.signal.aborted) return;
+        const dungeon = saved?.document;
         if (!dungeon) {
           setLoadError('Dungeon not found');
           return;
         }
         setDungeonName(dungeon.name);
-        setMarkdown(dungeon.markdown);
-        setSavedMarkdown(dungeon.markdown);
+        session.open(dungeon.markdown, saved.revision);
       } catch {
-        setLoadError('Failed to load dungeon');
+        if (!lifecycle.signal.aborted) setLoadError('Failed to load dungeon');
       } finally {
-        setLoading(false);
+        if (!lifecycle.signal.aborted) setLoading(false);
       }
     })();
-  }, []);
-
-  useEffect(() => {
-    if (loading) return;
-    if (markdown !== savedMarkdown && saveStatus !== 'saving') {
-      setSaveStatus('unsaved');
-    }
-  }, [loading, markdown, savedMarkdown, saveStatus]);
+    return () => { lifecycle.abort(); };
+  }, [session]);
 
   const flashMessage = React.useCallback((message: string) => {
     setActionMessage(message);
@@ -171,42 +172,48 @@ export function MarkdownEditorWindow() {
 
   const saveMarkdown = React.useCallback(async () => {
     if (!dungeonId) return;
-
-    setSaveStatus('saving');
-    try {
-      const updatedAt = new Date().toISOString();
-      await dungeonRepository.saveMarkdown(dungeonId, markdown, updatedAt);
-
-      const latest = await dungeonRepository.load(dungeonId);
-      if (!latest) {
-        throw new Error(`Failed to load dungeon after save: dungeon with id ${dungeonId} not found`);
-      }
-      setDungeonName(latest.name);
-      setSavedMarkdown(markdown);
-      setSaveStatus('saved');
-
-      const event: MarkdownSavedEvent = {
-        type: 'MARKDOWN_SAVED',
-        payload: {
-          dungeonId,
-          markdown,
-          updatedAt,
-        },
-      };
-      channelRef.current?.postMessage(event);
-    } catch {
-      setSaveStatus('failed');
-    }
-  }, [dungeonId, markdown]);
+    try { await session.save(); }
+    catch { /* Persistent conflict/error state retains the local text. */ }
+  }, [dungeonId, session]);
 
   useEffect(() => {
-    if (loading || !dungeonId) return;
-    if (markdown === savedMarkdown) return;
-    const timer = window.setTimeout(() => {
-      void saveMarkdown();
-    }, 1000);
+    if (loading || !dungeonId || !editing.dirty || editing.status !== 'dirty') return;
+    const timer = window.setTimeout(() => { void saveMarkdown(); }, 1000);
     return () => window.clearTimeout(timer);
-  }, [dungeonId, loading, markdown, saveMarkdown, savedMarkdown]);
+  }, [dungeonId, loading, markdown, editing.dirty, editing.status, saveMarkdown]);
+
+  const inspectChange = React.useCallback(async () => {
+    if (!targetRef.current) return;
+    const before = session.getSnapshot();
+    const latest = await dungeonRepository.loadVersioned(targetRef.current);
+    if (session.getSnapshot().epoch === before.epoch && session.getSnapshot().revision === before.revision) {
+      session.observeRevision(latest?.revision ?? null);
+    }
+  }, [session]);
+  useDungeonChanges(dungeonId, inspectChange);
+
+  const inspectLatest = async () => {
+    if (!dungeonId) return;
+    try {
+      const latest = await dungeonRepository.loadVersioned(dungeonId);
+      if (!latest) { flashMessage('保存先は削除されています。Export Markdownで現在の編集を保存できます。'); return; }
+      setLatestPreview(latest.document);
+    } catch { flashMessage('最新の保存内容を取得できませんでした。編集は保持されています。'); }
+  };
+  const reloadLatest = async () => {
+    if (!dungeonId) return;
+    const before = session.getSnapshot();
+    if (before.dirty && !window.confirm('現在の未保存の本文を破棄して、最新の保存内容を読み込みますか？')) return;
+    try {
+      const latest = await dungeonRepository.loadVersioned(dungeonId);
+      const current = session.getSnapshot();
+      if (current.epoch !== before.epoch || current.draft !== before.draft) { flashMessage('読込中に編集されたため、現在の編集を保持しました。'); return; }
+      if (!latest) { flashMessage('保存先は削除されています。Export Markdownで現在の編集を保存してください。'); return; }
+      session.open(latest.document.markdown, latest.revision);
+      setDungeonName(latest.document.name);
+      setLatestPreview(null);
+    } catch { flashMessage('再読込に失敗しました。編集は保持されています。'); }
+  };
 
   const handleExportMarkdown = () => {
     const blob = new Blob([markdown], { type: 'text/markdown;charset=utf-8' });
@@ -236,7 +243,7 @@ export function MarkdownEditorWindow() {
         importFileRef.current.value = '';
       }
     }
-  }, [flashMessage]);
+  }, [flashMessage, setMarkdown]);
 
   const handlePrint = async () => {
     const lang = document.documentElement.lang || navigator.language || 'en';
@@ -358,10 +365,10 @@ export function MarkdownEditorWindow() {
       <div className="markdown-window-divider" />
 
       <div className="markdown-window-controls">
-        <button onClick={() => void saveMarkdown()}>Save</button>
+        <button onClick={() => void saveMarkdown()} disabled={saveStatus === 'saving' || saveStatus === 'conflict' || saveStatus === 'deleted'}>Save</button>
         <button onClick={handleImportMarkdown}>Import Markdown</button>
         <button onClick={handleExportMarkdown}>Export Markdown</button>
-        <button onClick={handlePrint}>Export PDF</button>
+        <button onClick={() => { void handlePrint().catch(() => flashMessage('印刷の準備に失敗しました。')); }}>Export PDF</button>
 
         <span className="markdown-window-spacer" />
 
@@ -375,6 +382,8 @@ export function MarkdownEditorWindow() {
         {actionMessage && <span className="markdown-window-message">{actionMessage}</span>}
       </div>
 
+      <PersistenceNotice state={editing} inspect={() => void inspectLatest()} reload={() => void reloadLatest()} />
+      {latestPreview && <SavedDungeonPreview document={latestPreview} close={() => setLatestPreview(null)} />}
       <div className="markdown-window-divider" />
 
       <div className={`markdown-window-main markdown-window-main--${mode}`}>
@@ -399,7 +408,7 @@ export function MarkdownEditorWindow() {
         type="file"
         accept=".md,text/markdown,text/plain"
         style={{ display: 'none' }}
-        onChange={handleImportFileChange}
+        onChange={event => void handleImportFileChange(event)}
       />
     </div>
   );

@@ -12,7 +12,7 @@
 | セル・回転・接続・共有通路 | [Geometry](geometry-architecture.md) |
 | 生成アルゴリズム | [Generation索引](generation/README.md)、[各アルゴリズム](generation/algorithms.md) |
 | 生成の呼出し・Replay・再試行 | [全体Sequence](generation/generation-overview.md)、[Retry/Budget](generation/retry-and-budget.md) |
-| Repository・IndexedDB・Markdown | [Application/Persistence](application-persistence.md) |
+| Repository・IndexedDB・Markdown | [Application/Persistence](application-persistence.md)、[Document競合契約](document-persistence.md) |
 | UI・Zustand・Worker | [React/State/Worker](react-state-worker.md) |
 | GM/Player・Import・公開 | [Publication/Security](publication-security.md) |
 | テスト・Coverage・CI | [Test Architecture](test-architecture.md) |

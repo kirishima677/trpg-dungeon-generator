@@ -2,6 +2,7 @@ import "fake-indexeddb/auto";
 import { spawnSync } from "node:child_process";
 import { write, stamp, root } from "./common";
 import { db } from "../../src/db/db";
+import { DungeonPersistenceError } from "../../src/repository/dungeonPersistence";
 import { dungeonRepository } from "../../src/repository/dungeonRepository";
 import {
   createDungeonDocument,
@@ -18,19 +19,27 @@ document.rooms.push(
 );
 try {
   await dungeonRepository.save(document);
-  const a = (await dungeonRepository.load(document.id))!,
-    b = (await dungeonRepository.load(document.id))!;
+  const versionedA = await dungeonRepository.loadVersioned(document.id),
+    versionedB = await dungeonRepository.loadVersioned(document.id);
+  if (!versionedA || !versionedB) throw new Error("Probe document missing");
+  const a = versionedA.document, b = versionedB.document;
   a.rooms[0].position.x = 10;
-  await dungeonRepository.saveMainEditorSnapshot(a);
+  await dungeonRepository.saveMainEditorSnapshot(a, versionedA.revision);
   const afterA = (await dungeonRepository.load(document.id))!.rooms[0].position
     .x;
   await dungeonRepository.saveMarkdown(
     document.id,
     "new markdown",
     "2026-11-30T00:01:00.000Z",
+    (await dungeonRepository.loadVersioned(document.id))?.revision ?? "",
   );
   b.name = "editor-B";
-  await dungeonRepository.saveMainEditorSnapshot(b);
+  let conflictSignalled = false;
+  try { await dungeonRepository.saveMainEditorSnapshot(b, versionedB.revision); }
+  catch (error) {
+    if (!(error instanceof DungeonPersistenceError) || error.kind !== "conflict") throw error;
+    conflictSignalled = true;
+  }
   const afterB = (await dungeonRepository.load(document.id))!;
   const apply = await dungeonRepository.createGenerated(document),
     strict = spawnSync(
@@ -49,7 +58,7 @@ try {
       staleSnapshotBAfterSaveX: afterB.rooms[0].position.x,
       earlierRoomMoveLost: afterA === 10 && afterB.rooms[0].position.x === 0,
       newMarkdownPreserved: afterB.markdown === "new markdown",
-      conflictSignalled: false,
+      conflictSignalled,
     },
     createOnlyApply: {
       result: apply,

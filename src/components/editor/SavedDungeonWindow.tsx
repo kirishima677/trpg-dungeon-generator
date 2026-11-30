@@ -15,11 +15,11 @@ export function SavedDungeonWindow({ id }: { id: string }) {
     setLoaded(false);
     setError("");
     void dungeonRepository
-      .load(id)
-      .then((document) => {
+      .loadVersioned(id)
+      .then((saved) => {
         if (disposed) return;
-        if (!document) throw new Error("保存済みダンジョンが見つかりません。");
-        useDungeonStore.getState().setDungeon(document);
+        if (!saved) throw new Error("保存済みダンジョンが見つかりません。");
+        useDungeonStore.getState().setDungeon(saved.document, saved.revision);
         setLoaded(true);
       })
       .catch((e) => {

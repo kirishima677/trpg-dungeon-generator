@@ -10,6 +10,16 @@ import {
   parseDungeonJson,
 } from '../../utils/exportImport';
 import { ENTITY_LIMITS } from '../../model/entity';
+import { v4 as uuid } from 'uuid';
+import { mainEditingSession } from '../../editor/mainPersistence';
+import { useDungeonChanges, useUnsavedChanges } from '../editor/useDungeonChanges';
+import { PersistenceNotice, SavedDungeonPreview } from '../editor/PersistenceNotice';
+
+function savedLocation(id: string): void {
+  const url = new URL(window.location.href);
+  url.searchParams.set('dungeonId', id);
+  window.history.replaceState(null, '', url);
+}
 
 export function MenuBar() {
   const { dungeon, setDungeon, newDungeon } = useDungeonStore(useShallow(s => ({
@@ -19,7 +29,10 @@ export function MenuBar() {
   })));
 
   const fileRef = useRef<HTMLInputElement>(null);
-  const [saving, setSaving] = useState(false);
+  const persistence = React.useSyncExternalStore(mainEditingSession.subscribe, mainEditingSession.getSnapshot);
+  const saving = persistence.status === 'saving';
+  useUnsavedChanges(persistence.dirty || saving);
+  const [latestPreview, setLatestPreview] = useState<DungeonDocument | null>(null);
   const [message, setMessage] = useState<string | null>(null);
   const [savedDungeons, setSavedDungeons] = useState<DungeonDocument[] | null>(null);
   const [loading, setLoading] = useState(false);
@@ -30,15 +43,58 @@ export function MenuBar() {
   };
 
   const handleSave = async () => {
-    setSaving(true);
+    const epoch = mainEditingSession.getSnapshot().epoch;
     try {
-      await dungeonRepository.saveMainEditorSnapshot(dungeon);
-      flash('保存しました ✓');
+      const saved = await mainEditingSession.save();
+      if (mainEditingSession.getSnapshot().epoch === epoch) { savedLocation(saved.draft.id); flash('保存しました ✓'); }
     } catch (error) {
-      flash(error instanceof Error ? error.message : '保存に失敗しました ✗');
-    } finally {
-      setSaving(false);
+      if (mainEditingSession.getSnapshot().epoch === epoch) flash(error instanceof Error ? error.message : '保存に失敗しました ✗');
     }
+  };
+
+  const inspectChange = React.useCallback(async () => {
+    const before = mainEditingSession.getSnapshot();
+    if (before.revision === null) return;
+    const latest = await dungeonRepository.loadVersioned(before.draft.id);
+    if (mainEditingSession.getSnapshot().epoch === before.epoch && mainEditingSession.getSnapshot().revision === before.revision) {
+      mainEditingSession.observeRevision(latest?.revision ?? null);
+    }
+  }, []);
+  useDungeonChanges(dungeon.id, inspectChange);
+
+  const inspectLatest = async () => {
+    const before = mainEditingSession.getSnapshot();
+    try {
+      const latest = await dungeonRepository.loadVersioned(before.draft.id);
+      if (mainEditingSession.getSnapshot().epoch !== before.epoch) return;
+      if (!latest) { flash('保存先は削除されています。編集を別ダンジョンとして保存できます。'); return; }
+      setLatestPreview(latest.document);
+    } catch { flash('最新の保存内容を取得できませんでした。編集は保持されています。'); }
+  };
+  const reloadLatest = async () => {
+    const before = mainEditingSession.getSnapshot();
+    if (before.dirty && !window.confirm('現在の未保存の編集を破棄して、最新の保存内容を読み込みますか？')) return;
+    try {
+      const latest = await dungeonRepository.loadVersioned(before.draft.id);
+      const current = mainEditingSession.getSnapshot();
+      if (current.epoch !== before.epoch || current.draft !== before.draft) { flash('読込中に編集されたため、現在の編集を保持しました。'); return; }
+      if (!latest) { flash('保存先は削除されています。編集を別ダンジョンとして保存してください。'); return; }
+      setDungeon(latest.document, latest.revision);
+      setLatestPreview(null);
+    } catch { flash('再読込に失敗しました。編集は保持されています。'); }
+  };
+  const saveCopy = async () => {
+    const before = mainEditingSession.getSnapshot();
+    try {
+      const copy = { ...before.draft, id: uuid(), name: `${before.draft.name}（編集コピー）`, createdAt: new Date().toISOString(), updatedAt: new Date().toISOString() };
+      const saved = await dungeonRepository.save(copy, null);
+      const current = mainEditingSession.getSnapshot();
+      if (current.epoch === before.epoch && current.draft === before.draft) {
+        setDungeon(saved.document, saved.revision);
+        savedLocation(saved.document.id);
+      }
+      flash('編集コピーを新規保存しました。保存中の追加編集は現在の画面に保持されます。');
+    } catch { flash('編集コピーの保存に失敗しました。編集は保持されています。'); }
   };
 
   const handleExport = () => {
@@ -61,11 +117,15 @@ export function MenuBar() {
   };
 
   const handleLoad = async (id: string) => {
+    const before = mainEditingSession.getSnapshot();
+    if (before.dirty && !window.confirm('現在の未保存の編集を破棄して、選択したダンジョンを読み込みますか？')) return;
     setLoading(true);
     try {
-      const saved = await dungeonRepository.load(id);
+      const saved = await dungeonRepository.loadVersioned(id);
       if (!saved) throw new Error('Dungeon not found');
-      setDungeon(saved);
+      if (mainEditingSession.getSnapshot().epoch !== before.epoch || mainEditingSession.getSnapshot().draft !== before.draft) throw new Error('読込中に編集されました。');
+      setDungeon(saved.document, saved.revision);
+      savedLocation(saved.document.id);
       setSavedDungeons(null);
       flash('読み込みました ✓');
     } catch { flash('読み込みに失敗しました ✗'); }
@@ -75,11 +135,14 @@ export function MenuBar() {
   const handleFileChange = async (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
     if (!file) return;
+    const before = mainEditingSession.getSnapshot();
+    if (before.dirty && !window.confirm('現在の未保存の編集を破棄して、ファイルをインポートしますか？')) return;
     try {
       if (file.size > ENTITY_LIMITS.dungeonJsonBytes) throw new Error('Dungeon JSONは20 MiBまでです。');
       const text = await file.text();
       const envelope = parseDungeonJson(text);
       await pieceRepository.registerDungeonPieces(envelope.dungeon);
+      if (mainEditingSession.getSnapshot().epoch !== before.epoch || mainEditingSession.getSnapshot().draft !== before.draft) throw new Error('読込中に編集されたため、現在の編集を保持しました。');
       setDungeon(envelope.dungeon);
       flash('インポートしました ✓');
     } catch (error) {
@@ -91,7 +154,7 @@ export function MenuBar() {
   };
 
   return (
-    <div
+    <><div
       style={{
         display: 'flex',
         alignItems: 'center',
@@ -108,10 +171,11 @@ export function MenuBar() {
 
       {/* Dungeon name */}
       <input
+        aria-label="ダンジョン名"
         value={dungeon.name}
         onChange={e =>
           useDungeonStore.setState(s => ({
-            dungeon: { ...s.dungeon, name: e.target.value },
+            dungeon: { ...s.dungeon, name: e.target.value, updatedAt: new Date().toISOString() },
           }))
         }
         style={{
@@ -125,11 +189,11 @@ export function MenuBar() {
         }}
       />
 
-      <button onClick={() => newDungeon()} style={btnStyle}>新規</button>
-      <button onClick={handleSave} disabled={saving} style={btnStyle}>
+      <button onClick={() => { if (!persistence.dirty || window.confirm('現在の未保存の編集を破棄して、新規作成しますか？')) newDungeon(); }} style={btnStyle}>新規</button>
+      <button onClick={() => void handleSave()} disabled={saving || persistence.status === 'conflict' || persistence.status === 'deleted'} style={btnStyle}>
         {saving ? '保存中…' : '保存'}
       </button>
-      <button onClick={handleList} disabled={loading} style={btnStyle}>読込</button>
+      <button onClick={() => void handleList()} disabled={loading} style={btnStyle}>読込</button>
       <button onClick={handleExport} title="GM専用情報も含む完全なプロジェクトJSONを出力" style={btnStyle}>エクスポート</button>
       <button onClick={handleImport} style={btnStyle}>インポート</button>
 
@@ -138,7 +202,7 @@ export function MenuBar() {
         type="file"
         accept=".json"
         style={{ display: 'none' }}
-        onChange={handleFileChange}
+        onChange={event => void handleFileChange(event)}
       />
 
       {message && (
@@ -155,7 +219,7 @@ export function MenuBar() {
             <p style={{ fontSize: 12, marginBottom: 12 }}>現在の未保存の編集は置き換えられます。</p>
             {savedDungeons.length === 0 && <p>保存済みダンジョンはありません。</p>}
             {savedDungeons.map(saved => (
-              <button key={saved.id} onClick={() => handleLoad(saved.id)} disabled={loading}
+              <button key={saved.id} onClick={() => void handleLoad(saved.id)} disabled={loading}
                 style={{ ...btnStyle, display: 'block', width: '100%', textAlign: 'left', marginBottom: 8 }}>
                 {saved.name} ({saved.rooms.length}部屋 / {saved.connections.length}接続)
               </button>
@@ -165,6 +229,9 @@ export function MenuBar() {
         </div>
       )}
     </div>
+    <PersistenceNotice state={persistence} inspect={() => void inspectLatest()} reload={() => void reloadLatest()} copy={() => void saveCopy()} />
+    {latestPreview && <SavedDungeonPreview document={latestPreview} close={() => setLatestPreview(null)} />}
+    </>
   );
 }
 

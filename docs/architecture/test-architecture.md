@@ -25,6 +25,7 @@ flowchart TD
 | UI | 管理画面のJSDOMテスト、`generationWorkspaceUi`, `generationWorkspaceStore`。フォーム、遅延結果、保存再試行、StrictMode |
 | Worker | `generationWorker`は実worker_threadsと型付き転送。Fake Workerは異常応答やlistener解放用で別に検証 |
 | 情報分離 | `integratedPrivacy`, `entityPublishing`, `scenarioPrivacy`, 出版/ZIP関連テスト。非公開sentinel、件数・開口・属性等 |
+| 保存競合 | `dungeonConcurrency`、`dungeonMigration`、`editingSession`、`dungeonSaveUi`、`e2e/persistence.spec.ts`。二つのDB接続、Atomic CAS、旧writer隔離、Store追加編集、実popupとdebounce |
 | 永続化・移行 | `generationPersistence`, `integratedPersistence`等。fake-indexeddbでtransactionと互換性を検証。実IndexedDBの保存・再読込はE2Eも実施 |
 | Bundle / 架構 | `architecture`, `windowLoading`。runtime cycle、Domain境界、Worker依存、画面lazy分割 |
 | 本番E2E | `e2e/generation.spec.ts`。実出力Worker、直接実行とのPlan/Report一致、Player出力、保存別窓・reload、1〜200部屋Preview |

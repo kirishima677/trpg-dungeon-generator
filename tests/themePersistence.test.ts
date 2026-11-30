@@ -89,11 +89,11 @@ test('legacy projects 1.0–1.3 remain theme-optional; null/undefined canonicali
 });
 test('partial old editor saves preserve theme while current explicit clearing persists, retaining separately saved Markdown', async()=> {
   const d=normalizeDungeonDocument({...entityDungeon(),theme:createThemeAssignment(themeFixture())});await dungeonRepository.save(d);
-  await dungeonRepository.saveMarkdown(d.id,'# 別窓保存','2026-11-28T00:00:00.000Z');
-  const {theme:_missing,...base}=d;await dungeonRepository.saveMainEditorSnapshot({...base,version:'1.3.0'});
+  await dungeonRepository.saveMarkdown(d.id,'# 別窓保存','2026-11-28T00:00:00.000Z', (await dungeonRepository.loadVersioned(d.id))?.revision ?? '');
+  const {theme:_missing,...base}=d;await dungeonRepository.saveMainEditorSnapshot({...base,version:'1.3.0'}, (await dungeonRepository.loadVersioned(({...base,version:'1.3.0'}).id))?.revision ?? null);
   assert.deepEqual((await dungeonRepository.load(d.id))!.theme,d.theme);
   const snap=await snapshotWithSavedMarkdown(d,id=>dungeonRepository.load(id));assert.deepEqual(snap.theme,d.theme);assert.equal(snap.markdown,'# 別窓保存');
-  await dungeonRepository.saveMainEditorSnapshot(base);const cleared=(await dungeonRepository.load(d.id))!;
+  await dungeonRepository.saveMainEditorSnapshot(base, (await dungeonRepository.loadVersioned((base).id))?.revision ?? null);const cleared=(await dungeonRepository.load(d.id))!;
   assert.equal(Object.hasOwn(cleared,'theme'),false);assert.equal(Object.hasOwn((await db.dungeons.get(d.id))!,'theme'),false);assert.equal(cleared.markdown,'# 別窓保存');
 });
 test('Theme policies are weak Piece references and do not become placed-piece deletion blockers',()=> {

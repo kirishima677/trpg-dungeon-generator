@@ -13,10 +13,6 @@ import { MenuBar } from '../ui/MenuBar';
 import { PropertiesPanel } from '../ui/PropertiesPanel';
 import { useShallow } from 'zustand/shallow';
 import { useDungeonStore } from '../../store';
-import {
-  MARKDOWN_CHANNEL_NAME,
-  isMarkdownSavedEvent,
-} from '../../editor/markdown/events';
 import { openMarkdownEditorWindow } from '../../editor/markdown/markdownWindow';
 import { createSnapshotProvider } from '../../publishing/snapshotChannel';
 import { snapshotWithSavedMarkdown } from '../../publishing/publishSnapshot';
@@ -60,7 +56,6 @@ export function Editor() {
 
   const svgRef = useRef<SVGSVGElement | null>(null);
   const containerRef = useRef<HTMLDivElement>(null);
-  const currentDungeonIdRef = useRef(dungeon.id);
   const [referenceReady, setReferenceReady] = React.useState(false);
   const [windowError, setWindowError] = React.useState('');
   const [encounterOpen,setEncounterOpen]=React.useState(false);
@@ -80,9 +75,6 @@ export function Editor() {
     return () => { disposed = true; cleanup?.(); };
   }, []);
 
-  useEffect(() => {
-    currentDungeonIdRef.current = dungeon.id;
-  }, [dungeon.id]);
 
   // Canvas size
   const [size, setSize] = React.useState({ w: 800, h: 600 });
@@ -142,26 +134,6 @@ export function Editor() {
     openMarkdownEditorWindow(dungeon.id);
   }, [dungeon.id]);
 
-  useEffect(() => {
-    const channel = new BroadcastChannel(MARKDOWN_CHANNEL_NAME);
-    channel.onmessage = event => {
-      if (!isMarkdownSavedEvent(event.data)) return;
-      if (event.data.payload.dungeonId !== currentDungeonIdRef.current) return;
-
-      useDungeonStore.setState(state => ({
-        ...state,
-        dungeon: {
-          ...state.dungeon,
-          markdown: event.data.payload.markdown,
-          updatedAt: event.data.payload.updatedAt,
-        },
-      }));
-    };
-
-    return () => {
-      channel.close();
-    };
-  }, []);
 
   return (
     <><div inert={!referenceReady || themeOpen || factionOpen || encounterOpen} style={{ display: 'flex', flexDirection: 'column', height: '100vh', overflow: 'hidden' }}>

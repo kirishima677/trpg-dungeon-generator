@@ -298,7 +298,7 @@ test('JSON and IndexedDB restore avoided routes without persisting occupancy, pa
   assert.equal(exported.schemaVersion, SCHEMA_VERSION);
   const imported = parseImport(JSON.parse(JSON.stringify(exported))).dungeon;
   assert.deepEqual(resolveConnectionRoute(c, imported.rooms), expected);
-  await dungeonRepository.saveMainEditorSnapshot(before);
+  await dungeonRepository.saveMainEditorSnapshot(before, (await dungeonRepository.loadVersioned((before).id))?.revision ?? null);
   const loaded = await dungeonRepository.load(before.id);
   assert.ok(loaded);
   assert.deepEqual(resolveConnectionRoute(c, loaded.rooms), expected);
@@ -308,7 +308,7 @@ test('JSON and IndexedDB restore avoided routes without persisting occupancy, pa
   state().undoStack.forEach(assertNoDerivedData);
   state().moveRoom('c', { x: 4, y: 0 });
   assert.equal(current(c).status, 'unreachable');
-  await dungeonRepository.saveMainEditorSnapshot(state().dungeon);
+  await dungeonRepository.saveMainEditorSnapshot(state().dungeon, (await dungeonRepository.loadVersioned((state().dungeon).id))?.revision ?? null);
   const failedLoaded = await dungeonRepository.load(before.id);
   assert.ok(failedLoaded);
   assert.equal(resolveConnectionRoute(c, failedLoaded.rooms).status, 'unreachable');

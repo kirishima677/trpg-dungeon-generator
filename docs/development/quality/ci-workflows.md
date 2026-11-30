@@ -2,13 +2,13 @@
 
 | Workflow | Trigger | 内容 |
 |---|---|---|
-| CI | PR、master push、merge_group、手動、今回の導入branch push | code/tests/regression/build/browser/docsのmatrixとQuality Gate |
+| CI | PR、master push、merge_group、手動、品質基盤導入/Lost Update修正branch push | code/tests/regression/build/browser/docsのmatrixとQuality Gate |
 | Static Analysis | 手動 | 専用/自前解析、Coverage、Bundle、統合レポート |
 | Security Analysis | 手動 | ローカル設定Semgrep、CodeQL native SARIF |
 | Performance Audit | 手動 | 全Seed・本番E2EのPreview/Worker計測・Bundle |
 | Full Audit | 手動 | 必須gateと全任意分析 |
 
-初回branch pushを明示したのは、PRを自動作成せずリモートCIを確認するためです。通常の後続branchはPR時に同じCIが動きます。今回のbranchにもPRを作るとpushとPRの両triggerが動く場合があります。必須Workflowにpath filterはなく、集約checkは常に結論を出します。
+品質基盤導入とLost Update修正のbranch pushを明示したのは、PRを自動作成せずリモートCIを確認するためです。通常の後続branchはPR時に同じCIが動きます。今回のbranchにもPRを作るとpushとPRの両triggerが動く場合があります。必須Workflowにpath filterはなく、集約checkは常に結論を出します。
 
 全Actionは公式repoのcommit SHAを固定し、対応tagは[pin記録](../../../tools/quality/configs/action-pins.json)へ保存します。Nodeは`.node-version`、npmはlockを使います。jobsは最小のcontents:read、集約はpermissionsなし。pull_request_targetやsecret付き未信頼コード実行は行いません。CodeQLのSARIFはArtifactへ保存し、Code Scanning uploadは`never`です。
 
