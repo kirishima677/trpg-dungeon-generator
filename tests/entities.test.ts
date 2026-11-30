@@ -112,14 +112,14 @@ test('room deletion removes its entities and connections atomically, and undo re
 test('IndexedDB reload and partial Markdown/main saves preserve entities, saved Markdown and independent libraries', async () => {
   state().changeEntities({ type: 'add', roomId: 'room-0', content: contentFixture(), quantity: 2 });
   const source = state().dungeon; await dungeonRepository.save(source);
-  await dungeonRepository.saveMarkdown(source.id, '# 新しいMarkdown', new Date().toISOString());
-  await dungeonRepository.saveMainEditorSnapshot({ ...source, name: '変更後' });
+  await dungeonRepository.saveMarkdown(source.id, '# 新しいMarkdown', new Date().toISOString(), (await dungeonRepository.loadVersioned(source.id))?.revision ?? '');
+  await dungeonRepository.saveMainEditorSnapshot({ ...source, name: '変更後' }, (await dungeonRepository.loadVersioned(({ ...source, name: '変更後' }).id))?.revision ?? null);
   const { entities: _oldMissing, ...legacySave } = source;
-  await dungeonRepository.saveMainEditorSnapshot(legacySave);
+  await dungeonRepository.saveMainEditorSnapshot(legacySave, (await dungeonRepository.loadVersioned((legacySave).id))?.revision ?? null);
   db.close(); await db.open();
   const loaded = (await dungeonRepository.load(source.id))!;
   assert.deepEqual(loaded.entities, source.entities); assert.equal(loaded.markdown, '# 新しいMarkdown');
-  await assert.rejects(dungeonRepository.saveMainEditorSnapshot({ ...legacySave, rooms: legacySave.rooms.filter(r => r.id !== 'room-0') }), /所属部屋/);
+  await assert.rejects(dungeonRepository.saveMainEditorSnapshot({ ...legacySave, rooms: legacySave.rooms.filter(r => r.id !== 'room-0') }, (await dungeonRepository.loadVersioned(({ ...legacySave, rooms: legacySave.rooms.filter(r => r.id !== 'room-0') }).id))?.revision ?? null), /所属部屋/);
   assert.deepEqual((await dungeonRepository.load(source.id))!.entities, source.entities);
   assert.equal(await db.contentDefinitions.count(), 0);
   const snapshot = await snapshotWithSavedMarkdown(source, id => dungeonRepository.load(id));

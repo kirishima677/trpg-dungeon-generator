@@ -347,8 +347,8 @@ test("over-count libraries fail in the reader before materializing a partial sna
   assert.equal(result.status, "invalid-input");
   assert.ok(!("context" in result));
 });
-test("v6→v7 only adds generationProfiles and preserves every earlier raw record byte-for-byte", async () => {
-  await db.close();
+test("v6→latest adds generationProfiles and persistence metadata and preserves every earlier raw record byte-for-byte", async () => {
+  db.close();
   await Dexie.delete("TRPGDungeonDB");
   const old = new Dexie("TRPGDungeonDB");
   old.version(6).stores({
@@ -378,12 +378,12 @@ test("v6→v7 only adds generationProfiles and preserves every earlier raw recor
   const next = new DungeonDB();
   try {
     await next.open();
-    assert.equal(next.verno, 7);
+    assert.equal(next.verno, 8);
     assert.equal(await next.generationProfiles.count(), 0);
-    assert.equal(next.tables.length, 9);
+    assert.equal(next.tables.length, 10);
     for (const [table, record] of records)
       assert.equal(
-        JSON.stringify((await next.table(table).toArray())[0]),
+        JSON.stringify((await next.table(table === 'dungeons' ? 'dungeonDocuments' : table).toArray())[0]),
         JSON.stringify(record),
       );
   } finally {

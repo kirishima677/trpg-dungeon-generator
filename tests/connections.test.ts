@@ -217,12 +217,12 @@ test('imports reject dangling, duplicate, self connections and unsupported types
 test('IndexedDB saves, updates and reloads connections without overwriting Markdown', async () => {
   const c = connect();
   const initial = state().dungeon;
-  await dungeonRepository.saveMainEditorSnapshot(initial); // insert path
+  await dungeonRepository.saveMainEditorSnapshot(initial, (await dungeonRepository.loadVersioned((initial).id))?.revision ?? null); // insert path
   assert.deepEqual((await dungeonRepository.load(initial.id))?.connections, [c]);
-  await dungeonRepository.saveMarkdown(initial.id, '# Separate editor', new Date().toISOString());
+  await dungeonRepository.saveMarkdown(initial.id, '# Separate editor', new Date().toISOString(), (await dungeonRepository.loadVersioned(initial.id))?.revision ?? '');
   state().moveRoom('b', { x: 15, y: 10 });
   const updated = state().dungeon;
-  await dungeonRepository.saveMainEditorSnapshot(updated); // update path
+  await dungeonRepository.saveMainEditorSnapshot(updated, (await dungeonRepository.loadVersioned((updated).id))?.revision ?? null); // update path
   const loaded = await dungeonRepository.load(initial.id);
   assert.ok(loaded);
   assert.equal(loaded.markdown, '# Separate editor');
@@ -231,7 +231,7 @@ test('IndexedDB saves, updates and reloads connections without overwriting Markd
   assert.deepEqual(loaded.rooms.find(r => r.id === 'b')?.position, { x: 15, y: 10 });
   assert.equal((await dungeonRepository.list()).find(d => d.id === initial.id)?.connections.length, 1);
   state().deleteConnection(c.id);
-  await dungeonRepository.saveMainEditorSnapshot(state().dungeon);
+  await dungeonRepository.saveMainEditorSnapshot(state().dungeon, (await dungeonRepository.loadVersioned((state().dungeon).id))?.revision ?? null);
   assert.deepEqual((await dungeonRepository.load(initial.id))?.connections, []);
 });
 

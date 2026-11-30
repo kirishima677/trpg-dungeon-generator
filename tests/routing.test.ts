@@ -196,11 +196,11 @@ test('route data stays out of documents, JSON and undo/redo snapshots', () => {
 
 test('IndexedDB insert/update/reload regenerates the same route from logical data', async () => {
   const connection = setup();
-  await dungeonRepository.saveMainEditorSnapshot(state().dungeon);
+  await dungeonRepository.saveMainEditorSnapshot(state().dungeon, (await dungeonRepository.loadVersioned((state().dungeon).id))?.revision ?? null);
   state().moveRoom('b', { x: 20, y: 15 });
   state().rotateRoom('a');
   const expected = currentRoute(connection);
-  await dungeonRepository.saveMainEditorSnapshot(state().dungeon);
+  await dungeonRepository.saveMainEditorSnapshot(state().dungeon, (await dungeonRepository.loadVersioned((state().dungeon).id))?.revision ?? null);
   const stored = await db.dungeons.get(state().dungeon.id);
   assert.ok(stored);
   assert.ok(!/"(?:route|points|segments|path|waypoints)"\s*:/.test(JSON.stringify(stored)));

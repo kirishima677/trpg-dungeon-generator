@@ -186,7 +186,7 @@ test('IndexedDB legacy read, update and repeated load preserve stable numbers an
   assert.equal(first.version, SCHEMA_VERSION); assert.deepEqual(first, second);
   assert.deepEqual(first.rooms.map(r => r.information.number), ['01', '02']);
   state().setDungeon(first); state().updateRoomInformation('a', info());
-  await dungeonRepository.saveMainEditorSnapshot(state().dungeon);
+  await dungeonRepository.saveMainEditorSnapshot(state().dungeon, (await dungeonRepository.loadVersioned((state().dungeon).id))?.revision ?? null);
   const loaded = (await dungeonRepository.load(legacy.id))!;
   assert.deepEqual(loaded.rooms[0].information, info()); assert.equal(loaded.rooms[1].information.number, '02');
 });
@@ -244,19 +244,17 @@ test('custom templates and their piece JSON stay independent of room information
   assert.deepEqual(stored.tags, ['material']); assert.doesNotMatch(JSON.stringify(buildPieceExport(stored)), /information|隠し階段/);
 });
 
-test('Markdown saves and stale main-editor saves update separate fields without losing room information', async () => {
+test('sequential versioned Markdown and main-editor saves preserve room information', async () => {
   setup(); state().updateRoomInformation('a', info());
   const initial = { ...state().dungeon, markdown: '# Original' };
   await dungeonRepository.save(initial);
   state().updateRoomInformation('a', info({ name: '宝物庫' }));
-  await Promise.all([
-    dungeonRepository.saveMarkdown(initial.id, '# Latest global scenario', new Date().toISOString()),
-    dungeonRepository.saveMainEditorSnapshot({ ...state().dungeon, markdown: '# stale' }),
-  ]);
+  await dungeonRepository.saveMarkdown(initial.id, '# Latest global scenario', new Date().toISOString(), (await dungeonRepository.loadVersioned(initial.id))?.revision ?? '');
+  await dungeonRepository.saveMainEditorSnapshot({ ...state().dungeon, markdown: '# stale' }, (await dungeonRepository.loadVersioned(({ ...state().dungeon, markdown: '# stale' }).id))?.revision ?? null);
   const loaded = (await dungeonRepository.load(initial.id))!;
   assert.equal(loaded.markdown, '# Latest global scenario');
   assert.equal(loaded.rooms[0].information.name, '宝物庫');
-  await dungeonRepository.saveMarkdown(initial.id, '# Updated again', new Date().toISOString());
+  await dungeonRepository.saveMarkdown(initial.id, '# Updated again', new Date().toISOString(), (await dungeonRepository.loadVersioned(initial.id))?.revision ?? '');
   assert.deepEqual((await dungeonRepository.load(initial.id))!.rooms, loaded.rooms);
 });
 

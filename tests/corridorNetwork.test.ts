@@ -296,7 +296,7 @@ test('JSON, IndexedDB and history contain logical data only and reconstruct the 
   assert.equal(envelope.schemaVersion, SCHEMA_VERSION);
   const imported = parseImport(JSON.parse(JSON.stringify(envelope))).dungeon;
   assert.deepEqual(scene(imported.rooms, imported.connections).network, expected);
-  await dungeonRepository.saveMainEditorSnapshot(before);
+  await dungeonRepository.saveMainEditorSnapshot(before, (await dungeonRepository.loadVersioned((before).id))?.revision ?? null);
   const loaded = await dungeonRepository.load(before.id);
   assert.ok(loaded);
   assert.deepEqual(scene(loaded.rooms, loaded.connections).network, expected);
