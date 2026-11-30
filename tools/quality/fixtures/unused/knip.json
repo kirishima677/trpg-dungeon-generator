@@ -1,0 +1,10 @@
+{
+  "entry": [
+    "src/main.ts",
+    "src/job.worker.ts"
+  ],
+  "project": [
+    "src/**/*.ts"
+  ],
+  "includeEntryExports": true
+}

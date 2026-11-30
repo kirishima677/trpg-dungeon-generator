@@ -1,0 +1,27 @@
+{
+  "checkout": {
+    "repository": "actions/checkout",
+    "tag": "v7.0.1",
+    "sha": "3d3c42e5aac5ba805825da76410c181273ba90b1"
+  },
+  "setup-node": {
+    "repository": "actions/setup-node",
+    "tag": "v7.1.0",
+    "sha": "949feb2413d6458794dcd2491c4babbbce0c15c1"
+  },
+  "setup-python": {
+    "repository": "actions/setup-python",
+    "tag": "v7.1.0",
+    "sha": "6d4fd22b20465ccc0f7354476588e8df7c9ca0e0"
+  },
+  "upload-artifact": {
+    "repository": "actions/upload-artifact",
+    "tag": "v7.0.2",
+    "sha": "cf430e030ddbb5b0abf93d22962f4752f3646cd9"
+  },
+  "codeql": {
+    "repository": "github/codeql-action",
+    "tag": "v4",
+    "sha": "915412ff23e8b7659517e607487dbeae018f2934"
+  }
+}

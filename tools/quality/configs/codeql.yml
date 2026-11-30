@@ -1,0 +1,12 @@
+name: Dungeon production JavaScript and TypeScript
+paths:
+  - src
+paths-ignore:
+  - tools/quality/fixtures
+  - scripts
+  - tests
+  - e2e
+  - node_modules
+  - dist
+queries:
+  - uses: security-and-quality
