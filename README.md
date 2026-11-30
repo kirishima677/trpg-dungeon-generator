@@ -37,6 +37,15 @@ Phase 3.5-01で、Phase 3-11までの全コードベースを監査しました�
 - [監査結果・実測規模・Finding・後続リファクタリング計画](docs/audits/phase-3.5/README.md)
 - [再実行可能な分析ツール・Golden比較手順](docs/development/codebase-audit-tools.md)
 
+## 継続的品質管理
+
+Phase 3.5-02で専用静的解析、品質ゲート、Source Coverage、CI、ADR、文書検証を整備しました。
+
+- 日常確認: `npm run quality:fast`、PR前: `npm run quality:gate`
+- [品質管理・コマンド・導入・移植ガイド](docs/development/quality/README.md)
+- [ADR索引](docs/adr/README.md) / [開発規則](AGENTS.md)
+- [導入結果・検出能力・比較・制約](docs/audits/phase-3.5/quality-02/README.md)
+
 ## Integrated Dungeon Generator
 
 Recipeから全Generatorを順に実行し、失敗原因に応じた再試行と共有予算を管理します。成功済みの上流Planを再利用し、部屋・通路・勢力・Encounter・Entity・Scenarioを含むDungeonDocumentを構築します。生成と保存は別のAPIで、現在編集中のダンジョンを変更しません。

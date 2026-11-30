@@ -457,3 +457,7 @@ Path: `src/components/`。files 99 / SLOC 8190。
 `tests/`はNode Unit/Integration/Oracle、`tests/fixtures/`は入力・reference helper、`e2e/`はPlaywrightと別buildのPreview harness、`scripts/`はsmoke/benchmark/監査CLI、`docs/`はユーザー・実装・監査資料です。ルートのpackage/lock/tsconfig/vite/playwright/index.htmlは実行・build条件を定義します。`public/`と`src/assets/`はstatic assetで、利用候補の精査は別です。
 
 詳細なファイル索引は[metrics.json](../../reports/audit/metrics.json)、Public export構文索引は[symbols.json](../../reports/audit/symbols.json)。型参照・テストからの依存も含むため、依存数は利用画面の数ではありません。読解順は[Change Guide](change-guide.md)、全体像は[Architecture Index](README.md)。
+
+## 品質基盤の開発用ディレクトリ
+
+Phase 3.5-02で追加した`scripts/quality`はTool実行・正規化・比較・文書検証、`tools/quality/configs`はプロジェクト設定、`tools/quality/fixtures`は隔離した検出用の正例/負例です。`.github/workflows`と`docs/adr`が継続運用を支えます。上記のProduction分類と基準数値へ混入させません。[品質基盤の案内](../development/quality/README.md)を参照してください。

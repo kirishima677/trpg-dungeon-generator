@@ -1,6 +1,6 @@
 # テスト構造と品質の読み方
 
-対象: 現行実装。調査基準: `211d221`（2026-11-30）。改善は[監査計画](../audits/phase-3.5/refactoring-roadmap.md)へ分離しています。
+対象: 現行実装。過去の件数・時間は`211d221`（2026-11-30）の監査値。品質運用はPhase 3.5-02で追記。改善は[監査計画](../audits/phase-3.5/refactoring-roadmap.md)へ分離しています。
 
 `package.json`の`test`はtsxとNode test runnerで`tests/*.test.ts`を実行します。Unit/Integration/Oracleを同じコマンドで実行し、専用のunit/integration scriptはありません。E2EはPlaywrightの別コマンドです。ソース上の宣言数とparameterized testの実行件数を混同しません。基準時点はNodeテスト1,287件、E2E4件。集計の再実行値は[実行結果](../../reports/audit/test-results.json)を優先します。
 
@@ -33,9 +33,9 @@ flowchart TD
 
 Nodeはテストファイル間を既定の並列で実行します。遅いテストには固定100 Seedを走査するOracle群があり、単純な1ファイル所要時間の和が全体時間にはなりません。テスト時間は[baseline](../../reports/audit/baseline-manifest.json)、上位は[test-results](../../reports/audit/test-results.json)へ記録しました。
 
-既存にCoverage専用scriptはありません。Native Node coverageを監査で実行したところ、tsx/Workerのmodule URLが同じsource pathへ重複して集約されました。**そのままの分母を使ったBranch Coverageは採用しません。** authored sourceのStatement/Branch/Function/Line coverageは未確定(null)とし、raw計測と欠測ファイルを[coverage](../../reports/audit/coverage.json)へ保存しています。Nodeの対象にE2Eのブラウザ実行は含みません。
+Phase 3.5-02では`analyze:coverage`で、元TS/TSXをIstanbulでinstrumentしてから実行用へ変換します。337 Sourceを空counterで初期化し、未実行Sourceを含め、同一pathをmergeします。前工程のNative重複URLやc8/tsxのhelper分母は正式率へ採用しません。[Coverageの定義と制約](../development/quality/concepts/coverage.md)を参照してください。E2Eは無条件mergeしません。
 
-基準時点にリポジトリ管理のCI workflowはありません。`tsc -b`の対象はsrcとvite configで、tests/scripts/e2eを網羅しません。監査ツール用のテスト追加は許容範囲ですが、既存テストの期待値や除外を今回変更していません。
+`quality:gate`とGitHub Actionsで型・Lint・依存・Unit/Integration/E2E・互換性・105 Golden・公開分離・Build・文書を確認します。全TS scopeの既存診断は個別Baselineに限定し、新しい診断を検出します。既存期待値は変更しません。[Quality Gate](../development/quality/quality-gates.md)と[CI設定の実有効化](../development/quality/ci-workflows.md)は別に確認します。
 
 コード: [package.json](../../package.json)、[playwright config](../../playwright.config.ts)、[fixtures](../../tests/fixtures)、[baseline runner](../../scripts/audit/baseline.ts)、[独立oracle例](../../tests/corridorGenerationOracle.test.ts)。
 

@@ -25,3 +25,5 @@
 各Generatorの既存詳細ガイドを再利用しており、同じAPI説明を別資料へ全面コピーしていません。今回追加した資料と既存資料の対応はGeneration索引と監査の完了条件対応表を参照してください。
 
 関連: [Architecture索引](README.md) / [制約](../audits/phase-3.5/limitations.md)。
+
+品質の継続運用は[Quality Guide](../development/quality/README.md)、設計判断は[ADR](../adr/README.md)、改訂された工程は[Phase 3.5計画](../development/quality/phase-3.5-roadmap.md)を参照してください。
