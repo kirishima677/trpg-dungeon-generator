@@ -2,7 +2,7 @@
 
 基準master: `0894a98`。修正は`eafa189`と`5f81e30`。原因と修正前失敗は[調査記録](lost-update-investigation.md)、方式は[ADR-0019](../../adr/0019-document-optimistic-concurrency.md)、現行契約は[Document保存](../../architecture/document-persistence.md)、操作は[利用者ガイド](../../document-conflicts.md)。
 
-ローカルの必須ゲート・実ブラウザ・105 Golden比較は成功。GitHub CIはpush後に別途記録する。機械可読の[検証記録](../../../reports/quality/lost-update/verification.json)、[前後比較](../../../reports/quality/lost-update/comparison.json)、[変更ファイルCoverage](../../../reports/quality/lost-update/changed-file-coverage.json)を併記する。
+ローカルの必須ゲート・実ブラウザ・105 Golden比較は成功。[GitHub CI](https://github.com/kirishima677/trpg-dungeon-generator/actions/runs/46522907344)も全7job成功。機械可読の[検証記録](../../../reports/quality/lost-update/verification.json)、[前後比較](../../../reports/quality/lost-update/comparison.json)、[変更ファイルCoverage](../../../reports/quality/lost-update/changed-file-coverage.json)を併記する。
 
 ## 変更範囲
 
@@ -50,7 +50,7 @@ macOS arm64、Node v26.13.1、TypeScript 6.0.3。時間は単発wall測定でcac
 
 SLOCは同じ監査ToolでGit blobを計測し、空行・コメントだけの行を除外する。Test SourceはE2Eを含みFixtureを除く。Beforeは`0894a98`、Afterのcode/testは`c48a327`。CoverageのProvider/版と計測条件は同じで、元Sourceが337→343、分岐分母が11,766→11,951に変わる。分母の違いを含む全体率をそのまま示し、Branch率の低下を隠さない。
 
-新規指摘は0。既存ESLint 16件が関連保存／通知コードの修正に伴い解消し、未解消はESLint 2,773、型59、Markdown 102の合計2,934件。初回2,950件のBaselineは書き換えていない。型59件は既存tests/旧scriptの診断であり、全testの型がcleanとは報告しない。Semgrep 32、CodeQL 226は未確定候補として継続し、開発依存を含むnpm監査の既存9件も一括修正していない。
+必須ゲート対象の新規指摘は0。既存ESLint 16件が関連保存／通知コードの修正に伴い解消し、未解消はESLint 2,773、型59、Markdown 102の合計2,934件。初回2,950件のBaselineは書き換えていない。型59件は既存tests/旧scriptの診断であり、全testの型がcleanとは報告しない。Semgrep 32、CodeQL 226は未確定候補として継続し、開発依存を含むnpm監査の既存9件も一括修正していない。
 
 ## 変更箇所のCoverageと未到達分岐
 
@@ -71,6 +71,12 @@ MarkdownEditorWindow、SavedDungeonWindow、全体EditorはNode計測0%のまま
 ## 調査事例とFinding
 
 [対応状態](finding-status.md)へAUDIT-001のID、修正commit、検証、残存制約を記録し、元の監査Findingは保存した。[調査記録](lost-update-investigation.md)では仮説・反証、旧writerの追加発見、有効だったTool、Skill候補の責務と再利用前の課題を整理した。汎用Skill自体は一事例から作成していない。
+
+## GitHub CI
+
+実装・資料commit `79ad18aee64c9613bdfc274832ac443740bf2c0e`の[実行](https://github.com/kirishima677/trpg-dungeon-generator/actions/runs/46522907344)でcode/tests/regression/build/browser/docsと集約Quality Gateの全7jobが成功した。Linux/Chromiumでも確認済み。各groupのArtifactを14日保存し、[remote manifest](../../../reports/quality/lost-update/remote-ci.json)へjob・所要時間・Artifact・対象SHAを記録した。
+
+この証拠を追加する後続commitは別のCIで検証する。masterの既存Required Check設定は維持し、Repository設定は今回変更していない。PR作成・マージは利用者の担当である。
 
 ## 制約
 

@@ -1367,9 +1367,14 @@
       "unchanged": true
     }
   },
-  "remote": "pending push",
+  "remote": {
+    "status": "success",
+    "verifiedCommit": "79ad18aee64c9613bdfc274832ac443740bf2c0e",
+    "runUrl": "https://github.com/kirishima677/trpg-dungeon-generator/actions/runs/46522907344",
+    "manifest": "reports/quality/lost-update/remote-ci.json"
+  },
   "limitations": [
-    "Chromium/macOS local; remote Linux recorded separately after push",
+    "Chromium verified on local macOS and GitHub Linux; Safari/WebKit and Firefox untested",
     "Safari/WebKit and Firefox not run",
     "No peak/retained heap or large-scale throughput measurement",
     "Old code may recreate legacy store; it cannot overwrite the canonical store, and legacy drafts require Export recovery",
