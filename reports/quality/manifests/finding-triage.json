@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "status": "sampled triage; not a claim that all automated candidates were reviewed",
+  "items": [
+    {
+      "id": "QUALITY-001",
+      "kind": "tool-limitation",
+      "state": "mitigated",
+      "subject": "dependency-cruiser Worker new-URL edge gap",
+      "evidence": "negative fixture plus supplemental worker-edges resolver",
+      "related": [
+        "AUDIT-006"
+      ],
+      "followUp": "Retain both fixture and independent AST extraction on Tool upgrades"
+    },
+    {
+      "id": "QUALITY-002",
+      "kind": "measurement-definition",
+      "state": "resolved-for-node-authored-coverage",
+      "subject": "Native duplicate URLs and c8 helper denominators",
+      "evidence": "coverage-provider-evaluation.json and exact 50% fixture",
+      "related": [
+        "AUDIT-005"
+      ],
+      "followUp": "Browser/worker merging requires separate validated provider"
+    },
+    {
+      "id": "QUALITY-003",
+      "kind": "tool-compatibility",
+      "state": "mitigated",
+      "subject": "Madge8 piped JSON truncated on Node26; TypeScript peer range5",
+      "evidence": "API full graph and runtime/type-cycle fixtures",
+      "related": [],
+      "followUp": "Supplemental only; re-evaluate peer and output behavior when upgrading"
+    },
+    {
+      "id": "QUALITY-004",
+      "kind": "legacy-diagnostics",
+      "state": "baseline-unresolved",
+      "subject": "59 additional TS diagnostics and existing mandatory-rule lint/102 Markdown",
+      "evidence": "quality-baseline.json exact identities and section-aware Markdown context",
+      "related": [
+        "AUDIT-007",
+        "AUDIT-009"
+      ],
+      "followUp": "Resolve individually in Phase3.5-07; React act void typing is a sampled false-positive candidate, not all candidates"
+    },
+    {
+      "id": "QUALITY-005",
+      "kind": "dependency-advisory",
+      "state": "untriaged-advisory",
+      "subject": "9 npm advisories with development dependencies included; production-only0",
+      "evidence": "security-summary.json, include=dev and explicit production-only command",
+      "related": [],
+      "followUp": "Assess affected dependency path/reachability; targeted tool updates separately, no audit fix force"
+    },
+    {
+      "id": "QUALITY-006",
+      "kind": "tool-isolation",
+      "state": "resolved",
+      "subject": "Vite build leaked NODE_ENV into subsequent package audit scope",
+      "evidence": "real build environment-restoration regression and explicit npm include=dev",
+      "related": [],
+      "followUp": "Keep environment regression test; changes in Tool scope must remain visible"
+    },
+    {
+      "id": "QUALITY-007",
+      "kind": "security-detector-limit",
+      "state": "documented",
+      "subject": "CodeQL isolated DOM flow not detected, eval flow detected; Semgrep sanitizer calibration",
+      "evidence": "19-case tool-verification and native SARIF",
+      "related": [
+        "AUDIT-012"
+      ],
+      "followUp": "Static scans do not replace independent GM/Player sentinel tests"
+    }
+  ]
+}

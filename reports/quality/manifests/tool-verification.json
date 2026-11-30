@@ -1,0 +1,551 @@
+{
+  "schemaVersion": 1,
+  "commit": "7403d0cdf12e7fe976101d6bb586f8c5561be986",
+  "measuredAt": "2026-11-30T17:34:44.287Z",
+  "mode": "full",
+  "elapsedMs": 16043.05875,
+  "fixtures": [
+    {
+      "id": "typescript-positive",
+      "expected": "no diagnostic",
+      "status": "passed",
+      "elapsedMs": 156.65162499999997,
+      "evidence": {
+        "exitCode": 0
+      }
+    },
+    {
+      "id": "typescript-negative",
+      "expected": "assignment/null/argument/return errors",
+      "status": "passed",
+      "elapsedMs": 164.99349999999998,
+      "evidence": {
+        "exitCode": 2,
+        "diagnostics": [
+          "src/main.ts(1,14): error TS2322: Type 'string' is not assignable to type 'number'.",
+          "src/main.ts(2,14): error TS2322: Type 'null' is not assignable to type 'string'.",
+          "src/main.ts(3,40): error TS2322: Type 'number' is not assignable to type 'string'.",
+          "src/main.ts(4,3): error TS2345: Argument of type 'string' is not assignable to parameter of type 'number'.",
+          "src/main.ts(5,26): error TS7006: Parameter 'value' implicitly has an 'any' type."
+        ]
+      }
+    },
+    {
+      "id": "eslint-positive",
+      "expected": "valid typed code passes",
+      "status": "passed",
+      "elapsedMs": 988.781833,
+      "evidence": {
+        "exitCode": 0
+      }
+    },
+    {
+      "id": "eslint-negative",
+      "expected": "floating/misused promise and incomplete switch",
+      "status": "passed",
+      "elapsedMs": 537.709042,
+      "evidence": {
+        "exitCode": 1,
+        "rules": [
+          "@typescript-eslint/no-floating-promises",
+          "@typescript-eslint/no-misused-promises",
+          "@typescript-eslint/switch-exhaustiveness-check",
+          "@typescript-eslint/no-explicit-any",
+          "@typescript-eslint/no-unsafe-assignment",
+          "@typescript-eslint/no-unsafe-return",
+          "react-hooks/rules-of-hooks"
+        ]
+      }
+    },
+    {
+      "id": "dependency-negative",
+      "expected": "forbidden layer, unresolved alias-aware edge, runtime/barrel cycle",
+      "status": "passed",
+      "elapsedMs": 0.08441700000003038,
+      "evidence": {
+        "rules": [
+          "domain-no-infrastructure",
+          "domain-no-infrastructure",
+          "no-unresolved"
+        ],
+        "runtimeCycles": [
+          {
+            "type": "cycle",
+            "from": "src/barrel-a.ts",
+            "to": "src/barrel-b.ts",
+            "unresolvedTo": "./barrel-b",
+            "dependencyTypes": [
+              "local",
+              "export"
+            ],
+            "rule": {
+              "severity": "error",
+              "name": "no-runtime-cycle"
+            },
+            "cycle": [
+              {
+                "name": "src/barrel-b.ts",
+                "dependencyTypes": [
+                  "local",
+                  "export"
+                ]
+              },
+              {
+                "name": "src/barrel-a.ts",
+                "dependencyTypes": [
+                  "local",
+                  "export"
+                ]
+              }
+            ]
+          },
+          {
+            "type": "cycle",
+            "from": "src/model/a.ts",
+            "to": "src/model/b.ts",
+            "unresolvedTo": "./b",
+            "dependencyTypes": [
+              "local",
+              "import"
+            ],
+            "rule": {
+              "severity": "error",
+              "name": "no-runtime-cycle"
+            },
+            "cycle": [
+              {
+                "name": "src/model/b.ts",
+                "dependencyTypes": [
+                  "local",
+                  "import"
+                ]
+              },
+              {
+                "name": "src/model/a.ts",
+                "dependencyTypes": [
+                  "local",
+                  "import"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "dependency-type-dynamic-worker",
+      "expected": "types visible and removed from runtime; dynamic/Worker status recorded",
+      "status": "passed",
+      "elapsedMs": 0.05024999999977808,
+      "evidence": {
+        "combinedEdges": 12,
+        "runtimeEdges": 9,
+        "typeEdges": 3,
+        "workerDetected": false,
+        "limitation": "new URL is not guaranteed to be understood by both graph tools; Worker entry and custom AST audit provide independent coverage"
+      }
+    },
+    {
+      "id": "dependency-positive",
+      "expected": "valid dependency passes",
+      "status": "passed",
+      "elapsedMs": 306.9868749999996,
+      "evidence": {
+        "exitCode": 0
+      }
+    },
+    {
+      "id": "documents-positive",
+      "expected": "valid link and Mermaid pass",
+      "status": "passed",
+      "elapsedMs": 239.95558299999993,
+      "evidence": {
+        "documents": 1,
+        "links": 1,
+        "diagrams": 1,
+        "references": 0,
+        "adrs": 0
+      }
+    },
+    {
+      "id": "documents-negative",
+      "expected": "missing link, Mermaid and file reference fail",
+      "status": "passed",
+      "elapsedMs": 2.449167000000216,
+      "evidence": {
+        "rules": [
+          "broken-relative-link",
+          "invalid-mermaid",
+          "missing-code-file"
+        ]
+      }
+    },
+    {
+      "id": "worker-supplement",
+      "expected": "new-URL Worker edge recovered by independent AST resolver",
+      "status": "passed",
+      "elapsedMs": 6.254582999999911,
+      "evidence": {
+        "edges": [
+          {
+            "from": "src/main.ts",
+            "to": "src/job.worker.ts",
+            "specifier": "./job.worker.ts",
+            "typeOnly": false,
+            "dynamic": true,
+            "types": [
+              "worker-url"
+            ],
+            "line": 3,
+            "unresolved": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "document-symbols",
+      "expected": "export symbol exists; missing symbol fails",
+      "status": "passed",
+      "elapsedMs": 110.73775000000023,
+      "evidence": {
+        "references": 2,
+        "failures": 1
+      }
+    },
+    {
+      "id": "adr-positive-negative",
+      "expected": "valid structure/index; duplicate ID and missing metadata/section/reference fail",
+      "status": "passed",
+      "elapsedMs": 2.2763340000001335,
+      "evidence": {
+        "rules": [
+          "adr-status",
+          "adr-section",
+          "adr-duplicate-id",
+          "adr-index",
+          "adr-supersedes"
+        ]
+      }
+    },
+    {
+      "id": "madge-dependencies",
+      "expected": "independent runtime and type cycle detector compared with dependency-cruiser",
+      "status": "passed",
+      "elapsedMs": 87.90312499999982,
+      "evidence": {
+        "combinedCycles": [
+          [
+            "barrel-a.ts",
+            "barrel-b.ts"
+          ],
+          [
+            "model/a.ts",
+            "model/b.ts"
+          ],
+          [
+            "model/types-b.ts",
+            "model/types-a.ts"
+          ]
+        ],
+        "runtimeCycles": [
+          [
+            "barrel-a.ts",
+            "barrel-b.ts"
+          ],
+          [
+            "model/a.ts",
+            "model/b.ts"
+          ]
+        ],
+        "warnings": {
+          "skipped": [
+            "./does-not-exist"
+          ]
+        }
+      }
+    },
+    {
+      "id": "complexity",
+      "expected": "flat and nested same CC, distinct cognitive",
+      "status": "passed",
+      "elapsedMs": 463.7919999999999,
+      "evidence": {
+        "cyclomatic": [
+          {
+            "line": 1,
+            "message": "Function 'simple' has a complexity of 1. Maximum allowed is 0."
+          },
+          {
+            "line": 2,
+            "message": "Function 'flat' has a complexity of 3. Maximum allowed is 0."
+          },
+          {
+            "line": 3,
+            "message": "Function 'nested' has a complexity of 3. Maximum allowed is 0."
+          },
+          {
+            "line": 4,
+            "message": "Function 'boolean' has a complexity of 3. Maximum allowed is 0."
+          }
+        ],
+        "cognitive": [
+          {
+            "line": 2,
+            "message": "Refactor this function to reduce its Cognitive Complexity from 2 to the 0 allowed."
+          },
+          {
+            "line": 3,
+            "message": "Refactor this function to reduce its Cognitive Complexity from 3 to the 0 allowed."
+          },
+          {
+            "line": 4,
+            "message": "Refactor this function to reduce its Cognitive Complexity from 1 to the 0 allowed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "unused",
+      "expected": "orphan and unused export detected; dynamic/worker files retained",
+      "status": "passed",
+      "elapsedMs": 193.6404580000003,
+      "evidence": {
+        "issues": [
+          {
+            "file": "src/orphan.ts",
+            "binaries": [],
+            "catalog": [],
+            "catalogReferences": [],
+            "dependencies": [],
+            "devDependencies": [],
+            "duplicates": [],
+            "enumMembers": [],
+            "exports": [],
+            "files": [
+              {
+                "name": "src/orphan.ts"
+              }
+            ],
+            "namespaceMembers": [],
+            "optionalPeerDependencies": [],
+            "subpaths": [],
+            "types": [],
+            "unlisted": [],
+            "unresolved": []
+          },
+          {
+            "file": "src/job.worker.ts",
+            "binaries": [],
+            "catalog": [],
+            "catalogReferences": [],
+            "dependencies": [],
+            "devDependencies": [],
+            "duplicates": [],
+            "enumMembers": [],
+            "exports": [
+              {
+                "name": "worker",
+                "line": 1,
+                "col": 14,
+                "pos": 13
+              }
+            ],
+            "files": [],
+            "namespaceMembers": [],
+            "optionalPeerDependencies": [],
+            "subpaths": [],
+            "types": [],
+            "unlisted": [],
+            "unresolved": []
+          },
+          {
+            "file": "src/lib.ts",
+            "binaries": [],
+            "catalog": [],
+            "catalogReferences": [],
+            "dependencies": [],
+            "devDependencies": [],
+            "duplicates": [],
+            "enumMembers": [],
+            "exports": [
+              {
+                "name": "unused",
+                "line": 2,
+                "col": 14,
+                "pos": 36
+              }
+            ],
+            "files": [],
+            "namespaceMembers": [],
+            "optionalPeerDependencies": [],
+            "subpaths": [],
+            "types": [],
+            "unlisted": [],
+            "unresolved": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "duplicates",
+      "expected": "above-threshold exact/spacing/comment clones; small clone omitted",
+      "status": "passed",
+      "elapsedMs": 65.64687499999945,
+      "evidence": {
+        "statistics": {
+          "detectionDate": "2026-11-30T17:34:32.272Z",
+          "formats": {
+            "typescript": {
+              "clones": 3,
+              "duplicatedLines": 63,
+              "duplicatedTokens": 423,
+              "lines": 106,
+              "newClones": 0,
+              "newDuplicatedLines": 0,
+              "percentage": 59.43396226415094,
+              "percentageTokens": 60,
+              "sources": 5,
+              "tokens": 705
+            }
+          },
+          "total": {
+            "clones": 3,
+            "duplicatedLines": 63,
+            "duplicatedTokens": 423,
+            "lines": 106,
+            "newClones": 0,
+            "newDuplicatedLines": 0,
+            "percentage": 59.43396226415094,
+            "percentageTokens": 60,
+            "sources": 5,
+            "tokens": 705
+          }
+        },
+        "pairs": [
+          [
+            "a.ts",
+            "b.ts"
+          ],
+          [
+            "a.ts",
+            "comment.ts"
+          ],
+          [
+            "a.ts",
+            "space.ts"
+          ]
+        ],
+        "limitation": "identifier-renamed and near-miss behavior is measured, not assumed from exact-match rate"
+      }
+    },
+    {
+      "id": "coverage",
+      "expected": "hand-calculated original-source counters including unseen module",
+      "status": "passed",
+      "elapsedMs": 226.53954199999953,
+      "evidence": {
+        "totals": {
+          "lines": {
+            "total": 6,
+            "covered": 3,
+            "skipped": 0,
+            "pct": 50
+          },
+          "statements": {
+            "total": 6,
+            "covered": 3,
+            "skipped": 0,
+            "pct": 50
+          },
+          "functions": {
+            "total": 4,
+            "covered": 2,
+            "skipped": 0,
+            "pct": 50
+          },
+          "branches": {
+            "total": 2,
+            "covered": 1,
+            "skipped": 0,
+            "pct": 50
+          },
+          "branchesTrue": {
+            "total": 0,
+            "covered": 0,
+            "skipped": 0,
+            "pct": "Unknown"
+          }
+        },
+        "paths": [
+          "tools/quality/fixtures/coverage/source.ts",
+          "tools/quality/fixtures/coverage/alias.ts",
+          "tools/quality/fixtures/coverage/unseen.ts"
+        ],
+        "provider": "Istanbul AST before TypeScript lowering"
+      }
+    },
+    {
+      "id": "security",
+      "expected": "unsafe taint, safe sanitizer, eval, non-determinism",
+      "status": "passed",
+      "elapsedMs": 1705.4626670000007,
+      "evidence": {
+        "rules": [
+          {
+            "rule": "tools.quality.configs.generator-no-random",
+            "line": 1,
+            "path": "tools/quality/fixtures/security/generator/main.ts"
+          },
+          {
+            "rule": "tools.quality.configs.generator-no-random",
+            "line": 1,
+            "path": "tools/quality/fixtures/security/generator/main.ts"
+          },
+          {
+            "rule": "tools.quality.configs.html-injection-candidate",
+            "line": 4,
+            "path": "tools/quality/fixtures/security/src/main.ts"
+          },
+          {
+            "rule": "tools.quality.configs.unsafe-html-flow",
+            "line": 4,
+            "path": "tools/quality/fixtures/security/src/main.ts"
+          },
+          {
+            "rule": "tools.quality.configs.html-injection-candidate",
+            "line": 5,
+            "path": "tools/quality/fixtures/security/src/main.ts"
+          },
+          {
+            "rule": "tools.quality.configs.javascript-url",
+            "line": 6,
+            "path": "tools/quality/fixtures/security/src/main.ts"
+          },
+          {
+            "rule": "tools.quality.configs.dynamic-evaluation",
+            "line": 7,
+            "path": "tools/quality/fixtures/security/src/main.ts"
+          }
+        ]
+      }
+    },
+    {
+      "id": "codeql-security",
+      "expected": "Code injection detected; DOM/Generator-policy limits recorded",
+      "status": "passed",
+      "elapsedMs": 10075.068417,
+      "evidence": {
+        "results": [
+          {
+            "rule": "js/code-injection",
+            "line": 7
+          }
+        ],
+        "knownMiss": "DOM assignment in this isolated declaration-only fixture was not detected; sanitized case is not proof of sanitizer modeling",
+        "unsupported": "Generator determinism policy is checked by local Semgrep rules, not the standard CodeQL suite",
+        "elapsedMs": 10074.330082999997
+      }
+    }
+  ],
+  "passed": true
+}

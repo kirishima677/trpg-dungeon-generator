@@ -1,0 +1,117 @@
+{
+  "eslintProductionCC": {
+    "count": 4271,
+    "mean": 2.7904472020604074,
+    "median": 1.0,
+    "p95": 9,
+    "max": 186
+  },
+  "sonarProductionNonzeroCognitive": {
+    "reported": 1369,
+    "max": 125,
+    "allFunctionMean": null,
+    "threshold": 0,
+    "top": [
+      {
+        "path": "src/model/generation/encounters/validation.ts",
+        "symbol": "validateEncounterEntitiesUsingModel",
+        "line": 45,
+        "value": 125
+      },
+      {
+        "path": "src/model/generation/preflight.ts",
+        "symbol": "preflightGeneration",
+        "line": 72,
+        "value": 125
+      },
+      {
+        "path": "src/model/generation/scenario/validation.ts",
+        "symbol": "validateScenarioUsingModel",
+        "line": 50,
+        "value": 105
+      },
+      {
+        "path": "src/model/generation/corridors/network.ts",
+        "symbol": "analyzePhysicalNetwork",
+        "line": 124,
+        "value": 80
+      },
+      {
+        "path": "src/model/generation/placement/debugExport.ts",
+        "symbol": "renderRoomPlacementSvg",
+        "line": 22,
+        "value": 73
+      },
+      {
+        "path": "src/model/generation/graph/model.ts",
+        "symbol": "buildGraphModel",
+        "line": 48,
+        "value": 69
+      },
+      {
+        "path": "src/model/generation/composition/feasibility.ts",
+        "symbol": "evaluateComposition",
+        "line": 25,
+        "value": 67
+      },
+      {
+        "path": "src/model/generation/encounters/search.ts",
+        "symbol": "generateEncounterEntities",
+        "line": 325,
+        "value": 65
+      },
+      {
+        "path": "src/model/generation/corridors/debugExport.ts",
+        "symbol": "renderCorridorDebugSvg",
+        "line": 24,
+        "value": 62
+      },
+      {
+        "path": "src/model/generation/composition/candidates.ts",
+        "symbol": "buildCompositionCandidates",
+        "line": 71,
+        "value": 56
+      },
+      {
+        "path": "src/model/generation/composition/generator.ts",
+        "symbol": "generateRoomComposition",
+        "line": 35,
+        "value": 55
+      },
+      {
+        "path": "src/model/generation/scenario/templates.ts",
+        "symbol": "resolveObjectiveCandidates",
+        "line": 107,
+        "value": 55
+      },
+      {
+        "path": "src/model/generation/scenario/composer.ts",
+        "symbol": "composeScenario",
+        "line": 100,
+        "value": 51
+      },
+      {
+        "path": "src/model/generation/factions/validation.ts",
+        "symbol": "validateFactionsUsingModel",
+        "line": 31,
+        "value": 50
+      },
+      {
+        "path": "src/model/generation/scenario/plan.ts",
+        "symbol": "finalizeScenarioPlan",
+        "line": 16,
+        "value": 47
+      }
+    ]
+  },
+  "customProductionCC": {
+    "count": 4205,
+    "mean": 2.653269916765755,
+    "median": 1,
+    "p90": 5,
+    "p95": 9,
+    "p99": 23,
+    "max": 177
+  },
+  "definitions": "ESLint classic vs custom own-function rule; Sonar threshold0 reports only nonzero functions"
+}

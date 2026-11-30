@@ -1,0 +1,92 @@
+{
+  "semgrep": {
+    "status": "findings-detected",
+    "version": "1.187.0",
+    "findings": 32,
+    "metrics": {
+      "scanned": 337,
+      "errors": []
+    }
+  },
+  "codeql": {
+    "status": "findings-detected",
+    "version": "2.27.6",
+    "findings": 226,
+    "metrics": {
+      "sarif": "codeql.sarif",
+      "results": 226,
+      "phases": {
+        "versionMs": 354.7887080000073,
+        "createMs": 9400.539958000008,
+        "analyzeMs": 13134.390458000009
+      }
+    }
+  },
+  "npm-audit": {
+    "status": "findings-detected",
+    "version": "11.20.0",
+    "findings": 9,
+    "metrics": {
+      "vulnerabilities": {
+        "info": 0,
+        "low": 4,
+        "moderate": 5,
+        "high": 0,
+        "critical": 0,
+        "total": 9
+      },
+      "dependencies": {
+        "prod": 22,
+        "dev": 1041,
+        "optional": 130,
+        "peer": 0,
+        "peerOptional": 0,
+        "total": 1063
+      },
+      "scope": "all-including-dev"
+    }
+  },
+  "productionOnlyNpm": {
+    "exitCode": 0,
+    "data": {
+      "auditReportVersion": 2,
+      "vulnerabilities": {},
+      "metadata": {
+        "vulnerabilities": {
+          "info": 0,
+          "low": 0,
+          "moderate": 0,
+          "high": 0,
+          "critical": 0,
+          "total": 0
+        },
+        "dependencies": {
+          "prod": 22,
+          "dev": 1041,
+          "optional": 130,
+          "peer": 0,
+          "peerOptional": 0,
+          "total": 1063
+        }
+      }
+    },
+    "scope": "production-only, explicitly omit dev"
+  },
+  "codeqlFixture": {
+    "id": "codeql-security",
+    "expected": "Code injection detected; DOM/Generator-policy limits recorded",
+    "status": "passed",
+    "elapsedMs": 10075.068417,
+    "evidence": {
+      "results": [
+        {
+          "rule": "js/code-injection",
+          "line": 7
+        }
+      ],
+      "knownMiss": "DOM assignment in this isolated declaration-only fixture was not detected; sanitized case is not proof of sanitizer modeling",
+      "unsupported": "Generator determinism policy is checked by local Semgrep rules, not the standard CodeQL suite",
+      "elapsedMs": 10074.330082999997
+    }
+  }
+}

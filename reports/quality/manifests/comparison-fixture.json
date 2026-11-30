@@ -1,0 +1,51 @@
+{
+  "scope": "isolated report-model fixture; no product files changed",
+  "result": {
+    "comparable": true,
+    "changedMetrics": [
+      {
+        "path": "fixture.value",
+        "before": 10,
+        "after": 11,
+        "delta": 1
+      }
+    ],
+    "reason": null,
+    "findings": [
+      {
+        "fingerprint": "new",
+        "gate": "mandatory",
+        "severity": "high",
+        "baselineStatus": "new"
+      }
+    ],
+    "resolved": [
+      {
+        "fingerprint": "old",
+        "gate": "mandatory",
+        "severity": "high",
+        "baselineStatus": "resolved"
+      }
+    ],
+    "changedSeverity": [],
+    "metrics": {
+      "before": [
+        {
+          "id": "fixture",
+          "metrics": {
+            "value": 10
+          }
+        }
+      ],
+      "after": [
+        {
+          "id": "fixture",
+          "metrics": {
+            "value": 11
+          }
+        }
+      ]
+    },
+    "timingEnvironmentEqual": true
+  }
+}

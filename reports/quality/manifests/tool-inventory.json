@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "recordedOn": "2026-12-01",
+  "source": "installed npm package metadata and actual CLI probes; license metadata is an inventory, not a legal determination",
+  "tools": [
+    {
+      "name": "typescript",
+      "version": "6.0.3",
+      "license": "Apache-2.0",
+      "distribution": "https://github.com/microsoft/TypeScript.git",
+      "mode": "Mandatory",
+      "config": "tsconfig*.json",
+      "command": "quality:gate"
+    },
+    {
+      "name": "oxlint",
+      "version": "1.74.0",
+      "license": "MIT",
+      "distribution": "git+https://github.com/oxc-project/oxc",
+      "mode": "Mandatory",
+      "config": ".oxlintrc.json",
+      "command": "lint"
+    },
+    {
+      "name": "eslint",
+      "version": "10.16.0",
+      "license": "MIT",
+      "distribution": "eslint/eslint",
+      "mode": "Mandatory",
+      "config": "eslint.config.mjs",
+      "command": "quality:gate"
+    },
+    {
+      "name": "typescript-eslint",
+      "version": "8.74.0",
+      "license": "MIT",
+      "distribution": "https://github.com/typescript-eslint/typescript-eslint.git",
+      "mode": "Mandatory/advisory",
+      "config": "eslint.config.mjs",
+      "command": "quality:gate"
+    },
+    {
+      "name": "eslint-plugin-react-hooks",
+      "version": "7.1.1",
+      "license": "MIT",
+      "distribution": "https://github.com/facebook/react.git",
+      "mode": "Mandatory/advisory",
+      "config": "eslint.config.mjs",
+      "command": "quality:gate"
+    },
+    {
+      "name": "dependency-cruiser",
+      "version": "18.9.0",
+      "license": "MIT",
+      "distribution": "git+https://github.com/sverweij/dependency-cruiser.git",
+      "mode": "Mandatory",
+      "config": "tools/quality/configs/dependencies.mjs",
+      "command": "analyze:dependencies"
+    },
+    {
+      "name": "madge",
+      "version": "8.0.0",
+      "license": "MIT",
+      "distribution": "git://github.com/pahen/madge",
+      "mode": "Supplemental",
+      "config": "adapter options",
+      "command": "analyze:madge"
+    },
+    {
+      "name": "knip",
+      "version": "6.49.0",
+      "license": "ISC",
+      "distribution": "git+https://github.com/webpro-nl/knip.git",
+      "mode": "Advisory",
+      "config": "tools/quality/configs/knip.json",
+      "command": "analyze:unused"
+    },
+    {
+      "name": "jscpd",
+      "version": "5.4.3",
+      "license": "MIT",
+      "distribution": "git+https://github.com/kucherenko/jscpd.git",
+      "mode": "Advisory",
+      "config": "adapter min50token/min5line/weak",
+      "command": "analyze:duplicates"
+    },
+    {
+      "name": "eslint-plugin-sonarjs",
+      "version": "4.2.3",
+      "license": "LGPL-3.0-only",
+      "distribution": "git+https://github.com/SonarSource/SonarJS.git",
+      "mode": "Advisory",
+      "config": "tools/quality/configs/complexity.mjs",
+      "command": "analyze:cognitive"
+    },
+    {
+      "name": "c8",
+      "version": "12.0.0",
+      "license": "ISC",
+      "distribution": "git@github.com:bcoe/c8.git",
+      "mode": "Experimental",
+      "config": "[.c8rc.json](../../../.c8rc.json)",
+      "command": "fixture experiment"
+    },
+    {
+      "name": "istanbul-lib-instrument",
+      "version": "6.0.3",
+      "license": "BSD-3-Clause",
+      "distribution": "git+ssh://git@github.com/istanbuljs/istanbuljs.git",
+      "mode": "Recommended Optional",
+      "config": "scripts/quality/coverage-register.mjs",
+      "command": "analyze:coverage"
+    },
+    {
+      "name": "esbuild",
+      "version": "0.28.2",
+      "license": "MIT",
+      "distribution": "git+https://github.com/evanw/esbuild.git",
+      "mode": "Coverage support",
+      "config": "audit loader options",
+      "command": "analyze:coverage"
+    },
+    {
+      "name": "rollup-plugin-visualizer",
+      "version": "7.3.0",
+      "license": "MIT",
+      "distribution": "git@github.com:btd/rollup-plugin-visualizer.git",
+      "mode": "Metrics",
+      "config": "analysis build options",
+      "command": "analyze:bundle"
+    },
+    {
+      "name": "markdownlint-cli2",
+      "version": "0.24.2",
+      "license": "MIT",
+      "distribution": "github:DavidAnson/markdownlint-cli2",
+      "mode": "Mandatory ratchet",
+      "config": "tools/quality/configs/markdownlint.mjs",
+      "command": "docs:lint"
+    },
+    {
+      "name": "textlint",
+      "version": "16.1.4",
+      "license": "MIT",
+      "distribution": "https://github.com/textlint/textlint.git",
+      "mode": "Advisory",
+      "config": ".textlintrc.json",
+      "command": "docs:textlint"
+    },
+    {
+      "name": "textlint-rule-preset-ja-technical-writing",
+      "version": "12.1.0",
+      "license": "MIT",
+      "distribution": "git+https://github.com/textlint-ja/textlint-rule-preset-ja-technical-writing.git",
+      "mode": "Advisory",
+      "config": ".textlintrc.json",
+      "command": "docs:textlint"
+    },
+    {
+      "name": "mermaid",
+      "version": "12.4.0",
+      "license": "MIT",
+      "distribution": "https://github.com/mermaid-js/mermaid",
+      "mode": "Mandatory",
+      "config": "documents.mjs parser",
+      "command": "docs:mermaid"
+    },
+    {
+      "name": "github-slugger",
+      "version": "2.0.0",
+      "license": "ISC",
+      "distribution": "https://github.com/Flet/github-slugger.git",
+      "mode": "Mandatory support",
+      "config": "documents.mjs anchors",
+      "command": "docs:links"
+    },
+    {
+      "name": "yaml",
+      "version": "2.9.1",
+      "license": "ISC",
+      "distribution": "github:eemeli/yaml",
+      "mode": "Mandatory support",
+      "config": "workflows.mjs",
+      "command": "docs:check"
+    },
+    {
+      "name": "Semgrep CE",
+      "version": "1.187.0",
+      "license": "CE engine LGPL-2.1; Registry rules have separate terms",
+      "mode": "Advisory",
+      "config": "tools/quality/configs/semgrep.yml",
+      "command": "analyze:semgrep"
+    },
+    {
+      "name": "CodeQL",
+      "version": "2.27.6",
+      "license": "GitHub CodeQL Terms; this repository is public",
+      "mode": "Advisory",
+      "config": "tools/quality/configs/codeql.yml",
+      "command": "analyze:codeql"
+    },
+    {
+      "name": "cloc",
+      "version": "2.10",
+      "license": "GPL-2.0",
+      "mode": "Supplemental",
+      "config": "tracked scope file list",
+      "command": "analyze:loc"
+    },
+    {
+      "name": "tokei",
+      "version": "15.0.0",
+      "license": "MIT OR Apache-2.0",
+      "mode": "Supplemental",
+      "config": "tracked scope file list",
+      "command": "analyze:loc"
+    },
+    {
+      "name": "lychee",
+      "version": "0.24.2",
+      "license": "MIT OR Apache-2.0",
+      "mode": "Advisory",
+      "config": "wrapper https/http only",
+      "command": "docs:external-links"
+    }
+  ]
+}

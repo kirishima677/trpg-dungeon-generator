@@ -1,0 +1,186 @@
+{
+  "customBaselineCommit": "211d2218f24e4244bb0134c2b7437443150abf3f",
+  "productionUnchanged": true,
+  "customRuntimeScc": [],
+  "customTypeScc": [
+    [
+      "src/model/dungeonTheme.ts",
+      "src/model/encounter/resolver.ts",
+      "src/model/encounter/state.ts",
+      "src/model/encounter/template.ts",
+      "src/model/faction.ts",
+      "src/model/factionState.ts",
+      "src/model/roomTheme.ts",
+      "src/model/themeSelection.ts",
+      "src/model/types.ts"
+    ],
+    [
+      "src/publishing/scenario/encounterGuide.ts",
+      "src/publishing/scenario/entityGuide.ts",
+      "src/publishing/scenario/scenarioGuide.ts"
+    ]
+  ],
+  "dedicated": {
+    "modules": 347,
+    "dedicatedEdges": 2080,
+    "workerUrlEdges": 1,
+    "edges": 2081,
+    "typeOnlyEdges": 785,
+    "dynamicEdges": 20,
+    "runtimeScc": [],
+    "typeOnlyScc": [
+      [
+        "src/model/dungeonTheme.ts",
+        "src/model/encounter/resolver.ts",
+        "src/model/encounter/state.ts",
+        "src/model/encounter/template.ts",
+        "src/model/faction.ts",
+        "src/model/factionState.ts",
+        "src/model/roomTheme.ts",
+        "src/model/themeSelection.ts",
+        "src/model/types.ts"
+      ],
+      [
+        "src/publishing/scenario/encounterGuide.ts",
+        "src/publishing/scenario/entityGuide.ts",
+        "src/publishing/scenario/scenarioGuide.ts"
+      ]
+    ],
+    "combinedScc": [
+      [
+        "src/application/generation/generationService.ts",
+        "src/application/generation/transferredCandidate.ts"
+      ],
+      [
+        "src/model/content.ts",
+        "src/model/dungeonTheme.ts",
+        "src/model/encounter/resolver.ts",
+        "src/model/encounter/state.ts",
+        "src/model/encounter/template.ts",
+        "src/model/entity.ts",
+        "src/model/faction.ts",
+        "src/model/factionResolver.ts",
+        "src/model/factionState.ts",
+        "src/model/quantity.ts",
+        "src/model/roomInformation.ts",
+        "src/model/roomTheme.ts",
+        "src/model/themeSelection.ts",
+        "src/model/types.ts"
+      ],
+      [
+        "src/publishing/scenario/encounterGuide.ts",
+        "src/publishing/scenario/entityGuide.ts",
+        "src/publishing/scenario/scenarioGuide.ts"
+      ]
+    ]
+  },
+  "madge": {
+    "files": 347,
+    "edges": 1748,
+    "combinedCycles": [
+      [
+        "model/content.ts",
+        "model/roomInformation.ts",
+        "model/types.ts",
+        "model/dungeonTheme.ts",
+        "model/themeSelection.ts"
+      ],
+      [
+        "model/roomInformation.ts",
+        "model/types.ts",
+        "model/dungeonTheme.ts",
+        "model/themeSelection.ts"
+      ],
+      [
+        "model/types.ts",
+        "model/dungeonTheme.ts",
+        "model/themeSelection.ts"
+      ],
+      [
+        "model/content.ts",
+        "model/roomInformation.ts",
+        "model/types.ts",
+        "model/encounter/state.ts",
+        "model/encounter/resolver.ts"
+      ],
+      [
+        "model/content.ts",
+        "model/roomInformation.ts",
+        "model/types.ts",
+        "model/encounter/state.ts",
+        "model/encounter/resolver.ts",
+        "model/encounter/template.ts"
+      ],
+      [
+        "model/content.ts",
+        "model/roomInformation.ts",
+        "model/types.ts",
+        "model/encounter/state.ts",
+        "model/encounter/resolver.ts",
+        "model/encounter/template.ts",
+        "model/entity.ts"
+      ],
+      [
+        "model/types.ts",
+        "model/encounter/state.ts",
+        "model/encounter/resolver.ts",
+        "model/encounter/template.ts",
+        "model/factionState.ts"
+      ],
+      [
+        "model/content.ts",
+        "model/roomInformation.ts",
+        "model/types.ts",
+        "model/encounter/state.ts",
+        "model/encounter/resolver.ts",
+        "model/factionResolver.ts"
+      ],
+      [
+        "model/content.ts",
+        "model/roomInformation.ts",
+        "model/types.ts",
+        "model/encounter/state.ts",
+        "model/encounter/resolver.ts",
+        "model/factionResolver.ts",
+        "model/roomTheme.ts"
+      ],
+      [
+        "model/types.ts",
+        "model/encounter/state.ts",
+        "model/encounter/resolver.ts",
+        "model/factionResolver.ts"
+      ],
+      [
+        "model/types.ts",
+        "model/encounter/state.ts",
+        "model/encounter/resolver.ts"
+      ],
+      [
+        "model/types.ts",
+        "model/encounter/state.ts"
+      ],
+      [
+        "publishing/scenario/scenarioGuide.ts",
+        "publishing/scenario/encounterGuide.ts",
+        "publishing/scenario/entityGuide.ts"
+      ],
+      [
+        "publishing/scenario/scenarioGuide.ts",
+        "publishing/scenario/encounterGuide.ts"
+      ],
+      [
+        "application/generation/generationService.ts",
+        "application/generation/transferredCandidate.ts"
+      ]
+    ],
+    "runtimeCycles": [],
+    "warnings": {
+      "skipped": []
+    }
+  },
+  "definitions": [
+    "dependency-cruiser preCompilationOnly is not synonymous with explicit type-only: a pair also used at runtime may have false on the type edge",
+    "Madge circular reports cycle paths, not disjoint SCC groups",
+    "native graph misses Worker new-URL: supplemental resolver and fixture recover it"
+  ]
+}
