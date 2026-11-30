@@ -19,6 +19,7 @@ import { createGenerationWorkBudget } from "../../model/generation/workBudget";
 import { assertDungeonDocument } from "../../model/dungeonValidation";
 import type { DungeonDocument } from "../../model/types";
 import { assembleDungeonDocument } from "./assembly";
+import { validateTransferredCandidate } from "./transferredCandidate";
 import type {
   GeneratedIdMapping,
   GeneratedScenarioDocuments,
@@ -38,6 +39,11 @@ export interface CandidateGenerationOptions
   documentName?: string;
   idFactory?: GenerationIdFactory;
   clock?: () => string;
+  /** UI performance measurements only; never included in deterministic plans/reports. */
+  onTiming?: (
+    phase: "context" | "generation" | "assembly",
+    milliseconds: number,
+  ) => void;
 }
 export type GeneratedCandidateResult =
   | { status: "success"; candidate: GeneratedDungeonCandidate }
@@ -60,11 +66,49 @@ const candidates = new WeakSet<object>(),
     WeakMap<GeneratedDungeonCandidate, Promise<ApplyGenerationResult>>
   >();
 export const prepareDungeonGeneration = prepareGeneration;
+/** Structured clones lose the local save capability. Rebuild it only after complete semantic validation. */
+export async function restoreGeneratedDungeonCandidate(
+  value: unknown,
+  signal?: Pick<AbortSignal, "aborted">,
+): Promise<GeneratedDungeonCandidate> {
+  const candidate = await validateTransferredCandidate(value, signal);
+  candidates.add(candidate);
+  return candidate;
+}
+/** Naming is independent of the Recipe. The source capability remains immutable. */
+export function nameGeneratedDungeonCandidate(
+  candidate: GeneratedDungeonCandidate,
+  name: string,
+): GeneratedDungeonCandidate {
+  if (!candidates.has(candidate))
+    throw new Error("検証済みの生成候補が必要です。");
+  if (!name.trim() || name.length > 200)
+    throw new Error("保存名は1〜200文字で入力してください。");
+  if (name === candidate.document.name) return candidate;
+  const renamed = deepFreeze({
+    ...candidate,
+    document: assertDungeonDocument({ ...candidate.document, name }),
+  });
+  candidates.add(renamed);
+  return renamed;
+}
 export async function generateDungeonCandidate(
   recipe: GenerationRecipe,
   options: CandidateGenerationOptions = {},
 ): Promise<GeneratedCandidateResult> {
+  const measured = (
+    phase: "context" | "generation" | "assembly",
+    start: number,
+  ) => {
+    try {
+      options.onTiming?.(phase, performance.now() - start);
+    } catch {
+      /* Measurement observers cannot change the generated result. */
+    }
+  };
+  let phaseStart = performance.now();
   const prepared = await buildGenerationContext(recipe);
+  measured("context", phaseStart);
   if (prepared.status !== "ready") {
     const report = emptyGenerationReport();
     report.diagnostics = prepared.diagnostics;
@@ -74,12 +118,15 @@ export async function generateDungeonCandidate(
     budget = createGenerationWorkBudget(
       context.settings.limits.maxTotalWorkUnits,
     );
+  phaseStart = performance.now();
   const result = await generateDungeon(context, {
     budget,
     signal: options.signal,
     onProgress: options.onProgress,
   });
+  measured("generation", phaseStart);
   if (result.status !== "success") return result;
+  phaseStart = performance.now();
   const before = budget.used,
     assembled = await assembleDungeonDocument(context, result.plan, {
       documentName: options.documentName ?? "自動生成ダンジョン",
@@ -89,6 +136,7 @@ export async function generateDungeonCandidate(
       idFactory: options.idFactory,
       clock: options.clock,
     });
+  measured("assembly", phaseStart);
   const report = structuredClone(result.report),
     status: GenerationStatus =
       assembled.status === "success"

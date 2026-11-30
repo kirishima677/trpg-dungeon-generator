@@ -1,0 +1,306 @@
+.generation-workspace {
+  height: 100vh;
+  overflow: auto;
+  background: #f1f5f9;
+  color: #0f172a;
+  font:
+    14px/1.6 system-ui,
+    sans-serif;
+}
+.generation-workspace * {
+  box-sizing: border-box;
+}
+.generation-workspace header {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: center;
+  background: #fff;
+  border-bottom: 1px solid #cbd5e1;
+  padding: 20px 28px;
+}
+.generation-workspace h1 {
+  font-size: 25px;
+  line-height: 1.4;
+  margin: 0;
+}
+.generation-workspace h2 {
+  font-size: 18px;
+  margin: 0 0 12px;
+}
+.generation-workspace h3 {
+  font-size: 15px;
+  margin: 12px 0 6px;
+}
+.generation-workspace p {
+  margin: 8px 0;
+  overflow-wrap: anywhere;
+}
+.generation-workspace button,
+.generation-workspace input,
+.generation-workspace select {
+  font: inherit;
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+  padding: 7px 10px;
+  min-height: 36px;
+  max-width: 100%;
+  color: #0f172a;
+  background: white;
+}
+.generation-workspace button {
+  cursor: pointer;
+}
+.generation-workspace button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.generation-workspace button[aria-pressed="true"],
+.generation-workspace button[aria-selected="true"] {
+  background: #dbeafe;
+  border-color: #2563eb;
+}
+.generation-workspace button.generation-primary {
+  background: #1d4ed8;
+  color: white;
+  border-color: #1d4ed8;
+  font-weight: 600;
+}
+.generation-workspace :focus-visible {
+  outline: 3px solid #3b82f6;
+  outline-offset: 3px;
+}
+.generation-workspace label {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin: 8px 0;
+}
+.generation-workspace fieldset {
+  border: 0;
+  min-width: 0;
+  padding: 0;
+}
+.generation-workspace details {
+  margin: 14px 0;
+}
+.generation-workspace summary {
+  font-weight: 600;
+  cursor: pointer;
+}
+.generation-workspace ul,
+.generation-workspace ol {
+  padding-left: 24px;
+}
+.generation-workspace pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: #f8fafc;
+  padding: 12px;
+  max-height: 360px;
+  overflow: auto;
+  font-size: 12px;
+}
+.generation-workspace code {
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+.generation-workspace [role="alert"] {
+  color: #991b1b;
+  background: #fff1f2;
+  border-left: 4px solid #be123c;
+  padding: 12px;
+}
+.generation-workspace small {
+  display: block;
+  color: #475569;
+}
+.generation-workspace table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+.generation-workspace td,
+.generation-workspace th {
+  padding: 7px;
+  border: 1px solid #cbd5e1;
+  text-align: left;
+}
+.generation-workspace-layout {
+  display: grid;
+  grid-template-columns: 340px minmax(0, 1fr);
+  align-items: start;
+}
+.generation-settings {
+  padding: 24px;
+  background: #fff;
+  border-right: 1px solid #cbd5e1;
+  min-width: 0;
+}
+.generation-settings .generation-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.generation-settings .generation-check,
+.generation-layers label {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 6px;
+}
+.generation-settings .generation-check input {
+  width: auto;
+}
+.generation-workspace-main {
+  padding: 24px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.generation-workspace-main > section,
+.generation-preview {
+  background: #fff;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 20px;
+  min-width: 0;
+}
+.generation-eyebrow {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #475569;
+}
+.generation-candidates {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+.generation-candidates button {
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.generation-candidates span,
+.generation-candidates strong {
+  display: block;
+}
+.generation-candidates span {
+  font-size: 12px;
+  color: #475569;
+  margin-top: 6px;
+}
+.generation-layers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+}
+.generation-map-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 290px;
+  gap: 20px;
+}
+.generation-map-layout > div {
+  min-width: 0;
+}
+.generation-map {
+  display: block;
+  width: 100%;
+  height: 500px;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  touch-action: none;
+}
+.generation-map [data-room] {
+  cursor: pointer;
+}
+.generation-inspector {
+  border-left: 1px solid #e2e8f0;
+  padding-left: 16px;
+  max-height: 850px;
+  overflow: auto;
+}
+.generation-inspector article {
+  border-top: 1px solid #e2e8f0;
+  margin-top: 14px;
+  padding-top: 8px;
+}
+.generation-room-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 8px 0;
+}
+.generation-player {
+  padding: 24px;
+  max-width: 1600px;
+  margin: auto;
+}
+.generation-markdown {
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+.generation-markdown h1 {
+  font-size: 22px;
+}
+@media (min-width: 1600px) {
+  .generation-map {
+    height: 640px;
+  }
+}
+@media (max-width: 1150px) {
+  .generation-map-layout {
+    grid-template-columns: 1fr;
+  }
+  .generation-inspector {
+    border-left: 0;
+    border-top: 1px solid #e2e8f0;
+    padding: 16px 0;
+    max-height: none;
+  }
+}
+@media (max-width: 800px) {
+  .generation-workspace-layout {
+    grid-template-columns: 1fr;
+  }
+  .generation-settings {
+    border-right: 0;
+    border-bottom: 1px solid #cbd5e1;
+  }
+  .generation-workspace header {
+    align-items: start;
+    flex-direction: column;
+    padding: 16px;
+  }
+  .generation-workspace-main,
+  .generation-player {
+    padding: 12px;
+  }
+  .generation-map {
+    height: 360px;
+  }
+  .generation-workspace-main > section,
+  .generation-preview {
+    padding: 12px;
+  }
+  .generation-candidates {
+    grid-template-columns: 1fr;
+  }
+}
+.generation-workspace dl[aria-label="実行時間"] {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 10px;
+}
+.generation-workspace dl[aria-label="実行時間"] div {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  padding: 8px;
+  border-radius: 6px;
+}
+.generation-workspace dl[aria-label="実行時間"] dd {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
