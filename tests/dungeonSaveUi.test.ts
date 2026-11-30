@@ -166,3 +166,20 @@ test('beforeunload protects dirty edits and a delayed reload never discards edit
     assert.equal(mainEditingSession.getSnapshot().status, 'conflict');
   } finally { dungeonRepository.loadVersioned = original; release(); await close(); }
 });
+
+test('a browser that refuses BroadcastChannel still inspects on focus and rejects stale saves', async () => {
+  const base = await seed();
+  class ForbiddenChannel { constructor() { throw new DOMException('forbidden', 'SecurityError'); } }
+  Object.assign(globalThis, { BroadcastChannel: ForbiddenChannel });
+  let close: (() => Promise<void>) | undefined;
+  try {
+    close = await mount();
+    await act(async () => { useDungeonStore.getState().moveRoom('room', { x: 3, y: 0 }); });
+    await act(async () => { await dungeonRepository.save({ ...base.document, name: 'silent update' }, base.revision); });
+    await act(async () => { dom.window.dispatchEvent(new dom.window.Event('focus')); });
+    await settle(() => mainEditingSession.getSnapshot().externalChange);
+    assert.equal(useDungeonStore.getState().dungeon.rooms[0].position.x, 3);
+    await click('保存');
+    await settle(() => mainEditingSession.getSnapshot().status === 'conflict');
+  } finally { await close?.(); Object.assign(globalThis, { BroadcastChannel: Channel }); }
+});

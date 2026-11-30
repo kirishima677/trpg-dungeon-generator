@@ -107,3 +107,34 @@ test('late failure and notification never replace current state; subscriptions r
   session.edit('new edit');
   assert.equal(notifications, previous);
 });
+
+test('an old request finishing while a new session saves cannot clear that session single flight', async () => {
+  const old = deferred<{ draft: string; revision: string }>();
+  const newer = deferred<{ draft: string; revision: string }>();
+  let calls = 0;
+  const session = createEditingSession('base', 'r1', () => (++calls === 1 ? old.promise : newer.promise));
+  const first = session.save();
+  await Promise.resolve();
+  session.open('reopened', 'r3');
+  session.edit('new draft');
+  const second = session.save();
+  await Promise.resolve();
+  old.resolve({ draft: 'base', revision: 'r2' });
+  await first;
+  assert.equal(session.getSnapshot().status, 'saving');
+  assert.equal(session.save(), second);
+  newer.resolve({ draft: 'new draft', revision: 'r4' });
+  await second;
+  assert.equal(calls, 2);
+  assert.equal(session.getSnapshot().revision, 'r4');
+  assert.equal(session.getSnapshot().draft, 'new draft');
+});
+
+test('an untyped storage rejection becomes a recoverable error without discarding the draft', async () => {
+  const session = createEditingSession('base', 'r1', () => Promise.reject('untyped storage failure'));
+  session.edit('keep me');
+  await assert.rejects(session.save(), /保存に失敗/);
+  assert.equal(session.getSnapshot().status, 'failed');
+  assert.equal(session.getSnapshot().draft, 'keep me');
+  assert.equal(session.getSnapshot().dirty, true);
+});

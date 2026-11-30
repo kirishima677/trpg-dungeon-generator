@@ -60,6 +60,9 @@ test('different documents save independently; create-only, missing and stale gua
   await assert.rejects(dungeonRepository.saveMainEditorSnapshot(a.document), { kind: 'conflict' });
   await assert.rejects(dungeonRepository.save({ ...a.document, id: 'missing' }, a.revision), { kind: 'not-found' });
   assert.equal(await dungeonRepository.load('missing'), undefined);
+  assert.equal(await dungeonRepository.loadVersioned('missing'), undefined);
+  await assert.rejects(dungeonRepository.saveMarkdown(a.document.id, 'no token', a.document.updatedAt, ''), { kind: 'conflict' });
+  await assert.rejects(dungeonRepository.delete(a.document.id, ''), { kind: 'conflict' });
 });
 
 test('partial Markdown save rejects stale whole/partial revisions and preserves all other fields', async () => {
@@ -138,4 +141,7 @@ test('batch creation is atomic, import/export excludes metadata, generated Apply
   const repository = createDungeonRepository(db, () => { throw Error('notification unavailable'); });
   await repository.save(b);
   assert.deepEqual(await repository.load(b.id), b);
+  await repository.saveAll([createDungeonDocument({ id: 'batch-one' }), createDungeonDocument({ id: 'batch-two' })]);
+  assert.ok((await repository.loadVersioned('batch-one'))?.revision);
+  assert.ok((await repository.loadVersioned('batch-two'))?.revision);
 });
