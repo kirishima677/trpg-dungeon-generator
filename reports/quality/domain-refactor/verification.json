@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-01",
+  "refs": {
+    "before": "e1622cd7cf601ed3c7c941ad4ee30a86fdf403b5",
+    "after": "70c79916c1314f0c7b6006ce1e9419d55e404ab7"
+  },
+  "productionPaths": [
+    "src/model/generation/encounters/validation.ts",
+    "src/model/generation/encounters/validation/coverage.ts",
+    "src/model/generation/encounters/validation/decisions.ts",
+    "src/model/generation/encounters/validation/encounters.ts",
+    "src/model/generation/encounters/validation/entities.ts",
+    "src/model/generation/encounters/validation/envelope.ts",
+    "src/model/generation/encounters/validation/origins.ts",
+    "src/model/generation/encounters/validation/state.ts",
+    "src/model/generation/preflight.ts",
+    "src/model/generation/preflight/constraints.ts",
+    "src/model/generation/preflight/diagnostics.ts",
+    "src/model/generation/preflight/materials.ts",
+    "src/model/generation/preflight/population.ts",
+    "src/model/generation/preflight/rooms.ts",
+    "src/model/generation/preflight/selection.ts",
+    "src/model/generation/preflight/types.ts"
+  ],
+  "protectedPaths": [
+    {
+      "path": "package.json",
+      "changed": false
+    },
+    {
+      "path": "package-lock.json",
+      "changed": false
+    },
+    {
+      "path": "src/db",
+      "changed": false
+    },
+    {
+      "path": "src/repository",
+      "changed": false
+    },
+    {
+      "path": "src/application/persistence",
+      "changed": false
+    },
+    {
+      "path": "src/stores",
+      "changed": false
+    },
+    {
+      "path": "src/workers",
+      "changed": false
+    },
+    {
+      "path": "src/model/random",
+      "changed": false
+    },
+    {
+      "path": "src/model/generation/profile.ts",
+      "changed": false
+    },
+    {
+      "path": "src/model/generation/recipe.ts",
+      "changed": false
+    },
+    {
+      "path": "tools/quality/configs",
+      "changed": false
+    },
+    {
+      "path": "reports/quality/baseline.json",
+      "changed": false
+    },
+    {
+      "path": "reports/quality/baseline/quality-baseline.json",
+      "changed": false
+    },
+    {
+      "path": "reports/audit/generation-baseline.json",
+      "changed": false
+    },
+    {
+      "path": "src/store",
+      "changed": false
+    },
+    {
+      "path": "src/generation",
+      "changed": false
+    },
+    {
+      "path": "src/worker",
+      "changed": false
+    }
+  ],
+  "characterization": {
+    "tests": 2,
+    "cases": 50,
+    "preflightCases": 20,
+    "validatorCases": 30,
+    "expectedData": "tests/fixtures/domainRefactorCharacterization.ts",
+    "expectedSha256": "942f42c82e0c20303e1ab9c49af2f9841be821fe2161a2c13fa4b4a46dc5ab24",
+    "capturedFrom": "e1622cd7cf601ed3c7c941ad4ee30a86fdf403b5",
+    "expectedDataChangesAfterCapture": false
+  },
+  "golden": {
+    "cases": 105,
+    "fixed100": {
+      "success": 84,
+      "failure": 16
+    },
+    "all105Success": 86,
+    "afterPreflight": {
+      "schemaVersion": 1,
+      "commit": "c90821208313e65686e4c4c8239ac9681bfaa95d",
+      "measuredAt": "2026-11-30T23:03:35.075Z",
+      "toolVersions": {
+        "node": "v26.13.1",
+        "typescript": "6.0.3",
+        "method": "codebase-audit-v1"
+      },
+      "source": "independent execution of the verified working product and fixtures against captured deterministic hashes",
+      "expectedFingerprint": "9f33e72f5db513db41499e2ee15f64f25fdc3dad337f74a2d9d8449522fcf871",
+      "actualFingerprint": "9f33e72f5db513db41499e2ee15f64f25fdc3dad337f74a2d9d8449522fcf871",
+      "equal": true,
+      "differences": []
+    },
+    "afterValidator": {
+      "schemaVersion": 1,
+      "commit": "410281762ba851dae7432913107bb7b3117abc23",
+      "measuredAt": "2026-11-30T23:11:03.816Z",
+      "toolVersions": {
+        "node": "v26.13.1",
+        "typescript": "6.0.3",
+        "method": "codebase-audit-v1"
+      },
+      "source": "independent execution of the verified working product and fixtures against captured deterministic hashes",
+      "expectedFingerprint": "9f33e72f5db513db41499e2ee15f64f25fdc3dad337f74a2d9d8449522fcf871",
+      "actualFingerprint": "9f33e72f5db513db41499e2ee15f64f25fdc3dad337f74a2d9d8449522fcf871",
+      "equal": true,
+      "differences": []
+    },
+    "final": {
+      "schemaVersion": 1,
+      "commit": "70c79916c1314f0c7b6006ce1e9419d55e404ab7",
+      "measuredAt": "2026-11-30T23:23:28.888Z",
+      "toolVersions": {
+        "node": "v26.13.1",
+        "typescript": "6.0.3",
+        "method": "codebase-audit-v1"
+      },
+      "source": "independent execution of the verified working product and fixtures against captured deterministic hashes",
+      "expectedFingerprint": "9f33e72f5db513db41499e2ee15f64f25fdc3dad337f74a2d9d8449522fcf871",
+      "actualFingerprint": "9f33e72f5db513db41499e2ee15f64f25fdc3dad337f74a2d9d8449522fcf871",
+      "equal": true,
+      "differences": []
+    }
+  },
+  "local": {
+    "before": {
+      "fastMs": 43690,
+      "gateMs": 103720,
+      "analysisMs": 95955,
+      "nodeTests": 1321
+    },
+    "after": {
+      "fastMs": 44730,
+      "gateMs": 98352,
+      "analysisMs": 96027,
+      "nodeTests": 1323
+    },
+    "shared": {
+      "qualityUnitTests": 11,
+      "mandatoryToolFixtures": 12,
+      "e2e": 7,
+      "compatibilitySubset": 129
+    },
+    "latestFixtureGuard": {
+      "characterization": "passed: 2 tests / 50 cases",
+      "codeGate": "passed",
+      "strictOptionsProbe": 2464
+    },
+    "finalGate": {
+      "commit": "70c79916c1314f0c7b6006ce1e9419d55e404ab7",
+      "status": "passed",
+      "complete": true,
+      "elapsedMs": 96847,
+      "tools": [
+        {
+          "id": "source-typecheck",
+          "status": "success",
+          "findingCount": 0
+        },
+        {
+          "id": "typescript",
+          "status": "findings-detected",
+          "findingCount": 59
+        },
+        {
+          "id": "oxlint",
+          "status": "success",
+          "findingCount": 0
+        },
+        {
+          "id": "eslint",
+          "status": "findings-detected",
+          "findingCount": 2772
+        },
+        {
+          "id": "architecture",
+          "status": "success",
+          "findingCount": 0
+        },
+        {
+          "id": "runtime-dependencies",
+          "status": "success",
+          "findingCount": 0
+        },
+        {
+          "id": "quality-unit-tests",
+          "status": "success",
+          "findingCount": 0
+        },
+        {
+          "id": "quality-fixtures",
+          "status": "success",
+          "findingCount": 0
+        },
+        {
+          "id": "tests",
+          "status": "success",
+          "findingCount": 0
+        },
+        {
+          "id": "compatibility",
+          "status": "success",
+          "findingCount": 0
+        },
+        {
+          "id": "determinism",
+          "status": "success",
+          "findingCount": 0
+        },
+        {
+          "id": "build",
+          "status": "success",
+          "findingCount": 0
+        },
+        {
+          "id": "e2e",
+          "status": "success",
+          "findingCount": 0
+        },
+        {
+          "id": "markdownlint",
+          "status": "findings-detected",
+          "findingCount": 102
+        },
+        {
+          "id": "documents",
+          "status": "success",
+          "findingCount": 0
+        }
+      ]
+    },
+    "commands": [
+      "npm run quality:fast",
+      "npm run quality:gate",
+      "npm run docs:check",
+      "npm run analyze:all",
+      "npm run audit:codebase -- --ref HEAD --out <ignored-cache>",
+      "npm run audit:generation -- --out <ignored-cache>",
+      "npm run quality:compare -- --before <before-gate/quality-report.json> --after <after-gate/quality-report.json>"
+    ]
+  },
+  "configurationFingerprint": "2c0a42fb54e18a8babfa1f4a20cac1a696b061406af2a26d1306923414e7a3c1",
+  "limitations": [
+    "Legacy TypeScript59 and Markdown102 remain baselined",
+    "Independent validator/search and GM/Player predicates intentionally not unified",
+    "Coverage and optional analyses measured at4102817, final fixture guards at70c7991 preserve product source; final direct strict probe rerun at70c7991",
+    "Performance not a supported speed-up claim",
+    "Remote CI evidence recorded separately after push"
+  ]
+}

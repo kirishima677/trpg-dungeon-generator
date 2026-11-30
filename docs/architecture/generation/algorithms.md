@@ -91,3 +91,7 @@ A*のopen集合は決定的min-heapで、f、h、挿入順を比較します。�
 主要コード: [pipeline](../../../src/model/generation/integrated/pipeline.ts)、[checkpoints](../../../src/model/generation/integrated/checkpoints.ts)、[validation](../../../src/model/generation/integrated/validation.ts)、[retry](../../../src/model/generation/integrated/retry.ts)。関連: `integratedControl.test.ts`, `integratedRetryRegression.test.ts`。詳細は[再試行・予算](retry-and-budget.md)。
 
 関連: [Architecture索引](../README.md) / [固定Seed基準](../../../reports/audit/generation-baseline.json)。計算量の一般論は実測の成功保証ではありません。
+
+## Phase 3.5-04の内部構造更新
+
+[Preflightと独立Encounter Validator](ordered-validation.md)を責務別moduleへ分離しました。公開入口は従来どおりで、上記のAlgorithm、探索順序、Work、候補やErrorの意味は変更していません。必要条件と後段の探索、Generatorの決定と独立検証は引き続き区別します。50 Characterizationケースと105 Goldenで、診断・候補・最初のError・全Work trace・生成結果を比較します。

@@ -45,3 +45,5 @@
 ## 後続工程の対応状態
 
 この資料と元FindingはPhase 3.5-01時点の履歴です。AUDIT-001の後続修正は[Finding対応状態](finding-status.md)、[原因調査](lost-update-investigation.md)、[修正・検証結果](lost-update-results.md)へ記録しています。過去の測定値や監査原文を現在の結果で置換していません。
+
+Phase 3.5-04のAUDIT-002は、[対象選定とCharacterization](domain-refactor-plan.md)、[構造改善とBefore/After](domain-refactor-results.md)、[Finding対応状態](finding-status.md)へ記録しています。

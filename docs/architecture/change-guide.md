@@ -26,6 +26,8 @@
 | Content Kind | `CONTENT_KINDS`, `ContentDefinition`, Entity Normalizer | Content/Theme/Encounter管理、optional設定、公開ガイド | kind別Fixture・必須/任意・Import互換。JSON識別子とProfile/Recipe版検討 |
 | RoomTheme制約 | `roomTheme.ts`, Resolver、preflight、composition/placement validation | RoomTheme Editor、Library JSON/Repository | 必須内容、候補不足、小規模oracle、旧定義補完。Generatorの意味変更をrefactorと呼ばない |
 | Generation Profile | `profile.ts`, `request.ts`, `snapshot.ts`, `recipe.ts`, `profileForm.ts` | Profile Editor/Workspace、Profile Repository | Basic/Advanced同期、Snapshot fingerprint、未対応版。新属性の暗黙defaultを避ける |
+| Preflight必要条件 | `preflight.ts` facade、preflight内部の材料/部屋/制約/候補/診断 | Context構築、全Stage入力、Profile UI診断 | 診断/候補順・型export・50 Characterization・105 Golden。[構造](generation/ordered-validation.md) |
+| Encounter Validator | validation facade、検証専用のenvelope/encounters/entities/origins/decisions/coverage | 不正Plan検出、Work/Budget、中断、公開Validator | 検査式/最初のError/全tickを維持。Generatorへ判定を共有しない |
 | 新Generator | Stage types/registry、Plan型、独立Validator、retry/checkpoint | Assembly/Worker/進捗/Report/UI | version、attempt/stream path、Work、全Stage意味比較。汎用Base Class追加を先行しない |
 | 候補選択・score | 各generator/search/candidates、Random sampling | 同じSeedでもPlan/Reportが変わり得る | Golden差分を仕様変更として説明。候補順、同点、乱数消費を保護 |
 | Faction | Definition/Instance、resolver、control/relations、faction Plan | Faction Repo/UI、Entity所属、公開Overlay | 関係unknownとneutral、係争、secret物理距離、Snapshot、公開情報 |

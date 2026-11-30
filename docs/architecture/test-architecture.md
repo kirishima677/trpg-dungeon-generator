@@ -16,6 +16,7 @@ flowchart TD
 
 | 対象 | 代表テスト・検証能力 |
 |---|---|
+| 順序と独立検証の固定 | `domainRefactorCharacterization`。変更前の20 preflight/30 Validator入力を2テストで比較。全出力hash・診断順・参照・最初のError・全Work trace・中断・サイズ境界。期待値の自動更新なし |
 | Random | `randomSource`, `randomSampling`, `randomDice`, `randomIntegration`。固定vector、統計、拒否抽選、状態・ストリーム |
 | Composition / Graph | `roomCompositionProperties`, `roomCompositionValidation`, `dungeonGraphOracle`。小規模oracle、連結、次数、候補容量 |
 | Placement / Routing | `roomPlacementOracle`, `roomPlacementConnectors`, `corridorGenerationOracle`, `integratedRouting`。独立セル/障害物/接続/mask不変条件 |

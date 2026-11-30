@@ -708,3 +708,11 @@ IndexedDBを扱いやすくするORM。
 - [利用者向けの保存・競合・旧画面の原稿回収手順](docs/document-conflicts.md)
 - [保存契約・DB移行・状態遷移](docs/architecture/document-persistence.md)
 - [調査と検証結果](docs/audits/phase-3.5/lost-update-results.md)
+
+## Domain・Generatorの内部改善
+
+Phase 3.5-04では、生成結果と既存契約を維持しながら、事前検証と独立Encounter Validatorを責務別に分けました。
+
+- [公開入口と内部moduleの読解順序](docs/architecture/generation/ordered-validation.md)
+- [対象選定・変更前の振る舞い固定](docs/audits/phase-3.5/domain-refactor-plan.md)
+- [Before/After・回帰・既知の制約](docs/audits/phase-3.5/domain-refactor-results.md)

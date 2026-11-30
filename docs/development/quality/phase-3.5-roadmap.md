@@ -7,7 +7,7 @@ Phase 3.5-02で品質基盤を先行する利用者の仕様に合わせた計�
 | 3.5-01 | 構造監査・定量分析 | 実施済み | 元commitの基準を履歴として保持 |
 | 3.5-02 | 静的解析・CI・Coverage・ADR・文書 | 旧05の品質基盤部分を先行 | 検出fixture、正確な分母、失敗を隠さないgate、再実行手順 |
 | 3.5-03 | Lost Update独立修正 | 旧03のAUDIT-001 | [実装・検証記録](../../audits/phase-3.5/lost-update-results.md)。原子的CAS、未保存編集保護、Markdown/Apply分離の回帰 |
-| 3.5-04 | Domain・Generator整理 | 旧02 | AUDIT-002/008、診断順・Work・乱数・独立Validatorを維持 |
+| 3.5-04 | Domain・Generator整理 | 旧02 | [実装・前後比較](../../audits/phase-3.5/domain-refactor-results.md)。AUDIT-002を責務分離、008は個別評価を継続。診断順・Work・乱数・独立Validatorを維持 |
 | 3.5-05 | Application・Repository整理 | 旧03の責務整理部分 | 必要な境界だけ整理、保存/Assembly/互換性/rollback維持 |
 | 3.5-06 | React・Store・Worker整理 | 旧04 | AUDIT-003/004/013/014、Window寿命と大規模実測、公開分離維持 |
 | 3.5-07 | Test・Fixture・Tooling整理 | 旧05の残り | 既存型/Lint負債の解消、不要候補の個別確認、Oracleの検出力維持 |
