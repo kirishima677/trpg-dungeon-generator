@@ -3,6 +3,8 @@ export {
   generateDungeonCandidate,
   applyGeneratedDungeon,
   createDungeonGenerationService,
+  restoreGeneratedDungeonCandidate,
+  nameGeneratedDungeonCandidate,
 } from "./generationService";
 export type {
   GeneratedDungeonCandidate,

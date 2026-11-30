@@ -1,0 +1,85 @@
+{
+  "measuredOn": "2026-11-30",
+  "environment": {
+    "browser": "Playwright Chromium headless 159.0.8154.6",
+    "node": "26.13.1",
+    "platform": "macOS arm64",
+    "viewport": "1500×1000; responsive check 390×844",
+    "bundle": "Vite production build"
+  },
+  "notes": [
+    "Single local run; interaction timings include automation and browser scheduling.",
+    "Preview fixtures use validated fixed line layouts and assembled Documents; upstream search is excluded.",
+    "Worker timing uses generation-ui-0, the visible initial draft (5–8 rooms, 32×32, 500000 Work).",
+    "Transfer and dispatch is a residual, not an isolated structured-clone measurement.",
+    "Navigation measurement includes opening a new editor, loading its document, and reloading it.",
+    "Peak heap, OS reclaimed Worker memory and complex 200-room topology are not measured."
+  ],
+  "workerAndSave": {
+    "workerTimes": "起動\n16.5 ms\nRecipe検証\n2.0 ms\nContext構築\n2.1 ms\n統合生成\n118.7 ms\nDocument組み立て検証\n6.1 ms\n受信後の再検証\n31.7 ms\n転送と応答待ち\n5.9 ms\n全体\n183.3 ms",
+    "saveMs": 61,
+    "navigationAndReloadMs": 1690
+  },
+  "cancelAndLifecycle": {
+    "cancelMs": 40,
+    "audit": {
+      "created": 5,
+      "terminated": 5,
+      "live": 0,
+      "messages": 90,
+      "progress": 81
+    }
+  },
+  "preview": [
+    {
+      "roomCount": 1,
+      "renderMs": 6.799999237060547,
+      "rooms": 1,
+      "zoomMs": 30,
+      "selectionMs": 4,
+      "layerMs": 31,
+      "panMs": 27,
+      "fixture": "validated fixed line layout; upstream search excluded"
+    },
+    {
+      "roomCount": 10,
+      "renderMs": 5.199999809265137,
+      "rooms": 10,
+      "zoomMs": 33,
+      "selectionMs": 3,
+      "layerMs": 30,
+      "panMs": 31,
+      "fixture": "validated fixed line layout; upstream search excluded"
+    },
+    {
+      "roomCount": 40,
+      "renderMs": 10.09999942779541,
+      "rooms": 40,
+      "zoomMs": 35,
+      "selectionMs": 4,
+      "layerMs": 31,
+      "panMs": 29,
+      "fixture": "validated fixed line layout; upstream search excluded"
+    },
+    {
+      "roomCount": 100,
+      "renderMs": 20,
+      "rooms": 100,
+      "zoomMs": 22,
+      "selectionMs": 7,
+      "layerMs": 29,
+      "panMs": 30,
+      "fixture": "validated fixed line layout; upstream search excluded"
+    },
+    {
+      "roomCount": 200,
+      "renderMs": 43.89999961853027,
+      "rooms": 200,
+      "zoomMs": 27,
+      "selectionMs": 10,
+      "layerMs": 46,
+      "panMs": 39,
+      "fixture": "validated fixed line layout; upstream search excluded"
+    }
+  ]
+}

@@ -17,7 +17,17 @@ Phase 2.5で保存・出力時の全体検証、Snapshotの独立コピー、UI�
 - [Generatorから利用できるAPIと使用例](docs/phase-2-5/interfaces.md)
 - [前後の性能計測](docs/phase-2-5/performance.md)
 
-Phase 3-10までに、シード付き乱数、生成設定・Recipeによる入力固定／復元、Room Composition、Dungeon Graph、Room Placement、Corridor、Faction & Territory、Encounter & Entity、Scenario Composerと統合生成エンジンを追加しました。生成結果を検証し、編集可能なDungeonDocumentへ変換して、明示的な操作で新規保存できます。正式な自動生成UIは後続工程です。
+Phase 3-10までに、シード付き乱数、生成設定・Recipeによる入力固定／復元、Room Composition、Dungeon Graph、Room Placement、Corridor、Faction & Territory、Encounter & Entity、Scenario Composerと統合生成エンジンを追加しました。生成結果を検証し、編集可能なDungeonDocumentへ変換して、明示的な操作で新規保存できます。Phase 3-11では、実Web Workerを使う専用の自動生成画面を追加しました。
+
+## ダンジョン自動生成画面
+
+エディタの「自動生成」から、設定・事前検証・生成・読み取り専用プレビュー・新規保存を操作できます。現在編集中のダンジョンを維持し、保存後は別ウィンドウのエディタで編集を続けられます。GM／Player表示と出力を分離し、現在と前回の成功候補を比較できます。
+
+初回は標準Pieceだけでも試せる32×32マス・500,000 Workの一時設定を表示します。保存済みProfileは更新しません。
+
+- [使い方・入力固定・公開範囲・保存・実装境界](docs/generation/generation-ui.md)
+- [本番ビルドの実Worker・1〜200部屋の描画計測・既知の制限](docs/generation/generation-ui-performance.md)
+- ブラウザ検証: `npx playwright install chromium` の後に `npm run test:e2e`
 
 ## Integrated Dungeon Generator
 

@@ -28,3 +28,7 @@ test('static runtime imports have no dependency cycles',()=>{
  const visit=(file:string)=>{if(active.includes(file)){cycles.push([...active.slice(active.indexOf(file)),file].map(p=>p.slice(root.length+1)).join(' -> '));return;}if(visited.has(file))return;active.push(file);for(const next of graph.get(file)??[])visit(next);active.pop();visited.add(file);};
  for(const file of graph.keys())visit(file);assert.deepEqual(cycles,[]);
 });
+test('generation Worker runtime excludes UI, editor stores, repositories and database packages',()=>{
+ const reached=new Set<string>();const visit=(file:string)=>{if(reached.has(file))return;reached.add(file);for(const next of graph.get(file)??[])visit(next);};visit(resolve(root,'generation/worker/generation.worker.ts'));
+ for(const file of reached){assert.ok(!/\/(components|repository|db|store)\//.test(file.slice(root.length)),file);const source=ts.createSourceFile(file,readFileSync(file,'utf8'),ts.ScriptTarget.Latest,true);for(const node of source.statements){if(!ts.isImportDeclaration(node)||!ts.isStringLiteral(node.moduleSpecifier)||node.importClause?.isTypeOnly)continue;assert.ok(!/^(react|react-dom|zustand|dexie)(?:\/|$)/.test(node.moduleSpecifier.text),`${file}: ${node.moduleSpecifier.text}`);}}
+});
