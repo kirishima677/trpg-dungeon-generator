@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "commit": "211d2218f24e4244bb0134c2b7437443150abf3f",
+  "source": "existing Phase 3-11 production E2E re-executed for this audit",
+  "preview": [
+    {
+      "roomCount": 1,
+      "renderMs": 17.199999809265137,
+      "rooms": 1,
+      "zoomMs": 29,
+      "selectionMs": 7,
+      "layerMs": 34,
+      "panMs": 37,
+      "fixture": "validated fixed line layout; upstream search excluded"
+    },
+    {
+      "roomCount": 10,
+      "renderMs": 5.799999237060547,
+      "rooms": 10,
+      "zoomMs": 30,
+      "selectionMs": 4,
+      "layerMs": 30,
+      "panMs": 30,
+      "fixture": "validated fixed line layout; upstream search excluded"
+    },
+    {
+      "roomCount": 40,
+      "renderMs": 12.09999942779541,
+      "rooms": 40,
+      "zoomMs": 42,
+      "selectionMs": 6,
+      "layerMs": 42,
+      "panMs": 30,
+      "fixture": "validated fixed line layout; upstream search excluded"
+    },
+    {
+      "roomCount": 100,
+      "renderMs": 24.90000057220459,
+      "rooms": 100,
+      "zoomMs": 32,
+      "selectionMs": 7,
+      "layerMs": 27,
+      "panMs": 31,
+      "fixture": "validated fixed line layout; upstream search excluded"
+    },
+    {
+      "roomCount": 200,
+      "renderMs": 44,
+      "rooms": 200,
+      "zoomMs": 35,
+      "selectionMs": 12,
+      "layerMs": 45,
+      "panMs": 39,
+      "fixture": "validated fixed line layout; upstream search excluded"
+    }
+  ],
+  "workerAndSave": {
+    "workerTimes": "起動\n15.6 ms\nRecipe検証\n1.9 ms\nContext構築\n2.0 ms\n統合生成\n120.3 ms\nDocument組み立て検証\n5.4 ms\n受信後の再検証\n33.8 ms\n転送と応答待ち\n5.2 ms\n全体\n184.5 ms",
+    "saveMs": 63,
+    "navigationAndReloadMs": 1678
+  },
+  "cancelAndLifecycle": {
+    "cancelMs": 40,
+    "audit": {
+      "created": 5,
+      "terminated": 5,
+      "live": 0,
+      "messages": 90,
+      "progress": 81
+    }
+  },
+  "limitations": [
+    "single run; automation/scheduling included in interaction timings",
+    "fixed valid line-layout preview fixtures, separate from full generator success",
+    "200-room candidate hydration/save and peak retained heap are not measured"
+  ]
+}

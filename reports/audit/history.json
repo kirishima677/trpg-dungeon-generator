@@ -1,0 +1,1292 @@
+{
+  "schemaVersion": 1,
+  "commit": "211d2218f24e4244bb0134c2b7437443150abf3f",
+  "measuredAt": "2026-11-30T06:52:31.467Z",
+  "toolVersions": {
+    "node": "v26.13.1",
+    "typescript": "6.0.3",
+    "method": "codebase-audit-v1"
+  },
+  "source": "immutable git blobs; working tree and untracked files are excluded",
+  "method": "first-parent commit deltas vs first parent, no-renames, initial empty tree; physical changed lines, not current SLOC; branch name mappings are evidence, unclassified changes stay explicit",
+  "commits": [
+    {
+      "commit": "63bbe9ccb7fea8b7b68b1018a0bf44ce7df40eb0",
+      "parent": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "subject": "Initial commit",
+      "phase": "other/unclassified",
+      "mappingConfidence": "inferred/unclassified",
+      "files": 2,
+      "newFiles": 2,
+      "added": 23,
+      "deleted": 0,
+      "byCategory": {
+        "Documentation": {
+          "added": 23,
+          "deleted": 0
+        }
+      }
+    },
+    {
+      "commit": "e259901bebe8a454927330e8ceefd9b1ce2d3341",
+      "parent": "63bbe9ccb7fea8b7b68b1018a0bf44ce7df40eb0",
+      "subject": "Merge pull request #1 from kirishima677/copilot/mvp-dungeon-editor",
+      "phase": "1",
+      "mappingConfidence": "branch-name evidence",
+      "files": 38,
+      "newFiles": 37,
+      "added": 3827,
+      "deleted": 2,
+      "byCategory": {
+        "Configuration": {
+          "added": 98,
+          "deleted": 0
+        },
+        "Documentation": {
+          "added": 149,
+          "deleted": 2
+        },
+        "Dependency Metadata": {
+          "added": 1518,
+          "deleted": 0
+        },
+        "Static Asset": {
+          "added": 27,
+          "deleted": 0
+        },
+        "Production Source": {
+          "added": 2035,
+          "deleted": 0
+        }
+      }
+    },
+    {
+      "commit": "feaff7fd57eb1d2145b515c7e14ac7f35a685465",
+      "parent": "e259901bebe8a454927330e8ceefd9b1ce2d3341",
+      "subject": "技術スタックについての記載",
+      "phase": "other/unclassified",
+      "mappingConfidence": "inferred/unclassified",
+      "files": 1,
+      "newFiles": 0,
+      "added": 40,
+      "deleted": 0,
+      "byCategory": {
+        "Documentation": {
+          "added": 40,
+          "deleted": 0
+        }
+      }
+    },
+    {
+      "commit": "c75c4831593585060ace116dfe4078386548cfa3",
+      "parent": "feaff7fd57eb1d2145b515c7e14ac7f35a685465",
+      "subject": "ドキュメントを追加",
+      "phase": "other/unclassified",
+      "mappingConfidence": "inferred/unclassified",
+      "files": 3,
+      "newFiles": 2,
+      "added": 46,
+      "deleted": 7,
+      "byCategory": {
+        "Documentation": {
+          "added": 46,
+          "deleted": 7
+        },
+        "Static Asset": {
+          "added": 0,
+          "deleted": 0
+        }
+      }
+    },
+    {
+      "commit": "925e159584dfefed8859e03ff0fed0351b861c44",
+      "parent": "c75c4831593585060ace116dfe4078386548cfa3",
+      "subject": "Merge pull request #2 from kirishima677/copilot/add-markdown-editor-functionality",
+      "phase": "1/markdown",
+      "mappingConfidence": "branch-name evidence",
+      "files": 18,
+      "newFiles": 7,
+      "added": 897,
+      "deleted": 14,
+      "byCategory": {
+        "Documentation": {
+          "added": 9,
+          "deleted": 1
+        },
+        "Dependency Metadata": {
+          "added": 114,
+          "deleted": 4
+        },
+        "Production Source": {
+          "added": 774,
+          "deleted": 9
+        }
+      }
+    },
+    {
+      "commit": "82847710019407ad612c98d07ba413db2c9ba462",
+      "parent": "925e159584dfefed8859e03ff0fed0351b861c44",
+      "subject": "Merge pull request #5 from kirishima677/codex/connector-system-mvp",
+      "phase": "2/connector",
+      "mappingConfidence": "branch-name evidence",
+      "files": 23,
+      "newFiles": 7,
+      "added": 1366,
+      "deleted": 57,
+      "byCategory": {
+        "Documentation": {
+          "added": 92,
+          "deleted": 2
+        },
+        "Static Asset": {
+          "added": 0,
+          "deleted": 0
+        },
+        "Dependency Metadata": {
+          "added": 518,
+          "deleted": 0
+        },
+        "Production Source": {
+          "added": 512,
+          "deleted": 55
+        },
+        "Test Source": {
+          "added": 244,
+          "deleted": 0
+        }
+      }
+    },
+    {
+      "commit": "5e057836fff5c484462b670e6ce5e9ac66ca6580",
+      "parent": "82847710019407ad612c98d07ba413db2c9ba462",
+      "subject": "Merge pull request #6 from kirishima677/codex/orthogonal-connector-routing",
+      "phase": "2/orthogonal",
+      "mappingConfidence": "branch-name evidence",
+      "files": 9,
+      "newFiles": 5,
+      "added": 455,
+      "deleted": 21,
+      "byCategory": {
+        "Documentation": {
+          "added": 83,
+          "deleted": 8
+        },
+        "Static Asset": {
+          "added": 0,
+          "deleted": 0
+        },
+        "Production Source": {
+          "added": 160,
+          "deleted": 13
+        },
+        "Test Source": {
+          "added": 212,
+          "deleted": 0
+        }
+      }
+    },
+    {
+      "commit": "a205ed88211bfee8c3766be18bfba13d8ad45f10",
+      "parent": "5e057836fff5c484462b670e6ce5e9ac66ca6580",
+      "subject": "Merge pull request #7 from kirishima677/codex/dynamic-corridor-rendering",
+      "phase": "2/dynamic-corridor",
+      "mappingConfidence": "branch-name evidence",
+      "files": 34,
+      "newFiles": 20,
+      "added": 1641,
+      "deleted": 93,
+      "byCategory": {
+        "Documentation": {
+          "added": 313,
+          "deleted": 14
+        },
+        "Static Asset": {
+          "added": 0,
+          "deleted": 0
+        },
+        "Dependency Metadata": {
+          "added": 1,
+          "deleted": 1
+        },
+        "Production Source": {
+          "added": 669,
+          "deleted": 78
+        },
+        "Test Source": {
+          "added": 658,
+          "deleted": 0
+        }
+      }
+    },
+    {
+      "commit": "1214f21e396616371af37618f486348cbd6d7305",
+      "parent": "a205ed88211bfee8c3766be18bfba13d8ad45f10",
+      "subject": "Merge pull request #9 from kirishima677/codex/corridor-network-junctions",
+      "phase": "2/junctions",
+      "mappingConfidence": "branch-name evidence",
+      "files": 13,
+      "newFiles": 6,
+      "added": 639,
+      "deleted": 38,
+      "byCategory": {
+        "Documentation": {
+          "added": 166,
+          "deleted": 12
+        },
+        "Static Asset": {
+          "added": 0,
+          "deleted": 0
+        },
+        "Production Source": {
+          "added": 213,
+          "deleted": 25
+        },
+        "Test Source": {
+          "added": 260,
+          "deleted": 1
+        }
+      }
+    },
+    {
+      "commit": "6a01f6470865bb4e13e8b5fefaf97c36329998aa",
+      "parent": "1214f21e396616371af37618f486348cbd6d7305",
+      "subject": "Merge pull request #10 from kirishima677/codex/corridor-grid-lines",
+      "phase": "2/grid",
+      "mappingConfidence": "branch-name evidence",
+      "files": 9,
+      "newFiles": 2,
+      "added": 92,
+      "deleted": 9,
+      "byCategory": {
+        "Documentation": {
+          "added": 19,
+          "deleted": 2
+        },
+        "Static Asset": {
+          "added": 0,
+          "deleted": 0
+        },
+        "Production Source": {
+          "added": 21,
+          "deleted": 7
+        },
+        "Test Source": {
+          "added": 52,
+          "deleted": 0
+        }
+      }
+    },
+    {
+      "commit": "cbd1f88ba26cb3593de2c05ba4bbd63aee6916cd",
+      "parent": "6a01f6470865bb4e13e8b5fefaf97c36329998aa",
+      "subject": "Merge pull request #11 from kirishima677/codex/piece-editor",
+      "phase": "2/piece-editor",
+      "mappingConfidence": "branch-name evidence",
+      "files": 23,
+      "newFiles": 13,
+      "added": 1039,
+      "deleted": 23,
+      "byCategory": {
+        "Documentation": {
+          "added": 180,
+          "deleted": 0
+        },
+        "Static Asset": {
+          "added": 0,
+          "deleted": 0
+        },
+        "Production Source": {
+          "added": 560,
+          "deleted": 23
+        },
+        "Test Source": {
+          "added": 299,
+          "deleted": 0
+        }
+      }
+    },
+    {
+      "commit": "cd401f2cfe383bb1032e2c277fa85d791510faf1",
+      "parent": "cbd1f88ba26cb3593de2c05ba4bbd63aee6916cd",
+      "subject": "Merge pull request #12 from kirishima677/codex/room-information",
+      "phase": "2/room-info",
+      "mappingConfidence": "branch-name evidence",
+      "files": 35,
+      "newFiles": 9,
+      "added": 788,
+      "deleted": 86,
+      "byCategory": {
+        "Documentation": {
+          "added": 186,
+          "deleted": 8
+        },
+        "Static Asset": {
+          "added": 0,
+          "deleted": 0
+        },
+        "Production Source": {
+          "added": 299,
+          "deleted": 66
+        },
+        "Test Source": {
+          "added": 303,
+          "deleted": 12
+        }
+      }
+    },
+    {
+      "commit": "b21b6678ee29fc1b8e077c8b4d49d324b50a4ab6",
+      "parent": "cd401f2cfe383bb1032e2c277fa85d791510faf1",
+      "subject": "Merge pull request #13 from kirishima677/codex/publishing-map-export",
+      "phase": "2/map-export",
+      "mappingConfidence": "branch-name evidence",
+      "files": 20,
+      "newFiles": 14,
+      "added": 885,
+      "deleted": 34,
+      "byCategory": {
+        "Documentation": {
+          "added": 119,
+          "deleted": 1
+        },
+        "Static Asset": {
+          "added": 0,
+          "deleted": 0
+        },
+        "Production Source": {
+          "added": 505,
+          "deleted": 33
+        },
+        "Test Source": {
+          "added": 261,
+          "deleted": 0
+        }
+      }
+    },
+    {
+      "commit": "d974f6b910cc541c7631d8342050a05fb47a3a4f",
+      "parent": "b21b6678ee29fc1b8e077c8b4d49d324b50a4ab6",
+      "subject": "Merge pull request #14 from kirishima677/codex/scenario-guide-html",
+      "phase": "2/html-guide",
+      "mappingConfidence": "branch-name evidence",
+      "files": 22,
+      "newFiles": 12,
+      "added": 1254,
+      "deleted": 193,
+      "byCategory": {
+        "Documentation": {
+          "added": 140,
+          "deleted": 2
+        },
+        "Static Asset": {
+          "added": 0,
+          "deleted": 0
+        },
+        "Dependency Metadata": {
+          "added": 543,
+          "deleted": 166
+        },
+        "Production Source": {
+          "added": 337,
+          "deleted": 25
+        },
+        "Test Source": {
+          "added": 234,
+          "deleted": 0
+        }
+      }
+    },
+    {
+      "commit": "ea17428927256547e35ad44b3afb9529879787c4",
+      "parent": "d974f6b910cc541c7631d8342050a05fb47a3a4f",
+      "subject": "Merge pull request #15 from kirishima677/codex/print-pdf-layout",
+      "phase": "2/print",
+      "mappingConfidence": "branch-name evidence",
+      "files": 16,
+      "newFiles": 10,
+      "added": 799,
+      "deleted": 27,
+      "byCategory": {
+        "Documentation": {
+          "added": 140,
+          "deleted": 1
+        },
+        "Static Asset": {
+          "added": 0,
+          "deleted": 0
+        },
+        "Production Source": {
+          "added": 434,
+          "deleted": 26
+        },
+        "Test Source": {
+          "added": 225,
+          "deleted": 0
+        }
+      }
+    },
+    {
+      "commit": "9ee8c229e079deebcb7d2f0344388cf76c190b6a",
+      "parent": "ea17428927256547e35ad44b3afb9529879787c4",
+      "subject": "Merge pull request #16 from kirishima677/codex/piece-print-sheets",
+      "phase": "2/piece-sheets",
+      "mappingConfidence": "branch-name evidence",
+      "files": 14,
+      "newFiles": 9,
+      "added": 914,
+      "deleted": 15,
+      "byCategory": {
+        "Documentation": {
+          "added": 135,
+          "deleted": 0
+        },
+        "Static Asset": {
+          "added": 0,
+          "deleted": 0
+        },
+        "Production Source": {
+          "added": 531,
+          "deleted": 15
+        },
+        "Test Source": {
+          "added": 248,
+          "deleted": 0
+        }
+      }
+    },
+    {
+      "commit": "abc7816582367051b54b0d3714f99c1036fa35cc",
+      "parent": "9ee8c229e079deebcb7d2f0344388cf76c190b6a",
+      "subject": "Merge pull request #17 from kirishima677/codex/zip-publication-packages",
+      "phase": "2/zip",
+      "mappingConfidence": "branch-name evidence",
+      "files": 17,
+      "newFiles": 10,
+      "added": 987,
+      "deleted": 17,
+      "byCategory": {
+        "Documentation": {
+          "added": 164,
+          "deleted": 0
+        },
+        "Static Asset": {
+          "added": 0,
+          "deleted": 0
+        },
+        "Dependency Metadata": {
+          "added": 8,
+          "deleted": 0
+        },
+        "Production Source": {
+          "added": 546,
+          "deleted": 17
+        },
+        "Test Source": {
+          "added": 269,
+          "deleted": 0
+        }
+      }
+    },
+    {
+      "commit": "c0c3fe0ea3f28c7bf28830bc92665d69f9f8d2b3",
+      "parent": "abc7816582367051b54b0d3714f99c1036fa35cc",
+      "subject": "Merge pull request #18 from kirishima677/codex/publication-refactor",
+      "phase": "2/refactor-high",
+      "mappingConfidence": "branch-name evidence",
+      "files": 23,
+      "newFiles": 15,
+      "added": 878,
+      "deleted": 375,
+      "byCategory": {
+        "Documentation": {
+          "added": 93,
+          "deleted": 0
+        },
+        "Static Asset": {
+          "added": 0,
+          "deleted": 0
+        },
+        "Production Source": {
+          "added": 498,
+          "deleted": 367
+        },
+        "Test Fixture": {
+          "added": 52,
+          "deleted": 0
+        },
+        "Test Source": {
+          "added": 235,
+          "deleted": 8
+        }
+      }
+    },
+    {
+      "commit": "822cc4f1dc4ceba3ed72baec0cd27d410251c466",
+      "parent": "c0c3fe0ea3f28c7bf28830bc92665d69f9f8d2b3",
+      "subject": "Merge pull request #19 from kirishima677/codex/piece-preview-performance",
+      "phase": "2/refactor-medium",
+      "mappingConfidence": "branch-name evidence",
+      "files": 7,
+      "newFiles": 4,
+      "added": 187,
+      "deleted": 7,
+      "byCategory": {
+        "Documentation": {
+          "added": 48,
+          "deleted": 0
+        },
+        "Static Asset": {
+          "added": 0,
+          "deleted": 0
+        },
+        "Production Source": {
+          "added": 23,
+          "deleted": 7
+        },
+        "Test Source": {
+          "added": 116,
+          "deleted": 0
+        }
+      }
+    },
+    {
+      "commit": "d1441e851faff3653ba0a899065b6f38f3a84073",
+      "parent": "822cc4f1dc4ceba3ed72baec0cd27d410251c466",
+      "subject": "Merge pull request #20 from kirishima677/codex/window-lazy-loading",
+      "phase": "2/refactor-low",
+      "mappingConfidence": "branch-name evidence",
+      "files": 7,
+      "newFiles": 4,
+      "added": 165,
+      "deleted": 7,
+      "byCategory": {
+        "Documentation": {
+          "added": 41,
+          "deleted": 0
+        },
+        "Static Asset": {
+          "added": 0,
+          "deleted": 0
+        },
+        "Production Source": {
+          "added": 50,
+          "deleted": 7
+        },
+        "Test Source": {
+          "added": 74,
+          "deleted": 0
+        }
+      }
+    },
+    {
+      "commit": "99a20c797052fee0a8575786d4083efabafd1739",
+      "parent": "d1441e851faff3653ba0a899065b6f38f3a84073",
+      "subject": "Merge pull request #21 from kirishima677/codex/content-library",
+      "phase": "2/content",
+      "mappingConfidence": "branch-name evidence",
+      "files": 23,
+      "newFiles": 17,
+      "added": 1155,
+      "deleted": 2,
+      "byCategory": {
+        "Documentation": {
+          "added": 189,
+          "deleted": 0
+        },
+        "Static Asset": {
+          "added": 0,
+          "deleted": 0
+        },
+        "Production Source": {
+          "added": 596,
+          "deleted": 1
+        },
+        "Test Source": {
+          "added": 370,
+          "deleted": 1
+        }
+      }
+    },
+    {
+      "commit": "c8dca2b848a18f516be586bc33912edcebd0b7b7",
+      "parent": "99a20c797052fee0a8575786d4083efabafd1739",
+      "subject": "Merge pull request #22 from kirishima677/codex/room-entities",
+      "phase": "2/entities",
+      "mappingConfidence": "branch-name evidence",
+      "files": 36,
+      "newFiles": 15,
+      "added": 1095,
+      "deleted": 44,
+      "byCategory": {
+        "Documentation": {
+          "added": 188,
+          "deleted": 4
+        },
+        "Static Asset": {
+          "added": 0,
+          "deleted": 0
+        },
+        "Production Source": {
+          "added": 451,
+          "deleted": 33
+        },
+        "Test Source": {
+          "added": 426,
+          "deleted": 7
+        },
+        "Test Fixture": {
+          "added": 30,
+          "deleted": 0
+        }
+      }
+    },
+    {
+      "commit": "95a3d234992d5e25c7e31167d8e55b73c1ea3bac",
+      "parent": "c8dca2b848a18f516be586bc33912edcebd0b7b7",
+      "subject": "Merge pull request #23 from kirishima677/codex/dungeon-themes",
+      "phase": "2/dungeon-theme",
+      "mappingConfidence": "branch-name evidence",
+      "files": 48,
+      "newFiles": 27,
+      "added": 1441,
+      "deleted": 165,
+      "byCategory": {
+        "Documentation": {
+          "added": 184,
+          "deleted": 5
+        },
+        "Static Asset": {
+          "added": 0,
+          "deleted": 0
+        },
+        "Production Source": {
+          "added": 839,
+          "deleted": 150
+        },
+        "Test Source": {
+          "added": 399,
+          "deleted": 7
+        },
+        "Test Fixture": {
+          "added": 19,
+          "deleted": 3
+        }
+      }
+    },
+    {
+      "commit": "2d9bf0348a263754be22da99ae421d067e16f9d8",
+      "parent": "95a3d234992d5e25c7e31167d8e55b73c1ea3bac",
+      "subject": "Merge pull request #24 from kirishima677/codex/room-themes",
+      "phase": "2/room-theme",
+      "mappingConfidence": "branch-name evidence",
+      "files": 58,
+      "newFiles": 25,
+      "added": 1527,
+      "deleted": 149,
+      "byCategory": {
+        "Documentation": {
+          "added": 287,
+          "deleted": 6
+        },
+        "Static Asset": {
+          "added": 0,
+          "deleted": 0
+        },
+        "Production Source": {
+          "added": 868,
+          "deleted": 131
+        },
+        "Test Source": {
+          "added": 352,
+          "deleted": 10
+        },
+        "Test Fixture": {
+          "added": 20,
+          "deleted": 2
+        }
+      }
+    },
+    {
+      "commit": "19265fb873be9700593b583612f2570cec5c0ca7",
+      "parent": "2d9bf0348a263754be22da99ae421d067e16f9d8",
+      "subject": "Merge pull request #25 from kirishima677/codex/factions",
+      "phase": "2/faction",
+      "mappingConfidence": "branch-name evidence",
+      "files": 69,
+      "newFiles": 24,
+      "added": 1254,
+      "deleted": 94,
+      "byCategory": {
+        "Documentation": {
+          "added": 201,
+          "deleted": 6
+        },
+        "Static Asset": {
+          "added": 0,
+          "deleted": 0
+        },
+        "Production Source": {
+          "added": 747,
+          "deleted": 75
+        },
+        "Test Source": {
+          "added": 288,
+          "deleted": 11
+        },
+        "Test Fixture": {
+          "added": 18,
+          "deleted": 2
+        }
+      }
+    },
+    {
+      "commit": "be8ffc7263eea46b5943e6304b9a1ae55161becd",
+      "parent": "19265fb873be9700593b583612f2570cec5c0ca7",
+      "subject": "Merge pull request #26 from kirishima677/codex/encounter-templates",
+      "phase": "2/encounter",
+      "mappingConfidence": "branch-name evidence",
+      "files": 68,
+      "newFiles": 28,
+      "added": 1126,
+      "deleted": 84,
+      "byCategory": {
+        "Documentation": {
+          "added": 181,
+          "deleted": 7
+        },
+        "Static Asset": {
+          "added": 0,
+          "deleted": 0
+        },
+        "Production Source": {
+          "added": 735,
+          "deleted": 61
+        },
+        "Test Source": {
+          "added": 187,
+          "deleted": 13
+        },
+        "Test Fixture": {
+          "added": 23,
+          "deleted": 3
+        }
+      }
+    },
+    {
+      "commit": "0b0316cbdf7f695289d187c39fcca8d8fa899147",
+      "parent": "be8ffc7263eea46b5943e6304b9a1ae55161becd",
+      "subject": "Merge pull request #27 from kirishima677/codex/phase-2-5-audit",
+      "phase": "2.5",
+      "mappingConfidence": "branch-name evidence",
+      "files": 49,
+      "newFiles": 25,
+      "added": 2119,
+      "deleted": 443,
+      "byCategory": {
+        "Documentation": {
+          "added": 492,
+          "deleted": 1
+        },
+        "Generated Artifact": {
+          "added": 999,
+          "deleted": 0
+        },
+        "Benchmark": {
+          "added": 48,
+          "deleted": 0
+        },
+        "Production Source": {
+          "added": 310,
+          "deleted": 442
+        },
+        "Test Source": {
+          "added": 186,
+          "deleted": 0
+        },
+        "Test Fixture": {
+          "added": 84,
+          "deleted": 0
+        }
+      }
+    },
+    {
+      "commit": "5f14a8f02d612f9acc2b28309841d7c26b393331",
+      "parent": "0b0316cbdf7f695289d187c39fcca8d8fa899147",
+      "subject": "Merge pull request #28 from kirishima677/codex/seeded-random",
+      "phase": "3-01",
+      "mappingConfidence": "branch-name evidence",
+      "files": 24,
+      "newFiles": 21,
+      "added": 974,
+      "deleted": 3,
+      "byCategory": {
+        "Documentation": {
+          "added": 201,
+          "deleted": 1
+        },
+        "Generated Artifact": {
+          "added": 231,
+          "deleted": 0
+        },
+        "Benchmark": {
+          "added": 19,
+          "deleted": 0
+        },
+        "Production Source": {
+          "added": 226,
+          "deleted": 2
+        },
+        "Test Fixture": {
+          "added": 144,
+          "deleted": 0
+        },
+        "Test Source": {
+          "added": 153,
+          "deleted": 0
+        }
+      }
+    },
+    {
+      "commit": "58e6e7d4e371022929f387abd5f1c24c08141fa2",
+      "parent": "5f14a8f02d612f9acc2b28309841d7c26b393331",
+      "subject": "Merge pull request #29 from kirishima677/codex/generation-profiles",
+      "phase": "3-02",
+      "mappingConfidence": "branch-name evidence",
+      "files": 41,
+      "newFiles": 29,
+      "added": 6534,
+      "deleted": 12,
+      "byCategory": {
+        "Documentation": {
+          "added": 306,
+          "deleted": 1
+        },
+        "Generated Artifact": {
+          "added": 87,
+          "deleted": 0
+        },
+        "Benchmark": {
+          "added": 148,
+          "deleted": 0
+        },
+        "Production Source": {
+          "added": 4062,
+          "deleted": 4
+        },
+        "Test Source": {
+          "added": 1891,
+          "deleted": 7
+        },
+        "Test Fixture": {
+          "added": 40,
+          "deleted": 0
+        }
+      }
+    },
+    {
+      "commit": "af7b9c8a996b34030af7336ef545e0871ebd02ad",
+      "parent": "58e6e7d4e371022929f387abd5f1c24c08141fa2",
+      "subject": "Merge pull request #30 from kirishima677/codex/room-composition",
+      "phase": "3-03",
+      "mappingConfidence": "branch-name evidence",
+      "files": 26,
+      "newFiles": 20,
+      "added": 5490,
+      "deleted": 11,
+      "byCategory": {
+        "Documentation": {
+          "added": 343,
+          "deleted": 2
+        },
+        "Generated Artifact": {
+          "added": 1332,
+          "deleted": 0
+        },
+        "Benchmark": {
+          "added": 234,
+          "deleted": 0
+        },
+        "Development Tool": {
+          "added": 88,
+          "deleted": 0
+        },
+        "Production Source": {
+          "added": 1839,
+          "deleted": 9
+        },
+        "Test Fixture": {
+          "added": 240,
+          "deleted": 0
+        },
+        "Test Source": {
+          "added": 1414,
+          "deleted": 0
+        }
+      }
+    },
+    {
+      "commit": "8aaeffae58b45f76eecda2225386b247f3f47e00",
+      "parent": "af7b9c8a996b34030af7336ef545e0871ebd02ad",
+      "subject": "Merge pull request #31 from kirishima677/codex/dungeon-graph",
+      "phase": "3-04",
+      "mappingConfidence": "branch-name evidence",
+      "files": 24,
+      "newFiles": 22,
+      "added": 4274,
+      "deleted": 2,
+      "byCategory": {
+        "Documentation": {
+          "added": 274,
+          "deleted": 1
+        },
+        "Generated Artifact": {
+          "added": 690,
+          "deleted": 0
+        },
+        "Static Asset": {
+          "added": 1,
+          "deleted": 0
+        },
+        "Benchmark": {
+          "added": 221,
+          "deleted": 0
+        },
+        "Development Tool": {
+          "added": 121,
+          "deleted": 0
+        },
+        "Production Source": {
+          "added": 1973,
+          "deleted": 1
+        },
+        "Test Source": {
+          "added": 955,
+          "deleted": 0
+        },
+        "Test Fixture": {
+          "added": 39,
+          "deleted": 0
+        }
+      }
+    },
+    {
+      "commit": "920545d614f7d3d11b032ce6560c264d96d05024",
+      "parent": "8aaeffae58b45f76eecda2225386b247f3f47e00",
+      "subject": "Merge pull request #32 from kirishima677/codex/room-placement",
+      "phase": "3-05",
+      "mappingConfidence": "branch-name evidence",
+      "files": 27,
+      "newFiles": 24,
+      "added": 5948,
+      "deleted": 6,
+      "byCategory": {
+        "Documentation": {
+          "added": 386,
+          "deleted": 1
+        },
+        "Generated Artifact": {
+          "added": 1280,
+          "deleted": 0
+        },
+        "Static Asset": {
+          "added": 1,
+          "deleted": 0
+        },
+        "Benchmark": {
+          "added": 350,
+          "deleted": 0
+        },
+        "Development Tool": {
+          "added": 193,
+          "deleted": 0
+        },
+        "Production Source": {
+          "added": 2390,
+          "deleted": 5
+        },
+        "Test Fixture": {
+          "added": 26,
+          "deleted": 0
+        },
+        "Test Source": {
+          "added": 1322,
+          "deleted": 0
+        }
+      }
+    },
+    {
+      "commit": "b2a073b05cf11698a2c20e4b5025f8deb6545c75",
+      "parent": "920545d614f7d3d11b032ce6560c264d96d05024",
+      "subject": "Merge pull request #33 from kirishima677/codex/corridor-generation",
+      "phase": "3-06",
+      "mappingConfidence": "branch-name evidence",
+      "files": 27,
+      "newFiles": 24,
+      "added": 7200,
+      "deleted": 26,
+      "byCategory": {
+        "Documentation": {
+          "added": 423,
+          "deleted": 1
+        },
+        "Generated Artifact": {
+          "added": 1883,
+          "deleted": 0
+        },
+        "Static Asset": {
+          "added": 60,
+          "deleted": 0
+        },
+        "Benchmark": {
+          "added": 568,
+          "deleted": 0
+        },
+        "Development Tool": {
+          "added": 233,
+          "deleted": 0
+        },
+        "Production Source": {
+          "added": 2299,
+          "deleted": 25
+        },
+        "Test Source": {
+          "added": 1516,
+          "deleted": 0
+        },
+        "Test Fixture": {
+          "added": 218,
+          "deleted": 0
+        }
+      }
+    },
+    {
+      "commit": "ce52e56daaa6870ab95e5c9931433092939ae37d",
+      "parent": "b2a073b05cf11698a2c20e4b5025f8deb6545c75",
+      "subject": "Merge pull request #34 from kirishima677/codex/faction-territory-generation",
+      "phase": "3-07",
+      "mappingConfidence": "branch-name evidence",
+      "files": 22,
+      "newFiles": 19,
+      "added": 19793,
+      "deleted": 2,
+      "byCategory": {
+        "Documentation": {
+          "added": 465,
+          "deleted": 1
+        },
+        "Generated Artifact": {
+          "added": 15395,
+          "deleted": 0
+        },
+        "Static Asset": {
+          "added": 62,
+          "deleted": 0
+        },
+        "Benchmark": {
+          "added": 321,
+          "deleted": 0
+        },
+        "Development Tool": {
+          "added": 102,
+          "deleted": 0
+        },
+        "Production Source": {
+          "added": 1941,
+          "deleted": 1
+        },
+        "Test Source": {
+          "added": 1388,
+          "deleted": 0
+        },
+        "Test Fixture": {
+          "added": 119,
+          "deleted": 0
+        }
+      }
+    },
+    {
+      "commit": "96151961ea516c55839b3278b25a692df61885a9",
+      "parent": "ce52e56daaa6870ab95e5c9931433092939ae37d",
+      "subject": "Merge pull request #35 from kirishima677/codex/encounter-entity-generation",
+      "phase": "3-08",
+      "mappingConfidence": "branch-name evidence",
+      "files": 23,
+      "newFiles": 19,
+      "added": 29987,
+      "deleted": 13,
+      "byCategory": {
+        "Documentation": {
+          "added": 569,
+          "deleted": 1
+        },
+        "Generated Artifact": {
+          "added": 24547,
+          "deleted": 0
+        },
+        "Static Asset": {
+          "added": 91,
+          "deleted": 0
+        },
+        "Benchmark": {
+          "added": 563,
+          "deleted": 0
+        },
+        "Development Tool": {
+          "added": 164,
+          "deleted": 0
+        },
+        "Production Source": {
+          "added": 2508,
+          "deleted": 10
+        },
+        "Test Source": {
+          "added": 1443,
+          "deleted": 2
+        },
+        "Test Fixture": {
+          "added": 102,
+          "deleted": 0
+        }
+      }
+    },
+    {
+      "commit": "079b600134f7d68acc531c6aacfe311e98d58940",
+      "parent": "96151961ea516c55839b3278b25a692df61885a9",
+      "subject": "Merge pull request #36 from kirishima677/codex/scenario-composer",
+      "phase": "3-09",
+      "mappingConfidence": "branch-name evidence",
+      "files": 34,
+      "newFiles": 29,
+      "added": 11317,
+      "deleted": 6,
+      "byCategory": {
+        "Documentation": {
+          "added": 261,
+          "deleted": 1
+        },
+        "Generated Artifact": {
+          "added": 5526,
+          "deleted": 0
+        },
+        "Static Asset": {
+          "added": 122,
+          "deleted": 0
+        },
+        "Benchmark": {
+          "added": 405,
+          "deleted": 0
+        },
+        "Development Tool": {
+          "added": 165,
+          "deleted": 0
+        },
+        "Production Source": {
+          "added": 3253,
+          "deleted": 5
+        },
+        "Test Fixture": {
+          "added": 230,
+          "deleted": 0
+        },
+        "Test Source": {
+          "added": 1355,
+          "deleted": 0
+        }
+      }
+    },
+    {
+      "commit": "0ee71c349e192e5bb82c9d9cfdcf29c692b454b0",
+      "parent": "079b600134f7d68acc531c6aacfe311e98d58940",
+      "subject": "Merge pull request #37 from kirishima677/codex/integrated-dungeon-generation",
+      "phase": "3-10",
+      "mappingConfidence": "branch-name evidence",
+      "files": 65,
+      "newFiles": 41,
+      "added": 15180,
+      "deleted": 35,
+      "byCategory": {
+        "Documentation": {
+          "added": 329,
+          "deleted": 3
+        },
+        "Generated Artifact": {
+          "added": 2267,
+          "deleted": 0
+        },
+        "Sample Data": {
+          "added": 8263,
+          "deleted": 0
+        },
+        "Static Asset": {
+          "added": 124,
+          "deleted": 0
+        },
+        "Benchmark": {
+          "added": 409,
+          "deleted": 0
+        },
+        "Development Tool": {
+          "added": 111,
+          "deleted": 0
+        },
+        "Production Source": {
+          "added": 2364,
+          "deleted": 22
+        },
+        "Test Source": {
+          "added": 1217,
+          "deleted": 8
+        },
+        "Test Fixture": {
+          "added": 96,
+          "deleted": 2
+        }
+      }
+    },
+    {
+      "commit": "211d2218f24e4244bb0134c2b7437443150abf3f",
+      "parent": "0ee71c349e192e5bb82c9d9cfdcf29c692b454b0",
+      "subject": "Merge pull request #38 from kirishima677/codex/dungeon-generation-ui",
+      "phase": "3-11",
+      "mappingConfidence": "branch-name evidence",
+      "files": 45,
+      "newFiles": 33,
+      "added": 5104,
+      "deleted": 12,
+      "byCategory": {
+        "Configuration": {
+          "added": 37,
+          "deleted": 0
+        },
+        "Documentation": {
+          "added": 185,
+          "deleted": 1
+        },
+        "Generated Artifact": {
+          "added": 85,
+          "deleted": 0
+        },
+        "Static Asset": {
+          "added": 0,
+          "deleted": 0
+        },
+        "Test Source": {
+          "added": 1083,
+          "deleted": 1
+        },
+        "Test Fixture": {
+          "added": 132,
+          "deleted": 0
+        },
+        "Dependency Metadata": {
+          "added": 49,
+          "deleted": 1
+        },
+        "Production Source": {
+          "added": 3533,
+          "deleted": 9
+        }
+      }
+    }
+  ]
+}

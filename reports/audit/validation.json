@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "commit": "211d2218f24e4244bb0134c2b7437443150abf3f",
+  "measuredAt": "2026-11-30T07:06:43.074Z",
+  "toolVersions": {
+    "node": "v26.13.1",
+    "typescript": "6.0.3",
+    "method": "codebase-audit-v1"
+  },
+  "source": "current audit documentation, report JSON and working tree checked against baseline 211d221",
+  "documents": 29,
+  "links": "relative file targets checked; arbitrary remote URLs and GitHub anchor rendering are not fetched",
+  "brokenLinks": [],
+  "codeReferences": [],
+  "mermaid": {
+    "version": "12.4.0",
+    "license": "MIT",
+    "parserLocation": "node_modules/.cache/audit-mermaid (optional local audit dependency)",
+    "error": null,
+    "diagrams": [
+      {
+        "path": "docs/architecture/application-persistence.md",
+        "index": 0,
+        "type": "sequence",
+        "status": "parsed"
+      },
+      {
+        "path": "docs/architecture/data-lifecycle.md",
+        "index": 0,
+        "type": "flowchart-v2",
+        "status": "parsed"
+      },
+      {
+        "path": "docs/architecture/domain-model.md",
+        "index": 0,
+        "type": "classDiagram",
+        "status": "parsed"
+      },
+      {
+        "path": "docs/architecture/generation/generation-overview.md",
+        "index": 0,
+        "type": "flowchart-v2",
+        "status": "parsed"
+      },
+      {
+        "path": "docs/architecture/generation/generation-overview.md",
+        "index": 1,
+        "type": "sequence",
+        "status": "parsed"
+      },
+      {
+        "path": "docs/architecture/generation/generation-overview.md",
+        "index": 2,
+        "type": "sequence",
+        "status": "parsed"
+      },
+      {
+        "path": "docs/architecture/generation/retry-and-budget.md",
+        "index": 0,
+        "type": "flowchart-v2",
+        "status": "parsed"
+      },
+      {
+        "path": "docs/architecture/generation/retry-and-budget.md",
+        "index": 1,
+        "type": "sequence",
+        "status": "parsed"
+      },
+      {
+        "path": "docs/architecture/generation/retry-and-budget.md",
+        "index": 2,
+        "type": "sequence",
+        "status": "parsed"
+      },
+      {
+        "path": "docs/architecture/geometry-architecture.md",
+        "index": 0,
+        "type": "flowchart-v2",
+        "status": "parsed"
+      },
+      {
+        "path": "docs/architecture/publication-security.md",
+        "index": 0,
+        "type": "flowchart-v2",
+        "status": "parsed"
+      },
+      {
+        "path": "docs/architecture/react-state-worker.md",
+        "index": 0,
+        "type": "flowchart-v2",
+        "status": "parsed"
+      },
+      {
+        "path": "docs/architecture/react-state-worker.md",
+        "index": 1,
+        "type": "stateDiagram",
+        "status": "parsed"
+      },
+      {
+        "path": "docs/architecture/react-state-worker.md",
+        "index": 2,
+        "type": "sequence",
+        "status": "parsed"
+      },
+      {
+        "path": "docs/architecture/system-overview.md",
+        "index": 0,
+        "type": "flowchart-v2",
+        "status": "parsed"
+      },
+      {
+        "path": "docs/architecture/system-overview.md",
+        "index": 1,
+        "type": "flowchart-v2",
+        "status": "parsed"
+      },
+      {
+        "path": "docs/architecture/test-architecture.md",
+        "index": 0,
+        "type": "flowchart-v2",
+        "status": "parsed"
+      },
+      {
+        "path": "docs/audits/phase-3.5/refactoring-roadmap.md",
+        "index": 0,
+        "type": "sequence",
+        "status": "parsed"
+      }
+    ]
+  },
+  "jsonReports": 31,
+  "jsonErrors": [],
+  "productDiff": [],
+  "reconciliation": {
+    "categoryFiles": true,
+    "physicalFromHistory": true,
+    "uniqueFiles": true
+  },
+  "status": "passed"
+}

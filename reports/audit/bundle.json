@@ -1,0 +1,2831 @@
+{
+  "schemaVersion": 1,
+  "commit": "211d2218f24e4244bb0134c2b7437443150abf3f",
+  "measuredAt": "2026-11-30T06:28:55.881Z",
+  "toolVersions": {
+    "node": "v26.13.1",
+    "typescript": "6.0.3",
+    "method": "codebase-audit-v1"
+  },
+  "source": "current working tree Vite build and on-disk production Worker artifact; product diff verified separately",
+  "elapsedMs": 2226.8952090000002,
+  "chunks": [
+    {
+      "file": "assets/index-B6U2Da3H.js",
+      "isEntry": true,
+      "dynamicEntry": false,
+      "rawBytes": 198838,
+      "gzipBytes": 62390,
+      "brotliBytes": 53444,
+      "imports": [
+        "assets/rolldown-runtime-pP25SEvz.js"
+      ],
+      "dynamicImports": [
+        "assets/SavedDungeonWindow-ChfU-Nnf.js",
+        "assets/Editor-BYurvEOX.js",
+        "assets/MarkdownEditorWindow-Dg1HBEHm.js",
+        "assets/PieceEditorWindow-DSl1yRZL.js",
+        "assets/PublishingWindow-C4ySJhsn.js",
+        "assets/ContentEditorWindow-B4G9A9Js.js",
+        "assets/ThemeEditorWindow-DtxLvGjj.js",
+        "assets/RoomThemeEditorWindow-D7ZS02aj.js",
+        "assets/FactionEditorWindow-4uTXIGxI.js",
+        "assets/EncounterTemplateEditorWindow-Bl-On46U.js",
+        "assets/GenerationProfileEditorWindow-COZD_Vz8.js",
+        "assets/GenerationWorkspaceWindow-DB96elZp.js"
+      ],
+      "modules": [
+        {
+          "path": "\u0000vite/modulepreload-polyfill.js",
+          "renderedLength": 1185
+        },
+        {
+          "path": "node_modules/react/cjs/react.production.js",
+          "renderedLength": 15158
+        },
+        {
+          "path": "node_modules/react/index.js",
+          "renderedLength": 156
+        },
+        {
+          "path": "node_modules/scheduler/cjs/scheduler.production.js",
+          "renderedLength": 9044
+        },
+        {
+          "path": "node_modules/scheduler/index.js",
+          "renderedLength": 168
+        },
+        {
+          "path": "node_modules/react-dom/cjs/react-dom.production.js",
+          "renderedLength": 5693
+        },
+        {
+          "path": "node_modules/react-dom/index.js",
+          "renderedLength": 448
+        },
+        {
+          "path": "node_modules/react-dom/cjs/react-dom-client.production.js",
+          "renderedLength": 453133
+        },
+        {
+          "path": "node_modules/react-dom/client.js",
+          "renderedLength": 453
+        },
+        {
+          "path": "src/index.css",
+          "renderedLength": 119
+        },
+        {
+          "path": "node_modules/react/cjs/react-jsx-runtime.production.js",
+          "renderedLength": 851
+        },
+        {
+          "path": "node_modules/react/jsx-runtime.js",
+          "renderedLength": 180
+        },
+        {
+          "path": "src/components/WindowLoader.tsx",
+          "renderedLength": 1098
+        },
+        {
+          "path": "\u0000vite/preload-helper.js",
+          "renderedLength": 3188
+        },
+        {
+          "path": "src/App.tsx",
+          "renderedLength": 4998
+        },
+        {
+          "path": "src/main.tsx",
+          "renderedLength": 225
+        },
+        {
+          "path": "index.html",
+          "renderedLength": 0
+        }
+      ]
+    },
+    {
+      "file": "assets/ContentEditorWindow-B4G9A9Js.js",
+      "isEntry": false,
+      "dynamicEntry": true,
+      "rawBytes": 10220,
+      "gzipBytes": 3488,
+      "brotliBytes": 3025,
+      "imports": [
+        "assets/rolldown-runtime-pP25SEvz.js",
+        "assets/useLibraryEditor-Rld5YcOW.js",
+        "assets/index-B6U2Da3H.js",
+        "assets/db-DncXwafT.js",
+        "assets/stringList-BGbzKWo6.js",
+        "assets/contentSearch-C4cpO2LM.js",
+        "assets/exportImport-5KBp52u0.js",
+        "assets/definitionRepository-DWFeDC9j.js",
+        "assets/contentRepository-COThbvgi.js",
+        "assets/ContentFields-B3QU9aWk.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/content/contentForm.ts",
+          "renderedLength": 1131
+        },
+        {
+          "path": "src/components/content/useContentEditor.ts",
+          "renderedLength": 747
+        },
+        {
+          "path": "src/components/content/ContentEditor.tsx",
+          "renderedLength": 15034
+        },
+        {
+          "path": "src/components/content/ContentEditorWindow.tsx",
+          "renderedLength": 0
+        }
+      ]
+    },
+    {
+      "file": "assets/ContentFields-B3QU9aWk.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 2657,
+      "gzipBytes": 1157,
+      "brotliBytes": 974,
+      "imports": [
+        "assets/rolldown-runtime-pP25SEvz.js",
+        "assets/index-B6U2Da3H.js",
+        "assets/db-DncXwafT.js",
+        "assets/markdownRender-CoDfu7Qf.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/components/content/ContentFields.tsx",
+          "renderedLength": 4326
+        }
+      ]
+    },
+    {
+      "file": "assets/ContentSelectionDialog-B4aEEAit.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 2574,
+      "gzipBytes": 1225,
+      "brotliBytes": 1057,
+      "imports": [
+        "assets/rolldown-runtime-pP25SEvz.js",
+        "assets/index-B6U2Da3H.js",
+        "assets/db-DncXwafT.js",
+        "assets/contentSearch-C4cpO2LM.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/components/entities/ContentSelectionDialog.tsx",
+          "renderedLength": 4789
+        }
+      ]
+    },
+    {
+      "file": "assets/DungeonFactionPanel-bqu1GPKw.js",
+      "isEntry": false,
+      "dynamicEntry": true,
+      "rawBytes": 12392,
+      "gzipBytes": 4172,
+      "brotliBytes": 3621,
+      "imports": [
+        "assets/rolldown-runtime-pP25SEvz.js",
+        "assets/factionRepository-y1KgcWDH.js",
+        "assets/index-B6U2Da3H.js",
+        "assets/db-DncXwafT.js",
+        "assets/store-BmYukC-e.js",
+        "assets/useFactionLibrary-Dq_7etLj.js",
+        "assets/useThemeMaterials-CZtzB3hf.js",
+        "assets/useRoomThemeLibrary-C-Fwv55E.js",
+        "assets/ContentFields-B3QU9aWk.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/components/factions/DungeonFactionPanel.tsx",
+          "renderedLength": 21559
+        }
+      ]
+    },
+    {
+      "file": "assets/DungeonRoomThemeSelection-sR8Qn4dk.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 3371,
+      "gzipBytes": 1392,
+      "brotliBytes": 1210,
+      "imports": [
+        "assets/rolldown-runtime-pP25SEvz.js",
+        "assets/index-B6U2Da3H.js",
+        "assets/ThemeEditorWorkbench-BqwPrOUx.js",
+        "assets/stringList-BGbzKWo6.js",
+        "assets/db-DncXwafT.js",
+        "assets/useRoomThemeLibrary-C-Fwv55E.js",
+        "assets/useThemeMaterials-CZtzB3hf.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/components/themes/DungeonRoomThemeSelection.tsx",
+          "renderedLength": 6190
+        }
+      ]
+    },
+    {
+      "file": "assets/DungeonThemePanel-DaU1Ks7f.js",
+      "isEntry": false,
+      "dynamicEntry": true,
+      "rawBytes": 5929,
+      "gzipBytes": 2314,
+      "brotliBytes": 1981,
+      "imports": [
+        "assets/rolldown-runtime-pP25SEvz.js",
+        "assets/index-B6U2Da3H.js",
+        "assets/store-BmYukC-e.js",
+        "assets/themeRepository-CzenooWo.js",
+        "assets/useThemeMaterials-CZtzB3hf.js",
+        "assets/markdownRender-CoDfu7Qf.js",
+        "assets/useThemeLibrary-DCsHiADI.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/components/themes/DungeonThemePanel.tsx",
+          "renderedLength": 9671
+        }
+      ]
+    },
+    {
+      "file": "assets/Editor-BYurvEOX.js",
+      "isEntry": false,
+      "dynamicEntry": true,
+      "rawBytes": 46469,
+      "gzipBytes": 14196,
+      "brotliBytes": 12430,
+      "imports": [
+        "assets/rolldown-runtime-pP25SEvz.js",
+        "assets/db-DncXwafT.js",
+        "assets/index-B6U2Da3H.js",
+        "assets/store-BmYukC-e.js",
+        "assets/grid-B2Xa7auW.js",
+        "assets/cellShapes-uTsg34ur.js",
+        "assets/geometry-DZ3uTg8g.js",
+        "assets/connectionScene-vlcjqaa9.js",
+        "assets/react-DZFh4NVD.js",
+        "assets/usePieceLibrary-DkRDXKs5.js",
+        "assets/pieceRepository-Cbz01TN9.js",
+        "assets/pieceReferences-CaIQjoUr.js",
+        "assets/dungeonRepository-B1HS-lhH.js",
+        "assets/exportImport-5KBp52u0.js",
+        "assets/events-BHxEwyz_.js",
+        "assets/editorWindows-BKJWSxFd.js",
+        "assets/snapshotChannel-Cmpn2mti.js"
+      ],
+      "dynamicImports": [
+        "assets/RoomEntityPanel-DV92aLKo.js",
+        "assets/RoomThemePanel-evCMZjS3.js",
+        "assets/RoomEncounterPanel-CUOFDDjP.js",
+        "assets/DungeonThemePanel-DaU1Ks7f.js",
+        "assets/DungeonFactionPanel-bqu1GPKw.js",
+        "assets/EncounterOverview-CnJi4v_m.js"
+      ],
+      "modules": [
+        {
+          "path": "node_modules/zustand/esm/vanilla/shallow.mjs",
+          "renderedLength": 1494
+        },
+        {
+          "path": "node_modules/zustand/esm/react/shallow.mjs",
+          "renderedLength": 319
+        },
+        {
+          "path": "src/components/canvas/GridCanvas.tsx",
+          "renderedLength": 4128
+        },
+        {
+          "path": "src/components/pieces/PlacedRoomSvg.tsx",
+          "renderedLength": 5142
+        },
+        {
+          "path": "src/components/pieces/PiecePlacementGhost.tsx",
+          "renderedLength": 3177
+        },
+        {
+          "path": "src/components/connections/CorridorRenderer.tsx",
+          "renderedLength": 1690
+        },
+        {
+          "path": "src/components/connections/CorridorNetworkRenderer.tsx",
+          "renderedLength": 3607
+        },
+        {
+          "path": "src/components/connections/ConnectionRenderer.tsx",
+          "renderedLength": 3917
+        },
+        {
+          "path": "src/components/connections/useConnectionScene.ts",
+          "renderedLength": 292
+        },
+        {
+          "path": "src/components/connections/ConnectorPoints.tsx",
+          "renderedLength": 2351
+        },
+        {
+          "path": "src/model/index.ts",
+          "renderedLength": 0
+        },
+        {
+          "path": "src/components/sidebar/RoomList.tsx",
+          "renderedLength": 1058
+        },
+        {
+          "path": "src/components/sidebar/PieceSidebar.tsx",
+          "renderedLength": 4026
+        },
+        {
+          "path": "src/components/toolbar/Toolbar.tsx",
+          "renderedLength": 8692
+        },
+        {
+          "path": "src/components/ui/MenuBar.tsx",
+          "renderedLength": 6253
+        },
+        {
+          "path": "src/components/factions/RoomFactionPanel.tsx",
+          "renderedLength": 3882
+        },
+        {
+          "path": "src/components/ui/RoomInformationForm.tsx",
+          "renderedLength": 3815
+        },
+        {
+          "path": "src/components/ui/PropertiesPanel.tsx",
+          "renderedLength": 11193
+        },
+        {
+          "path": "src/editor/markdown/markdownWindow.ts",
+          "renderedLength": 250
+        },
+        {
+          "path": "src/publishing/publishSnapshot.ts",
+          "renderedLength": 339
+        },
+        {
+          "path": "src/components/editor/Editor.tsx",
+          "renderedLength": 12819
+        }
+      ]
+    },
+    {
+      "file": "assets/EncounterApplication-QPUtHK4S.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 4740,
+      "gzipBytes": 1988,
+      "brotliBytes": 1688,
+      "imports": [
+        "assets/rolldown-runtime-pP25SEvz.js",
+        "assets/index-B6U2Da3H.js",
+        "assets/db-DncXwafT.js",
+        "assets/application-Uq4X3k6n.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/components/encounters/EncounterApplication.tsx",
+          "renderedLength": 8150
+        }
+      ]
+    },
+    {
+      "file": "assets/EncounterOverview-CnJi4v_m.js",
+      "isEntry": false,
+      "dynamicEntry": true,
+      "rawBytes": 1314,
+      "gzipBytes": 768,
+      "brotliBytes": 654,
+      "imports": [
+        "assets/store-BmYukC-e.js",
+        "assets/db-DncXwafT.js",
+        "assets/scenarioGuide-wYTEPb92.js",
+        "assets/index-B6U2Da3H.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/components/encounters/EncounterOverview.tsx",
+          "renderedLength": 2018
+        }
+      ]
+    },
+    {
+      "file": "assets/EncounterTemplateEditorWindow-Bl-On46U.js",
+      "isEntry": false,
+      "dynamicEntry": true,
+      "rawBytes": 17274,
+      "gzipBytes": 5392,
+      "brotliBytes": 4681,
+      "imports": [
+        "assets/rolldown-runtime-pP25SEvz.js",
+        "assets/useLibraryEditor-Rld5YcOW.js",
+        "assets/index-B6U2Da3H.js",
+        "assets/useEncounterLibrary-BAks0KyS.js",
+        "assets/db-DncXwafT.js",
+        "assets/ThemeEditorWorkbench-BqwPrOUx.js",
+        "assets/encounterEvents-D1b604D-.js",
+        "assets/useThemeMaterials-CZtzB3hf.js",
+        "assets/ContentFields-B3QU9aWk.js",
+        "assets/useThemeLibrary-DCsHiADI.js",
+        "assets/useRoomThemeLibrary-C-Fwv55E.js",
+        "assets/useFactionLibrary-Dq_7etLj.js",
+        "assets/ContentSelectionDialog-B4aEEAit.js",
+        "assets/dungeonRepository-B1HS-lhH.js",
+        "assets/connectionScene-vlcjqaa9.js",
+        "assets/EncounterApplication-QPUtHK4S.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/encounters/encounterForm.ts",
+          "renderedLength": 2448
+        },
+        {
+          "path": "src/components/encounters/EncounterTemplateFields.tsx",
+          "renderedLength": 18011
+        },
+        {
+          "path": "src/components/encounters/EncounterTemplatePreview.tsx",
+          "renderedLength": 4300
+        },
+        {
+          "path": "src/components/encounters/EncounterTemplateEditor.tsx",
+          "renderedLength": 3881
+        },
+        {
+          "path": "src/components/encounters/EncounterTemplateEditorWindow.tsx",
+          "renderedLength": 0
+        }
+      ]
+    },
+    {
+      "file": "assets/FactionEditorWindow-4uTXIGxI.js",
+      "isEntry": false,
+      "dynamicEntry": true,
+      "rawBytes": 3825,
+      "gzipBytes": 1700,
+      "brotliBytes": 1464,
+      "imports": [
+        "assets/rolldown-runtime-pP25SEvz.js",
+        "assets/useLibraryEditor-Rld5YcOW.js",
+        "assets/index-B6U2Da3H.js",
+        "assets/db-DncXwafT.js",
+        "assets/ThemeEditorWorkbench-BqwPrOUx.js",
+        "assets/factionRepository-y1KgcWDH.js",
+        "assets/factionEvents-DCsQka13.js",
+        "assets/useThemeMaterials-CZtzB3hf.js",
+        "assets/useThemeLibrary-DCsHiADI.js",
+        "assets/useRoomThemeLibrary-C-Fwv55E.js",
+        "assets/DungeonRoomThemeSelection-sR8Qn4dk.js",
+        "assets/ContentFields-B3QU9aWk.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/factions/factionForm.ts",
+          "renderedLength": 766
+        },
+        {
+          "path": "src/components/factions/FactionEditor.tsx",
+          "renderedLength": 5088
+        },
+        {
+          "path": "src/components/factions/FactionEditorWindow.tsx",
+          "renderedLength": 0
+        }
+      ]
+    },
+    {
+      "file": "assets/GenerationProfileEditorWindow-COZD_Vz8.js",
+      "isEntry": false,
+      "dynamicEntry": true,
+      "rawBytes": 17414,
+      "gzipBytes": 5754,
+      "brotliBytes": 4951,
+      "imports": [
+        "assets/rolldown-runtime-pP25SEvz.js",
+        "assets/useLibraryEditor-Rld5YcOW.js",
+        "assets/generationInputReader-CyX9s24B.js",
+        "assets/index-B6U2Da3H.js",
+        "assets/exportImport-5KBp52u0.js",
+        "assets/markdownRender-CoDfu7Qf.js",
+        "assets/db-DncXwafT.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/components/generation/GenerationPreview.tsx",
+          "renderedLength": 11700
+        },
+        {
+          "path": "src/components/generation/GenerationProfileEditor.tsx",
+          "renderedLength": 17803
+        },
+        {
+          "path": "src/components/generation/GenerationProfileEditorWindow.tsx",
+          "renderedLength": 0
+        }
+      ]
+    },
+    {
+      "file": "assets/GenerationWorkspaceWindow-DB96elZp.js",
+      "isEntry": false,
+      "dynamicEntry": true,
+      "rawBytes": 233254,
+      "gzipBytes": 64209,
+      "brotliBytes": 54508,
+      "imports": [
+        "assets/rolldown-runtime-pP25SEvz.js",
+        "assets/generationInputReader-CyX9s24B.js",
+        "assets/index-B6U2Da3H.js",
+        "assets/react-DZFh4NVD.js",
+        "assets/canonical-EpRAdRYk.js",
+        "assets/geometry-DZ3uTg8g.js",
+        "assets/db-DncXwafT.js",
+        "assets/connectionScene-vlcjqaa9.js",
+        "assets/dungeonRepository-B1HS-lhH.js",
+        "assets/editorWindows-BKJWSxFd.js",
+        "assets/exportImport-5KBp52u0.js",
+        "assets/PublishMapRenderer-BdfIco47.js",
+        "assets/cellShapes-uTsg34ur.js",
+        "assets/markdownRender-CoDfu7Qf.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/components/generation/workspace/workspace.css",
+          "renderedLength": 0
+        },
+        {
+          "path": "src/model/generation/workBudget.ts",
+          "renderedLength": 1367
+        },
+        {
+          "path": "src/model/generation/integrated/types.ts",
+          "renderedLength": 352
+        },
+        {
+          "path": "src/model/generation/integrated/runtime.ts",
+          "renderedLength": 3762
+        },
+        {
+          "path": "src/model/generation/integrated/checkpoints.ts",
+          "renderedLength": 0
+        },
+        {
+          "path": "src/model/generation/integrated/retry.ts",
+          "renderedLength": 334
+        },
+        {
+          "path": "src/model/generation/composition/types.ts",
+          "renderedLength": 252
+        },
+        {
+          "path": "src/model/generation/composition/runtime.ts",
+          "renderedLength": 2491
+        },
+        {
+          "path": "src/model/generation/composition/candidates.ts",
+          "renderedLength": 7554
+        },
+        {
+          "path": "src/model/generation/composition/state.ts",
+          "renderedLength": 5409
+        },
+        {
+          "path": "src/model/generation/composition/feasibility.ts",
+          "renderedLength": 7586
+        },
+        {
+          "path": "src/model/generation/composition/plan.ts",
+          "renderedLength": 2662
+        },
+        {
+          "path": "src/model/generation/composition/validation.ts",
+          "renderedLength": 3566
+        },
+        {
+          "path": "src/model/generation/composition/generator.ts",
+          "renderedLength": 0
+        },
+        {
+          "path": "src/model/generation/composition/index.ts",
+          "renderedLength": 0
+        },
+        {
+          "path": "src/model/generation/graph/types.ts",
+          "renderedLength": 338
+        },
+        {
+          "path": "src/model/generation/graph/runtime.ts",
+          "renderedLength": 2907
+        },
+        {
+          "path": "src/model/generation/graph/input.ts",
+          "renderedLength": 2415
+        },
+        {
+          "path": "src/model/generation/graph/graphUtils.ts",
+          "renderedLength": 5649
+        },
+        {
+          "path": "src/model/generation/graph/connectorMatching.ts",
+          "renderedLength": 1574
+        },
+        {
+          "path": "src/model/generation/graph/model.ts",
+          "renderedLength": 4159
+        },
+        {
+          "path": "src/model/generation/graph/state.ts",
+          "renderedLength": 4131
+        },
+        {
+          "path": "src/model/generation/graph/scoring.ts",
+          "renderedLength": 812
+        },
+        {
+          "path": "src/model/generation/graph/plan.ts",
+          "renderedLength": 2978
+        },
+        {
+          "path": "src/model/generation/graph/validation.ts",
+          "renderedLength": 5157
+        },
+        {
+          "path": "src/model/generation/graph/generator.ts",
+          "renderedLength": 0
+        },
+        {
+          "path": "src/model/generation/graph/index.ts",
+          "renderedLength": 0
+        },
+        {
+          "path": "src/model/generation/placement/types.ts",
+          "renderedLength": 366
+        },
+        {
+          "path": "src/model/generation/placement/runtime.ts",
+          "renderedLength": 3595
+        },
+        {
+          "path": "src/model/generation/placement/model.ts",
+          "renderedLength": 5815
+        },
+        {
+          "path": "src/model/generation/placement/occupancy.ts",
+          "renderedLength": 3494
+        },
+        {
+          "path": "src/model/generation/placement/connectors.ts",
+          "renderedLength": 5715
+        },
+        {
+          "path": "src/model/generation/placement/state.ts",
+          "renderedLength": 494
+        },
+        {
+          "path": "src/model/generation/placement/candidates.ts",
+          "renderedLength": 0
+        },
+        {
+          "path": "src/model/generation/placement/assignment.ts",
+          "renderedLength": 879
+        },
+        {
+          "path": "src/model/generation/placement/plan.ts",
+          "renderedLength": 3257
+        },
+        {
+          "path": "src/model/generation/placement/validation.ts",
+          "renderedLength": 3987
+        },
+        {
+          "path": "src/model/generation/placement/generator.ts",
+          "renderedLength": 0
+        },
+        {
+          "path": "src/model/generation/placement/index.ts",
+          "renderedLength": 0
+        },
+        {
+          "path": "src/model/generation/corridors/types.ts",
+          "renderedLength": 483
+        },
+        {
+          "path": "src/model/generation/corridors/runtime.ts",
+          "renderedLength": 3552
+        },
+        {
+          "path": "src/model/generation/corridors/model.ts",
+          "renderedLength": 2814
+        },
+        {
+          "path": "src/model/generation/corridors/occupancy.ts",
+          "renderedLength": 3849
+        },
+        {
+          "path": "src/model/generation/corridors/geometry.ts",
+          "renderedLength": 2450
+        },
+        {
+          "path": "src/model/generation/corridors/state.ts",
+          "renderedLength": 4344
+        },
+        {
+          "path": "src/model/generation/corridors/paths.ts",
+          "renderedLength": 0
+        },
+        {
+          "path": "src/model/generation/corridors/network.ts",
+          "renderedLength": 8197
+        },
+        {
+          "path": "src/model/generation/corridors/plan.ts",
+          "renderedLength": 4323
+        },
+        {
+          "path": "src/model/generation/corridors/validation.ts",
+          "renderedLength": 2715
+        },
+        {
+          "path": "src/model/generation/corridors/generator.ts",
+          "renderedLength": 0
+        },
+        {
+          "path": "src/model/generation/corridors/debugExport.ts",
+          "renderedLength": 0
+        },
+        {
+          "path": "src/model/generation/corridors/index.ts",
+          "renderedLength": 0
+        },
+        {
+          "path": "src/model/generation/factions/types.ts",
+          "renderedLength": 221
+        },
+        {
+          "path": "src/model/generation/factions/runtime.ts",
+          "renderedLength": 3478
+        },
+        {
+          "path": "src/model/generation/factions/model.ts",
+          "renderedLength": 6527
+        },
+        {
+          "path": "src/model/generation/factions/plan.ts",
+          "renderedLength": 6488
+        },
+        {
+          "path": "src/model/generation/factions/search.ts",
+          "renderedLength": 0
+        },
+        {
+          "path": "src/model/generation/factions/validation.ts",
+          "renderedLength": 5544
+        },
+        {
+          "path": "src/model/generation/factions/generator.ts",
+          "renderedLength": 0
+        },
+        {
+          "path": "src/model/generation/factions/debugExport.ts",
+          "renderedLength": 0
+        },
+        {
+          "path": "src/model/generation/factions/index.ts",
+          "renderedLength": 0
+        },
+        {
+          "path": "src/model/generation/encounters/types.ts",
+          "renderedLength": 265
+        },
+        {
+          "path": "src/model/generation/encounters/runtime.ts",
+          "renderedLength": 3476
+        },
+        {
+          "path": "src/model/generation/encounters/model.ts",
+          "renderedLength": 5578
+        },
+        {
+          "path": "src/model/generation/encounters/search.ts",
+          "renderedLength": 0
+        },
+        {
+          "path": "src/model/generation/encounters/plan.ts",
+          "renderedLength": 7582
+        },
+        {
+          "path": "src/model/generation/encounters/validation.ts",
+          "renderedLength": 13683
+        },
+        {
+          "path": "src/model/generation/encounters/generator.ts",
+          "renderedLength": 0
+        },
+        {
+          "path": "src/model/generation/encounters/debugExport.ts",
+          "renderedLength": 0
+        },
+        {
+          "path": "src/model/generation/encounters/index.ts",
+          "renderedLength": 0
+        },
+        {
+          "path": "src/model/generation/scenario/types.ts",
+          "renderedLength": 443
+        },
+        {
+          "path": "src/model/generation/scenario/runtime.ts",
+          "renderedLength": 3312
+        },
+        {
+          "path": "src/model/generation/scenario/model.ts",
+          "renderedLength": 5205
+        },
+        {
+          "path": "src/model/generation/scenario/templates.ts",
+          "renderedLength": 4876
+        },
+        {
+          "path": "src/model/generation/scenario/narrative.ts",
+          "renderedLength": 5173
+        },
+        {
+          "path": "src/model/generation/scenario/conditions.ts",
+          "renderedLength": 8181
+        },
+        {
+          "path": "src/model/generation/scenario/projection.ts",
+          "renderedLength": 5481
+        },
+        {
+          "path": "src/model/generation/scenario/plan.ts",
+          "renderedLength": 9589
+        },
+        {
+          "path": "src/model/generation/scenario/validation.ts",
+          "renderedLength": 10725
+        },
+        {
+          "path": "src/model/generation/scenario/composer.ts",
+          "renderedLength": 0
+        },
+        {
+          "path": "src/model/generation/scenario/render.ts",
+          "renderedLength": 1877
+        },
+        {
+          "path": "src/model/generation/scenario/index.ts",
+          "renderedLength": 0
+        },
+        {
+          "path": "src/model/generation/integrated/stages.ts",
+          "renderedLength": 243
+        },
+        {
+          "path": "src/model/generation/integrated/pipeline.ts",
+          "renderedLength": 0
+        },
+        {
+          "path": "src/model/generation/integrated/validation.ts",
+          "renderedLength": 4849
+        },
+        {
+          "path": "src/model/generation/integrated/generator.ts",
+          "renderedLength": 0
+        },
+        {
+          "path": "src/model/generation/integrated/debug.ts",
+          "renderedLength": 888
+        },
+        {
+          "path": "src/model/generation/integrated/index.ts",
+          "renderedLength": 0
+        },
+        {
+          "path": "src/application/generation/assembly/idMapping.ts",
+          "renderedLength": 2451
+        },
+        {
+          "path": "src/application/generation/assembly/document.ts",
+          "renderedLength": 5003
+        },
+        {
+          "path": "src/application/generation/assembly/validation.ts",
+          "renderedLength": 2372
+        },
+        {
+          "path": "src/application/generation/assembly/assembler.ts",
+          "renderedLength": 0
+        },
+        {
+          "path": "src/application/generation/assembly/index.ts",
+          "renderedLength": 0
+        },
+        {
+          "path": "src/application/generation/transferValidation.ts",
+          "renderedLength": 4915
+        },
+        {
+          "path": "src/application/generation/transferredCandidate.ts",
+          "renderedLength": 1993
+        },
+        {
+          "path": "src/application/generation/generationService.ts",
+          "renderedLength": 2337
+        },
+        {
+          "path": "src/generation/worker/protocol.ts",
+          "renderedLength": 2332
+        },
+        {
+          "path": "src/generation/worker/client.ts",
+          "renderedLength": 3894
+        },
+        {
+          "path": "src/generation/workspace/store.ts",
+          "renderedLength": 8748
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationSettings.tsx",
+          "renderedLength": 9913
+        },
+        {
+          "path": "src/generation/workspace/preview.ts",
+          "renderedLength": 4230
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationMap.tsx",
+          "renderedLength": 5479
+        },
+        {
+          "path": "src/generation/workspace/labels.ts",
+          "renderedLength": 452
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationDetails.tsx",
+          "renderedLength": 14851
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationPreviewPanel.tsx",
+          "renderedLength": 6435
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+          "renderedLength": 18627
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationWorkspaceWindow.tsx",
+          "renderedLength": 0
+        }
+      ]
+    },
+    {
+      "file": "assets/MarkdownEditorWindow-Dg1HBEHm.js",
+      "isEntry": false,
+      "dynamicEntry": true,
+      "rawBytes": 333309,
+      "gzipBytes": 108950,
+      "brotliBytes": 93661,
+      "imports": [
+        "assets/rolldown-runtime-pP25SEvz.js",
+        "assets/index-B6U2Da3H.js",
+        "assets/dungeonRepository-B1HS-lhH.js",
+        "assets/events-BHxEwyz_.js",
+        "assets/markdownRender-CoDfu7Qf.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "node_modules/codemirror/lib/codemirror.js",
+          "renderedLength": 321810
+        },
+        {
+          "path": "node_modules/codemirror/addon/edit/continuelist.js",
+          "renderedLength": 3401
+        },
+        {
+          "path": "node_modules/easymde/src/js/codemirror/tablist.js",
+          "renderedLength": 908
+        },
+        {
+          "path": "node_modules/codemirror/addon/display/fullscreen.js",
+          "renderedLength": 1414
+        },
+        {
+          "path": "node_modules/codemirror/mode/xml/xml.js",
+          "renderedLength": 12749
+        },
+        {
+          "path": "node_modules/codemirror/mode/meta.js",
+          "renderedLength": 19871
+        },
+        {
+          "path": "node_modules/codemirror/mode/markdown/markdown.js",
+          "renderedLength": 26895
+        },
+        {
+          "path": "node_modules/codemirror/addon/mode/overlay.js",
+          "renderedLength": 2510
+        },
+        {
+          "path": "node_modules/codemirror/addon/display/placeholder.js",
+          "renderedLength": 2714
+        },
+        {
+          "path": "node_modules/codemirror/addon/display/autorefresh.js",
+          "renderedLength": 1450
+        },
+        {
+          "path": "node_modules/codemirror/addon/selection/mark-selection.js",
+          "renderedLength": 3402
+        },
+        {
+          "path": "node_modules/codemirror/addon/search/searchcursor.js",
+          "renderedLength": 11080
+        },
+        {
+          "path": "node_modules/codemirror/mode/gfm/gfm.js",
+          "renderedLength": 4111
+        },
+        {
+          "path": "__vite-browser-external",
+          "renderedLength": 146
+        },
+        {
+          "path": "node_modules/typo-js/typo.js",
+          "renderedLength": 17294
+        },
+        {
+          "path": "node_modules/codemirror-spell-checker/src/js/spell-checker.js",
+          "renderedLength": 2993
+        },
+        {
+          "path": "node_modules/easymde/node_modules/marked/lib/marked.cjs",
+          "renderedLength": 77973
+        },
+        {
+          "path": "node_modules/easymde/src/js/easymde.js",
+          "renderedLength": 74068
+        },
+        {
+          "path": "node_modules/easymde/dist/easymde.min.css",
+          "renderedLength": 177
+        },
+        {
+          "path": "src/components/markdown/MarkdownEasyMDE.tsx",
+          "renderedLength": 1329
+        },
+        {
+          "path": "src/components/markdown/markdownEditorWindow.css",
+          "renderedLength": 0
+        },
+        {
+          "path": "src/components/markdown/MarkdownEditorWindow.tsx",
+          "renderedLength": 11585
+        }
+      ]
+    },
+    {
+      "file": "assets/PieceEditorWindow-DSl1yRZL.js",
+      "isEntry": false,
+      "dynamicEntry": true,
+      "rawBytes": 8180,
+      "gzipBytes": 3345,
+      "brotliBytes": 2871,
+      "imports": [
+        "assets/rolldown-runtime-pP25SEvz.js",
+        "assets/index-B6U2Da3H.js",
+        "assets/db-DncXwafT.js",
+        "assets/grid-B2Xa7auW.js",
+        "assets/pieceJson-oggHEBv3.js",
+        "assets/exportImport-5KBp52u0.js",
+        "assets/pieceRepository-Cbz01TN9.js",
+        "assets/usePieceLibrary-DkRDXKs5.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/components/pieceEditor/pieceEditor.css",
+          "renderedLength": 110
+        },
+        {
+          "path": "src/components/pieceEditor/PieceEditorWindow.tsx",
+          "renderedLength": 15079
+        }
+      ]
+    },
+    {
+      "file": "assets/PublishMapRenderer-BdfIco47.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 200155,
+      "gzipBytes": 61875,
+      "brotliBytes": 37055,
+      "imports": [
+        "assets/rolldown-runtime-pP25SEvz.js",
+        "assets/index-B6U2Da3H.js",
+        "assets/db-DncXwafT.js",
+        "assets/geometry-DZ3uTg8g.js",
+        "assets/grid-B2Xa7auW.js",
+        "assets/cellShapes-uTsg34ur.js",
+        "assets/connectionScene-vlcjqaa9.js",
+        "assets/scenarioGuide-wYTEPb92.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/publishing/scenario/entityGuide.ts",
+          "renderedLength": 2019
+        },
+        {
+          "path": "src/publishing/scenario/encounterGuide.ts",
+          "renderedLength": 2063
+        },
+        {
+          "path": "src/publishing/scenario/factionGuide.ts",
+          "renderedLength": 2715
+        },
+        {
+          "path": "src/publishing/publishProfile.ts",
+          "renderedLength": 966
+        },
+        {
+          "path": "src/publishing/publishDocumentBuilder.ts",
+          "renderedLength": 5557
+        },
+        {
+          "path": "src/publishing/publishMapGeometry.ts",
+          "renderedLength": 1954
+        },
+        {
+          "path": "node_modules/react-dom/cjs/react-dom-server-legacy.browser.production.js",
+          "renderedLength": 198837
+        },
+        {
+          "path": "node_modules/react-dom/cjs/react-dom-server.browser.production.js",
+          "renderedLength": 224929
+        },
+        {
+          "path": "node_modules/react-dom/server.browser.js",
+          "renderedLength": 461
+        },
+        {
+          "path": "src/publishing/mapBounds.ts",
+          "renderedLength": 1244
+        },
+        {
+          "path": "src/publishing/PublishMapRenderer.tsx",
+          "renderedLength": 4307
+        }
+      ]
+    },
+    {
+      "file": "assets/PublishingWindow-C4ySJhsn.js",
+      "isEntry": false,
+      "dynamicEntry": true,
+      "rawBytes": 108124,
+      "gzipBytes": 36922,
+      "brotliBytes": 31629,
+      "imports": [
+        "assets/rolldown-runtime-pP25SEvz.js",
+        "assets/PublishMapRenderer-BdfIco47.js",
+        "assets/grid-B2Xa7auW.js",
+        "assets/index-B6U2Da3H.js",
+        "assets/db-DncXwafT.js",
+        "assets/pieceRepository-Cbz01TN9.js",
+        "assets/cellShapes-uTsg34ur.js",
+        "assets/scenarioGuide-wYTEPb92.js",
+        "assets/markdownRender-CoDfu7Qf.js",
+        "assets/geometry-DZ3uTg8g.js",
+        "assets/connectionScene-vlcjqaa9.js",
+        "assets/pieceJson-oggHEBv3.js",
+        "assets/exportImport-5KBp52u0.js",
+        "assets/snapshotChannel-Cmpn2mti.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/components/publishing/publishing.css",
+          "renderedLength": 0
+        },
+        {
+          "path": "src/publishing/print/printProfile.ts",
+          "renderedLength": 2291
+        },
+        {
+          "path": "src/publishing/print/printLayout.ts",
+          "renderedLength": 5174
+        },
+        {
+          "path": "src/publishing/print/printDocument.ts",
+          "renderedLength": 8165
+        },
+        {
+          "path": "src/components/publishing/ScenarioGuideSettings.tsx",
+          "renderedLength": 998
+        },
+        {
+          "path": "src/publishing/scenario/scenarioPreviewHtml.ts",
+          "renderedLength": 234
+        },
+        {
+          "path": "src/components/publishing/ScenarioGuidePreview.tsx",
+          "renderedLength": 488
+        },
+        {
+          "path": "src/components/publishing/PrintSettings.tsx",
+          "renderedLength": 6141
+        },
+        {
+          "path": "src/components/publishing/PrintPreview.tsx",
+          "renderedLength": 1699
+        },
+        {
+          "path": "src/publishing/scenario/scenarioGuideBuilder.ts",
+          "renderedLength": 1346
+        },
+        {
+          "path": "src/publishing/scenario/scenarioStyles.ts",
+          "renderedLength": 2153
+        },
+        {
+          "path": "src/publishing/scenario/scenarioHtmlRenderer.ts",
+          "renderedLength": 6932
+        },
+        {
+          "path": "src/publishing/publicationIssues.ts",
+          "renderedLength": 1691
+        },
+        {
+          "path": "src/publishing/pieceSheet/inventory.ts",
+          "renderedLength": 7561
+        },
+        {
+          "path": "src/publishing/pieceSheet/layout.ts",
+          "renderedLength": 7716
+        },
+        {
+          "path": "src/publishing/pieceSheet/artwork.ts",
+          "renderedLength": 2451
+        },
+        {
+          "path": "src/publishing/pieceSheet/renderer.ts",
+          "renderedLength": 3353
+        },
+        {
+          "path": "src/publishing/publicationSession.ts",
+          "renderedLength": 5562
+        },
+        {
+          "path": "src/components/publishing/usePieceSheetPreview.ts",
+          "renderedLength": 876
+        },
+        {
+          "path": "src/components/publishing/PieceSheetPanel.tsx",
+          "renderedLength": 15928
+        },
+        {
+          "path": "src/publishing/exporters.ts",
+          "renderedLength": 2965
+        },
+        {
+          "path": "src/publishing/package/packagePlan.ts",
+          "renderedLength": 6877
+        },
+        {
+          "path": "src/publishing/package/packageFiles.ts",
+          "renderedLength": 4668
+        },
+        {
+          "path": "src/publishing/package/artifactGenerator.ts",
+          "renderedLength": 4215
+        },
+        {
+          "path": "node_modules/fflate/esm/browser.js",
+          "renderedLength": 23720
+        },
+        {
+          "path": "src/publishing/package/zipBuilder.ts",
+          "renderedLength": 2775
+        },
+        {
+          "path": "src/publishing/package/buildPackage.ts",
+          "renderedLength": 2921
+        },
+        {
+          "path": "src/components/publishing/PackagePanel.tsx",
+          "renderedLength": 11524
+        },
+        {
+          "path": "src/components/publishing/usePublicationSettings.ts",
+          "renderedLength": 1828
+        },
+        {
+          "path": "src/components/publishing/usePublicationSnapshot.ts",
+          "renderedLength": 1070
+        },
+        {
+          "path": "src/components/publishing/usePublicationOutput.ts",
+          "renderedLength": 2963
+        },
+        {
+          "path": "src/publishing/print/browserPrint.ts",
+          "renderedLength": 2925
+        },
+        {
+          "path": "src/components/publishing/usePublicationActions.ts",
+          "renderedLength": 1712
+        },
+        {
+          "path": "src/components/publishing/usePublicationController.ts",
+          "renderedLength": 2792
+        },
+        {
+          "path": "src/components/publishing/PublishingWorkspace.tsx",
+          "renderedLength": 14087
+        },
+        {
+          "path": "src/components/publishing/PublishingWindow.tsx",
+          "renderedLength": 0
+        }
+      ]
+    },
+    {
+      "file": "assets/RoomEncounterPanel-CUOFDDjP.js",
+      "isEntry": false,
+      "dynamicEntry": true,
+      "rawBytes": 8240,
+      "gzipBytes": 3163,
+      "brotliBytes": 2677,
+      "imports": [
+        "assets/rolldown-runtime-pP25SEvz.js",
+        "assets/index-B6U2Da3H.js",
+        "assets/store-BmYukC-e.js",
+        "assets/useEncounterLibrary-BAks0KyS.js",
+        "assets/useThemeMaterials-CZtzB3hf.js",
+        "assets/contentRepository-COThbvgi.js",
+        "assets/db-DncXwafT.js",
+        "assets/application-Uq4X3k6n.js",
+        "assets/EncounterApplication-QPUtHK4S.js",
+        "assets/ContentFields-B3QU9aWk.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/components/encounters/RoomEncounterPanel.tsx",
+          "renderedLength": 13828
+        }
+      ]
+    },
+    {
+      "file": "assets/RoomEntityPanel-DV92aLKo.js",
+      "isEntry": false,
+      "dynamicEntry": true,
+      "rawBytes": 10101,
+      "gzipBytes": 3774,
+      "brotliBytes": 3247,
+      "imports": [
+        "assets/rolldown-runtime-pP25SEvz.js",
+        "assets/index-B6U2Da3H.js",
+        "assets/Editor-BYurvEOX.js",
+        "assets/store-BmYukC-e.js",
+        "assets/db-DncXwafT.js",
+        "assets/contentRepository-COThbvgi.js",
+        "assets/definitionRepository-DWFeDC9j.js",
+        "assets/ContentFields-B3QU9aWk.js",
+        "assets/markdownRender-CoDfu7Qf.js",
+        "assets/ContentSelectionDialog-B4aEEAit.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/components/content/useContentLibrary.ts",
+          "renderedLength": 1376
+        },
+        {
+          "path": "src/components/entities/EntityEditor.tsx",
+          "renderedLength": 7407
+        },
+        {
+          "path": "src/components/entities/RoomEntityPanel.tsx",
+          "renderedLength": 8318
+        }
+      ]
+    },
+    {
+      "file": "assets/RoomThemeEditorWindow-D7ZS02aj.js",
+      "isEntry": false,
+      "dynamicEntry": true,
+      "rawBytes": 7604,
+      "gzipBytes": 3065,
+      "brotliBytes": 2634,
+      "imports": [
+        "assets/rolldown-runtime-pP25SEvz.js",
+        "assets/useLibraryEditor-Rld5YcOW.js",
+        "assets/index-B6U2Da3H.js",
+        "assets/db-DncXwafT.js",
+        "assets/ThemeEditorWorkbench-BqwPrOUx.js",
+        "assets/roomThemeRepository-Gk4oo380.js",
+        "assets/roomThemeEvents-Bc5uc8Q-.js",
+        "assets/useThemeMaterials-CZtzB3hf.js",
+        "assets/useThemeLibrary-DCsHiADI.js",
+        "assets/exportImport-5KBp52u0.js",
+        "assets/ContentSelectionDialog-B4aEEAit.js",
+        "assets/ContentFields-B3QU9aWk.js",
+        "assets/RoomThemePreview-B4neXulb.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/themes/roomThemeForm.ts",
+          "renderedLength": 1341
+        },
+        {
+          "path": "src/components/themes/useRoomThemeEditor.ts",
+          "renderedLength": 428
+        },
+        {
+          "path": "src/components/themes/RoomThemeFields.tsx",
+          "renderedLength": 7009
+        },
+        {
+          "path": "src/components/themes/RoomThemeEditor.tsx",
+          "renderedLength": 3350
+        },
+        {
+          "path": "src/components/themes/RoomThemeEditorWindow.tsx",
+          "renderedLength": 0
+        }
+      ]
+    },
+    {
+      "file": "assets/RoomThemePanel-evCMZjS3.js",
+      "isEntry": false,
+      "dynamicEntry": true,
+      "rawBytes": 9365,
+      "gzipBytes": 3473,
+      "brotliBytes": 3006,
+      "imports": [
+        "assets/rolldown-runtime-pP25SEvz.js",
+        "assets/index-B6U2Da3H.js",
+        "assets/store-BmYukC-e.js",
+        "assets/roomThemeRepository-Gk4oo380.js",
+        "assets/useRoomThemeLibrary-C-Fwv55E.js",
+        "assets/useThemeMaterials-CZtzB3hf.js",
+        "assets/db-DncXwafT.js",
+        "assets/roomThemeResolver-4SQgDEdy.js",
+        "assets/RoomThemePreview-B4neXulb.js",
+        "assets/markdownRender-CoDfu7Qf.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/components/themes/RoomThemePanel.tsx",
+          "renderedLength": 15040
+        }
+      ]
+    },
+    {
+      "file": "assets/RoomThemePreview-B4neXulb.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 3894,
+      "gzipBytes": 1597,
+      "brotliBytes": 1377,
+      "imports": [
+        "assets/rolldown-runtime-pP25SEvz.js",
+        "assets/index-B6U2Da3H.js",
+        "assets/db-DncXwafT.js",
+        "assets/roomThemeResolver-4SQgDEdy.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/components/themes/RoomThemePreview.tsx",
+          "renderedLength": 6578
+        }
+      ]
+    },
+    {
+      "file": "assets/SavedDungeonWindow-ChfU-Nnf.js",
+      "isEntry": false,
+      "dynamicEntry": true,
+      "rawBytes": 2003,
+      "gzipBytes": 1097,
+      "brotliBytes": 966,
+      "imports": [
+        "assets/rolldown-runtime-pP25SEvz.js",
+        "assets/index-B6U2Da3H.js",
+        "assets/dungeonRepository-B1HS-lhH.js",
+        "assets/store-BmYukC-e.js"
+      ],
+      "dynamicImports": [
+        "assets/Editor-BYurvEOX.js"
+      ],
+      "modules": [
+        {
+          "path": "src/components/editor/SavedDungeonWindow.tsx",
+          "renderedLength": 1529
+        }
+      ]
+    },
+    {
+      "file": "assets/ThemeEditorWindow-DtxLvGjj.js",
+      "isEntry": false,
+      "dynamicEntry": true,
+      "rawBytes": 4431,
+      "gzipBytes": 1860,
+      "brotliBytes": 1636,
+      "imports": [
+        "assets/rolldown-runtime-pP25SEvz.js",
+        "assets/useLibraryEditor-Rld5YcOW.js",
+        "assets/index-B6U2Da3H.js",
+        "assets/ThemeEditorWorkbench-BqwPrOUx.js",
+        "assets/stringList-BGbzKWo6.js",
+        "assets/db-DncXwafT.js",
+        "assets/useFactionLibrary-Dq_7etLj.js",
+        "assets/useThemeMaterials-CZtzB3hf.js",
+        "assets/themeRepository-CzenooWo.js",
+        "assets/themeEvents-DRrnYXeP.js",
+        "assets/exportImport-5KBp52u0.js",
+        "assets/DungeonRoomThemeSelection-sR8Qn4dk.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/components/factions/DungeonFactionSelection.tsx",
+          "renderedLength": 6111
+        },
+        {
+          "path": "src/components/themes/useThemeEditor.ts",
+          "renderedLength": 381
+        },
+        {
+          "path": "src/components/themes/ThemeEditor.tsx",
+          "renderedLength": 1246
+        },
+        {
+          "path": "src/components/themes/ThemeEditorWindow.tsx",
+          "renderedLength": 0
+        }
+      ]
+    },
+    {
+      "file": "assets/ThemeEditorWorkbench-BqwPrOUx.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 18430,
+      "gzipBytes": 5650,
+      "brotliBytes": 4901,
+      "imports": [
+        "assets/rolldown-runtime-pP25SEvz.js",
+        "assets/index-B6U2Da3H.js",
+        "assets/useEncounterLibrary-BAks0KyS.js",
+        "assets/db-DncXwafT.js",
+        "assets/stringList-BGbzKWo6.js",
+        "assets/contentSearch-C4cpO2LM.js",
+        "assets/useThemeMaterials-CZtzB3hf.js",
+        "assets/exportImport-5KBp52u0.js",
+        "assets/ContentFields-B3QU9aWk.js",
+        "assets/themeRepository-CzenooWo.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/themes/themeForm.ts",
+          "renderedLength": 3523
+        },
+        {
+          "path": "src/components/themes/PolicyEditor.tsx",
+          "renderedLength": 5849
+        },
+        {
+          "path": "src/components/encounters/LibraryPolicyEditor.tsx",
+          "renderedLength": 3344
+        },
+        {
+          "path": "src/components/encounters/EncounterSelectionEditor.tsx",
+          "renderedLength": 1563
+        },
+        {
+          "path": "src/components/themes/ThemeEditorWorkbench.tsx",
+          "renderedLength": 19198
+        }
+      ]
+    },
+    {
+      "file": "assets/application-Uq4X3k6n.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 4740,
+      "gzipBytes": 2091,
+      "brotliBytes": 1790,
+      "imports": [
+        "assets/db-DncXwafT.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/model/encounter/application.ts",
+          "renderedLength": 6669
+        }
+      ]
+    },
+    {
+      "file": "assets/canonical-EpRAdRYk.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 1761,
+      "gzipBytes": 902,
+      "brotliBytes": 763,
+      "imports": [],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/model/generation/canonical.ts",
+          "renderedLength": 2199
+        }
+      ]
+    },
+    {
+      "file": "assets/cellShapes-uTsg34ur.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 3155,
+      "gzipBytes": 1597,
+      "brotliBytes": 1429,
+      "imports": [
+        "assets/index-B6U2Da3H.js",
+        "assets/db-DncXwafT.js",
+        "assets/geometry-DZ3uTg8g.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/components/factions/FactionOverlay.tsx",
+          "renderedLength": 703
+        },
+        {
+          "path": "src/factions/factionOverlay.ts",
+          "renderedLength": 784
+        },
+        {
+          "path": "src/editor/connectors/corridor/corridorShape.ts",
+          "renderedLength": 499
+        },
+        {
+          "path": "src/editor/rooms/roomLabel.ts",
+          "renderedLength": 940
+        },
+        {
+          "path": "src/components/pieces/RoomLabel.tsx",
+          "renderedLength": 1520
+        },
+        {
+          "path": "src/editor/connectors/corridor/cellShapes.ts",
+          "renderedLength": 1006
+        }
+      ]
+    },
+    {
+      "file": "assets/connectionScene-vlcjqaa9.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 12527,
+      "gzipBytes": 4517,
+      "brotliBytes": 4067,
+      "imports": [
+        "assets/geometry-DZ3uTg8g.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/editor/connectors/connectionGeometry.ts",
+          "renderedLength": 1098
+        },
+        {
+          "path": "src/editor/connectors/corridor/directions.ts",
+          "renderedLength": 173
+        },
+        {
+          "path": "src/editor/connectors/corridor/corridorNetwork.ts",
+          "renderedLength": 1814
+        },
+        {
+          "path": "src/editor/connectors/routing/routeUtils.ts",
+          "renderedLength": 2401
+        },
+        {
+          "path": "src/editor/connectors/corridor/corridorGeometry.ts",
+          "renderedLength": 2468
+        },
+        {
+          "path": "src/editor/connectors/routing/occupancyGrid.ts",
+          "renderedLength": 2257
+        },
+        {
+          "path": "src/editor/connectors/routing/aStarRouter.ts",
+          "renderedLength": 5916
+        },
+        {
+          "path": "src/editor/connectors/routing/orthogonalRouter.ts",
+          "renderedLength": 3059
+        },
+        {
+          "path": "src/editor/connectors/routing/obstacleAvoidingRouter.ts",
+          "renderedLength": 1159
+        },
+        {
+          "path": "src/editor/connectors/routing/connectionRouter.ts",
+          "renderedLength": 1495
+        },
+        {
+          "path": "src/editor/connectors/corridor/connectionScene.ts",
+          "renderedLength": 2954
+        }
+      ]
+    },
+    {
+      "file": "assets/contentRepository-COThbvgi.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 320,
+      "gzipBytes": 237,
+      "brotliBytes": 203,
+      "imports": [
+        "assets/definitionRepository-DWFeDC9j.js",
+        "assets/db-DncXwafT.js",
+        "assets/exportImport-5KBp52u0.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/repository/contentRepository.ts",
+          "renderedLength": 411
+        }
+      ]
+    },
+    {
+      "file": "assets/contentSearch-C4cpO2LM.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 172,
+      "gzipBytes": 153,
+      "brotliBytes": 113,
+      "imports": [],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/content/contentSearch.ts",
+          "renderedLength": 291
+        }
+      ]
+    },
+    {
+      "file": "assets/db-DncXwafT.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 154991,
+      "gzipBytes": 48186,
+      "brotliBytes": 42546,
+      "imports": [
+        "assets/rolldown-runtime-pP25SEvz.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "node_modules/uuid/dist/esm-browser/stringify.js",
+          "renderedLength": 713
+        },
+        {
+          "path": "node_modules/uuid/dist/esm-browser/rng.js",
+          "renderedLength": 439
+        },
+        {
+          "path": "node_modules/uuid/dist/esm-browser/native.js",
+          "renderedLength": 188
+        },
+        {
+          "path": "node_modules/uuid/dist/esm-browser/v4.js",
+          "renderedLength": 670
+        },
+        {
+          "path": "src/model/roomInformation.ts",
+          "renderedLength": 2390
+        },
+        {
+          "path": "src/model/content.ts",
+          "renderedLength": 3949
+        },
+        {
+          "path": "src/model/selectionSets.ts",
+          "renderedLength": 255
+        },
+        {
+          "path": "src/model/themeSelection.ts",
+          "renderedLength": 8154
+        },
+        {
+          "path": "src/model/entity.ts",
+          "renderedLength": 7028
+        },
+        {
+          "path": "src/model/quantity.ts",
+          "renderedLength": 348
+        },
+        {
+          "path": "src/model/dungeonTheme.ts",
+          "renderedLength": 3849
+        },
+        {
+          "path": "src/model/faction.ts",
+          "renderedLength": 2136
+        },
+        {
+          "path": "src/model/factionState.ts",
+          "renderedLength": 8275
+        },
+        {
+          "path": "src/model/encounter/template.ts",
+          "renderedLength": 7581
+        },
+        {
+          "path": "src/model/factionResolver.ts",
+          "renderedLength": 4094
+        },
+        {
+          "path": "src/model/encounter/resolver.ts",
+          "renderedLength": 11247
+        },
+        {
+          "path": "src/model/encounter/state.ts",
+          "renderedLength": 5088
+        },
+        {
+          "path": "src/model/connections.ts",
+          "renderedLength": 3059
+        },
+        {
+          "path": "src/model/dungeonSchema.ts",
+          "renderedLength": 193
+        },
+        {
+          "path": "src/model/roomTheme.ts",
+          "renderedLength": 3951
+        },
+        {
+          "path": "src/model/normalizeDungeon.ts",
+          "renderedLength": 1512
+        },
+        {
+          "path": "src/model/pieceLibrary.ts",
+          "renderedLength": 3615
+        },
+        {
+          "path": "src/editor/pieces/pieceDefinition.ts",
+          "renderedLength": 4901
+        },
+        {
+          "path": "src/model/dungeonValidation.ts",
+          "renderedLength": 3540
+        },
+        {
+          "path": "node_modules/dexie/dist/dexie.min.js",
+          "renderedLength": 131878
+        },
+        {
+          "path": "node_modules/dexie/import-wrapper-prod.mjs",
+          "renderedLength": 575
+        },
+        {
+          "path": "src/db/db.ts",
+          "renderedLength": 909
+        },
+        {
+          "path": "src/db/index.ts",
+          "renderedLength": 0
+        }
+      ]
+    },
+    {
+      "file": "assets/definitionRepository-DWFeDC9j.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 1695,
+      "gzipBytes": 997,
+      "brotliBytes": 825,
+      "imports": [
+        "assets/db-DncXwafT.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/content/contentEvents.ts",
+          "renderedLength": 424
+        },
+        {
+          "path": "src/repository/definitionRepository.ts",
+          "renderedLength": 2539
+        }
+      ]
+    },
+    {
+      "file": "assets/dungeonRepository-B1HS-lhH.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 2269,
+      "gzipBytes": 895,
+      "brotliBytes": 811,
+      "imports": [
+        "assets/db-DncXwafT.js",
+        "assets/canonical-EpRAdRYk.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/repository/dungeonRepository.ts",
+          "renderedLength": 3692
+        }
+      ]
+    },
+    {
+      "file": "assets/editorWindows-BKJWSxFd.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 258,
+      "gzipBytes": 200,
+      "brotliBytes": 154,
+      "imports": [],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/editor/editorWindows.ts",
+          "renderedLength": 505
+        }
+      ]
+    },
+    {
+      "file": "assets/encounterEvents-D1b604D-.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 234,
+      "gzipBytes": 201,
+      "brotliBytes": 164,
+      "imports": [],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/encounters/encounterEvents.ts",
+          "renderedLength": 443
+        }
+      ]
+    },
+    {
+      "file": "assets/events-BHxEwyz_.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 268,
+      "gzipBytes": 192,
+      "brotliBytes": 155,
+      "imports": [],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/editor/markdown/events.ts",
+          "renderedLength": 407
+        }
+      ]
+    },
+    {
+      "file": "assets/exportImport-5KBp52u0.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 3929,
+      "gzipBytes": 1708,
+      "brotliBytes": 1499,
+      "imports": [
+        "assets/db-DncXwafT.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/content/contentJson.ts",
+          "renderedLength": 2696
+        },
+        {
+          "path": "src/utils/exportImport.ts",
+          "renderedLength": 2591
+        }
+      ]
+    },
+    {
+      "file": "assets/factionEvents-DCsQka13.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 230,
+      "gzipBytes": 199,
+      "brotliBytes": 145,
+      "imports": [],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/factions/factionEvents.ts",
+          "renderedLength": 425
+        }
+      ]
+    },
+    {
+      "file": "assets/factionRepository-y1KgcWDH.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 1743,
+      "gzipBytes": 874,
+      "brotliBytes": 750,
+      "imports": [
+        "assets/definitionRepository-DWFeDC9j.js",
+        "assets/db-DncXwafT.js",
+        "assets/exportImport-5KBp52u0.js",
+        "assets/factionEvents-DCsQka13.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/factions/factionJson.ts",
+          "renderedLength": 1758
+        },
+        {
+          "path": "src/repository/factionRepository.ts",
+          "renderedLength": 411
+        }
+      ]
+    },
+    {
+      "file": "assets/generationInputReader-CyX9s24B.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 51457,
+      "gzipBytes": 16637,
+      "brotliBytes": 14646,
+      "imports": [
+        "assets/rolldown-runtime-pP25SEvz.js",
+        "assets/index-B6U2Da3H.js",
+        "assets/db-DncXwafT.js",
+        "assets/stringList-BGbzKWo6.js",
+        "assets/exportImport-5KBp52u0.js",
+        "assets/definitionRepository-DWFeDC9j.js",
+        "assets/geometry-DZ3uTg8g.js",
+        "assets/pieceEvents-B6TrIeWV.js",
+        "assets/roomThemeResolver-4SQgDEdy.js",
+        "assets/canonical-EpRAdRYk.js",
+        "assets/encounterEvents-D1b604D-.js",
+        "assets/themeEvents-DRrnYXeP.js",
+        "assets/roomThemeEvents-Bc5uc8Q-.js",
+        "assets/factionEvents-DCsQka13.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/components/generation/generation.css",
+          "renderedLength": 0
+        },
+        {
+          "path": "src/model/generation/profile.ts",
+          "renderedLength": 15198
+        },
+        {
+          "path": "src/generation/profileJson.ts",
+          "renderedLength": 1676
+        },
+        {
+          "path": "src/generation/profileEvents.ts",
+          "renderedLength": 471
+        },
+        {
+          "path": "src/repository/generationProfileRepository.ts",
+          "renderedLength": 907
+        },
+        {
+          "path": "src/generation/profileForm.ts",
+          "renderedLength": 2343
+        },
+        {
+          "path": "src/components/generation/ProfileFields.tsx",
+          "renderedLength": 12843
+        },
+        {
+          "path": "src/components/generation/useGenerationMaterials.ts",
+          "renderedLength": 2020
+        },
+        {
+          "path": "src/model/random/contracts.ts",
+          "renderedLength": 863
+        },
+        {
+          "path": "src/model/random/xoshiro128ss.ts",
+          "renderedLength": 1386
+        },
+        {
+          "path": "src/model/random/seed.ts",
+          "renderedLength": 3305
+        },
+        {
+          "path": "src/model/random/sampling.ts",
+          "renderedLength": 0
+        },
+        {
+          "path": "src/model/random/weightedSampling.ts",
+          "renderedLength": 0
+        },
+        {
+          "path": "src/model/random/quantity.ts",
+          "renderedLength": 0
+        },
+        {
+          "path": "src/model/random/dice.ts",
+          "renderedLength": 136
+        },
+        {
+          "path": "src/model/random/index.ts",
+          "renderedLength": 0
+        },
+        {
+          "path": "src/model/generation/request.ts",
+          "renderedLength": 1448
+        },
+        {
+          "path": "src/model/generation/errors.ts",
+          "renderedLength": 202
+        },
+        {
+          "path": "src/model/generation/snapshot.ts",
+          "renderedLength": 2729
+        },
+        {
+          "path": "src/model/generation/recipe.ts",
+          "renderedLength": 4183
+        },
+        {
+          "path": "src/model/generation/preflight.ts",
+          "renderedLength": 13539
+        },
+        {
+          "path": "src/model/generation/context.ts",
+          "renderedLength": 2476
+        },
+        {
+          "path": "src/application/generation/prepareGeneration.ts",
+          "renderedLength": 1203
+        },
+        {
+          "path": "src/repository/generationInputReader.ts",
+          "renderedLength": 2318
+        }
+      ]
+    },
+    {
+      "file": "assets/geometry-DZ3uTg8g.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 1145,
+      "gzipBytes": 482,
+      "brotliBytes": 429,
+      "imports": [],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/utils/geometry.ts",
+          "renderedLength": 2123
+        }
+      ]
+    },
+    {
+      "file": "assets/grid-B2Xa7auW.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 44,
+      "gzipBytes": 61,
+      "brotliBytes": 48,
+      "imports": [],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/editor/grid.ts",
+          "renderedLength": 82
+        }
+      ]
+    },
+    {
+      "file": "assets/markdownRender-CoDfu7Qf.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 71091,
+      "gzipBytes": 24008,
+      "brotliBytes": 21783,
+      "imports": [],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "node_modules/marked/lib/marked.esm.js",
+          "renderedLength": 51766
+        },
+        {
+          "path": "node_modules/dompurify/dist/purify.es.mjs",
+          "renderedLength": 68734
+        },
+        {
+          "path": "src/editor/markdown/markdownRender.ts",
+          "renderedLength": 783
+        }
+      ]
+    },
+    {
+      "file": "assets/pieceEvents-B6TrIeWV.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 226,
+      "gzipBytes": 192,
+      "brotliBytes": 145,
+      "imports": [],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/editor/pieces/pieceEvents.ts",
+          "renderedLength": 414
+        }
+      ]
+    },
+    {
+      "file": "assets/pieceJson-oggHEBv3.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 407,
+      "gzipBytes": 303,
+      "brotliBytes": 252,
+      "imports": [
+        "assets/db-DncXwafT.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/editor/pieces/pieceJson.ts",
+          "renderedLength": 552
+        }
+      ]
+    },
+    {
+      "file": "assets/pieceReferences-CaIQjoUr.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 2008,
+      "gzipBytes": 1023,
+      "brotliBytes": 854,
+      "imports": [
+        "assets/pieceEvents-B6TrIeWV.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/editor/pieces/pieceReferences.ts",
+          "renderedLength": 3051
+        }
+      ]
+    },
+    {
+      "file": "assets/pieceRepository-Cbz01TN9.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 2314,
+      "gzipBytes": 1072,
+      "brotliBytes": 917,
+      "imports": [
+        "assets/db-DncXwafT.js",
+        "assets/pieceReferences-CaIQjoUr.js",
+        "assets/pieceEvents-B6TrIeWV.js",
+        "assets/exportImport-5KBp52u0.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/repository/pieceRepository.ts",
+          "renderedLength": 3053
+        }
+      ]
+    },
+    {
+      "file": "assets/react-DZFh4NVD.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 1878,
+      "gzipBytes": 1056,
+      "brotliBytes": 915,
+      "imports": [
+        "assets/rolldown-runtime-pP25SEvz.js",
+        "assets/index-B6U2Da3H.js",
+        "assets/db-DncXwafT.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/model/dungeonFactory.ts",
+          "renderedLength": 1664
+        },
+        {
+          "path": "node_modules/zustand/esm/vanilla.mjs",
+          "renderedLength": 1055
+        },
+        {
+          "path": "node_modules/zustand/esm/react.mjs",
+          "renderedLength": 671
+        }
+      ]
+    },
+    {
+      "file": "assets/rolldown-runtime-pP25SEvz.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 989,
+      "gzipBytes": 569,
+      "brotliBytes": 486,
+      "imports": [],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "\u0000rolldown/runtime.js",
+          "renderedLength": 1655
+        }
+      ]
+    },
+    {
+      "file": "assets/roomThemeEvents-Bc5uc8Q-.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 236,
+      "gzipBytes": 204,
+      "brotliBytes": 155,
+      "imports": [],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/themes/roomThemeEvents.ts",
+          "renderedLength": 445
+        }
+      ]
+    },
+    {
+      "file": "assets/roomThemeRepository-Gk4oo380.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 1619,
+      "gzipBytes": 874,
+      "brotliBytes": 753,
+      "imports": [
+        "assets/definitionRepository-DWFeDC9j.js",
+        "assets/db-DncXwafT.js",
+        "assets/exportImport-5KBp52u0.js",
+        "assets/roomThemeEvents-Bc5uc8Q-.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/themes/roomThemeJson.ts",
+          "renderedLength": 1639
+        },
+        {
+          "path": "src/repository/roomThemeRepository.ts",
+          "renderedLength": 421
+        }
+      ]
+    },
+    {
+      "file": "assets/roomThemeResolver-4SQgDEdy.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 3252,
+      "gzipBytes": 1604,
+      "brotliBytes": 1383,
+      "imports": [
+        "assets/db-DncXwafT.js",
+        "assets/geometry-DZ3uTg8g.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/model/roomThemeResolver.ts",
+          "renderedLength": 4754
+        }
+      ]
+    },
+    {
+      "file": "assets/scenarioGuide-wYTEPb92.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 1031,
+      "gzipBytes": 660,
+      "brotliBytes": 569,
+      "imports": [],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/publishing/scenario/scenarioGuide.ts",
+          "renderedLength": 1555
+        }
+      ]
+    },
+    {
+      "file": "assets/snapshotChannel-Cmpn2mti.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 678,
+      "gzipBytes": 449,
+      "brotliBytes": 356,
+      "imports": [],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/publishing/snapshotChannel.ts",
+          "renderedLength": 1178
+        }
+      ]
+    },
+    {
+      "file": "assets/store-BmYukC-e.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 11970,
+      "gzipBytes": 3602,
+      "brotliBytes": 3181,
+      "imports": [
+        "assets/react-DZFh4NVD.js",
+        "assets/db-DncXwafT.js",
+        "assets/geometry-DZ3uTg8g.js",
+        "assets/application-Uq4X3k6n.js",
+        "assets/pieceReferences-CaIQjoUr.js",
+        "assets/roomThemeResolver-4SQgDEdy.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/editor/collision/collisionDetection.ts",
+          "renderedLength": 342
+        },
+        {
+          "path": "src/model/dungeonCommands.ts",
+          "renderedLength": 2878
+        },
+        {
+          "path": "src/model/roomThemePlacement.ts",
+          "renderedLength": 2397
+        },
+        {
+          "path": "src/store/dungeonStore.ts",
+          "renderedLength": 13099
+        },
+        {
+          "path": "src/store/index.ts",
+          "renderedLength": 0
+        }
+      ]
+    },
+    {
+      "file": "assets/stringList-BGbzKWo6.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 584,
+      "gzipBytes": 404,
+      "brotliBytes": 351,
+      "imports": [],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/utils/stringList.ts",
+          "renderedLength": 1071
+        }
+      ]
+    },
+    {
+      "file": "assets/themeEvents-DRrnYXeP.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 234,
+      "gzipBytes": 203,
+      "brotliBytes": 162,
+      "imports": [],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/themes/themeEvents.ts",
+          "renderedLength": 415
+        }
+      ]
+    },
+    {
+      "file": "assets/themeRepository-CzenooWo.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 3695,
+      "gzipBytes": 1755,
+      "brotliBytes": 1535,
+      "imports": [
+        "assets/rolldown-runtime-pP25SEvz.js",
+        "assets/index-B6U2Da3H.js",
+        "assets/db-DncXwafT.js",
+        "assets/exportImport-5KBp52u0.js",
+        "assets/definitionRepository-DWFeDC9j.js",
+        "assets/themeEvents-DRrnYXeP.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/components/themes/ThemeCandidatePreview.tsx",
+          "renderedLength": 3568
+        },
+        {
+          "path": "src/themes/themeJson.ts",
+          "renderedLength": 1590
+        },
+        {
+          "path": "src/repository/themeRepository.ts",
+          "renderedLength": 388
+        }
+      ]
+    },
+    {
+      "file": "assets/useEncounterLibrary-BAks0KyS.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 2552,
+      "gzipBytes": 1295,
+      "brotliBytes": 1095,
+      "imports": [
+        "assets/rolldown-runtime-pP25SEvz.js",
+        "assets/index-B6U2Da3H.js",
+        "assets/definitionRepository-DWFeDC9j.js",
+        "assets/db-DncXwafT.js",
+        "assets/exportImport-5KBp52u0.js",
+        "assets/encounterEvents-D1b604D-.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/encounters/encounterJson.ts",
+          "renderedLength": 1946
+        },
+        {
+          "path": "src/repository/encounterRepository.ts",
+          "renderedLength": 445
+        },
+        {
+          "path": "src/components/encounters/useEncounterLibrary.ts",
+          "renderedLength": 1243
+        }
+      ]
+    },
+    {
+      "file": "assets/useFactionLibrary-Dq_7etLj.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 861,
+      "gzipBytes": 574,
+      "brotliBytes": 460,
+      "imports": [
+        "assets/rolldown-runtime-pP25SEvz.js",
+        "assets/index-B6U2Da3H.js",
+        "assets/factionRepository-y1KgcWDH.js",
+        "assets/factionEvents-DCsQka13.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/components/factions/useFactionLibrary.ts",
+          "renderedLength": 1295
+        }
+      ]
+    },
+    {
+      "file": "assets/useLibraryEditor-Rld5YcOW.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 3823,
+      "gzipBytes": 1816,
+      "brotliBytes": 1553,
+      "imports": [
+        "assets/rolldown-runtime-pP25SEvz.js",
+        "assets/index-B6U2Da3H.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/components/content/contentEditor.css",
+          "renderedLength": 0
+        },
+        {
+          "path": "src/components/library/useLibraryEditor.ts",
+          "renderedLength": 6120
+        }
+      ]
+    },
+    {
+      "file": "assets/usePieceLibrary-DkRDXKs5.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 713,
+      "gzipBytes": 507,
+      "brotliBytes": 409,
+      "imports": [
+        "assets/rolldown-runtime-pP25SEvz.js",
+        "assets/index-B6U2Da3H.js",
+        "assets/pieceRepository-Cbz01TN9.js",
+        "assets/pieceEvents-B6TrIeWV.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/components/pieces/usePieceLibrary.ts",
+          "renderedLength": 912
+        }
+      ]
+    },
+    {
+      "file": "assets/useRoomThemeLibrary-C-Fwv55E.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 868,
+      "gzipBytes": 580,
+      "brotliBytes": 468,
+      "imports": [
+        "assets/rolldown-runtime-pP25SEvz.js",
+        "assets/index-B6U2Da3H.js",
+        "assets/roomThemeRepository-Gk4oo380.js",
+        "assets/roomThemeEvents-Bc5uc8Q-.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/components/themes/useRoomThemeLibrary.ts",
+          "renderedLength": 1305
+        }
+      ]
+    },
+    {
+      "file": "assets/useThemeLibrary-DCsHiADI.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 863,
+      "gzipBytes": 578,
+      "brotliBytes": 469,
+      "imports": [
+        "assets/rolldown-runtime-pP25SEvz.js",
+        "assets/index-B6U2Da3H.js",
+        "assets/themeRepository-CzenooWo.js",
+        "assets/themeEvents-DRrnYXeP.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/components/themes/useThemeLibrary.ts",
+          "renderedLength": 1291
+        }
+      ]
+    },
+    {
+      "file": "assets/useThemeMaterials-CZtzB3hf.js",
+      "isEntry": false,
+      "dynamicEntry": false,
+      "rawBytes": 1829,
+      "gzipBytes": 927,
+      "brotliBytes": 787,
+      "imports": [
+        "assets/rolldown-runtime-pP25SEvz.js",
+        "assets/index-B6U2Da3H.js",
+        "assets/db-DncXwafT.js",
+        "assets/definitionRepository-DWFeDC9j.js",
+        "assets/contentRepository-COThbvgi.js",
+        "assets/pieceEvents-B6TrIeWV.js",
+        "assets/pieceRepository-Cbz01TN9.js"
+      ],
+      "dynamicImports": [],
+      "modules": [
+        {
+          "path": "src/themes/themeSearch.ts",
+          "renderedLength": 384
+        },
+        {
+          "path": "src/components/themes/useThemeMaterials.ts",
+          "renderedLength": 2725
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "file": "assets/GenerationWorkspaceWindow-KrJkMykD.css",
+      "rawBytes": 5003,
+      "gzipBytes": 1396,
+      "brotliBytes": 1149
+    },
+    {
+      "file": "assets/MarkdownEditorWindow-Cp8QmO7o.css",
+      "rawBytes": 13805,
+      "gzipBytes": 3279,
+      "brotliBytes": 2848
+    },
+    {
+      "file": "assets/PieceEditorWindow-3BtYWkNE.css",
+      "rawBytes": 2318,
+      "gzipBytes": 817,
+      "brotliBytes": 656
+    },
+    {
+      "file": "assets/PublishingWindow-Crj4tPki.css",
+      "rawBytes": 3211,
+      "gzipBytes": 1057,
+      "brotliBytes": 868
+    },
+    {
+      "file": "assets/encounters-CODIDTp8.css",
+      "rawBytes": 754,
+      "gzipBytes": 323,
+      "brotliBytes": 234
+    },
+    {
+      "file": "assets/entities-CUkPzG7N.css",
+      "rawBytes": 1697,
+      "gzipBytes": 632,
+      "brotliBytes": 510
+    },
+    {
+      "file": "assets/generation.worker-nTsBWD9s.js",
+      "rawBytes": 345694,
+      "gzipBytes": 97084,
+      "brotliBytes": 78015
+    },
+    {
+      "file": "assets/generationInputReader-CZKpbKMU.css",
+      "rawBytes": 1643,
+      "gzipBytes": 629,
+      "brotliBytes": 465
+    },
+    {
+      "file": "assets/index-Ca93yK-C.css",
+      "rawBytes": 322,
+      "gzipBytes": 240,
+      "brotliBytes": 153
+    },
+    {
+      "file": "assets/themes-DkVaAE55.css",
+      "rawBytes": 3212,
+      "gzipBytes": 1007,
+      "brotliBytes": 798
+    },
+    {
+      "file": "assets/useLibraryEditor-DooFP-nb.css",
+      "rawBytes": 2905,
+      "gzipBytes": 948,
+      "brotliBytes": 753
+    },
+    {
+      "file": "index.html",
+      "rawBytes": 565,
+      "gzipBytes": 365,
+      "brotliBytes": 251
+    }
+  ],
+  "workers": [
+    {
+      "file": "assets/generation.worker-nTsBWD9s.js",
+      "rawBytes": 345694,
+      "gzipBytes": 97084,
+      "brotliBytes": 78015,
+      "sha256": "92a65d01fd2d96ede347db605ddc894ec0e6d79317482381d25b931d09e9a752",
+      "source": "on-disk npm run build artifact; separate worker pipeline"
+    }
+  ],
+  "totals": {
+    "javascriptRaw": 1628766,
+    "javascriptGzip": 529300,
+    "cssRaw": 34870,
+    "cssGzip": 10328
+  },
+  "limitations": [
+    "sum of compressed chunk sizes is not actual HTTP transfer for any particular screen",
+    "module renderedLength/originalLength are Rollup-reported character lengths before final minification, not package gzip bytes",
+    "main and Worker sizes are separate; compression time is included in this audit command, not the quality build timing"
+  ]
+}

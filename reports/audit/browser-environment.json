@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "measuredAt": "2026-11-30T06:49:04.488Z",
+  "browserVersion": "159.0.8154.6",
+  "playwrightVersion": "1.65.1",
+  "headless": true,
+  "limitations": [
+    "Version probe uses the same configured Chromium install as the successful E2E; no other browser measured"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "commit": "211d2218f24e4244bb0134c2b7437443150abf3f",
+  "measuredAt": "2026-11-30T06:25:56.918Z",
+  "toolVersions": {
+    "node": "v26.13.1",
+    "typescript": "6.0.3",
+    "method": "codebase-audit-v1"
+  },
+  "source": "isolated fake-indexeddb working tree probe and read-only strict source typecheck",
+  "database": "fake-indexeddb in this isolated Node process; no access to browser IndexedDB",
+  "staleMainEditor": {
+    "source": "src/repository/dungeonRepository.ts#saveMainEditorSnapshot",
+    "snapshotAAfterSaveX": 10,
+    "staleSnapshotBAfterSaveX": 0,
+    "earlierRoomMoveLost": true,
+    "newMarkdownPreserved": true,
+    "conflictSignalled": false
+  },
+  "createOnlyApply": {
+    "result": "conflict",
+    "existingNameAfterAttempt": "editor-B"
+  },
+  "strictProbe": {
+    "command": "npx tsc --project tsconfig.app.json --noEmit --strict",
+    "exitCode": 0,
+    "diagnostics": [],
+    "note": "Read-only probe; project configuration is not changed."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "commit": "211d2218f24e4244bb0134c2b7437443150abf3f",
+  "measuredAt": "2026-11-30T06:21:21.300Z",
+  "toolVersions": {
+    "node": "v26.13.1",
+    "typescript": "6.0.3",
+    "method": "codebase-audit-v1"
+  },
+  "source": "commands executed in the working tree; production source, existing fixtures and E2E unchanged from the baseline commit",
+  "environment": {
+    "os": "darwin",
+    "release": "25.6.0",
+    "arch": "arm64",
+    "cpu": "Apple M4 Max",
+    "logicalCpus": 16,
+    "memoryBytes": 68719476736,
+    "npm": "11.20.0",
+    "lockfileSha256": "a55f961e67d68ab1c20cf967a43d4c5b3e6e4c6f31d8718efb8624378299a473"
+  },
+  "conditions": {
+    "runs": 1,
+    "warmup": 0,
+    "concurrentAuditCommands": "commands within this runner are sequential; external process load is not controlled",
+    "nativeTestConcurrency": "Node default; see test summary",
+    "mode": "coverage"
+  },
+  "results": [
+    {
+      "name": "coverage",
+      "command": [
+        "node",
+        "--import",
+        "tsx",
+        "--test",
+        "--experimental-test-coverage",
+        "--test-coverage-include=src/**",
+        "--test-coverage-include-all",
+        "--test-reporter=./scripts/audit/test-reporter.mjs",
+        "tests/*.test.ts"
+      ],
+      "exitCode": 0,
+      "error": null,
+      "elapsedMs": 24622.326083,
+      "log": "node_modules/.cache/codebase-audit/coverage.log"
+    }
+  ]
+}

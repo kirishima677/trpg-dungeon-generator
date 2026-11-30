@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "commit": "211d2218f24e4244bb0134c2b7437443150abf3f",
+  "measuredAt": "2026-11-30T07:05:56.320358+00:00",
+  "source": "final working tree verification including audit-only tests; baseline product files unchanged",
+  "environment": {
+    "node": "v26.13.1",
+    "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O"
+  },
+  "checks": [
+    {
+      "name": "audit-typecheck",
+      "command": [
+        "npm",
+        "run",
+        "audit:typecheck"
+      ],
+      "exitCode": 0,
+      "elapsedMs": 1220.0538329780102,
+      "log": "node_modules/.cache/codebase-audit/final-audit-typecheck.log"
+    },
+    {
+      "name": "lint",
+      "command": [
+        "npm",
+        "run",
+        "lint"
+      ],
+      "exitCode": 0,
+      "elapsedMs": 172.46237490326166,
+      "log": "node_modules/.cache/codebase-audit/final-lint.log"
+    },
+    {
+      "name": "tests",
+      "command": [
+        "npm",
+        "test"
+      ],
+      "exitCode": 0,
+      "elapsedMs": 16096.415082924068,
+      "log": "node_modules/.cache/codebase-audit/final-tests.log",
+      "summary": {
+        "tests": 1294,
+        "pass": 1294,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      }
+    },
+    {
+      "name": "build",
+      "command": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "exitCode": 0,
+      "elapsedMs": 2879.9372911453247,
+      "log": "node_modules/.cache/codebase-audit/final-build.log"
+    },
+    {
+      "name": "diff-check",
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exitCode": 0,
+      "elapsedMs": 9.475292637944221,
+      "log": "node_modules/.cache/codebase-audit/final-diff-check.log"
+    }
+  ],
+  "protectedProductAndExistingTestsDiff": [],
+  "status": "passed"
+}

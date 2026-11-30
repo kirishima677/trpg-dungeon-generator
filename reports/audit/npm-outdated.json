@@ -1,0 +1,107 @@
+{
+  "@types/node": {
+    "current": "24.13.3",
+    "wanted": "24.19.4",
+    "latest": "26.6.11",
+    "dependent": "trpg-dungeon-generator",
+    "location": "node_modules/@types/node"
+  },
+  "@types/react": {
+    "current": "19.2.17",
+    "wanted": "19.3.3",
+    "latest": "19.3.3",
+    "dependent": "trpg-dungeon-generator",
+    "location": "node_modules/@types/react"
+  },
+  "@types/react-dom": {
+    "current": "19.2.3",
+    "wanted": "19.3.0",
+    "latest": "19.3.0",
+    "dependent": "trpg-dungeon-generator",
+    "location": "node_modules/@types/react-dom"
+  },
+  "@vitejs/plugin-react": {
+    "current": "6.0.3",
+    "wanted": "6.3.0",
+    "latest": "6.3.0",
+    "dependent": "trpg-dungeon-generator",
+    "location": "node_modules/@vitejs/plugin-react"
+  },
+  "dexie": {
+    "current": "4.4.4",
+    "wanted": "4.4.7",
+    "latest": "4.4.7",
+    "dependent": "trpg-dungeon-generator",
+    "location": "node_modules/dexie"
+  },
+  "dexie-react-hooks": {
+    "current": "1.1.7",
+    "wanted": "1.1.7",
+    "latest": "4.4.0",
+    "dependent": "trpg-dungeon-generator",
+    "location": "node_modules/dexie-react-hooks"
+  },
+  "fake-indexeddb": {
+    "current": "6.2.5",
+    "wanted": "6.2.8",
+    "latest": "6.2.8",
+    "dependent": "trpg-dungeon-generator",
+    "location": "node_modules/fake-indexeddb"
+  },
+  "marked": {
+    "current": "18.0.6",
+    "wanted": "18.3.0",
+    "latest": "18.3.0",
+    "dependent": "trpg-dungeon-generator",
+    "location": "node_modules/marked"
+  },
+  "oxlint": {
+    "current": "1.74.0",
+    "wanted": "1.95.0",
+    "latest": "1.95.0",
+    "dependent": "trpg-dungeon-generator",
+    "location": "node_modules/oxlint"
+  },
+  "react": {
+    "current": "19.2.7",
+    "wanted": "19.3.1",
+    "latest": "19.3.1",
+    "dependent": "trpg-dungeon-generator",
+    "location": "node_modules/react"
+  },
+  "react-dom": {
+    "current": "19.2.7",
+    "wanted": "19.3.1",
+    "latest": "19.3.1",
+    "dependent": "trpg-dungeon-generator",
+    "location": "node_modules/react-dom"
+  },
+  "typescript": {
+    "current": "6.0.3",
+    "wanted": "6.0.3",
+    "latest": "7.0.2",
+    "dependent": "trpg-dungeon-generator",
+    "location": "node_modules/typescript"
+  },
+  "uuid": {
+    "current": "11.1.1",
+    "wanted": "11.1.1",
+    "latest": "14.0.3",
+    "dependent": "trpg-dungeon-generator",
+    "location": "node_modules/uuid"
+  },
+  "vite": {
+    "current": "8.3.8",
+    "wanted": "8.4.0",
+    "latest": "8.4.0",
+    "dependent": "trpg-dungeon-generator",
+    "location": "node_modules/vite"
+  },
+  "zustand": {
+    "current": "5.0.14",
+    "wanted": "5.1.0",
+    "latest": "5.1.0",
+    "dependent": "trpg-dungeon-generator",
+    "location": "node_modules/zustand"
+  }
+}
