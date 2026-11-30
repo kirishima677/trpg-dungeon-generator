@@ -6,7 +6,10 @@ import { checkWeightReferences } from './preflight/selection';
 import { buildRoomCandidates } from './preflight/rooms';
 import { checkPreflightConstraints } from './preflight/constraints';
 import { buildFactionCandidates, buildEncounterCandidates } from './preflight/population';
-export type { Feasibility, GenerationDiagnostic, WeightedDefinition, GenerationPieceCandidate, GenerationRoomMaterials, GenerationRoomCandidate, GenerationCandidates, GenerationPreflight } from './preflight/types';
+export type {
+  Feasibility, GenerationDiagnostic, WeightedDefinition, GenerationPieceCandidate,
+  GenerationRoomMaterials, GenerationRoomCandidate, GenerationCandidates, GenerationPreflight,
+} from './preflight/types';
 
 /** Necessary conditions only. The ordered phases deliberately contain no search. */
 export function preflightGeneration(snapshot: GenerationInputSnapshot): GenerationPreflight {

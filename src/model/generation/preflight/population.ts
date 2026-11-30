@@ -6,7 +6,11 @@ import type { GenerationCandidates, GenerationRoomCandidate } from './types';
 import type { PreflightReporter } from './diagnostics';
 import { weightFor } from './selection';
 
-export function buildFactionCandidates(snapshot: GenerationInputSnapshot, rooms: GenerationRoomCandidate[], reporter: PreflightReporter): GenerationCandidates['factions'] {
+export function buildFactionCandidates(
+  snapshot: GenerationInputSnapshot,
+  rooms: GenerationRoomCandidate[],
+  reporter: PreflightReporter,
+): GenerationCandidates['factions'] {
   const s = snapshot.effectiveSettings, theme = snapshot.dungeonThemeSnapshot;
   const { report, impossible, totalWeight } = reporter;
   let factions: GenerationCandidates["factions"] = [];
@@ -70,7 +74,10 @@ export function buildFactionCandidates(snapshot: GenerationInputSnapshot, rooms:
   }
   return factions;
 }
-export function buildEncounterCandidates(snapshot: GenerationInputSnapshot, reporter: PreflightReporter): GenerationCandidates['encounters'] {
+export function buildEncounterCandidates(
+  snapshot: GenerationInputSnapshot,
+  reporter: PreflightReporter,
+): GenerationCandidates['encounters'] {
   const s = snapshot.effectiveSettings, theme = snapshot.dungeonThemeSnapshot;
   const { report, totalWeight } = reporter;
   let encounters: GenerationCandidates["encounters"] = [];
@@ -85,10 +92,10 @@ export function buildEncounterCandidates(snapshot: GenerationInputSnapshot, repo
       const a = definition.applicability;
       const themeMatches = theme
         ? resolveDungeonThemeSelection(a.dungeonThemeSelection, [theme])
-            .candidates.length > 0
+          .candidates.length > 0
         : a.dungeonThemeSelection.mode === "all" &&
-          !a.dungeonThemeSelection.excludeDungeonThemeIds.length &&
-          !a.dungeonThemeSelection.tags.noneOf.length;
+        !a.dungeonThemeSelection.excludeDungeonThemeIds.length &&
+        !a.dungeonThemeSelection.tags.noneOf.length;
       if (!themeMatches) continue;
       const staticResolution = resolveEncounter(
         definition,

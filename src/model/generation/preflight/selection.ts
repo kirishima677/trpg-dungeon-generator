@@ -9,7 +9,10 @@ export const weightFor = (
 ) => overrides.find((w) => w.definitionId === id)?.weight ?? fallback;
 
 
-export function checkWeightReferences(snapshot: GenerationInputSnapshot, report: PreflightReporter['report']): void {
+export function checkWeightReferences(
+  snapshot: GenerationInputSnapshot,
+  report: PreflightReporter['report'],
+): void {
   const s = snapshot.effectiveSettings;
   const unresolved = (
     values: readonly DefinitionWeight[],

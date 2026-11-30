@@ -3,7 +3,11 @@ import type { GenerationInputSnapshot } from '../snapshot';
 import type { PreflightReporter } from './diagnostics';
 import type { PreflightRooms } from './rooms';
 
-function checkAdjacency(snapshot: GenerationInputSnapshot, result: PreflightRooms, reporter: PreflightReporter): void {
+function checkAdjacency(
+  snapshot: GenerationInputSnapshot,
+  result: PreflightRooms,
+  reporter: PreflightReporter,
+): void {
   const s = snapshot.effectiveSettings, rules = s.roomComposition.roomThemeRules, { rooms } = result;
   const { report, impossible } = reporter;
   const adjacency = s.roomComposition.adjacencyRules,
@@ -74,7 +78,11 @@ function checkAdjacency(snapshot: GenerationInputSnapshot, result: PreflightRoom
       );
   }
 }
-function checkTopology(s: GenerationInputSnapshot['effectiveSettings'], result: PreflightRooms, reporter: PreflightReporter): void {
+function checkTopology(
+  s: GenerationInputSnapshot['effectiveSettings'],
+  result: PreflightRooms,
+  reporter: PreflightReporter,
+): void {
   const { capacity, effectiveRoomCount } = result;
   const { report, impossible, totalWeight } = reporter;
   const { topology: t } = s,
@@ -141,15 +149,19 @@ function checkTopology(s: GenerationInputSnapshot['effectiveSettings'], result: 
       "NOT_EVALUATED",
     );
 }
-function checkRoomArea(s: GenerationInputSnapshot['effectiveSettings'], result: PreflightRooms, reporter: PreflightReporter): void {
+function checkRoomArea(
+  s: GenerationInputSnapshot['effectiveSettings'],
+  result: PreflightRooms,
+  reporter: PreflightReporter,
+): void {
   const { rooms, effectiveRoomCount } = result;
   const { impossible } = reporter;
   const minimumCells = rooms.length
     ? Math.min(
-        ...rooms.map((r) =>
-          Math.min(...r.pieces.map((p) => p.definition.cells.length)),
-        ),
-      ) * effectiveRoomCount.min
+      ...rooms.map((r) =>
+        Math.min(...r.pieces.map((p) => p.definition.cells.length)),
+      ),
+    ) * effectiveRoomCount.min
     : 0;
   if (
     minimumCells >
@@ -164,7 +176,11 @@ function checkRoomArea(s: GenerationInputSnapshot['effectiveSettings'], result: 
     );
 }
 /** Ordered necessary conditions; none is a proof that the later search will succeed. */
-export function checkPreflightConstraints(snapshot: GenerationInputSnapshot, result: PreflightRooms, reporter: PreflightReporter): void {
+export function checkPreflightConstraints(
+  snapshot: GenerationInputSnapshot,
+  result: PreflightRooms,
+  reporter: PreflightReporter,
+): void {
   checkAdjacency(snapshot, result, reporter);
   checkTopology(snapshot.effectiveSettings, result, reporter);
   checkRoomArea(snapshot.effectiveSettings, result, reporter);

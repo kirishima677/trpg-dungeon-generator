@@ -5,7 +5,10 @@ import type { GenerationRoomCandidate } from './types';
 import type { PreflightReporter } from './diagnostics';
 import { resolveRoomMaterials } from './materials';
 
-export function buildRoomCandidates(snapshot: GenerationInputSnapshot, reporter: PreflightReporter) {
+export function buildRoomCandidates(
+  snapshot: GenerationInputSnapshot,
+  reporter: PreflightReporter,
+) {
   const s = snapshot.effectiveSettings, theme = snapshot.dungeonThemeSnapshot;
   const { report, impossible, totalWeight } = reporter;
   const selection = theme
@@ -116,7 +119,7 @@ export function buildRoomCandidates(snapshot: GenerationInputSnapshot, reporter:
     (n, r) =>
       n +
       (r.weight > 0 ||
-      (r.kind === "themed" && dependencyTargets.has(r.theme.id))
+        (r.kind === "themed" && dependencyTargets.has(r.theme.id))
         ? r.maxCount
         : r.minCount),
     0,
