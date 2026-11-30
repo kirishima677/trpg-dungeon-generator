@@ -3,8 +3,18 @@ import { assertDungeonDocument } from '../model/dungeonValidation';
 import type { DungeonDocument } from '../model/types';
 import type { DungeonDocumentInput } from '../model/normalizeDungeon';
 import { SCHEMA_VERSION } from '../model/dungeonSchema';
+import { canonicalSerialize } from '../model/generation/canonical';
 
 export const dungeonRepository = {
+  /** Create-only and idempotent: the entire Document, including GM Markdown, is one atomic row. */
+  async createGenerated(dungeon:DungeonDocument):Promise<'created'|'already-applied'|'conflict'> {
+    const document=assertDungeonDocument(dungeon);
+    return db.transaction('rw',db.dungeons,async()=>{
+      const existing=await db.dungeons.get(document.id);
+      if(existing)return canonicalSerialize(assertDungeonDocument(existing))===canonicalSerialize(document)?'already-applied':'conflict';
+      await db.dungeons.add(document);return 'created';
+    });
+  },
   async save(dungeon: DungeonDocument): Promise<void> {
     await db.dungeons.put(assertDungeonDocument(dungeon));
   },

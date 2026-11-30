@@ -26,7 +26,7 @@ export function ConnectionRenderer({ scene, layer }: ConnectionRendererProps) {
         if (result.status === 'invalid') return null;
         const visibleCorridor = corridor?.status === 'success' ? corridor : null;
         const hasFloor = visibleCorridor && visibleCorridor.cells.length > 0;
-        if (hasFloor) return null;
+        if (hasFloor && connection.type === 'corridor') return null;
         const failed = result.status !== 'success';
         const route = result.status === 'success' ? result.route : result.fallback;
         const warning = result.status === 'unreachable' ? '経路を確保できません。接続口の外側や障害物を確認してください。'

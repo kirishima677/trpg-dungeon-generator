@@ -87,6 +87,8 @@ export interface Connection {
   toRoomId: string;
   toConnectorId: string;
   type: ConnectionType;
+  /** Versioned generated geometry. Invalidated by geometry edits; legacy links remain dynamically routed. */
+  fixedRoute?: { version: '1'; kind: 'direct' } | { version: '1'; kind: 'cells'; cells: {x:number;y:number}[] };
 }
 
 // ─── DungeonDocument ─────────────────────────────────────────────────────────

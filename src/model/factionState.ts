@@ -27,8 +27,8 @@ export function normalizeFactionInstance(value:unknown):FactionInstance {
     currentObjectives:themeText(r.currentObjectives,'現在の目的',FACTION_LIMITS.localMarkdown),currentSituation:themeText(r.currentSituation,'現在の状況',FACTION_LIMITS.localMarkdown),gmNotes:themeText(r.gmNotes,'勢力のGM情報',FACTION_LIMITS.localMarkdown),
     mapColor:r.mapColor.toUpperCase(),visibility:r.visibility,publicName:themeText(r.publicName,'公開名称',200),publicDescription:themeText(r.publicDescription,'公開説明',FACTION_LIMITS.localMarkdown)};
 }
-export function createFactionInstance(faction:FactionDefinition,index=0):FactionInstance {
-  return normalizeFactionInstance({id:uuid(),sourceFactionId:faction.id,factionSnapshot:faction,customName:'',currentObjectives:'',currentSituation:'',gmNotes:'',mapColor:FACTION_COLORS[index%FACTION_COLORS.length],visibility:'gm-only',publicName:'',publicDescription:''});
+export function createFactionInstance(faction:FactionDefinition,index=0,instanceId=uuid()):FactionInstance {
+  return normalizeFactionInstance({id:instanceId,sourceFactionId:faction.id,factionSnapshot:faction,customName:'',currentObjectives:'',currentSituation:'',gmNotes:'',mapColor:FACTION_COLORS[index%FACTION_COLORS.length],visibility:'gm-only',publicName:'',publicDescription:''});
 }
 export function emptyRoomFaction(roomId:string):RoomFactionAssignment {return {roomId,status:'unclaimed',contestingFactionIds:[],currentUse:'',gmNotes:''};}
 export function normalizeRoomFaction(value:unknown,roomIds:ReadonlySet<string>,factionIds:ReadonlySet<string>):RoomFactionAssignment {

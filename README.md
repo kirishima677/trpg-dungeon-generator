@@ -17,7 +17,23 @@ Phase 2.5で保存・出力時の全体検証、Snapshotの独立コピー、UI�
 - [Generatorから利用できるAPIと使用例](docs/phase-2-5/interfaces.md)
 - [前後の性能計測](docs/phase-2-5/performance.md)
 
-Phase 3-09までに、シード付き乱数、生成設定・Recipeによる入力固定／復元、Room Composition、Dungeon Graph、Room Placement、Corridor、Faction & Territory、Encounter & Entityの各GeneratorとScenario Composerを追加しました。部屋構成・論理接続・物理配置・通路・勢力圏・EncounterとEntity・シナリオ構成を生成し、各段階で独立検証します。正式なマップ適用は後続工程です。
+Phase 3-10までに、シード付き乱数、生成設定・Recipeによる入力固定／復元、Room Composition、Dungeon Graph、Room Placement、Corridor、Faction & Territory、Encounter & Entity、Scenario Composerと統合生成エンジンを追加しました。生成結果を検証し、編集可能なDungeonDocumentへ変換して、明示的な操作で新規保存できます。正式な自動生成UIは後続工程です。
+
+## Integrated Dungeon Generator
+
+Recipeから全Generatorを順に実行し、失敗原因に応じた再試行と共有予算を管理します。成功済みの上流Planを再利用し、部屋・通路・勢力・Encounter・Entity・Scenarioを含むDungeonDocumentを構築します。生成と保存は別のAPIで、現在編集中のダンジョンを変更しません。
+
+```sh
+node --import tsx scripts/integrated-generation-smoke.ts
+node --import tsx scripts/integrated-generation-smoke.ts --document > /tmp/generated-dungeon.json
+node --import tsx scripts/integrated-generation-smoke.ts --ruins
+node --import tsx scripts/integrated-generation-smoke.ts --empty
+node --import tsx scripts/integrated-generation-smoke.ts --trace
+node --import tsx scripts/integrated-generation-benchmark.ts
+```
+
+生成済みの確定通路と任意生成Entityの由来を保持するため、Dungeon JSONは **1.8.0** に更新しました。旧1.0.0〜1.7.0を読み込めます。DBのテーブル構成はv7のままです。
+[API・再試行・保存互換性・検証・性能・Phase 3-11への引き継ぎ](docs/generation/integrated-generation.md)と、[エディタへImportできるサンプル](docs/generation/integrated-sample-dungeon.json)を参照してください。
 
 ## Scenario Composer
 
@@ -33,7 +49,7 @@ node --import tsx scripts/scenario-composer-smoke.ts --empty
 node --import tsx scripts/scenario-composer-benchmark.ts
 ```
 
-現在は非UIの生成・出力APIです。保存済みシナリオの上書き、Document適用、生成画面への組み込みは後続工程です。
+単体Composerは非UIの生成・出力APIです。新規Documentへの適用はIntegrated Dungeon Generatorを利用でき、保存済みシナリオの上書きと正式な生成画面は後続工程です。
 [仕様・API・情報分離・検証・性能・後続工程への引き継ぎ](docs/generation/scenario-composer.md)と、[GMサンプル](docs/generation/scenario-sample-gm.md)／[Playerサンプル](docs/generation/scenario-sample-player.md)を参照してください。
 
 ## Encounter & Entity Generator
@@ -436,7 +452,7 @@ Dexie + IndexedDB を使用してブラウザローカルに保存します。
 ### Export / Import
 JSON形式でエクスポート・インポートが可能です。
 フォーマット識別子 `trpg-dungeon-generator` とスキーマバージョンを含みます。
-現在のスキーマは `1.7.0` で、接続情報・部屋情報・Entityと配置時点のコンテンツ定義・Dungeon/Room Themeスナップショット・Entity由来・勢力のスナップショット・関係・支配・所属・Encounterと構成Entityの由来も含みます。従来の `1.0.0` / `1.1.0` / `1.2.0` / `1.3.0` / `1.4.0` / `1.5.0` / `1.6.0` を読み込み可能です。
+現在のスキーマは `1.8.0` で、接続情報・部屋情報・Entityと配置時点のコンテンツ定義・Dungeon/Room Themeスナップショット・Entity由来・勢力のスナップショット・関係・支配・所属・Encounterと構成Entityの由来も含みます。従来の `1.0.0` / `1.1.0` / `1.2.0` / `1.3.0` / `1.4.0` / `1.5.0` / `1.6.0` / `1.7.0` を読み込み可能です。
 接続情報のない旧データは空の接続一覧として読み込みます。
 旧 `PlacedRoom.connections` に接続がある場合はドキュメント単位の接続へ移行し、
 部屋単位のマップは除去します。詳細は [コネクター実装メモ](docs/connector-system.md) を参照してください。
