@@ -85,7 +85,7 @@ npm --prefix node_modules/.cache/audit-mermaid install --no-audit --no-fund merm
 npm run audit:verify
 ```
 
-今回のparserはMermaid 12.4.0、MIT。採用理由はMermaid fenceの構文検査です。実moduleをローカルJSDOMでparseし、図を外部サービスへ送信しません。parserがなければ未検証/失敗を出し、成功扱いしません。JSDOMの型は監査が使う小さなsurfaceの宣言だけを`jsdom.d.ts`へ記載しています。
+今回のparserはMermaid 12.4.0、MIT。採用理由はMermaid fenceの構文検査です。実moduleをローカルJSDOMでparseし、図を外部サービスへ送信しません。parserがなければ未検証/失敗を出し、成功扱いしません。Phase 3.5-01時点では小さな型宣言を利用しました。Phase 3.5-02からは開発依存`@types/jsdom`を利用し、既存コマンドを維持しています。
 
 新資料のrelative file target、code path、JSON構文、Mermaid parse、集計整合と製品差分を検査します。全GitHub anchor・remote URLや図の全ブラウザlayoutの見栄えは保証しません。code Symbol名は実装調査と索引を併用します。
 

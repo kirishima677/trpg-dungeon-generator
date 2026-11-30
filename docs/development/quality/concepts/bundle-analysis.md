@@ -1,0 +1,11 @@
+# Bundle・分割・圧縮
+
+BundlerはModule graphからentryとdynamic chunkを生成し、使用しないexport等をTree Shakingします。元ファイルのLOC、AST、出力byte、HTTP転送は別の量です。Mainの全chunk合計は一画面の初回転送量とは限りません。
+
+gzip/Brotliの実圧縮byteをchunkごとに計測します。ただし同じ辞書の効果があるため、package別の元サイズを足して圧縮占有を正確に配賦できません。visualizerのmodule rendered lengthは原因調査の補助値です。
+
+Vite 8/Rolldownへrollup-plugin-visualizerを解析用に差し込み、Mainと別Worker pipelineのtreemapを生成します。通常buildの設定や配布物を変更せず、HTML/JSONはignored cacheとArtifactへ置きます。source mapや解析用HTMLは配布JSのサイズへ混ぜません。
+
+既存自前bundle出力とraw/gzip/Brotli、dynamic chunk、最大chunk、外部moduleの寄与を比較します。lazy loadingは既存のwindowLoadingテストでも確認します。大きいchunkがあることだけで不要と判断せず、利用画面と読み込み時点を調べます。
+
+初期運用はMetricsで、サイズの一律上限でFailにしません。前後のVite/依存/設定が違う場合は、その影響をコード変更と区別します。

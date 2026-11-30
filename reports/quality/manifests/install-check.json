@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "command": "npm ci from an isolated temporary copy with canonical working directory",
+  "exitCode": 0,
+  "elapsedMs": 4852.750750258565,
+  "reason": "verify lock/peer reproducibility without deleting the working optional analyzers/cache",
+  "projectRuntimeDeclarationsChanged": false,
+  "earlierPrefixInvocation": "npm ci --prefix from a different project cwd rejected its root package identity; canonical invocation is used in CI"
+}

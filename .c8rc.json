@@ -1,0 +1,11 @@
+{
+  "all": true,
+  "src": ["."],
+  "include": ["src/**/*.ts", "src/**/*.tsx"],
+  "exclude": ["**/*.d.ts"],
+  "extension": [".ts", ".tsx"],
+  "exclude-after-remap": true,
+  "reporter": ["json", "json-summary", "lcov", "html", "text-summary"],
+  "reports-dir": "node_modules/.cache/quality/coverage",
+  "temp-directory": "node_modules/.cache/quality/v8"
+}

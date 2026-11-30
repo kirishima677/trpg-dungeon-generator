@@ -1,0 +1,24 @@
+{
+  "$schema": "https://unpkg.com/knip@6/schema.json",
+  "entry": [
+    "src/main.tsx",
+    "src/generation/worker/generation.worker.ts",
+    "tests/*.test.ts",
+    "e2e/**/*.ts",
+    "scripts/**/*.{ts,mjs}",
+    "vite.config.ts",
+    "playwright.config.ts",
+    "eslint.config.mjs"
+  ],
+  "project": [
+    "src/**/*.{ts,tsx}",
+    "tests/**/*.ts",
+    "e2e/**/*.ts",
+    "scripts/**/*.{ts,mjs}",
+    "*.{ts,mjs}"
+  ],
+  "includeEntryExports": true,
+  "ignore": ["tools/quality/fixtures/**", "reports/**", "node_modules/**"],
+  "ignoreDependencies": [],
+  "ignoreBinaries": []
+}

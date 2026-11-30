@@ -1,0 +1,56 @@
+# 品質コマンド一覧
+
+実際の入口は[package.json](../../../package.json)です。Tool/npmは[導入手順](tool-installation.md)、外部CLIの前提は同資料を参照。各実行の実測wall time、状態、環境は[実行manifest](../../../reports/quality/manifests/implementation.json)へ記録します。初回とcache再利用、CPU/peak memoryの未計測を区別します。
+
+| Command (`npm run`) | 目的 | 分類 | 通信 |
+|---|---|---|---|
+| `quality:fast` | 日常の型/Lint/依存/基本テスト | Mandatory | 通常なし |
+| `quality:gate` | PR/CIと同じ必須group | Mandatory | 通常なし |
+| `quality:baseline` | 初回/明示承認の負債基準取得 | Optional / explicit operation | 通常なし |
+| `quality:compare` | JSON前後比較 | Optional / explicit operation | 通常なし |
+| `quality:verify-tools` | 正常/違反fixtureの検出能力 | Mandatory | 通常なし |
+| `quality:test` | 正規化・ratchet・状態のUnit | Mandatory | 通常なし |
+| `analyze:all` | 全任意解析と共通レポート | Optional / explicit operation | あり: registry/URL |
+| `audit:full` | 必須+詳細の全体監査 | Optional / explicit operation | あり: registry/URL |
+| `analyze:dependencies` | dependenciesの個別検証 | Optional / explicit operation | 通常なし |
+| `analyze:madge` | madgeの個別検証 | Optional / explicit operation | 通常なし |
+| `analyze:unused` | unusedの個別検証 | Optional / explicit operation | 通常なし |
+| `analyze:duplicates` | duplicatesの個別検証 | Optional / explicit operation | 通常なし |
+| `analyze:complexity` | complexityの個別検証 | Optional / explicit operation | 通常なし |
+| `analyze:cognitive` | cognitiveの個別検証 | Optional / explicit operation | 通常なし |
+| `analyze:semgrep` | semgrepの個別検証 | Optional / explicit operation | registry: install時のみ |
+| `analyze:codeql` | codeqlの個別検証 | Optional / explicit operation | registry: install時のみ |
+| `analyze:loc` | locの個別検証 | Optional / explicit operation | 通常なし |
+| `analyze:coverage` | coverageの個別検証 | Optional / explicit operation | registry: install時のみ |
+| `analyze:bundle` | bundleの個別検証 | Optional / explicit operation | registry: install時のみ |
+| `analyze:hotspots` | hotspotsの個別検証 | Optional / explicit operation | 通常なし |
+| `analyze:security` | securityの個別検証 | Optional / explicit operation | 通常なし |
+| `docs:lint` | lintの個別検証 | Mandatory | 通常なし |
+| `docs:links` | linksの個別検証 | Mandatory | 通常なし |
+| `docs:mermaid` | mermaidの個別検証 | Mandatory | 通常なし |
+| `docs:references` | referencesの個別検証 | Mandatory | 通常なし |
+| `docs:adr` | adrの個別検証 | Mandatory | 通常なし |
+| `docs:check` | checkの個別検証 | Mandatory | 通常なし |
+| `docs:external-links` | external-linksの個別検証 | Optional / explicit operation | あり: registry/URL |
+| `docs:textlint` | textlintの個別検証 | Optional / explicit operation | 通常なし |
+
+通常出力は`node_modules/.cache/quality`です。`QUALITY_OUT`を設定すると報告先を切り替えます。quality:gateのCI groupは`--group code|tests|regression|build|browser|docs`で個別に実行できます。すべてのgroupが成功することが通常の完了条件です。
+
+終了コードは、必須成功0/失敗1、任意分析の実行不能・不正設定等2を基本とします。Findingを正常に取得したAdvisoryは0です。Tool固有のraw exit codeとstatusはJSONへ残し、候補ありとTool失敗を混同しません。docs個別コマンドは同じBaseline/policyで新規違反をFailとします。
+
+`quality:baseline`は`--capture --reason`が必須で、既存基準は`--replace`なしに拒否します。新しいTool/文書の必須違反を初回基準へ入れることも拒否します。`quality:compare`には`--before`と`--after`で統合JSONを渡します。元のGoldenを更新する処理は含みません。
+
+副作用はignored cacheへの出力、buildのdist生成、Playwrightの管理用fake DB/ブラウザ検証、隔離fixtureの一時directoryです。実ユーザーのブラウザDBを監査scriptから操作しません。CodeQL DB、HTML、全rawはGitへ追加しません。
+
+Phase 3.5-01の`audit:codebase`/`audit:baseline`/`audit:generation`/`audit:compare`等の名前とJSON読み込みは維持しています。Quality側の`analyze:coverage`は新しい正式source方式で、`audit:coverage`の過去Native形式を黙って変更しません。JSDOM型だけを正式なdev dependencyへ移行しました。
+
+## 既存コマンドとの対応
+
+| 既存 | 今回の扱い | 現行品質コマンド |
+|---|---|---|
+| `audit:codebase` / `audit:compare` | Git blob分析・旧JSON比較を維持 | 併用する |
+| `audit:generation` | 105 Goldenとhashの契約を維持 | quality:gate regressionから同じcheckを呼ぶ |
+| `audit:coverage` | 過去Native方式とpartial形式を維持 | 正式source率はanalyze:coverage |
+| `audit:verify` | Phase 3.5-01の固定基準と保護対象差分の検査を維持。今回の意図したlock/型設定変更も差として報告する | 現行文書の必須検証はdocs:check |
+
+旧履歴検証の差分を消すために過去Baselineや期待値を書き換えません。

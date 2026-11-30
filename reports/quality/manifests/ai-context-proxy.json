@@ -1,0 +1,9 @@
+{
+  "metric": "bytes and file count, not tokens",
+  "sourceFiles": 348,
+  "sourceBytes": 1666361,
+  "fullNormalizedReportBytes": 14737291,
+  "summaryBytes": 19622,
+  "tokenUsage": null,
+  "warning": "different information density; not a measured token-saving percentage"
+}

@@ -1,0 +1,23 @@
+{
+  "extends": "./tsconfig.app.json",
+  "compilerOptions": {
+    "types": ["node", "vite/client"],
+    "allowJs": true,
+    "checkJs": false,
+    "strict": true,
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "tsBuildInfoFile": "./node_modules/.tmp/quality.tsbuildinfo",
+    "erasableSyntaxOnly": false
+  },
+  "include": [
+    "src",
+    "tests",
+    "e2e",
+    "scripts",
+    "*.ts",
+    "*.mjs",
+    "tools/quality/configs/**/*.mjs"
+  ],
+  "exclude": ["node_modules", "dist", "tools/quality/fixtures"]
+}

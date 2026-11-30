@@ -1,0 +1,11 @@
+# 未使用候補と到達可能性
+
+静的な未使用解析は、entryからの到達可能性と参照されたexportを追跡します。外から使われる公開API、frameworkの命名規約、computed import、Worker、reflectionまで常に完全に追跡できるわけではありません。
+
+KnipのentryにはReact main、module Worker、全テスト/E2E、CLI/監査、Vite/Playwright設定を含めます。dynamic importだけで呼ばれる画面や別Windowを、直接のstatic importがないという理由で削除しません。
+
+fixtureではorphan fileと未使用exportを検出し、dynamic moduleと明示Worker entryをfile未使用へ誤分類しないことを検証します。ignored node_modules内の仮projectはglobbingから除外されるため、独立した一時directoryへコピーして実行します。
+
+候補はConfirmed Unused、Likely Unused、Public API、Dynamic Reference、Framework Entry、Test-only、False Positive、Unknownに分けます。本工程の全候補を確認済みとはせず、原則Unknownのまま根拠を調べます。自前候補との共通/専用のみ/自前のみは対象scopeを揃えます。
+
+Tree Shakingは出力へ残すコードをbundlerが選ぶ処理で、リポジトリ上のAPIを削除してよいかの判断とは別です。Knipは初期段階ではAdvisoryです。

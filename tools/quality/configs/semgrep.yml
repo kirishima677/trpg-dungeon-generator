@@ -1,0 +1,60 @@
+rules:
+  - id: generator-no-random
+    languages: [typescript, javascript]
+    message: Generator randomness must use the injected deterministic stream.
+    severity: ERROR
+    paths:
+      include:
+        [src/model/generation/**, tools/quality/fixtures/security/generator/**]
+    pattern-either:
+      - pattern: Math.random(...)
+      - pattern: Date.now(...)
+      - pattern: crypto.randomUUID(...)
+  - id: unsafe-html-flow
+    languages: [typescript, javascript]
+    message: Untrusted string reaches HTML sink without the known sanitizer.
+    severity: WARNING
+    mode: taint
+    pattern-sources:
+      - pattern: location.hash
+      - pattern: location.search
+      - pattern: $EVENT.data
+    pattern-sanitizers:
+      - pattern: DOMPurify.sanitize(...)
+    pattern-sinks:
+      - patterns:
+          - pattern: $EL.innerHTML = $VALUE
+          - focus-metavariable: $VALUE
+      - patterns:
+          - pattern: $EL.outerHTML = $VALUE
+          - focus-metavariable: $VALUE
+  - id: dynamic-evaluation
+    languages: [typescript, javascript]
+    message: Dynamic code execution candidate requires review.
+    severity: WARNING
+    pattern-either:
+      - pattern: eval(...)
+      - pattern: new Function(...)
+  - id: unvalidated-json-import
+    languages: [typescript, javascript]
+    message: JSON.parse at an input boundary; verify validation before use.
+    severity: INFO
+    pattern: JSON.parse(...)
+  - id: html-injection-candidate
+    languages: [typescript, javascript]
+    message: HTML sink candidate; inspect the sanitizer and trust boundary.
+    severity: INFO
+    pattern-either:
+      - pattern: $EL.innerHTML = $VALUE
+      - pattern: $EL.insertAdjacentHTML(...)
+      - pattern: <$TAG dangerouslySetInnerHTML={$VALUE} ... />
+  - id: javascript-url
+    languages: [typescript, javascript]
+    message: javascript URL is unsafe for a navigation target.
+    severity: WARNING
+    patterns:
+      - pattern: $EL.href = $URL
+      - metavariable-regex:
+          metavariable: $URL
+          regex: |-
+            (?i)^["\x27]?javascript:

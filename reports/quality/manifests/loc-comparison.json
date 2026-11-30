@@ -1,0 +1,102 @@
+{
+  "src": {
+    "clocNative": {
+      "blank": 668,
+      "comment": 410,
+      "code": 36266,
+      "nFiles": 350
+    },
+    "tokeiNative": {
+      "blanks": 621,
+      "code": 36321,
+      "comments": 402,
+      "inaccurate": false
+    }
+  },
+  "tests": {
+    "clocNative": {
+      "blank": 234,
+      "comment": 40,
+      "code": 19138,
+      "nFiles": 95
+    },
+    "tokeiNative": {
+      "blanks": 220,
+      "code": 19165,
+      "comments": 27,
+      "inaccurate": false
+    }
+  },
+  "docs": {
+    "clocNative": {
+      "blank": 3216,
+      "comment": 6,
+      "code": 8662,
+      "nFiles": 123
+    },
+    "tokeiNative": {
+      "blanks": 3216,
+      "code": 16,
+      "comments": 8652,
+      "inaccurate": false
+    }
+  },
+  "customCurrentCommit": {
+    "commit": "7403d0cdf12e7fe976101d6bb586f8c5561be986",
+    "production": {
+      "files": 348,
+      "codeModules": 337,
+      "productionSloc": 36356,
+      "testSloc": 0,
+      "fixtureSloc": 0,
+      "documentationPhysical": 0,
+      "bytes": 1666361,
+      "physical": 37342,
+      "blank": 668,
+      "comment": 318,
+      "sloc": 36356,
+      "largest": "src/model/generation/profile.ts",
+      "distribution": {
+        "count": 348,
+        "mean": 107.30459770114942,
+        "median": 64,
+        "p90": 256,
+        "p95": 336,
+        "p99": 589,
+        "max": 769
+      }
+    },
+    "testOnly": {
+      "files": 95,
+      "sloc": 19160
+    },
+    "documentation": {
+      "files": 69,
+      "codeModules": 0,
+      "productionSloc": 0,
+      "testSloc": 0,
+      "fixtureSloc": 0,
+      "documentationPhysical": 10036,
+      "bytes": 830838,
+      "physical": 10036,
+      "blank": 2591,
+      "comment": 0,
+      "sloc": null,
+      "largest": "README.md",
+      "distribution": {
+        "count": 69,
+        "mean": 145.44927536231884,
+        "median": 98,
+        "p90": 378,
+        "p95": 452,
+        "p99": 693,
+        "max": 693
+      }
+    }
+  },
+  "limitations": [
+    "src directory tools include the two static SVG assets; Production Source excludes them",
+    "custom is immutable HEAD 7403d0c during execution; dedicated doc tools include new working-tree docs, so documentation values are not directly comparable",
+    "cloc/tokei/custom differ on embedded languages, comments and whitespace; rates are not interchangeable"
+  ]
+}

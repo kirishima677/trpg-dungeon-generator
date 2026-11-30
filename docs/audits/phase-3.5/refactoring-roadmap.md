@@ -2,6 +2,10 @@
 
 対象: `211d221`、2026-11-30。As-Isの確認と後続案を分けます。関連: [監査索引](README.md)、[Finding](findings.md)、[Architecture](../../architecture/README.md)。
 
+## 計画改訂（Phase 3.5-02）
+
+利用者の次工程仕様により、品質管理・ADRを新Phase 3.5-02として先行します。現行番号と旧番号の対応・完了条件は[改訂計画](../../development/quality/phase-3.5-roadmap.md)を参照してください。以下はPhase 3.5-01で記録した旧番号の詳細案です。測定値・Finding IDは変更しません。
+
 ## 優先順とGate
 
 1. 基準と再現手順を確認し、AUDIT-001の正当性修正を独立PRで先行する。通常構造保存の仕様修正は純粋refactorに混ぜない。

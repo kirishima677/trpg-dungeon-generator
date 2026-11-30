@@ -1,0 +1,334 @@
+{
+  "provider": "Istanbul AST before TypeScript lowering",
+  "instrumenterVersion": "6.0.3",
+  "sourceMap": "Counters use original TS/TSX AST locations before transpilation; generated helper code is never instrumented. Transpiled inline maps are for diagnostics only.",
+  "files": 337,
+  "uniquePaths": 337,
+  "processReports": 95,
+  "totals": {
+    "lines": {
+      "total": 11900,
+      "covered": 10290,
+      "skipped": 0,
+      "pct": 86.47
+    },
+    "statements": {
+      "total": 16066,
+      "covered": 13571,
+      "skipped": 0,
+      "pct": 84.47
+    },
+    "functions": {
+      "total": 4205,
+      "covered": 3398,
+      "skipped": 0,
+      "pct": 80.8
+    },
+    "branches": {
+      "total": 11766,
+      "covered": 9400,
+      "skipped": 0,
+      "pct": 79.89
+    },
+    "branchesTrue": {
+      "total": 0,
+      "covered": 0,
+      "skipped": 0,
+      "pct": "Unknown"
+    }
+  },
+  "modules": {
+    "Other": {
+      "lines": {
+        "total": 712,
+        "covered": 646,
+        "skipped": 0,
+        "pct": 90.73
+      },
+      "statements": {
+        "total": 1027,
+        "covered": 874,
+        "skipped": 0,
+        "pct": 85.1
+      },
+      "functions": {
+        "total": 248,
+        "covered": 213,
+        "skipped": 0,
+        "pct": 85.88
+      },
+      "branches": {
+        "total": 764,
+        "covered": 623,
+        "skipped": 0,
+        "pct": 81.54
+      },
+      "branchesTrue": {
+        "total": 0,
+        "covered": 0,
+        "skipped": 0,
+        "pct": "Unknown"
+      }
+    },
+    "Application": {
+      "lines": {
+        "total": 390,
+        "covered": 339,
+        "skipped": 0,
+        "pct": 86.92
+      },
+      "statements": {
+        "total": 407,
+        "covered": 353,
+        "skipped": 0,
+        "pct": 86.73
+      },
+      "functions": {
+        "total": 78,
+        "covered": 72,
+        "skipped": 0,
+        "pct": 92.3
+      },
+      "branches": {
+        "total": 273,
+        "covered": 208,
+        "skipped": 0,
+        "pct": 76.19
+      },
+      "branchesTrue": {
+        "total": 0,
+        "covered": 0,
+        "skipped": 0,
+        "pct": "Unknown"
+      }
+    },
+    "React": {
+      "lines": {
+        "total": 2347,
+        "covered": 1308,
+        "skipped": 0,
+        "pct": 55.73
+      },
+      "statements": {
+        "total": 3903,
+        "covered": 2291,
+        "skipped": 0,
+        "pct": 58.69
+      },
+      "functions": {
+        "total": 1604,
+        "covered": 922,
+        "skipped": 0,
+        "pct": 57.48
+      },
+      "branches": {
+        "total": 2845,
+        "covered": 1647,
+        "skipped": 0,
+        "pct": 57.89
+      },
+      "branchesTrue": {
+        "total": 0,
+        "covered": 0,
+        "skipped": 0,
+        "pct": "Unknown"
+      }
+    },
+    "RepositoryAndDB": {
+      "lines": {
+        "total": 149,
+        "covered": 140,
+        "skipped": 0,
+        "pct": 93.95
+      },
+      "statements": {
+        "total": 205,
+        "covered": 193,
+        "skipped": 0,
+        "pct": 94.14
+      },
+      "functions": {
+        "total": 67,
+        "covered": 64,
+        "skipped": 0,
+        "pct": 95.52
+      },
+      "branches": {
+        "total": 153,
+        "covered": 139,
+        "skipped": 0,
+        "pct": 90.84
+      },
+      "branchesTrue": {
+        "total": 0,
+        "covered": 0,
+        "skipped": 0,
+        "pct": "Unknown"
+      }
+    },
+    "GeometryAndEditor": {
+      "lines": {
+        "total": 554,
+        "covered": 519,
+        "skipped": 0,
+        "pct": 93.68
+      },
+      "statements": {
+        "total": 759,
+        "covered": 693,
+        "skipped": 0,
+        "pct": 91.3
+      },
+      "functions": {
+        "total": 149,
+        "covered": 140,
+        "skipped": 0,
+        "pct": 93.95
+      },
+      "branches": {
+        "total": 594,
+        "covered": 516,
+        "skipped": 0,
+        "pct": 86.86
+      },
+      "branchesTrue": {
+        "total": 0,
+        "covered": 0,
+        "skipped": 0,
+        "pct": "Unknown"
+      }
+    },
+    "Worker": {
+      "lines": {
+        "total": 149,
+        "covered": 113,
+        "skipped": 0,
+        "pct": 75.83
+      },
+      "statements": {
+        "total": 157,
+        "covered": 116,
+        "skipped": 0,
+        "pct": 73.88
+      },
+      "functions": {
+        "total": 22,
+        "covered": 14,
+        "skipped": 0,
+        "pct": 63.63
+      },
+      "branches": {
+        "total": 96,
+        "covered": 67,
+        "skipped": 0,
+        "pct": 69.79
+      },
+      "branchesTrue": {
+        "total": 0,
+        "covered": 0,
+        "skipped": 0,
+        "pct": "Unknown"
+      }
+    },
+    "Domain": {
+      "lines": {
+        "total": 795,
+        "covered": 788,
+        "skipped": 0,
+        "pct": 99.11
+      },
+      "statements": {
+        "total": 1709,
+        "covered": 1641,
+        "skipped": 0,
+        "pct": 96.02
+      },
+      "functions": {
+        "total": 428,
+        "covered": 421,
+        "skipped": 0,
+        "pct": 98.36
+      },
+      "branches": {
+        "total": 1492,
+        "covered": 1390,
+        "skipped": 0,
+        "pct": 93.16
+      },
+      "branchesTrue": {
+        "total": 0,
+        "covered": 0,
+        "skipped": 0,
+        "pct": "Unknown"
+      }
+    },
+    "Generation": {
+      "lines": {
+        "total": 5862,
+        "covered": 5505,
+        "skipped": 0,
+        "pct": 93.9
+      },
+      "statements": {
+        "total": 6381,
+        "covered": 5961,
+        "skipped": 0,
+        "pct": 93.41
+      },
+      "functions": {
+        "total": 1235,
+        "covered": 1187,
+        "skipped": 0,
+        "pct": 96.11
+      },
+      "branches": {
+        "total": 4222,
+        "covered": 3604,
+        "skipped": 0,
+        "pct": 85.36
+      },
+      "branchesTrue": {
+        "total": 0,
+        "covered": 0,
+        "skipped": 0,
+        "pct": "Unknown"
+      }
+    },
+    "Publication": {
+      "lines": {
+        "total": 942,
+        "covered": 932,
+        "skipped": 0,
+        "pct": 98.93
+      },
+      "statements": {
+        "total": 1518,
+        "covered": 1449,
+        "skipped": 0,
+        "pct": 95.45
+      },
+      "functions": {
+        "total": 374,
+        "covered": 365,
+        "skipped": 0,
+        "pct": 97.59
+      },
+      "branches": {
+        "total": 1327,
+        "covered": 1206,
+        "skipped": 0,
+        "pct": 90.88
+      },
+      "branchesTrue": {
+        "total": 0,
+        "covered": 0,
+        "skipped": 0,
+        "pct": "Unknown"
+      }
+    }
+  },
+  "limitations": [
+    "Node Unit/Integration coverage only; E2E is not merged; workers that replace execArgv and drop the audit loader are outside this measurement",
+    "All authored .ts/.tsx included; declaration-only .d.ts is excluded; no percentage threshold is a mandatory gate"
+  ]
+}

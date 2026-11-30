@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "c8Version": "12.0.0",
+  "tsxVersion": "4.23.15",
+  "scope": "three authored TS sources; scan root is repository root so --all includes unseen.ts",
+  "v8MappedTotals": {
+    "lines": {
+      "total": 16,
+      "covered": 11,
+      "skipped": 0,
+      "pct": 68.75
+    },
+    "statements": {
+      "total": 16,
+      "covered": 11,
+      "skipped": 0,
+      "pct": 68.75
+    },
+    "functions": {
+      "total": 5,
+      "covered": 3,
+      "skipped": 0,
+      "pct": 60
+    },
+    "branches": {
+      "total": 5,
+      "covered": 3,
+      "skipped": 0,
+      "pct": 60
+    },
+    "branchesTrue": {
+      "total": 0,
+      "covered": 0,
+      "skipped": 0,
+      "pct": "Unknown"
+    }
+  },
+  "functions": {
+    "tools/quality/fixtures/coverage/alias.ts": [],
+    "tools/quality/fixtures/coverage/source.ts": [
+      "__name",
+      "partial",
+      "never",
+      "full"
+    ],
+    "tools/quality/fixtures/coverage/unseen.ts": [
+      "(empty-report)"
+    ]
+  },
+  "adoptedProvider": "Istanbul AST before TypeScript lowering",
+  "expected": {
+    "provider": "Istanbul AST on original TypeScript",
+    "files": 3,
+    "lines": {
+      "total": 6,
+      "covered": 3
+    },
+    "statements": {
+      "total": 6,
+      "covered": 3
+    },
+    "functions": {
+      "total": 4,
+      "covered": 2
+    },
+    "branches": {
+      "total": 2,
+      "covered": 1
+    },
+    "reason": "partial(true) is called directly and through a re-export; if and true return execute, false return does not. full executes; never and unseen do not. The alias re-export has no executable statement. Original function counters exclude generated helpers."
+  },
+  "conclusion": "c8 includes __name helper and V8 block/physical-line definitions; not accepted as authored-source counters for this setup. Provider percentages are not a test-improvement comparison."
+}

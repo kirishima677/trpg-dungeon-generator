@@ -1,0 +1,9 @@
+{
+  "provider": "Istanbul AST on original TypeScript",
+  "files": 3,
+  "lines": { "total": 6, "covered": 3 },
+  "statements": { "total": 6, "covered": 3 },
+  "functions": { "total": 4, "covered": 2 },
+  "branches": { "total": 2, "covered": 1 },
+  "reason": "partial(true) is called directly and through a re-export; if and true return execute, false return does not. full executes; never and unseen do not. The alias re-export has no executable statement. Original function counters exclude generated helpers."
+}
