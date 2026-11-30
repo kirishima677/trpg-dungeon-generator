@@ -1,0 +1,4272 @@
+{
+  "formatId": "trpg-dungeon-generator",
+  "schemaVersion": "1.8.0",
+  "exportedAt": "2026-11-30T00:00:00.000Z",
+  "dungeon": {
+    "id": "sample-document-646f63756d656e74",
+    "name": "castle",
+    "version": "1.8.0",
+    "rooms": [
+      {
+        "id": "sample-room-726f6f6d2d30303031",
+        "pieceId": "castle-room",
+        "piece": {
+          "id": "castle-room",
+          "name": "castle-room",
+          "shape": "custom",
+          "cells": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 1,
+              "y": 0
+            },
+            {
+              "x": 0,
+              "y": 1
+            },
+            {
+              "x": 1,
+              "y": 1
+            }
+          ],
+          "connectors": [
+            {
+              "id": "castle-room-port-0",
+              "direction": "north",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 0,
+                "y": 0
+              }
+            },
+            {
+              "id": "castle-room-port-1",
+              "direction": "north",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 1,
+                "y": 0
+              }
+            },
+            {
+              "id": "castle-room-port-2",
+              "direction": "east",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 1,
+                "y": 0
+              }
+            },
+            {
+              "id": "castle-room-port-3",
+              "direction": "east",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 1,
+                "y": 1
+              }
+            },
+            {
+              "id": "castle-room-port-4",
+              "direction": "south",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 0,
+                "y": 1
+              }
+            },
+            {
+              "id": "castle-room-port-5",
+              "direction": "south",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 1,
+                "y": 1
+              }
+            },
+            {
+              "id": "castle-room-port-6",
+              "direction": "west",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 0,
+                "y": 0
+              }
+            },
+            {
+              "id": "castle-room-port-7",
+              "direction": "west",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 0,
+                "y": 1
+              }
+            }
+          ],
+          "tags": [
+            "composition"
+          ]
+        },
+        "position": {
+          "x": 29,
+          "y": 15
+        },
+        "rotation": 270,
+        "information": {
+          "number": "01",
+          "name": "兵舎",
+          "description": "",
+          "gmNotes": "",
+          "tags": []
+        },
+        "roomTheme": {
+          "sourceThemeId": "barracks",
+          "themeSnapshot": {
+            "id": "barracks",
+            "name": "兵舎",
+            "genre": "",
+            "category": "",
+            "summary": "",
+            "description": "",
+            "gmNotes": "",
+            "tags": [],
+            "encounterSelection": {
+              "mode": "all",
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              },
+              "includeEncounterIds": [],
+              "excludeEncounterIds": []
+            },
+            "pieceSelection": {
+              "mode": "all",
+              "includePieceIds": [],
+              "excludePieceIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            },
+            "contentSelection": {
+              "monster": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "treasure": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "trap": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "object": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "npc": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "event": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              }
+            },
+            "purpose": "",
+            "pieceConstraints": {},
+            "requiredContents": [],
+            "createdAt": "2026-11-29T00:00:00.000Z",
+            "updatedAt": "2026-11-29T00:00:00.000Z"
+          }
+        }
+      },
+      {
+        "id": "sample-room-726f6f6d2d30303032",
+        "pieceId": "castle-room",
+        "piece": {
+          "id": "castle-room",
+          "name": "castle-room",
+          "shape": "custom",
+          "cells": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 1,
+              "y": 0
+            },
+            {
+              "x": 0,
+              "y": 1
+            },
+            {
+              "x": 1,
+              "y": 1
+            }
+          ],
+          "connectors": [
+            {
+              "id": "castle-room-port-0",
+              "direction": "north",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 0,
+                "y": 0
+              }
+            },
+            {
+              "id": "castle-room-port-1",
+              "direction": "north",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 1,
+                "y": 0
+              }
+            },
+            {
+              "id": "castle-room-port-2",
+              "direction": "east",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 1,
+                "y": 0
+              }
+            },
+            {
+              "id": "castle-room-port-3",
+              "direction": "east",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 1,
+                "y": 1
+              }
+            },
+            {
+              "id": "castle-room-port-4",
+              "direction": "south",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 0,
+                "y": 1
+              }
+            },
+            {
+              "id": "castle-room-port-5",
+              "direction": "south",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 1,
+                "y": 1
+              }
+            },
+            {
+              "id": "castle-room-port-6",
+              "direction": "west",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 0,
+                "y": 0
+              }
+            },
+            {
+              "id": "castle-room-port-7",
+              "direction": "west",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 0,
+                "y": 1
+              }
+            }
+          ],
+          "tags": [
+            "composition"
+          ]
+        },
+        "position": {
+          "x": 22,
+          "y": 15
+        },
+        "rotation": 0,
+        "information": {
+          "number": "02",
+          "name": "中央広間",
+          "description": "",
+          "gmNotes": "",
+          "tags": []
+        },
+        "roomTheme": {
+          "sourceThemeId": "canteen",
+          "themeSnapshot": {
+            "id": "canteen",
+            "name": "中央広間",
+            "genre": "",
+            "category": "",
+            "summary": "",
+            "description": "",
+            "gmNotes": "",
+            "tags": [],
+            "encounterSelection": {
+              "mode": "all",
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              },
+              "includeEncounterIds": [],
+              "excludeEncounterIds": []
+            },
+            "pieceSelection": {
+              "mode": "all",
+              "includePieceIds": [],
+              "excludePieceIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            },
+            "contentSelection": {
+              "monster": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "treasure": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "trap": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "object": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "npc": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "event": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              }
+            },
+            "purpose": "",
+            "pieceConstraints": {},
+            "requiredContents": [],
+            "createdAt": "2026-11-29T00:00:00.000Z",
+            "updatedAt": "2026-11-29T00:00:00.000Z"
+          }
+        }
+      },
+      {
+        "id": "sample-room-726f6f6d2d30303033",
+        "pieceId": "castle-room",
+        "piece": {
+          "id": "castle-room",
+          "name": "castle-room",
+          "shape": "custom",
+          "cells": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 1,
+              "y": 0
+            },
+            {
+              "x": 0,
+              "y": 1
+            },
+            {
+              "x": 1,
+              "y": 1
+            }
+          ],
+          "connectors": [
+            {
+              "id": "castle-room-port-0",
+              "direction": "north",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 0,
+                "y": 0
+              }
+            },
+            {
+              "id": "castle-room-port-1",
+              "direction": "north",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 1,
+                "y": 0
+              }
+            },
+            {
+              "id": "castle-room-port-2",
+              "direction": "east",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 1,
+                "y": 0
+              }
+            },
+            {
+              "id": "castle-room-port-3",
+              "direction": "east",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 1,
+                "y": 1
+              }
+            },
+            {
+              "id": "castle-room-port-4",
+              "direction": "south",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 0,
+                "y": 1
+              }
+            },
+            {
+              "id": "castle-room-port-5",
+              "direction": "south",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 1,
+                "y": 1
+              }
+            },
+            {
+              "id": "castle-room-port-6",
+              "direction": "west",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 0,
+                "y": 0
+              }
+            },
+            {
+              "id": "castle-room-port-7",
+              "direction": "west",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 0,
+                "y": 1
+              }
+            }
+          ],
+          "tags": [
+            "composition"
+          ]
+        },
+        "position": {
+          "x": 15,
+          "y": 15
+        },
+        "rotation": 0,
+        "information": {
+          "number": "03",
+          "name": "礼拝堂",
+          "description": "",
+          "gmNotes": "",
+          "tags": []
+        },
+        "roomTheme": {
+          "sourceThemeId": "chapel",
+          "themeSnapshot": {
+            "id": "chapel",
+            "name": "礼拝堂",
+            "genre": "",
+            "category": "",
+            "summary": "",
+            "description": "",
+            "gmNotes": "",
+            "tags": [],
+            "encounterSelection": {
+              "mode": "all",
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              },
+              "includeEncounterIds": [],
+              "excludeEncounterIds": []
+            },
+            "pieceSelection": {
+              "mode": "all",
+              "includePieceIds": [],
+              "excludePieceIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            },
+            "contentSelection": {
+              "monster": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "treasure": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "trap": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "object": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "npc": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "event": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              }
+            },
+            "purpose": "",
+            "pieceConstraints": {},
+            "requiredContents": [],
+            "createdAt": "2026-11-29T00:00:00.000Z",
+            "updatedAt": "2026-11-29T00:00:00.000Z"
+          }
+        }
+      },
+      {
+        "id": "sample-room-726f6f6d2d30303034",
+        "pieceId": "castle-room",
+        "piece": {
+          "id": "castle-room",
+          "name": "castle-room",
+          "shape": "custom",
+          "cells": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 1,
+              "y": 0
+            },
+            {
+              "x": 0,
+              "y": 1
+            },
+            {
+              "x": 1,
+              "y": 1
+            }
+          ],
+          "connectors": [
+            {
+              "id": "castle-room-port-0",
+              "direction": "north",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 0,
+                "y": 0
+              }
+            },
+            {
+              "id": "castle-room-port-1",
+              "direction": "north",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 1,
+                "y": 0
+              }
+            },
+            {
+              "id": "castle-room-port-2",
+              "direction": "east",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 1,
+                "y": 0
+              }
+            },
+            {
+              "id": "castle-room-port-3",
+              "direction": "east",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 1,
+                "y": 1
+              }
+            },
+            {
+              "id": "castle-room-port-4",
+              "direction": "south",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 0,
+                "y": 1
+              }
+            },
+            {
+              "id": "castle-room-port-5",
+              "direction": "south",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 1,
+                "y": 1
+              }
+            },
+            {
+              "id": "castle-room-port-6",
+              "direction": "west",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 0,
+                "y": 0
+              }
+            },
+            {
+              "id": "castle-room-port-7",
+              "direction": "west",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 0,
+                "y": 1
+              }
+            }
+          ],
+          "tags": [
+            "composition"
+          ]
+        },
+        "position": {
+          "x": 7,
+          "y": 15
+        },
+        "rotation": 270,
+        "information": {
+          "number": "04",
+          "name": "入口",
+          "description": "",
+          "gmNotes": "",
+          "tags": []
+        },
+        "roomTheme": {
+          "sourceThemeId": "entrance",
+          "themeSnapshot": {
+            "id": "entrance",
+            "name": "入口",
+            "genre": "",
+            "category": "",
+            "summary": "",
+            "description": "",
+            "gmNotes": "",
+            "tags": [],
+            "encounterSelection": {
+              "mode": "all",
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              },
+              "includeEncounterIds": [],
+              "excludeEncounterIds": []
+            },
+            "pieceSelection": {
+              "mode": "all",
+              "includePieceIds": [],
+              "excludePieceIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            },
+            "contentSelection": {
+              "monster": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "treasure": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "trap": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "object": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "npc": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "event": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              }
+            },
+            "purpose": "",
+            "pieceConstraints": {},
+            "requiredContents": [],
+            "createdAt": "2026-11-29T00:00:00.000Z",
+            "updatedAt": "2026-11-29T00:00:00.000Z"
+          }
+        }
+      },
+      {
+        "id": "sample-room-726f6f6d2d30303035",
+        "pieceId": "castle-room",
+        "piece": {
+          "id": "castle-room",
+          "name": "castle-room",
+          "shape": "custom",
+          "cells": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 1,
+              "y": 0
+            },
+            {
+              "x": 0,
+              "y": 1
+            },
+            {
+              "x": 1,
+              "y": 1
+            }
+          ],
+          "connectors": [
+            {
+              "id": "castle-room-port-0",
+              "direction": "north",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 0,
+                "y": 0
+              }
+            },
+            {
+              "id": "castle-room-port-1",
+              "direction": "north",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 1,
+                "y": 0
+              }
+            },
+            {
+              "id": "castle-room-port-2",
+              "direction": "east",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 1,
+                "y": 0
+              }
+            },
+            {
+              "id": "castle-room-port-3",
+              "direction": "east",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 1,
+                "y": 1
+              }
+            },
+            {
+              "id": "castle-room-port-4",
+              "direction": "south",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 0,
+                "y": 1
+              }
+            },
+            {
+              "id": "castle-room-port-5",
+              "direction": "south",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 1,
+                "y": 1
+              }
+            },
+            {
+              "id": "castle-room-port-6",
+              "direction": "west",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 0,
+                "y": 0
+              }
+            },
+            {
+              "id": "castle-room-port-7",
+              "direction": "west",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 0,
+                "y": 1
+              }
+            }
+          ],
+          "tags": [
+            "composition"
+          ]
+        },
+        "position": {
+          "x": 0,
+          "y": 15
+        },
+        "rotation": 180,
+        "information": {
+          "number": "05",
+          "name": "見張り部屋",
+          "description": "",
+          "gmNotes": "",
+          "tags": []
+        },
+        "roomTheme": {
+          "sourceThemeId": "guard",
+          "themeSnapshot": {
+            "id": "guard",
+            "name": "見張り部屋",
+            "genre": "",
+            "category": "",
+            "summary": "",
+            "description": "",
+            "gmNotes": "",
+            "tags": [],
+            "encounterSelection": {
+              "mode": "all",
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              },
+              "includeEncounterIds": [],
+              "excludeEncounterIds": []
+            },
+            "pieceSelection": {
+              "mode": "all",
+              "includePieceIds": [],
+              "excludePieceIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            },
+            "contentSelection": {
+              "monster": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "treasure": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "trap": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "object": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "npc": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "event": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              }
+            },
+            "purpose": "",
+            "pieceConstraints": {},
+            "requiredContents": [],
+            "createdAt": "2026-11-29T00:00:00.000Z",
+            "updatedAt": "2026-11-29T00:00:00.000Z"
+          }
+        }
+      },
+      {
+        "id": "sample-room-726f6f6d2d30303036",
+        "pieceId": "castle-room",
+        "piece": {
+          "id": "castle-room",
+          "name": "castle-room",
+          "shape": "custom",
+          "cells": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 1,
+              "y": 0
+            },
+            {
+              "x": 0,
+              "y": 1
+            },
+            {
+              "x": 1,
+              "y": 1
+            }
+          ],
+          "connectors": [
+            {
+              "id": "castle-room-port-0",
+              "direction": "north",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 0,
+                "y": 0
+              }
+            },
+            {
+              "id": "castle-room-port-1",
+              "direction": "north",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 1,
+                "y": 0
+              }
+            },
+            {
+              "id": "castle-room-port-2",
+              "direction": "east",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 1,
+                "y": 0
+              }
+            },
+            {
+              "id": "castle-room-port-3",
+              "direction": "east",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 1,
+                "y": 1
+              }
+            },
+            {
+              "id": "castle-room-port-4",
+              "direction": "south",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 0,
+                "y": 1
+              }
+            },
+            {
+              "id": "castle-room-port-5",
+              "direction": "south",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 1,
+                "y": 1
+              }
+            },
+            {
+              "id": "castle-room-port-6",
+              "direction": "west",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 0,
+                "y": 0
+              }
+            },
+            {
+              "id": "castle-room-port-7",
+              "direction": "west",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 0,
+                "y": 1
+              }
+            }
+          ],
+          "tags": [
+            "composition"
+          ]
+        },
+        "position": {
+          "x": 3,
+          "y": 15
+        },
+        "rotation": 180,
+        "information": {
+          "number": "06",
+          "name": "地下牢",
+          "description": "",
+          "gmNotes": "",
+          "tags": []
+        },
+        "roomTheme": {
+          "sourceThemeId": "prison",
+          "themeSnapshot": {
+            "id": "prison",
+            "name": "地下牢",
+            "genre": "",
+            "category": "",
+            "summary": "",
+            "description": "",
+            "gmNotes": "",
+            "tags": [],
+            "encounterSelection": {
+              "mode": "all",
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              },
+              "includeEncounterIds": [],
+              "excludeEncounterIds": []
+            },
+            "pieceSelection": {
+              "mode": "all",
+              "includePieceIds": [],
+              "excludePieceIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            },
+            "contentSelection": {
+              "monster": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "treasure": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "trap": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "object": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "npc": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "event": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              }
+            },
+            "purpose": "",
+            "pieceConstraints": {},
+            "requiredContents": [],
+            "createdAt": "2026-11-29T00:00:00.000Z",
+            "updatedAt": "2026-11-29T00:00:00.000Z"
+          }
+        }
+      },
+      {
+        "id": "sample-room-726f6f6d2d30303037",
+        "pieceId": "castle-room",
+        "piece": {
+          "id": "castle-room",
+          "name": "castle-room",
+          "shape": "custom",
+          "cells": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 1,
+              "y": 0
+            },
+            {
+              "x": 0,
+              "y": 1
+            },
+            {
+              "x": 1,
+              "y": 1
+            }
+          ],
+          "connectors": [
+            {
+              "id": "castle-room-port-0",
+              "direction": "north",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 0,
+                "y": 0
+              }
+            },
+            {
+              "id": "castle-room-port-1",
+              "direction": "north",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 1,
+                "y": 0
+              }
+            },
+            {
+              "id": "castle-room-port-2",
+              "direction": "east",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 1,
+                "y": 0
+              }
+            },
+            {
+              "id": "castle-room-port-3",
+              "direction": "east",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 1,
+                "y": 1
+              }
+            },
+            {
+              "id": "castle-room-port-4",
+              "direction": "south",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 0,
+                "y": 1
+              }
+            },
+            {
+              "id": "castle-room-port-5",
+              "direction": "south",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 1,
+                "y": 1
+              }
+            },
+            {
+              "id": "castle-room-port-6",
+              "direction": "west",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 0,
+                "y": 0
+              }
+            },
+            {
+              "id": "castle-room-port-7",
+              "direction": "west",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 0,
+                "y": 1
+              }
+            }
+          ],
+          "tags": [
+            "composition"
+          ]
+        },
+        "position": {
+          "x": 10,
+          "y": 15
+        },
+        "rotation": 0,
+        "information": {
+          "number": "07",
+          "name": "倉庫",
+          "description": "",
+          "gmNotes": "",
+          "tags": []
+        },
+        "roomTheme": {
+          "sourceThemeId": "storage",
+          "themeSnapshot": {
+            "id": "storage",
+            "name": "倉庫",
+            "genre": "",
+            "category": "",
+            "summary": "",
+            "description": "",
+            "gmNotes": "",
+            "tags": [],
+            "encounterSelection": {
+              "mode": "all",
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              },
+              "includeEncounterIds": [],
+              "excludeEncounterIds": []
+            },
+            "pieceSelection": {
+              "mode": "all",
+              "includePieceIds": [],
+              "excludePieceIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            },
+            "contentSelection": {
+              "monster": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "treasure": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "trap": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "object": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "npc": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "event": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              }
+            },
+            "purpose": "",
+            "pieceConstraints": {},
+            "requiredContents": [],
+            "createdAt": "2026-11-29T00:00:00.000Z",
+            "updatedAt": "2026-11-29T00:00:00.000Z"
+          }
+        }
+      },
+      {
+        "id": "sample-room-726f6f6d2d30303038",
+        "pieceId": "castle-room",
+        "piece": {
+          "id": "castle-room",
+          "name": "castle-room",
+          "shape": "custom",
+          "cells": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 1,
+              "y": 0
+            },
+            {
+              "x": 0,
+              "y": 1
+            },
+            {
+              "x": 1,
+              "y": 1
+            }
+          ],
+          "connectors": [
+            {
+              "id": "castle-room-port-0",
+              "direction": "north",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 0,
+                "y": 0
+              }
+            },
+            {
+              "id": "castle-room-port-1",
+              "direction": "north",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 1,
+                "y": 0
+              }
+            },
+            {
+              "id": "castle-room-port-2",
+              "direction": "east",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 1,
+                "y": 0
+              }
+            },
+            {
+              "id": "castle-room-port-3",
+              "direction": "east",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 1,
+                "y": 1
+              }
+            },
+            {
+              "id": "castle-room-port-4",
+              "direction": "south",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 0,
+                "y": 1
+              }
+            },
+            {
+              "id": "castle-room-port-5",
+              "direction": "south",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 1,
+                "y": 1
+              }
+            },
+            {
+              "id": "castle-room-port-6",
+              "direction": "west",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 0,
+                "y": 0
+              }
+            },
+            {
+              "id": "castle-room-port-7",
+              "direction": "west",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 0,
+                "y": 1
+              }
+            }
+          ],
+          "tags": [
+            "composition"
+          ]
+        },
+        "position": {
+          "x": 1,
+          "y": 12
+        },
+        "rotation": 180,
+        "information": {
+          "number": "08",
+          "name": "宝物庫",
+          "description": "",
+          "gmNotes": "",
+          "tags": []
+        },
+        "roomTheme": {
+          "sourceThemeId": "treasury",
+          "themeSnapshot": {
+            "id": "treasury",
+            "name": "宝物庫",
+            "genre": "",
+            "category": "",
+            "summary": "",
+            "description": "",
+            "gmNotes": "",
+            "tags": [],
+            "encounterSelection": {
+              "mode": "all",
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              },
+              "includeEncounterIds": [],
+              "excludeEncounterIds": []
+            },
+            "pieceSelection": {
+              "mode": "all",
+              "includePieceIds": [],
+              "excludePieceIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            },
+            "contentSelection": {
+              "monster": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "treasure": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "trap": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "object": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "npc": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              },
+              "event": {
+                "mode": "all",
+                "includeContentIds": [],
+                "excludeContentIds": [],
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                }
+              }
+            },
+            "purpose": "",
+            "pieceConstraints": {},
+            "requiredContents": [
+              {
+                "id": "treasure-objects",
+                "contentId": "content-altar",
+                "expectedKind": "object",
+                "quantity": 10,
+                "customName": "",
+                "publicDescription": "",
+                "gmNotes": "",
+                "visibility": "gm-only"
+              }
+            ],
+            "createdAt": "2026-11-29T00:00:00.000Z",
+            "updatedAt": "2026-11-29T00:00:00.000Z"
+          }
+        }
+      }
+    ],
+    "connections": [
+      {
+        "id": "sample-connection-656467653a5b22726f6f6d2d30303031222c22726f6f6d2d30303032225d",
+        "fromRoomId": "sample-room-726f6f6d2d30303031",
+        "fromConnectorId": "castle-room-port-0",
+        "toRoomId": "sample-room-726f6f6d2d30303032",
+        "toConnectorId": "castle-room-port-3",
+        "type": "door",
+        "fixedRoute": {
+          "version": "1",
+          "kind": "cells",
+          "cells": [
+            {
+              "x": 28,
+              "y": 16
+            },
+            {
+              "x": 27,
+              "y": 16
+            },
+            {
+              "x": 26,
+              "y": 16
+            },
+            {
+              "x": 25,
+              "y": 16
+            },
+            {
+              "x": 24,
+              "y": 16
+            }
+          ]
+        }
+      },
+      {
+        "id": "sample-connection-656467653a5b22726f6f6d2d30303031222c22726f6f6d2d30303038225d",
+        "fromRoomId": "sample-room-726f6f6d2d30303031",
+        "fromConnectorId": "castle-room-port-1",
+        "toRoomId": "sample-room-726f6f6d2d30303038",
+        "toConnectorId": "castle-room-port-0",
+        "type": "secret",
+        "fixedRoute": {
+          "version": "1",
+          "kind": "cells",
+          "cells": [
+            {
+              "x": 28,
+              "y": 15
+            },
+            {
+              "x": 28,
+              "y": 14
+            },
+            {
+              "x": 27,
+              "y": 14
+            },
+            {
+              "x": 26,
+              "y": 14
+            },
+            {
+              "x": 25,
+              "y": 14
+            },
+            {
+              "x": 24,
+              "y": 14
+            },
+            {
+              "x": 23,
+              "y": 14
+            },
+            {
+              "x": 22,
+              "y": 14
+            },
+            {
+              "x": 21,
+              "y": 14
+            },
+            {
+              "x": 20,
+              "y": 14
+            },
+            {
+              "x": 19,
+              "y": 14
+            },
+            {
+              "x": 18,
+              "y": 14
+            },
+            {
+              "x": 17,
+              "y": 14
+            },
+            {
+              "x": 16,
+              "y": 14
+            },
+            {
+              "x": 15,
+              "y": 14
+            },
+            {
+              "x": 14,
+              "y": 14
+            },
+            {
+              "x": 13,
+              "y": 14
+            },
+            {
+              "x": 13,
+              "y": 13
+            },
+            {
+              "x": 12,
+              "y": 13
+            },
+            {
+              "x": 11,
+              "y": 13
+            },
+            {
+              "x": 10,
+              "y": 13
+            },
+            {
+              "x": 9,
+              "y": 13
+            },
+            {
+              "x": 8,
+              "y": 13
+            },
+            {
+              "x": 7,
+              "y": 13
+            },
+            {
+              "x": 6,
+              "y": 13
+            },
+            {
+              "x": 5,
+              "y": 13
+            },
+            {
+              "x": 4,
+              "y": 13
+            },
+            {
+              "x": 3,
+              "y": 13
+            },
+            {
+              "x": 3,
+              "y": 14
+            },
+            {
+              "x": 2,
+              "y": 14
+            }
+          ]
+        }
+      },
+      {
+        "id": "sample-connection-656467653a5b22726f6f6d2d30303032222c22726f6f6d2d30303033225d",
+        "fromRoomId": "sample-room-726f6f6d2d30303032",
+        "fromConnectorId": "castle-room-port-6",
+        "toRoomId": "sample-room-726f6f6d2d30303033",
+        "toConnectorId": "castle-room-port-2",
+        "type": "door",
+        "fixedRoute": {
+          "version": "1",
+          "kind": "cells",
+          "cells": [
+            {
+              "x": 21,
+              "y": 15
+            },
+            {
+              "x": 20,
+              "y": 15
+            },
+            {
+              "x": 19,
+              "y": 15
+            },
+            {
+              "x": 18,
+              "y": 15
+            },
+            {
+              "x": 17,
+              "y": 15
+            }
+          ]
+        }
+      },
+      {
+        "id": "sample-connection-656467653a5b22726f6f6d2d30303033222c22726f6f6d2d30303034225d",
+        "fromRoomId": "sample-room-726f6f6d2d30303033",
+        "fromConnectorId": "castle-room-port-6",
+        "toRoomId": "sample-room-726f6f6d2d30303034",
+        "toConnectorId": "castle-room-port-5",
+        "type": "door",
+        "fixedRoute": {
+          "version": "1",
+          "kind": "cells",
+          "cells": [
+            {
+              "x": 14,
+              "y": 15
+            },
+            {
+              "x": 13,
+              "y": 15
+            },
+            {
+              "x": 12,
+              "y": 15
+            },
+            {
+              "x": 12,
+              "y": 14
+            },
+            {
+              "x": 11,
+              "y": 14
+            },
+            {
+              "x": 10,
+              "y": 14
+            },
+            {
+              "x": 9,
+              "y": 14
+            },
+            {
+              "x": 9,
+              "y": 15
+            }
+          ]
+        }
+      },
+      {
+        "id": "sample-connection-656467653a5b22726f6f6d2d30303033222c22726f6f6d2d30303037225d",
+        "fromRoomId": "sample-room-726f6f6d2d30303033",
+        "fromConnectorId": "castle-room-port-7",
+        "toRoomId": "sample-room-726f6f6d2d30303037",
+        "toConnectorId": "castle-room-port-3",
+        "type": "corridor",
+        "fixedRoute": {
+          "version": "1",
+          "kind": "cells",
+          "cells": [
+            {
+              "x": 14,
+              "y": 16
+            },
+            {
+              "x": 13,
+              "y": 16
+            },
+            {
+              "x": 12,
+              "y": 16
+            }
+          ]
+        }
+      },
+      {
+        "id": "sample-connection-656467653a5b22726f6f6d2d30303034222c22726f6f6d2d30303035225d",
+        "fromRoomId": "sample-room-726f6f6d2d30303034",
+        "fromConnectorId": "castle-room-port-0",
+        "toRoomId": "sample-room-726f6f6d2d30303035",
+        "toConnectorId": "castle-room-port-6",
+        "type": "corridor",
+        "fixedRoute": {
+          "version": "1",
+          "kind": "cells",
+          "cells": [
+            {
+              "x": 6,
+              "y": 16
+            },
+            {
+              "x": 5,
+              "y": 16
+            },
+            {
+              "x": 5,
+              "y": 17
+            },
+            {
+              "x": 4,
+              "y": 17
+            },
+            {
+              "x": 3,
+              "y": 17
+            },
+            {
+              "x": 2,
+              "y": 17
+            },
+            {
+              "x": 2,
+              "y": 16
+            }
+          ]
+        }
+      },
+      {
+        "id": "sample-connection-656467653a5b22726f6f6d2d30303034222c22726f6f6d2d30303036225d",
+        "fromRoomId": "sample-room-726f6f6d2d30303034",
+        "fromConnectorId": "castle-room-port-1",
+        "toRoomId": "sample-room-726f6f6d2d30303036",
+        "toConnectorId": "castle-room-port-7",
+        "type": "secret",
+        "fixedRoute": {
+          "version": "1",
+          "kind": "cells",
+          "cells": [
+            {
+              "x": 6,
+              "y": 15
+            },
+            {
+              "x": 5,
+              "y": 15
+            }
+          ]
+        }
+      },
+      {
+        "id": "sample-connection-656467653a5b22726f6f6d2d30303035222c22726f6f6d2d30303036225d",
+        "fromRoomId": "sample-room-726f6f6d2d30303035",
+        "fromConnectorId": "castle-room-port-7",
+        "toRoomId": "sample-room-726f6f6d2d30303036",
+        "toConnectorId": "castle-room-port-3",
+        "type": "door",
+        "fixedRoute": {
+          "version": "1",
+          "kind": "cells",
+          "cells": [
+            {
+              "x": 2,
+              "y": 15
+            }
+          ]
+        }
+      },
+      {
+        "id": "sample-connection-656467653a5b22726f6f6d2d30303035222c22726f6f6d2d30303038225d",
+        "fromRoomId": "sample-room-726f6f6d2d30303035",
+        "fromConnectorId": "castle-room-port-4",
+        "toRoomId": "sample-room-726f6f6d2d30303038",
+        "toConnectorId": "castle-room-port-1",
+        "type": "door",
+        "fixedRoute": {
+          "version": "1",
+          "kind": "cells",
+          "cells": [
+            {
+              "x": 1,
+              "y": 14
+            }
+          ]
+        }
+      }
+    ],
+    "entities": [
+      {
+        "id": "sample-entity-656e746974792d30303031",
+        "roomId": "sample-room-726f6f6d2d30303038",
+        "sourceContentId": "content-altar",
+        "contentSnapshot": {
+          "id": "content-altar",
+          "kind": "object",
+          "name": "祭壇",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "attributes": {},
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        "quantity": 10,
+        "customName": "",
+        "publicDescription": "",
+        "gmNotes": "",
+        "visibility": "gm-only",
+        "origin": {
+          "type": "room-theme-required",
+          "sourceRoomThemeId": "treasury",
+          "requiredEntryId": "treasure-objects"
+        }
+      },
+      {
+        "id": "sample-entity-656e746974792d30303032",
+        "roomId": "sample-room-726f6f6d2d30303031",
+        "sourceContentId": "content-monster",
+        "contentSnapshot": {
+          "id": "content-monster",
+          "kind": "monster",
+          "name": "武装した巡回者",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "attributes": {},
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        "factionId": "sample-faction-66616374696f6e2d30303033",
+        "quantity": 2,
+        "customName": "",
+        "publicDescription": "",
+        "gmNotes": "",
+        "visibility": "gm-only",
+        "origin": {
+          "type": "encounter",
+          "encounterInstanceId": "sample-encounter-656e636f756e7465722d30303031",
+          "entryId": "guard"
+        }
+      },
+      {
+        "id": "sample-entity-656e746974792d30303033",
+        "roomId": "sample-room-726f6f6d2d30303031",
+        "sourceContentId": "content-npc",
+        "contentSnapshot": {
+          "id": "content-npc",
+          "kind": "npc",
+          "name": "城内の訪問者",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "attributes": {},
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        "factionId": "sample-faction-66616374696f6e2d30303032",
+        "quantity": 2,
+        "customName": "",
+        "publicDescription": "",
+        "gmNotes": "",
+        "visibility": "gm-only",
+        "origin": {
+          "type": "encounter",
+          "encounterInstanceId": "sample-encounter-656e636f756e7465722d30303031",
+          "entryId": "visitor"
+        }
+      },
+      {
+        "id": "sample-entity-656e746974792d30303034",
+        "roomId": "sample-room-726f6f6d2d30303035",
+        "sourceContentId": "content-monster",
+        "contentSnapshot": {
+          "id": "content-monster",
+          "kind": "monster",
+          "name": "武装した巡回者",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "attributes": {},
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        "factionId": "sample-faction-66616374696f6e2d30303032",
+        "quantity": 2,
+        "customName": "",
+        "publicDescription": "",
+        "gmNotes": "",
+        "visibility": "gm-only",
+        "origin": {
+          "type": "encounter",
+          "encounterInstanceId": "sample-encounter-656e636f756e7465722d30303032",
+          "entryId": "guard"
+        }
+      },
+      {
+        "id": "sample-entity-656e746974792d30303035",
+        "roomId": "sample-room-726f6f6d2d30303035",
+        "sourceContentId": "content-npc",
+        "contentSnapshot": {
+          "id": "content-npc",
+          "kind": "npc",
+          "name": "城内の訪問者",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "attributes": {},
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        "factionId": "sample-faction-66616374696f6e2d30303033",
+        "quantity": 4,
+        "customName": "",
+        "publicDescription": "",
+        "gmNotes": "",
+        "visibility": "gm-only",
+        "origin": {
+          "type": "encounter",
+          "encounterInstanceId": "sample-encounter-656e636f756e7465722d30303032",
+          "entryId": "visitor"
+        }
+      },
+      {
+        "id": "sample-entity-656e746974792d30303036",
+        "roomId": "sample-room-726f6f6d2d30303038",
+        "sourceContentId": "content-monster",
+        "contentSnapshot": {
+          "id": "content-monster",
+          "kind": "monster",
+          "name": "武装した巡回者",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "attributes": {},
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        "factionId": "sample-faction-66616374696f6e2d30303032",
+        "quantity": 4,
+        "customName": "",
+        "publicDescription": "",
+        "gmNotes": "",
+        "visibility": "gm-only",
+        "origin": {
+          "type": "encounter",
+          "encounterInstanceId": "sample-encounter-656e636f756e7465722d30303033",
+          "entryId": "guard"
+        }
+      },
+      {
+        "id": "sample-entity-656e746974792d30303037",
+        "roomId": "sample-room-726f6f6d2d30303038",
+        "sourceContentId": "content-npc",
+        "contentSnapshot": {
+          "id": "content-npc",
+          "kind": "npc",
+          "name": "城内の訪問者",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "attributes": {},
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        "factionId": "sample-faction-66616374696f6e2d30303031",
+        "quantity": 4,
+        "customName": "",
+        "publicDescription": "",
+        "gmNotes": "",
+        "visibility": "gm-only",
+        "origin": {
+          "type": "encounter",
+          "encounterInstanceId": "sample-encounter-656e636f756e7465722d30303033",
+          "entryId": "visitor"
+        }
+      },
+      {
+        "id": "sample-entity-656e746974792d30303038",
+        "roomId": "sample-room-726f6f6d2d30303037",
+        "sourceContentId": "content-monster",
+        "contentSnapshot": {
+          "id": "content-monster",
+          "kind": "monster",
+          "name": "武装した巡回者",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "attributes": {},
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        "factionId": "sample-faction-66616374696f6e2d30303031",
+        "quantity": 2,
+        "customName": "",
+        "publicDescription": "",
+        "gmNotes": "",
+        "visibility": "gm-only",
+        "origin": {
+          "type": "encounter",
+          "encounterInstanceId": "sample-encounter-656e636f756e7465722d30303034",
+          "entryId": "guard"
+        }
+      },
+      {
+        "id": "sample-entity-656e746974792d30303039",
+        "roomId": "sample-room-726f6f6d2d30303037",
+        "sourceContentId": "content-npc",
+        "contentSnapshot": {
+          "id": "content-npc",
+          "kind": "npc",
+          "name": "城内の訪問者",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "attributes": {},
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        "factionId": "sample-faction-66616374696f6e2d30303033",
+        "quantity": 3,
+        "customName": "",
+        "publicDescription": "",
+        "gmNotes": "",
+        "visibility": "gm-only",
+        "origin": {
+          "type": "encounter",
+          "encounterInstanceId": "sample-encounter-656e636f756e7465722d30303034",
+          "entryId": "visitor"
+        }
+      },
+      {
+        "id": "sample-entity-656e746974792d30303130",
+        "roomId": "sample-room-726f6f6d2d30303034",
+        "sourceContentId": "content-monster",
+        "contentSnapshot": {
+          "id": "content-monster",
+          "kind": "monster",
+          "name": "武装した巡回者",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "attributes": {},
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        "factionId": "sample-faction-66616374696f6e2d30303031",
+        "quantity": 3,
+        "customName": "",
+        "publicDescription": "",
+        "gmNotes": "",
+        "visibility": "gm-only",
+        "origin": {
+          "type": "encounter",
+          "encounterInstanceId": "sample-encounter-656e636f756e7465722d30303035",
+          "entryId": "guard"
+        }
+      },
+      {
+        "id": "sample-entity-656e746974792d30303131",
+        "roomId": "sample-room-726f6f6d2d30303034",
+        "sourceContentId": "content-npc",
+        "contentSnapshot": {
+          "id": "content-npc",
+          "kind": "npc",
+          "name": "城内の訪問者",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "attributes": {},
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        "factionId": "sample-faction-66616374696f6e2d30303033",
+        "quantity": 3,
+        "customName": "",
+        "publicDescription": "",
+        "gmNotes": "",
+        "visibility": "gm-only",
+        "origin": {
+          "type": "encounter",
+          "encounterInstanceId": "sample-encounter-656e636f756e7465722d30303035",
+          "entryId": "visitor"
+        }
+      },
+      {
+        "id": "sample-entity-656e746974792d30303132",
+        "roomId": "sample-room-726f6f6d2d30303036",
+        "sourceContentId": "content-monster",
+        "contentSnapshot": {
+          "id": "content-monster",
+          "kind": "monster",
+          "name": "武装した巡回者",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "attributes": {},
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        "factionId": "sample-faction-66616374696f6e2d30303032",
+        "quantity": 4,
+        "customName": "",
+        "publicDescription": "",
+        "gmNotes": "",
+        "visibility": "gm-only",
+        "origin": {
+          "type": "encounter",
+          "encounterInstanceId": "sample-encounter-656e636f756e7465722d30303036",
+          "entryId": "guard"
+        }
+      },
+      {
+        "id": "sample-entity-656e746974792d30303133",
+        "roomId": "sample-room-726f6f6d2d30303036",
+        "sourceContentId": "content-npc",
+        "contentSnapshot": {
+          "id": "content-npc",
+          "kind": "npc",
+          "name": "城内の訪問者",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "attributes": {},
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        "factionId": "sample-faction-66616374696f6e2d30303031",
+        "quantity": 4,
+        "customName": "",
+        "publicDescription": "",
+        "gmNotes": "",
+        "visibility": "gm-only",
+        "origin": {
+          "type": "encounter",
+          "encounterInstanceId": "sample-encounter-656e636f756e7465722d30303036",
+          "entryId": "visitor"
+        }
+      },
+      {
+        "id": "sample-entity-656e746974792d30303134",
+        "roomId": "sample-room-726f6f6d2d30303033",
+        "sourceContentId": "content-monster",
+        "contentSnapshot": {
+          "id": "content-monster",
+          "kind": "monster",
+          "name": "武装した巡回者",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "attributes": {},
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        "factionId": "sample-faction-66616374696f6e2d30303031",
+        "quantity": 2,
+        "customName": "",
+        "publicDescription": "",
+        "gmNotes": "",
+        "visibility": "gm-only",
+        "origin": {
+          "type": "encounter",
+          "encounterInstanceId": "sample-encounter-656e636f756e7465722d30303037",
+          "entryId": "guard"
+        }
+      },
+      {
+        "id": "sample-entity-656e746974792d30303135",
+        "roomId": "sample-room-726f6f6d2d30303033",
+        "sourceContentId": "content-npc",
+        "contentSnapshot": {
+          "id": "content-npc",
+          "kind": "npc",
+          "name": "城内の訪問者",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "attributes": {},
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        "factionId": "sample-faction-66616374696f6e2d30303032",
+        "quantity": 4,
+        "customName": "",
+        "publicDescription": "",
+        "gmNotes": "",
+        "visibility": "gm-only",
+        "origin": {
+          "type": "encounter",
+          "encounterInstanceId": "sample-encounter-656e636f756e7465722d30303037",
+          "entryId": "visitor"
+        }
+      },
+      {
+        "id": "sample-entity-656e746974792d30303136",
+        "roomId": "sample-room-726f6f6d2d30303031",
+        "sourceContentId": "content-treasure",
+        "contentSnapshot": {
+          "id": "content-treasure",
+          "kind": "treasure",
+          "name": "装飾された銀器",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "attributes": {},
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        "quantity": 2,
+        "customName": "",
+        "publicDescription": "",
+        "gmNotes": "",
+        "visibility": "gm-only",
+        "origin": {
+          "type": "encounter",
+          "encounterInstanceId": "sample-encounter-656e636f756e7465722d30303031",
+          "entryId": "treasure"
+        }
+      },
+      {
+        "id": "sample-entity-656e746974792d30303137",
+        "roomId": "sample-room-726f6f6d2d30303035",
+        "sourceContentId": "content-treasure",
+        "contentSnapshot": {
+          "id": "content-treasure",
+          "kind": "treasure",
+          "name": "装飾された銀器",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "attributes": {},
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        "quantity": 4,
+        "customName": "",
+        "publicDescription": "",
+        "gmNotes": "",
+        "visibility": "gm-only",
+        "origin": {
+          "type": "encounter",
+          "encounterInstanceId": "sample-encounter-656e636f756e7465722d30303032",
+          "entryId": "treasure"
+        }
+      },
+      {
+        "id": "sample-entity-656e746974792d30303138",
+        "roomId": "sample-room-726f6f6d2d30303038",
+        "sourceContentId": "content-treasure",
+        "contentSnapshot": {
+          "id": "content-treasure",
+          "kind": "treasure",
+          "name": "装飾された銀器",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "attributes": {},
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        "quantity": 3,
+        "customName": "",
+        "publicDescription": "",
+        "gmNotes": "",
+        "visibility": "gm-only",
+        "origin": {
+          "type": "encounter",
+          "encounterInstanceId": "sample-encounter-656e636f756e7465722d30303033",
+          "entryId": "treasure"
+        }
+      },
+      {
+        "id": "sample-entity-656e746974792d30303139",
+        "roomId": "sample-room-726f6f6d2d30303037",
+        "sourceContentId": "content-treasure",
+        "contentSnapshot": {
+          "id": "content-treasure",
+          "kind": "treasure",
+          "name": "装飾された銀器",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "attributes": {},
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        "quantity": 2,
+        "customName": "",
+        "publicDescription": "",
+        "gmNotes": "",
+        "visibility": "gm-only",
+        "origin": {
+          "type": "encounter",
+          "encounterInstanceId": "sample-encounter-656e636f756e7465722d30303034",
+          "entryId": "treasure"
+        }
+      },
+      {
+        "id": "sample-entity-656e746974792d30303230",
+        "roomId": "sample-room-726f6f6d2d30303034",
+        "sourceContentId": "content-treasure",
+        "contentSnapshot": {
+          "id": "content-treasure",
+          "kind": "treasure",
+          "name": "装飾された銀器",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "attributes": {},
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        "quantity": 2,
+        "customName": "",
+        "publicDescription": "",
+        "gmNotes": "",
+        "visibility": "gm-only",
+        "origin": {
+          "type": "encounter",
+          "encounterInstanceId": "sample-encounter-656e636f756e7465722d30303035",
+          "entryId": "treasure"
+        }
+      },
+      {
+        "id": "sample-entity-656e746974792d30303231",
+        "roomId": "sample-room-726f6f6d2d30303036",
+        "sourceContentId": "content-treasure",
+        "contentSnapshot": {
+          "id": "content-treasure",
+          "kind": "treasure",
+          "name": "装飾された銀器",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "attributes": {},
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        "quantity": 4,
+        "customName": "",
+        "publicDescription": "",
+        "gmNotes": "",
+        "visibility": "gm-only",
+        "origin": {
+          "type": "encounter",
+          "encounterInstanceId": "sample-encounter-656e636f756e7465722d30303036",
+          "entryId": "treasure"
+        }
+      },
+      {
+        "id": "sample-entity-656e746974792d30303232",
+        "roomId": "sample-room-726f6f6d2d30303033",
+        "sourceContentId": "content-treasure",
+        "contentSnapshot": {
+          "id": "content-treasure",
+          "kind": "treasure",
+          "name": "装飾された銀器",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "attributes": {},
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        "quantity": 4,
+        "customName": "",
+        "publicDescription": "",
+        "gmNotes": "",
+        "visibility": "gm-only",
+        "origin": {
+          "type": "encounter",
+          "encounterInstanceId": "sample-encounter-656e636f756e7465722d30303037",
+          "entryId": "treasure"
+        }
+      }
+    ],
+    "factions": [
+      {
+        "id": "sample-faction-66616374696f6e2d30303031",
+        "sourceFactionId": "faction-def-0",
+        "factionSnapshot": {
+          "id": "faction-def-0",
+          "name": "残存騎士団",
+          "genre": "",
+          "category": "",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "encounterSelection": {
+            "mode": "all",
+            "tags": {
+              "allOf": [],
+              "anyOf": [],
+              "noneOf": []
+            },
+            "includeEncounterIds": [],
+            "excludeEncounterIds": []
+          },
+          "objectives": "城内に残る資料の保全。",
+          "behavior": "",
+          "memberSelection": {
+            "monster": {
+              "mode": "all",
+              "includeContentIds": [],
+              "excludeContentIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            },
+            "npc": {
+              "mode": "all",
+              "includeContentIds": [],
+              "excludeContentIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            }
+          },
+          "roomThemeSelection": {
+            "mode": "all",
+            "includeRoomThemeIds": [],
+            "excludeRoomThemeIds": [],
+            "tags": {
+              "allOf": [],
+              "anyOf": [],
+              "noneOf": []
+            }
+          },
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        "customName": "",
+        "currentObjectives": "",
+        "currentSituation": "",
+        "gmNotes": "",
+        "mapColor": "#BA6157",
+        "visibility": "gm-only",
+        "publicName": "",
+        "publicDescription": ""
+      },
+      {
+        "id": "sample-faction-66616374696f6e2d30303032",
+        "sourceFactionId": "faction-def-1",
+        "factionSnapshot": {
+          "id": "faction-def-1",
+          "name": "盗賊団",
+          "genre": "",
+          "category": "",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "encounterSelection": {
+            "mode": "all",
+            "tags": {
+              "allOf": [],
+              "anyOf": [],
+              "noneOf": []
+            },
+            "includeEncounterIds": [],
+            "excludeEncounterIds": []
+          },
+          "objectives": "城内での活動拠点の確保。",
+          "behavior": "",
+          "memberSelection": {
+            "monster": {
+              "mode": "all",
+              "includeContentIds": [],
+              "excludeContentIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            },
+            "npc": {
+              "mode": "all",
+              "includeContentIds": [],
+              "excludeContentIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            }
+          },
+          "roomThemeSelection": {
+            "mode": "all",
+            "includeRoomThemeIds": [],
+            "excludeRoomThemeIds": [],
+            "tags": {
+              "allOf": [],
+              "anyOf": [],
+              "noneOf": []
+            }
+          },
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        "customName": "",
+        "currentObjectives": "",
+        "currentSituation": "",
+        "gmNotes": "",
+        "mapColor": "#557BB5",
+        "visibility": "gm-only",
+        "publicName": "",
+        "publicDescription": ""
+      },
+      {
+        "id": "sample-faction-66616374696f6e2d30303033",
+        "sourceFactionId": "faction-def-2",
+        "factionSnapshot": {
+          "id": "faction-def-2",
+          "name": "邪教団",
+          "genre": "",
+          "category": "",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "encounterSelection": {
+            "mode": "all",
+            "tags": {
+              "allOf": [],
+              "anyOf": [],
+              "noneOf": []
+            },
+            "includeEncounterIds": [],
+            "excludeEncounterIds": []
+          },
+          "objectives": "礼拝堂への立ち入り。",
+          "behavior": "",
+          "memberSelection": {
+            "monster": {
+              "mode": "all",
+              "includeContentIds": [],
+              "excludeContentIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            },
+            "npc": {
+              "mode": "all",
+              "includeContentIds": [],
+              "excludeContentIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            }
+          },
+          "roomThemeSelection": {
+            "mode": "all",
+            "includeRoomThemeIds": [],
+            "excludeRoomThemeIds": [],
+            "tags": {
+              "allOf": [],
+              "anyOf": [],
+              "noneOf": []
+            }
+          },
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        "customName": "",
+        "currentObjectives": "",
+        "currentSituation": "",
+        "gmNotes": "",
+        "mapColor": "#59966D",
+        "visibility": "gm-only",
+        "publicName": "",
+        "publicDescription": ""
+      }
+    ],
+    "factionRelations": [],
+    "roomFactionAssignments": [
+      {
+        "roomId": "sample-room-726f6f6d2d30303031",
+        "status": "controlled",
+        "controllingFactionId": "sample-faction-66616374696f6e2d30303033",
+        "contestingFactionIds": [],
+        "currentUse": "",
+        "gmNotes": ""
+      },
+      {
+        "roomId": "sample-room-726f6f6d2d30303032",
+        "status": "contested",
+        "contestingFactionIds": [
+          "sample-faction-66616374696f6e2d30303031",
+          "sample-faction-66616374696f6e2d30303033"
+        ],
+        "currentUse": "",
+        "gmNotes": ""
+      },
+      {
+        "roomId": "sample-room-726f6f6d2d30303033",
+        "status": "controlled",
+        "controllingFactionId": "sample-faction-66616374696f6e2d30303031",
+        "contestingFactionIds": [],
+        "currentUse": "",
+        "gmNotes": ""
+      },
+      {
+        "roomId": "sample-room-726f6f6d2d30303034",
+        "status": "controlled",
+        "controllingFactionId": "sample-faction-66616374696f6e2d30303031",
+        "contestingFactionIds": [],
+        "currentUse": "",
+        "gmNotes": ""
+      },
+      {
+        "roomId": "sample-room-726f6f6d2d30303035",
+        "status": "controlled",
+        "controllingFactionId": "sample-faction-66616374696f6e2d30303032",
+        "contestingFactionIds": [],
+        "currentUse": "",
+        "gmNotes": ""
+      },
+      {
+        "roomId": "sample-room-726f6f6d2d30303036",
+        "status": "controlled",
+        "controllingFactionId": "sample-faction-66616374696f6e2d30303032",
+        "contestingFactionIds": [],
+        "currentUse": "",
+        "gmNotes": ""
+      },
+      {
+        "roomId": "sample-room-726f6f6d2d30303037",
+        "status": "controlled",
+        "controllingFactionId": "sample-faction-66616374696f6e2d30303031",
+        "contestingFactionIds": [],
+        "currentUse": "",
+        "gmNotes": ""
+      },
+      {
+        "roomId": "sample-room-726f6f6d2d30303038",
+        "status": "controlled",
+        "controllingFactionId": "sample-faction-66616374696f6e2d30303032",
+        "contestingFactionIds": [],
+        "currentUse": "",
+        "gmNotes": ""
+      }
+    ],
+    "encounters": [
+      {
+        "id": "sample-encounter-656e636f756e7465722d30303031",
+        "roomId": "sample-room-726f6f6d2d30303031",
+        "sourceEncounterId": "patrol",
+        "encounterSnapshot": {
+          "id": "patrol",
+          "name": "巡回と訪問者",
+          "genre": "",
+          "category": "",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "applicability": {
+            "dungeonThemeSelection": {
+              "mode": "all",
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              },
+              "includeDungeonThemeIds": [],
+              "excludeDungeonThemeIds": []
+            },
+            "roomThemeSelection": {
+              "mode": "all",
+              "includeRoomThemeIds": [],
+              "excludeRoomThemeIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            },
+            "allowedControlStatuses": []
+          },
+          "factionRoles": [
+            {
+              "id": "controller",
+              "name": "controller",
+              "required": true,
+              "bindingType": "room-controller",
+              "factionSelection": {
+                "mode": "all",
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                },
+                "includeFactionIds": [],
+                "excludeFactionIds": []
+              }
+            },
+            {
+              "id": "visitor",
+              "name": "visitor",
+              "required": true,
+              "bindingType": "any-faction",
+              "factionSelection": {
+                "mode": "all",
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                },
+                "includeFactionIds": [],
+                "excludeFactionIds": []
+              }
+            }
+          ],
+          "factionRelations": [],
+          "entries": [
+            {
+              "id": "guard",
+              "label": "guard",
+              "kind": "monster",
+              "source": {
+                "mode": "fixed",
+                "contentId": "content-monster"
+              },
+              "required": true,
+              "quantity": {
+                "min": 2,
+                "max": 4
+              },
+              "factionRoleId": "controller",
+              "customName": "",
+              "publicDescription": "",
+              "gmNotes": "",
+              "visibility": "gm-only"
+            },
+            {
+              "id": "visitor",
+              "label": "visitor",
+              "kind": "npc",
+              "source": {
+                "mode": "fixed",
+                "contentId": "content-npc"
+              },
+              "required": true,
+              "quantity": {
+                "min": 2,
+                "max": 4
+              },
+              "factionRoleId": "visitor",
+              "customName": "",
+              "publicDescription": "",
+              "gmNotes": "",
+              "visibility": "gm-only"
+            },
+            {
+              "id": "treasure",
+              "label": "treasure",
+              "kind": "treasure",
+              "source": {
+                "mode": "fixed",
+                "contentId": "content-treasure"
+              },
+              "required": false,
+              "quantity": {
+                "min": 2,
+                "max": 4
+              },
+              "customName": "",
+              "publicDescription": "",
+              "gmNotes": "",
+              "visibility": "gm-only"
+            }
+          ],
+          "situation": "巡回者と訪問者が同じ部屋にいる。対立や協力の成立は未確定。",
+          "objectives": "",
+          "publicDescription": "",
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        "factionBindings": [
+          {
+            "roleId": "controller",
+            "factionId": "sample-faction-66616374696f6e2d30303033"
+          },
+          {
+            "roleId": "visitor",
+            "factionId": "sample-faction-66616374696f6e2d30303032"
+          }
+        ],
+        "customName": "",
+        "situation": "",
+        "objectives": "",
+        "gmNotes": "",
+        "publicDescription": "",
+        "visibility": "gm-only",
+        "acceptedWarnings": []
+      },
+      {
+        "id": "sample-encounter-656e636f756e7465722d30303032",
+        "roomId": "sample-room-726f6f6d2d30303035",
+        "sourceEncounterId": "patrol",
+        "encounterSnapshot": {
+          "id": "patrol",
+          "name": "巡回と訪問者",
+          "genre": "",
+          "category": "",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "applicability": {
+            "dungeonThemeSelection": {
+              "mode": "all",
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              },
+              "includeDungeonThemeIds": [],
+              "excludeDungeonThemeIds": []
+            },
+            "roomThemeSelection": {
+              "mode": "all",
+              "includeRoomThemeIds": [],
+              "excludeRoomThemeIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            },
+            "allowedControlStatuses": []
+          },
+          "factionRoles": [
+            {
+              "id": "controller",
+              "name": "controller",
+              "required": true,
+              "bindingType": "room-controller",
+              "factionSelection": {
+                "mode": "all",
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                },
+                "includeFactionIds": [],
+                "excludeFactionIds": []
+              }
+            },
+            {
+              "id": "visitor",
+              "name": "visitor",
+              "required": true,
+              "bindingType": "any-faction",
+              "factionSelection": {
+                "mode": "all",
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                },
+                "includeFactionIds": [],
+                "excludeFactionIds": []
+              }
+            }
+          ],
+          "factionRelations": [],
+          "entries": [
+            {
+              "id": "guard",
+              "label": "guard",
+              "kind": "monster",
+              "source": {
+                "mode": "fixed",
+                "contentId": "content-monster"
+              },
+              "required": true,
+              "quantity": {
+                "min": 2,
+                "max": 4
+              },
+              "factionRoleId": "controller",
+              "customName": "",
+              "publicDescription": "",
+              "gmNotes": "",
+              "visibility": "gm-only"
+            },
+            {
+              "id": "visitor",
+              "label": "visitor",
+              "kind": "npc",
+              "source": {
+                "mode": "fixed",
+                "contentId": "content-npc"
+              },
+              "required": true,
+              "quantity": {
+                "min": 2,
+                "max": 4
+              },
+              "factionRoleId": "visitor",
+              "customName": "",
+              "publicDescription": "",
+              "gmNotes": "",
+              "visibility": "gm-only"
+            },
+            {
+              "id": "treasure",
+              "label": "treasure",
+              "kind": "treasure",
+              "source": {
+                "mode": "fixed",
+                "contentId": "content-treasure"
+              },
+              "required": false,
+              "quantity": {
+                "min": 2,
+                "max": 4
+              },
+              "customName": "",
+              "publicDescription": "",
+              "gmNotes": "",
+              "visibility": "gm-only"
+            }
+          ],
+          "situation": "巡回者と訪問者が同じ部屋にいる。対立や協力の成立は未確定。",
+          "objectives": "",
+          "publicDescription": "",
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        "factionBindings": [
+          {
+            "roleId": "controller",
+            "factionId": "sample-faction-66616374696f6e2d30303032"
+          },
+          {
+            "roleId": "visitor",
+            "factionId": "sample-faction-66616374696f6e2d30303033"
+          }
+        ],
+        "customName": "",
+        "situation": "",
+        "objectives": "",
+        "gmNotes": "",
+        "publicDescription": "",
+        "visibility": "gm-only",
+        "acceptedWarnings": []
+      },
+      {
+        "id": "sample-encounter-656e636f756e7465722d30303033",
+        "roomId": "sample-room-726f6f6d2d30303038",
+        "sourceEncounterId": "patrol",
+        "encounterSnapshot": {
+          "id": "patrol",
+          "name": "巡回と訪問者",
+          "genre": "",
+          "category": "",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "applicability": {
+            "dungeonThemeSelection": {
+              "mode": "all",
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              },
+              "includeDungeonThemeIds": [],
+              "excludeDungeonThemeIds": []
+            },
+            "roomThemeSelection": {
+              "mode": "all",
+              "includeRoomThemeIds": [],
+              "excludeRoomThemeIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            },
+            "allowedControlStatuses": []
+          },
+          "factionRoles": [
+            {
+              "id": "controller",
+              "name": "controller",
+              "required": true,
+              "bindingType": "room-controller",
+              "factionSelection": {
+                "mode": "all",
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                },
+                "includeFactionIds": [],
+                "excludeFactionIds": []
+              }
+            },
+            {
+              "id": "visitor",
+              "name": "visitor",
+              "required": true,
+              "bindingType": "any-faction",
+              "factionSelection": {
+                "mode": "all",
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                },
+                "includeFactionIds": [],
+                "excludeFactionIds": []
+              }
+            }
+          ],
+          "factionRelations": [],
+          "entries": [
+            {
+              "id": "guard",
+              "label": "guard",
+              "kind": "monster",
+              "source": {
+                "mode": "fixed",
+                "contentId": "content-monster"
+              },
+              "required": true,
+              "quantity": {
+                "min": 2,
+                "max": 4
+              },
+              "factionRoleId": "controller",
+              "customName": "",
+              "publicDescription": "",
+              "gmNotes": "",
+              "visibility": "gm-only"
+            },
+            {
+              "id": "visitor",
+              "label": "visitor",
+              "kind": "npc",
+              "source": {
+                "mode": "fixed",
+                "contentId": "content-npc"
+              },
+              "required": true,
+              "quantity": {
+                "min": 2,
+                "max": 4
+              },
+              "factionRoleId": "visitor",
+              "customName": "",
+              "publicDescription": "",
+              "gmNotes": "",
+              "visibility": "gm-only"
+            },
+            {
+              "id": "treasure",
+              "label": "treasure",
+              "kind": "treasure",
+              "source": {
+                "mode": "fixed",
+                "contentId": "content-treasure"
+              },
+              "required": false,
+              "quantity": {
+                "min": 2,
+                "max": 4
+              },
+              "customName": "",
+              "publicDescription": "",
+              "gmNotes": "",
+              "visibility": "gm-only"
+            }
+          ],
+          "situation": "巡回者と訪問者が同じ部屋にいる。対立や協力の成立は未確定。",
+          "objectives": "",
+          "publicDescription": "",
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        "factionBindings": [
+          {
+            "roleId": "controller",
+            "factionId": "sample-faction-66616374696f6e2d30303032"
+          },
+          {
+            "roleId": "visitor",
+            "factionId": "sample-faction-66616374696f6e2d30303031"
+          }
+        ],
+        "customName": "",
+        "situation": "",
+        "objectives": "",
+        "gmNotes": "",
+        "publicDescription": "",
+        "visibility": "gm-only",
+        "acceptedWarnings": []
+      },
+      {
+        "id": "sample-encounter-656e636f756e7465722d30303034",
+        "roomId": "sample-room-726f6f6d2d30303037",
+        "sourceEncounterId": "patrol",
+        "encounterSnapshot": {
+          "id": "patrol",
+          "name": "巡回と訪問者",
+          "genre": "",
+          "category": "",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "applicability": {
+            "dungeonThemeSelection": {
+              "mode": "all",
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              },
+              "includeDungeonThemeIds": [],
+              "excludeDungeonThemeIds": []
+            },
+            "roomThemeSelection": {
+              "mode": "all",
+              "includeRoomThemeIds": [],
+              "excludeRoomThemeIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            },
+            "allowedControlStatuses": []
+          },
+          "factionRoles": [
+            {
+              "id": "controller",
+              "name": "controller",
+              "required": true,
+              "bindingType": "room-controller",
+              "factionSelection": {
+                "mode": "all",
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                },
+                "includeFactionIds": [],
+                "excludeFactionIds": []
+              }
+            },
+            {
+              "id": "visitor",
+              "name": "visitor",
+              "required": true,
+              "bindingType": "any-faction",
+              "factionSelection": {
+                "mode": "all",
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                },
+                "includeFactionIds": [],
+                "excludeFactionIds": []
+              }
+            }
+          ],
+          "factionRelations": [],
+          "entries": [
+            {
+              "id": "guard",
+              "label": "guard",
+              "kind": "monster",
+              "source": {
+                "mode": "fixed",
+                "contentId": "content-monster"
+              },
+              "required": true,
+              "quantity": {
+                "min": 2,
+                "max": 4
+              },
+              "factionRoleId": "controller",
+              "customName": "",
+              "publicDescription": "",
+              "gmNotes": "",
+              "visibility": "gm-only"
+            },
+            {
+              "id": "visitor",
+              "label": "visitor",
+              "kind": "npc",
+              "source": {
+                "mode": "fixed",
+                "contentId": "content-npc"
+              },
+              "required": true,
+              "quantity": {
+                "min": 2,
+                "max": 4
+              },
+              "factionRoleId": "visitor",
+              "customName": "",
+              "publicDescription": "",
+              "gmNotes": "",
+              "visibility": "gm-only"
+            },
+            {
+              "id": "treasure",
+              "label": "treasure",
+              "kind": "treasure",
+              "source": {
+                "mode": "fixed",
+                "contentId": "content-treasure"
+              },
+              "required": false,
+              "quantity": {
+                "min": 2,
+                "max": 4
+              },
+              "customName": "",
+              "publicDescription": "",
+              "gmNotes": "",
+              "visibility": "gm-only"
+            }
+          ],
+          "situation": "巡回者と訪問者が同じ部屋にいる。対立や協力の成立は未確定。",
+          "objectives": "",
+          "publicDescription": "",
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        "factionBindings": [
+          {
+            "roleId": "controller",
+            "factionId": "sample-faction-66616374696f6e2d30303031"
+          },
+          {
+            "roleId": "visitor",
+            "factionId": "sample-faction-66616374696f6e2d30303033"
+          }
+        ],
+        "customName": "",
+        "situation": "",
+        "objectives": "",
+        "gmNotes": "",
+        "publicDescription": "",
+        "visibility": "gm-only",
+        "acceptedWarnings": []
+      },
+      {
+        "id": "sample-encounter-656e636f756e7465722d30303035",
+        "roomId": "sample-room-726f6f6d2d30303034",
+        "sourceEncounterId": "patrol",
+        "encounterSnapshot": {
+          "id": "patrol",
+          "name": "巡回と訪問者",
+          "genre": "",
+          "category": "",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "applicability": {
+            "dungeonThemeSelection": {
+              "mode": "all",
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              },
+              "includeDungeonThemeIds": [],
+              "excludeDungeonThemeIds": []
+            },
+            "roomThemeSelection": {
+              "mode": "all",
+              "includeRoomThemeIds": [],
+              "excludeRoomThemeIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            },
+            "allowedControlStatuses": []
+          },
+          "factionRoles": [
+            {
+              "id": "controller",
+              "name": "controller",
+              "required": true,
+              "bindingType": "room-controller",
+              "factionSelection": {
+                "mode": "all",
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                },
+                "includeFactionIds": [],
+                "excludeFactionIds": []
+              }
+            },
+            {
+              "id": "visitor",
+              "name": "visitor",
+              "required": true,
+              "bindingType": "any-faction",
+              "factionSelection": {
+                "mode": "all",
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                },
+                "includeFactionIds": [],
+                "excludeFactionIds": []
+              }
+            }
+          ],
+          "factionRelations": [],
+          "entries": [
+            {
+              "id": "guard",
+              "label": "guard",
+              "kind": "monster",
+              "source": {
+                "mode": "fixed",
+                "contentId": "content-monster"
+              },
+              "required": true,
+              "quantity": {
+                "min": 2,
+                "max": 4
+              },
+              "factionRoleId": "controller",
+              "customName": "",
+              "publicDescription": "",
+              "gmNotes": "",
+              "visibility": "gm-only"
+            },
+            {
+              "id": "visitor",
+              "label": "visitor",
+              "kind": "npc",
+              "source": {
+                "mode": "fixed",
+                "contentId": "content-npc"
+              },
+              "required": true,
+              "quantity": {
+                "min": 2,
+                "max": 4
+              },
+              "factionRoleId": "visitor",
+              "customName": "",
+              "publicDescription": "",
+              "gmNotes": "",
+              "visibility": "gm-only"
+            },
+            {
+              "id": "treasure",
+              "label": "treasure",
+              "kind": "treasure",
+              "source": {
+                "mode": "fixed",
+                "contentId": "content-treasure"
+              },
+              "required": false,
+              "quantity": {
+                "min": 2,
+                "max": 4
+              },
+              "customName": "",
+              "publicDescription": "",
+              "gmNotes": "",
+              "visibility": "gm-only"
+            }
+          ],
+          "situation": "巡回者と訪問者が同じ部屋にいる。対立や協力の成立は未確定。",
+          "objectives": "",
+          "publicDescription": "",
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        "factionBindings": [
+          {
+            "roleId": "controller",
+            "factionId": "sample-faction-66616374696f6e2d30303031"
+          },
+          {
+            "roleId": "visitor",
+            "factionId": "sample-faction-66616374696f6e2d30303033"
+          }
+        ],
+        "customName": "",
+        "situation": "",
+        "objectives": "",
+        "gmNotes": "",
+        "publicDescription": "",
+        "visibility": "gm-only",
+        "acceptedWarnings": []
+      },
+      {
+        "id": "sample-encounter-656e636f756e7465722d30303036",
+        "roomId": "sample-room-726f6f6d2d30303036",
+        "sourceEncounterId": "patrol",
+        "encounterSnapshot": {
+          "id": "patrol",
+          "name": "巡回と訪問者",
+          "genre": "",
+          "category": "",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "applicability": {
+            "dungeonThemeSelection": {
+              "mode": "all",
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              },
+              "includeDungeonThemeIds": [],
+              "excludeDungeonThemeIds": []
+            },
+            "roomThemeSelection": {
+              "mode": "all",
+              "includeRoomThemeIds": [],
+              "excludeRoomThemeIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            },
+            "allowedControlStatuses": []
+          },
+          "factionRoles": [
+            {
+              "id": "controller",
+              "name": "controller",
+              "required": true,
+              "bindingType": "room-controller",
+              "factionSelection": {
+                "mode": "all",
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                },
+                "includeFactionIds": [],
+                "excludeFactionIds": []
+              }
+            },
+            {
+              "id": "visitor",
+              "name": "visitor",
+              "required": true,
+              "bindingType": "any-faction",
+              "factionSelection": {
+                "mode": "all",
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                },
+                "includeFactionIds": [],
+                "excludeFactionIds": []
+              }
+            }
+          ],
+          "factionRelations": [],
+          "entries": [
+            {
+              "id": "guard",
+              "label": "guard",
+              "kind": "monster",
+              "source": {
+                "mode": "fixed",
+                "contentId": "content-monster"
+              },
+              "required": true,
+              "quantity": {
+                "min": 2,
+                "max": 4
+              },
+              "factionRoleId": "controller",
+              "customName": "",
+              "publicDescription": "",
+              "gmNotes": "",
+              "visibility": "gm-only"
+            },
+            {
+              "id": "visitor",
+              "label": "visitor",
+              "kind": "npc",
+              "source": {
+                "mode": "fixed",
+                "contentId": "content-npc"
+              },
+              "required": true,
+              "quantity": {
+                "min": 2,
+                "max": 4
+              },
+              "factionRoleId": "visitor",
+              "customName": "",
+              "publicDescription": "",
+              "gmNotes": "",
+              "visibility": "gm-only"
+            },
+            {
+              "id": "treasure",
+              "label": "treasure",
+              "kind": "treasure",
+              "source": {
+                "mode": "fixed",
+                "contentId": "content-treasure"
+              },
+              "required": false,
+              "quantity": {
+                "min": 2,
+                "max": 4
+              },
+              "customName": "",
+              "publicDescription": "",
+              "gmNotes": "",
+              "visibility": "gm-only"
+            }
+          ],
+          "situation": "巡回者と訪問者が同じ部屋にいる。対立や協力の成立は未確定。",
+          "objectives": "",
+          "publicDescription": "",
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        "factionBindings": [
+          {
+            "roleId": "controller",
+            "factionId": "sample-faction-66616374696f6e2d30303032"
+          },
+          {
+            "roleId": "visitor",
+            "factionId": "sample-faction-66616374696f6e2d30303031"
+          }
+        ],
+        "customName": "",
+        "situation": "",
+        "objectives": "",
+        "gmNotes": "",
+        "publicDescription": "",
+        "visibility": "gm-only",
+        "acceptedWarnings": []
+      },
+      {
+        "id": "sample-encounter-656e636f756e7465722d30303037",
+        "roomId": "sample-room-726f6f6d2d30303033",
+        "sourceEncounterId": "patrol",
+        "encounterSnapshot": {
+          "id": "patrol",
+          "name": "巡回と訪問者",
+          "genre": "",
+          "category": "",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "applicability": {
+            "dungeonThemeSelection": {
+              "mode": "all",
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              },
+              "includeDungeonThemeIds": [],
+              "excludeDungeonThemeIds": []
+            },
+            "roomThemeSelection": {
+              "mode": "all",
+              "includeRoomThemeIds": [],
+              "excludeRoomThemeIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            },
+            "allowedControlStatuses": []
+          },
+          "factionRoles": [
+            {
+              "id": "controller",
+              "name": "controller",
+              "required": true,
+              "bindingType": "room-controller",
+              "factionSelection": {
+                "mode": "all",
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                },
+                "includeFactionIds": [],
+                "excludeFactionIds": []
+              }
+            },
+            {
+              "id": "visitor",
+              "name": "visitor",
+              "required": true,
+              "bindingType": "any-faction",
+              "factionSelection": {
+                "mode": "all",
+                "tags": {
+                  "allOf": [],
+                  "anyOf": [],
+                  "noneOf": []
+                },
+                "includeFactionIds": [],
+                "excludeFactionIds": []
+              }
+            }
+          ],
+          "factionRelations": [],
+          "entries": [
+            {
+              "id": "guard",
+              "label": "guard",
+              "kind": "monster",
+              "source": {
+                "mode": "fixed",
+                "contentId": "content-monster"
+              },
+              "required": true,
+              "quantity": {
+                "min": 2,
+                "max": 4
+              },
+              "factionRoleId": "controller",
+              "customName": "",
+              "publicDescription": "",
+              "gmNotes": "",
+              "visibility": "gm-only"
+            },
+            {
+              "id": "visitor",
+              "label": "visitor",
+              "kind": "npc",
+              "source": {
+                "mode": "fixed",
+                "contentId": "content-npc"
+              },
+              "required": true,
+              "quantity": {
+                "min": 2,
+                "max": 4
+              },
+              "factionRoleId": "visitor",
+              "customName": "",
+              "publicDescription": "",
+              "gmNotes": "",
+              "visibility": "gm-only"
+            },
+            {
+              "id": "treasure",
+              "label": "treasure",
+              "kind": "treasure",
+              "source": {
+                "mode": "fixed",
+                "contentId": "content-treasure"
+              },
+              "required": false,
+              "quantity": {
+                "min": 2,
+                "max": 4
+              },
+              "customName": "",
+              "publicDescription": "",
+              "gmNotes": "",
+              "visibility": "gm-only"
+            }
+          ],
+          "situation": "巡回者と訪問者が同じ部屋にいる。対立や協力の成立は未確定。",
+          "objectives": "",
+          "publicDescription": "",
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        "factionBindings": [
+          {
+            "roleId": "controller",
+            "factionId": "sample-faction-66616374696f6e2d30303031"
+          },
+          {
+            "roleId": "visitor",
+            "factionId": "sample-faction-66616374696f6e2d30303032"
+          }
+        ],
+        "customName": "",
+        "situation": "",
+        "objectives": "",
+        "gmNotes": "",
+        "publicDescription": "",
+        "visibility": "gm-only",
+        "acceptedWarnings": []
+      }
+    ],
+    "markdown": "# 廃城：指定物品を取得する：装飾された銀器 × 4 / room\\-0003（礼拝堂）\n\n## 冒険概要\n\n- 既存の8部屋、3勢力、7Encounterを用いる。主要目的：指定物品を取得する：装飾された銀器 × 4 / room\\-0003（礼拝堂）。歴史・事件・依頼人・報酬は追加事実として確定しない。\n- 推奨開始部屋：room\\-0001（外部入口ではありません）\n\n## 冒険への導入\n\n- 探索の関心を「指定物品を取得する：装飾された銀器 × 4 / room\\-0003（礼拝堂）」へ向ける。依頼人や報酬の存在を確定しない。\n- 提案：依頼人・報酬・ダンジョン外からの導入はGMが設定する。新しいNPCや外部接続は生成しない。\n\n## 主要目的\n\n- 指定物品を取得する：装飾された銀器 × 4 / room\\-0003（礼拝堂）\n- 装飾された銀器 × 4 / room\\-0003（礼拝堂）を対象とする。実在する配置と所在だけを前提に、指定物品を取得する。具体的な成立条件はGMの判断を要する。\n- 達成条件：\\{\"conditions\":\\[\\{\"conditions\":\\[\\{\"entityKey\":\"entity\\-0022\",\"kind\":\"entity\\-obtained\"\\},\\{\"description\":\"具体的な達成方法と結果をGMが判定する。\",\"kind\":\"gm\\-adjudication\"\\}\\],\"kind\":\"all\"\\},\\{\"conditions\":\\[\\{\"clueKey\":\"clue\\-0001\",\"kind\":\"clue\\-acquired\"\\},\\{\"clueKey\":\"clue\\-0002\",\"kind\":\"clue\\-acquired\"\\}\\],\"kind\":\"any\"\\}\\],\"kind\":\"all\"\\}\n- 提案：達成方法・取得可能性・情報提示・判定はGMが設定する。戦闘や交渉の成功を保証しない。\n\n## 副次目的\n\n- 指定物品を取得する：装飾された銀器 × 4 / room\\-0005（見張り部屋）\n- 装飾された銀器 × 4 / room\\-0005（見張り部屋）を対象とする。実在する配置と所在だけを前提に、指定物品を取得する。具体的な成立条件はGMの判断を要する。\n- 達成条件：\\{\"conditions\":\\[\\{\"entityKey\":\"entity\\-0017\",\"kind\":\"entity\\-obtained\"\\},\\{\"description\":\"具体的な達成方法と結果をGMが判定する。\",\"kind\":\"gm\\-adjudication\"\\}\\],\"kind\":\"all\"\\}\n- 提案：達成方法・取得可能性・情報提示・判定はGMが設定する。戦闘や交渉の成功を保証しない。\n- 既存NPCのGroupと接触する：城内の訪問者 × 2 / room\\-0001（兵舎）\n- 城内の訪問者 × 2 / room\\-0001（兵舎）を対象とする。実在する配置と所在だけを前提に、既存NPCのGroupと接触する。数量付きGroupを一名の固有人物へ分割しない。通常物理ネットワーク上の到達可能性を確認する。\n- 達成条件：\\{\"entityKey\":\"entity\\-0003\",\"kind\":\"entity\\-contacted\"\\}\n\n## ダンジョンの概要\n\n- 部屋 8 / Encounter 7 / Entity Group 22\n\n## 登場する勢力\n\n- 残存騎士団\n- 既存の目的：城内に残る資料の保全。\n- 本拠地候補：room\\-0003\n- 支配：room\\-0003, room\\-0004, room\\-0007\n- 係争：room\\-0002\n- 盗賊団\n- 既存の目的：城内での活動拠点の確保。\n- 本拠地候補：room\\-0008\n- 支配：room\\-0005, room\\-0006, room\\-0008\n- 係争：\n- 邪教団\n- 既存の目的：礼拝堂への立ち入り。\n- 本拠地候補：room\\-0001\n- 支配：room\\-0001\n- 係争：room\\-0002\n\n## 重要人物\n\n- 城内の訪問者 × 2 / room\\-0001 / faction\\-0002。Group参照を維持し、個人の名前・忠誠・捕虜状態を追加しない。\n- 城内の訪問者 × 4 / room\\-0005 / faction\\-0003。Group参照を維持し、個人の名前・忠誠・捕虜状態を追加しない。\n- 城内の訪問者 × 4 / room\\-0008 / faction\\-0001。Group参照を維持し、個人の名前・忠誠・捕虜状態を追加しない。\n- 城内の訪問者 × 3 / room\\-0007 / faction\\-0003。Group参照を維持し、個人の名前・忠誠・捕虜状態を追加しない。\n- 城内の訪問者 × 3 / room\\-0004 / faction\\-0003。Group参照を維持し、個人の名前・忠誠・捕虜状態を追加しない。\n- 城内の訪問者 × 4 / room\\-0006 / faction\\-0001。Group参照を維持し、個人の名前・忠誠・捕虜状態を追加しない。\n- 城内の訪問者 × 4 / room\\-0003 / faction\\-0002。Group参照を維持し、個人の名前・忠誠・捕虜状態を追加しない。\n\n## 重要施設\n\n- room\\-0001（兵舎） / objective\\-target, starting\\-location, faction\\-headquarters, clue\\-location, important\\-encounter, secret\\-location\n- room\\-0002（中央広間） / contested\\-location\n- room\\-0003（礼拝堂） / objective\\-target, faction\\-headquarters, important\\-encounter\n- room\\-0004（入口） / important\\-encounter, secret\\-location\n- room\\-0005（見張り部屋） / objective\\-target, important\\-encounter\n- room\\-0006（地下牢） / important\\-encounter, secret\\-location\n- room\\-0007（倉庫） / important\\-encounter\n- room\\-0008（宝物庫） / faction\\-headquarters, important\\-encounter, secret\\-location\n\n## 手掛かり\n\n- clue\\-0001: 情報提供案：装飾された銀器 × 4 / room\\-0003（礼拝堂）へ関心を向ける情報をGMが提示する。情報源の知識・物理的な手紙・事件の存在は確定しない。\n- 情報源：\\{\"kind\":\"gm\\-briefing\"\\} / gm\\-proposal\n- 取得条件：\\{\"kind\":\"always\"\\}\n- clue\\-0002: 情報提供案：装飾された銀器 × 4 / room\\-0003（礼拝堂）へ関心を向ける情報をGMが提示する。情報源の知識・物理的な手紙・事件の存在は確定しない。\n- 情報源：\\{\"kind\":\"room\",\"roomKey\":\"room\\-0001\"\\} / gm\\-proposal\n- 取得条件：\\{\"kind\":\"room\\-visited\",\"roomKey\":\"room\\-0001\"\\}\n\n## 冒険の進行\n\n- 条件式が正規の情報源です。ORの辺を全て必須と解釈しない。\n- 必須依存の順序：clue\\-0001 → clue\\-0002 → event\\-0001 → event\\-0002 → event\\-0003 → hook\\-0001 → objective\\-0001 → objective\\-0002 → objective\\-0003 → resolution\\-0001 → resolution\\-0002 → resolution\\-0003 → resolution\\-0004\n- room\\-0003（礼拝堂）を訪問した際に関連目的の状況を確認する。自動的なゲーム状態変更は行わない。\n- room\\-0005（見張り部屋）を訪問した際に関連目的の状況を確認する。自動的なゲーム状態変更は行わない。\n- room\\-0001（兵舎）を訪問した際に関連目的の状況を確認する。自動的なゲーム状態変更は行わない。\n\n## Encounter一覧\n\n- encounter\\-0001: 巡回と訪問者 / room\\-0001\n- 巡回者と訪問者が同じ部屋にいる。対立や協力の成立は未確定。\n- 適用条件：\\{\"allowedControlStatuses\":\\[\\],\"dungeonThemeSelection\":\\{\"excludeDungeonThemeIds\":\\[\\],\"includeDungeonThemeIds\":\\[\\],\"mode\":\"all\",\"tags\":\\{\"allOf\":\\[\\],\"anyOf\":\\[\\],\"noneOf\":\\[\\]\\}\\},\"roomThemeSelection\":\\{\"excludeRoomThemeIds\":\\[\\],\"includeRoomThemeIds\":\\[\\],\"mode\":\"all\",\"tags\":\\{\"allOf\":\\[\\],\"anyOf\":\\[\\],\"noneOf\":\\[\\]\\}\\}\\}\n- Role：controller → 邪教団 \\(faction\\-0003\\), visitor → 盗賊団 \\(faction\\-0002\\)\n- 武装した巡回者 × 2 / faction\\-0003 /  /  /  / \\{\\}\n- 城内の訪問者 × 2 / faction\\-0002 /  /  /  / \\{\\}\n- 装飾された銀器 × 2 / 未所属 /  /  /  / \\{\\}\n- encounter\\-0002: 巡回と訪問者 / room\\-0005\n- 巡回者と訪問者が同じ部屋にいる。対立や協力の成立は未確定。\n- 適用条件：\\{\"allowedControlStatuses\":\\[\\],\"dungeonThemeSelection\":\\{\"excludeDungeonThemeIds\":\\[\\],\"includeDungeonThemeIds\":\\[\\],\"mode\":\"all\",\"tags\":\\{\"allOf\":\\[\\],\"anyOf\":\\[\\],\"noneOf\":\\[\\]\\}\\},\"roomThemeSelection\":\\{\"excludeRoomThemeIds\":\\[\\],\"includeRoomThemeIds\":\\[\\],\"mode\":\"all\",\"tags\":\\{\"allOf\":\\[\\],\"anyOf\":\\[\\],\"noneOf\":\\[\\]\\}\\}\\}\n- Role：controller → 盗賊団 \\(faction\\-0002\\), visitor → 邪教団 \\(faction\\-0003\\)\n- 武装した巡回者 × 2 / faction\\-0002 /  /  /  / \\{\\}\n- 城内の訪問者 × 4 / faction\\-0003 /  /  /  / \\{\\}\n- 装飾された銀器 × 4 / 未所属 /  /  /  / \\{\\}\n- encounter\\-0003: 巡回と訪問者 / room\\-0008\n- 巡回者と訪問者が同じ部屋にいる。対立や協力の成立は未確定。\n- 適用条件：\\{\"allowedControlStatuses\":\\[\\],\"dungeonThemeSelection\":\\{\"excludeDungeonThemeIds\":\\[\\],\"includeDungeonThemeIds\":\\[\\],\"mode\":\"all\",\"tags\":\\{\"allOf\":\\[\\],\"anyOf\":\\[\\],\"noneOf\":\\[\\]\\}\\},\"roomThemeSelection\":\\{\"excludeRoomThemeIds\":\\[\\],\"includeRoomThemeIds\":\\[\\],\"mode\":\"all\",\"tags\":\\{\"allOf\":\\[\\],\"anyOf\":\\[\\],\"noneOf\":\\[\\]\\}\\}\\}\n- Role：controller → 盗賊団 \\(faction\\-0002\\), visitor → 残存騎士団 \\(faction\\-0001\\)\n- 武装した巡回者 × 4 / faction\\-0002 /  /  /  / \\{\\}\n- 城内の訪問者 × 4 / faction\\-0001 /  /  /  / \\{\\}\n- 装飾された銀器 × 3 / 未所属 /  /  /  / \\{\\}\n- encounter\\-0004: 巡回と訪問者 / room\\-0007\n- 巡回者と訪問者が同じ部屋にいる。対立や協力の成立は未確定。\n- 適用条件：\\{\"allowedControlStatuses\":\\[\\],\"dungeonThemeSelection\":\\{\"excludeDungeonThemeIds\":\\[\\],\"includeDungeonThemeIds\":\\[\\],\"mode\":\"all\",\"tags\":\\{\"allOf\":\\[\\],\"anyOf\":\\[\\],\"noneOf\":\\[\\]\\}\\},\"roomThemeSelection\":\\{\"excludeRoomThemeIds\":\\[\\],\"includeRoomThemeIds\":\\[\\],\"mode\":\"all\",\"tags\":\\{\"allOf\":\\[\\],\"anyOf\":\\[\\],\"noneOf\":\\[\\]\\}\\}\\}\n- Role：controller → 残存騎士団 \\(faction\\-0001\\), visitor → 邪教団 \\(faction\\-0003\\)\n- 武装した巡回者 × 2 / faction\\-0001 /  /  /  / \\{\\}\n- 城内の訪問者 × 3 / faction\\-0003 /  /  /  / \\{\\}\n- 装飾された銀器 × 2 / 未所属 /  /  /  / \\{\\}\n- encounter\\-0005: 巡回と訪問者 / room\\-0004\n- 巡回者と訪問者が同じ部屋にいる。対立や協力の成立は未確定。\n- 適用条件：\\{\"allowedControlStatuses\":\\[\\],\"dungeonThemeSelection\":\\{\"excludeDungeonThemeIds\":\\[\\],\"includeDungeonThemeIds\":\\[\\],\"mode\":\"all\",\"tags\":\\{\"allOf\":\\[\\],\"anyOf\":\\[\\],\"noneOf\":\\[\\]\\}\\},\"roomThemeSelection\":\\{\"excludeRoomThemeIds\":\\[\\],\"includeRoomThemeIds\":\\[\\],\"mode\":\"all\",\"tags\":\\{\"allOf\":\\[\\],\"anyOf\":\\[\\],\"noneOf\":\\[\\]\\}\\}\\}\n- Role：controller → 残存騎士団 \\(faction\\-0001\\), visitor → 邪教団 \\(faction\\-0003\\)\n- 武装した巡回者 × 3 / faction\\-0001 /  /  /  / \\{\\}\n- 城内の訪問者 × 3 / faction\\-0003 /  /  /  / \\{\\}\n- 装飾された銀器 × 2 / 未所属 /  /  /  / \\{\\}\n- encounter\\-0006: 巡回と訪問者 / room\\-0006\n- 巡回者と訪問者が同じ部屋にいる。対立や協力の成立は未確定。\n- 適用条件：\\{\"allowedControlStatuses\":\\[\\],\"dungeonThemeSelection\":\\{\"excludeDungeonThemeIds\":\\[\\],\"includeDungeonThemeIds\":\\[\\],\"mode\":\"all\",\"tags\":\\{\"allOf\":\\[\\],\"anyOf\":\\[\\],\"noneOf\":\\[\\]\\}\\},\"roomThemeSelection\":\\{\"excludeRoomThemeIds\":\\[\\],\"includeRoomThemeIds\":\\[\\],\"mode\":\"all\",\"tags\":\\{\"allOf\":\\[\\],\"anyOf\":\\[\\],\"noneOf\":\\[\\]\\}\\}\\}\n- Role：controller → 盗賊団 \\(faction\\-0002\\), visitor → 残存騎士団 \\(faction\\-0001\\)\n- 武装した巡回者 × 4 / faction\\-0002 /  /  /  / \\{\\}\n- 城内の訪問者 × 4 / faction\\-0001 /  /  /  / \\{\\}\n- 装飾された銀器 × 4 / 未所属 /  /  /  / \\{\\}\n- encounter\\-0007: 巡回と訪問者 / room\\-0003\n- 巡回者と訪問者が同じ部屋にいる。対立や協力の成立は未確定。\n- 適用条件：\\{\"allowedControlStatuses\":\\[\\],\"dungeonThemeSelection\":\\{\"excludeDungeonThemeIds\":\\[\\],\"includeDungeonThemeIds\":\\[\\],\"mode\":\"all\",\"tags\":\\{\"allOf\":\\[\\],\"anyOf\":\\[\\],\"noneOf\":\\[\\]\\}\\},\"roomThemeSelection\":\\{\"excludeRoomThemeIds\":\\[\\],\"includeRoomThemeIds\":\\[\\],\"mode\":\"all\",\"tags\":\\{\"allOf\":\\[\\],\"anyOf\":\\[\\],\"noneOf\":\\[\\]\\}\\}\\}\n- Role：controller → 残存騎士団 \\(faction\\-0001\\), visitor → 盗賊団 \\(faction\\-0002\\)\n- 武装した巡回者 × 2 / faction\\-0001 /  /  /  / \\{\\}\n- 城内の訪問者 × 4 / faction\\-0002 /  /  /  / \\{\\}\n- 装飾された銀器 × 4 / 未所属 /  /  /  / \\{\\}\n\n## 部屋ごとの解説\n\n- room\\-0001（兵舎） / 実占有 4セル / \\{\"factionKey\":\"faction\\-0003\",\"status\":\"controlled\"\\} / Encounter 1 / Entity Group 3\n- 通常接続：edge:\\[\"room\\-0001\",\"room\\-0002\"\\] / 秘密接続：edge:\\[\"room\\-0001\",\"room\\-0008\"\\]\n- 目的：objective\\-0003 / 手掛かり：clue\\-0002 / Event：event\\-0003\n- entity\\-0002: 武装した巡回者 × 2 / encounter\\-entry / faction\\-0003 /  /  /\n- entity\\-0003: 城内の訪問者 × 2 / encounter\\-entry / faction\\-0002 /  /  /\n- entity\\-0016: 装飾された銀器 × 2 / encounter\\-entry / 未所属 /  /  /\n- room\\-0002（中央広間） / 実占有 4セル / \\{\"factionKeys\":\\[\"faction\\-0001\",\"faction\\-0003\"\\],\"status\":\"contested\"\\} / Encounter 0 / Entity Group 0\n- 通常接続：edge:\\[\"room\\-0001\",\"room\\-0002\"\\], edge:\\[\"room\\-0002\",\"room\\-0003\"\\] / 秘密接続：\n- 目的： / 手掛かり： / Event：\n- room\\-0003（礼拝堂） / 実占有 4セル / \\{\"factionKey\":\"faction\\-0001\",\"status\":\"controlled\"\\} / Encounter 1 / Entity Group 3\n- 通常接続：edge:\\[\"room\\-0002\",\"room\\-0003\"\\], edge:\\[\"room\\-0003\",\"room\\-0004\"\\], edge:\\[\"room\\-0003\",\"room\\-0007\"\\] / 秘密接続：\n- 目的：objective\\-0001 / 手掛かり： / Event：event\\-0001\n- entity\\-0014: 武装した巡回者 × 2 / encounter\\-entry / faction\\-0001 /  /  /\n- entity\\-0015: 城内の訪問者 × 4 / encounter\\-entry / faction\\-0002 /  /  /\n- entity\\-0022: 装飾された銀器 × 4 / encounter\\-entry / 未所属 /  /  /\n- room\\-0004（入口） / 実占有 4セル / \\{\"factionKey\":\"faction\\-0001\",\"status\":\"controlled\"\\} / Encounter 1 / Entity Group 3\n- 通常接続：edge:\\[\"room\\-0003\",\"room\\-0004\"\\], edge:\\[\"room\\-0004\",\"room\\-0005\"\\] / 秘密接続：edge:\\[\"room\\-0004\",\"room\\-0006\"\\]\n- 目的： / 手掛かり： / Event：\n- entity\\-0010: 武装した巡回者 × 3 / encounter\\-entry / faction\\-0001 /  /  /\n- entity\\-0011: 城内の訪問者 × 3 / encounter\\-entry / faction\\-0003 /  /  /\n- entity\\-0020: 装飾された銀器 × 2 / encounter\\-entry / 未所属 /  /  /\n- room\\-0005（見張り部屋） / 実占有 4セル / \\{\"factionKey\":\"faction\\-0002\",\"status\":\"controlled\"\\} / Encounter 1 / Entity Group 3\n- 通常接続：edge:\\[\"room\\-0004\",\"room\\-0005\"\\], edge:\\[\"room\\-0005\",\"room\\-0006\"\\], edge:\\[\"room\\-0005\",\"room\\-0008\"\\] / 秘密接続：\n- 目的：objective\\-0002 / 手掛かり： / Event：event\\-0002\n- entity\\-0004: 武装した巡回者 × 2 / encounter\\-entry / faction\\-0002 /  /  /\n- entity\\-0005: 城内の訪問者 × 4 / encounter\\-entry / faction\\-0003 /  /  /\n- entity\\-0017: 装飾された銀器 × 4 / encounter\\-entry / 未所属 /  /  /\n- room\\-0006（地下牢） / 実占有 4セル / \\{\"factionKey\":\"faction\\-0002\",\"status\":\"controlled\"\\} / Encounter 1 / Entity Group 3\n- 通常接続：edge:\\[\"room\\-0005\",\"room\\-0006\"\\] / 秘密接続：edge:\\[\"room\\-0004\",\"room\\-0006\"\\]\n- 目的： / 手掛かり： / Event：\n- entity\\-0012: 武装した巡回者 × 4 / encounter\\-entry / faction\\-0002 /  /  /\n- entity\\-0013: 城内の訪問者 × 4 / encounter\\-entry / faction\\-0001 /  /  /\n- entity\\-0021: 装飾された銀器 × 4 / encounter\\-entry / 未所属 /  /  /\n- room\\-0007（倉庫） / 実占有 4セル / \\{\"factionKey\":\"faction\\-0001\",\"status\":\"controlled\"\\} / Encounter 1 / Entity Group 3\n- 通常接続：edge:\\[\"room\\-0003\",\"room\\-0007\"\\] / 秘密接続：\n- 目的： / 手掛かり： / Event：\n- entity\\-0008: 武装した巡回者 × 2 / encounter\\-entry / faction\\-0001 /  /  /\n- entity\\-0009: 城内の訪問者 × 3 / encounter\\-entry / faction\\-0003 /  /  /\n- entity\\-0019: 装飾された銀器 × 2 / encounter\\-entry / 未所属 /  /  /\n- room\\-0008（宝物庫） / 実占有 4セル / \\{\"factionKey\":\"faction\\-0002\",\"status\":\"controlled\"\\} / Encounter 1 / Entity Group 4\n- 通常接続：edge:\\[\"room\\-0005\",\"room\\-0008\"\\] / 秘密接続：edge:\\[\"room\\-0001\",\"room\\-0008\"\\]\n- 目的： / 手掛かり： / Event：\n- entity\\-0001: 祭壇 × 10 / room\\-theme\\-required / 未所属 /  /  /\n- entity\\-0006: 武装した巡回者 × 4 / encounter\\-entry / faction\\-0002 /  /  /\n- entity\\-0007: 城内の訪問者 × 4 / encounter\\-entry / faction\\-0001 /  /  /\n- entity\\-0018: 装飾された銀器 × 3 / encounter\\-entry / 未所属 /  /  /\n\n## 終了条件\n\n- success: 主要目的の達成。副次目的の未達は主要目的の成功を否定しない。 / \\{\"kind\":\"objective\\-completed\",\"objectiveKey\":\"objective\\-0001\"\\}\n- partial\\-success: 主要目的の成功に該当しない場合、部分的な進展をGMが評価する。 / \\{\"conditions\":\\[\\{\"conditions\":\\[\\{\"kind\":\"objective\\-completed\",\"objectiveKey\":\"objective\\-0002\"\\},\\{\"kind\":\"objective\\-completed\",\"objectiveKey\":\"objective\\-0003\"\\}\\],\"kind\":\"any\"\\},\\{\"description\":\"成功条件未達の場合に部分的な進展としてGMが認める。\",\"kind\":\"gm\\-adjudication\"\\}\\],\"kind\":\"all\"\\}\n- failure: GMが主要目的の達成不能を確認した場合の終了。 / \\{\"description\":\"主要目的が達成不能とGMが判断する。\",\"kind\":\"gm\\-adjudication\"\\}\n- abandoned: 参加者が冒険を中止した場合の終了。 / \\{\"description\":\"冒険中止をGMが確認する。\",\"kind\":\"gm\\-adjudication\"\\}\n\n## GM向け補足\n\n- 提案：終了後の関係・支配・人物への影響はGMが提案として決める。上流Planへ反映しない。\n- 提案：終了後の関係・支配・人物への影響はGMが提案として決める。上流Planへ反映しない。\n- 提案：終了後の関係・支配・人物への影響はGMが提案として決める。上流Planへ反映しない。\n- 提案：終了後の関係・支配・人物への影響はGMが提案として決める。上流Planへ反映しない。\n\n## 生成上の注意事項\n\n- 構造的に可能な進行だけを評価しています。戦闘・交渉・技能判定の成功は保証しません。\n- 終了条件が重なる場合は成功を優先し、それ以外の部分達成・失敗・中止はGMが選択します。\n- \\{\"conditionScope\":\"static\\-possibility\\-not\\-session\\-success\",\"documentApplication\":\"not\\-evaluated\",\"externalEntrance\":\"not\\-defined\",\"feasibility\":\"requires\\-gm\\-adjudication\",\"normalReachableRoomKeys\":\\[\"room\\-0001\",\"room\\-0002\",\"room\\-0003\",\"room\\-0004\",\"room\\-0005\",\"room\\-0006\",\"room\\-0007\",\"room\\-0008\"\\],\"resolutionPolicy\":\"gm\\-selects\\-success\\-first\\-partial\\-otherwise\\-failure\\-or\\-abandoned\"\\}\n",
+    "meta": {
+      "gridSize": 40
+    },
+    "createdAt": "2026-11-30T00:00:00.000Z",
+    "updatedAt": "2026-11-30T00:00:00.000Z",
+    "theme": {
+      "sourceThemeId": "dungeon-composition",
+      "themeSnapshot": {
+        "id": "dungeon-composition",
+        "name": "廃城",
+        "genre": "",
+        "category": "",
+        "summary": "",
+        "description": "",
+        "gmNotes": "",
+        "tags": [],
+        "encounterSelection": {
+          "mode": "all",
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          },
+          "includeEncounterIds": [],
+          "excludeEncounterIds": []
+        },
+        "pieceSelection": {
+          "mode": "all",
+          "includePieceIds": [],
+          "excludePieceIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "contentSelection": {
+          "monster": {
+            "mode": "all",
+            "includeContentIds": [],
+            "excludeContentIds": [],
+            "tags": {
+              "allOf": [],
+              "anyOf": [],
+              "noneOf": []
+            }
+          },
+          "treasure": {
+            "mode": "all",
+            "includeContentIds": [],
+            "excludeContentIds": [],
+            "tags": {
+              "allOf": [],
+              "anyOf": [],
+              "noneOf": []
+            }
+          },
+          "trap": {
+            "mode": "all",
+            "includeContentIds": [],
+            "excludeContentIds": [],
+            "tags": {
+              "allOf": [],
+              "anyOf": [],
+              "noneOf": []
+            }
+          },
+          "object": {
+            "mode": "all",
+            "includeContentIds": [],
+            "excludeContentIds": [],
+            "tags": {
+              "allOf": [],
+              "anyOf": [],
+              "noneOf": []
+            }
+          },
+          "npc": {
+            "mode": "all",
+            "includeContentIds": [],
+            "excludeContentIds": [],
+            "tags": {
+              "allOf": [],
+              "anyOf": [],
+              "noneOf": []
+            }
+          },
+          "event": {
+            "mode": "all",
+            "includeContentIds": [],
+            "excludeContentIds": [],
+            "tags": {
+              "allOf": [],
+              "anyOf": [],
+              "noneOf": []
+            }
+          }
+        },
+        "factionSelection": {
+          "mode": "all",
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          },
+          "includeFactionIds": [],
+          "excludeFactionIds": []
+        },
+        "roomThemeSelection": {
+          "mode": "all",
+          "includeRoomThemeIds": [],
+          "excludeRoomThemeIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "createdAt": "2026-11-29T00:00:00.000Z",
+        "updatedAt": "2026-11-29T00:00:00.000Z"
+      }
+    }
+  }
+}

@@ -102,7 +102,7 @@ export function buildPublishDocument(source: DungeonDocument, audience: PublishA
     if (!fromRoomId || !toRoomId || !fromConnectorId || !toConnectorId || !['corridor', 'door', 'stairs', 'secret'].includes(c.type)) {
       throw new Error('出力対象の接続に不正な部屋・接続口の参照があります。');
     }
-    return { id: `connection-${String(i).padStart(8, '0')}`, fromRoomId, toRoomId, fromConnectorId, toConnectorId, type: c.type };
+    return { id: `connection-${String(i).padStart(8, '0')}`, fromRoomId, toRoomId, fromConnectorId, toConnectorId, type: c.type, ...(c.fixedRoute?{fixedRoute:structuredClone(c.fixedRoute)}:{}) };
   });
   return { audience, rooms, connections };
 }

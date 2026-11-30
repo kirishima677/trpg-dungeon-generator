@@ -1,0 +1,11 @@
+GM only: Integrated Generation Trace
+composition {"composition":0,"encounter-entity":0,"faction":0,"graph":0,"placement":0,"routing":0,"scenario":0}: success / 862 work
+graph {"composition":0,"encounter-entity":0,"faction":0,"graph":0,"placement":0,"routing":0,"scenario":0}: success / 4760 work
+placement {"composition":0,"encounter-entity":0,"faction":0,"graph":0,"placement":0,"routing":0,"scenario":0}: success / 32347 work
+routing {"composition":0,"encounter-entity":0,"faction":0,"graph":0,"placement":0,"routing":0,"scenario":0}: success / 23860 work
+faction {"composition":0,"encounter-entity":0,"faction":0,"graph":0,"placement":0,"routing":0,"scenario":0}: success / 12751 work
+encounter-entity {"composition":0,"encounter-entity":0,"faction":0,"graph":0,"placement":0,"routing":0,"scenario":0}: success / 47220 work
+scenario {"composition":0,"encounter-entity":0,"faction":0,"graph":0,"placement":0,"routing":0,"scenario":0}: success / 22769 work
+integrated-validation {"composition":0,"encounter-entity":0,"faction":0,"graph":0,"placement":0,"routing":0,"scenario":0}: success / 22100 work
+document-assembly {"composition":0,"encounter-entity":0,"faction":0,"graph":0,"placement":0,"routing":0,"scenario":0}: success / 190 work
+document-validation {"composition":0,"encounter-entity":0,"faction":0,"graph":0,"placement":0,"routing":0,"scenario":0}: success / 532 work

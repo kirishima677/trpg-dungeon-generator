@@ -26,7 +26,7 @@ export type Feasibility =
   | "READY_FOR_SEARCH"
   | "NOT_EVALUATED";
 export interface GenerationDiagnostic extends Omit<Diagnostic, "context"> {
-  stage: "input-preparation" | "preflight" | "room-composition" | "dungeon-graph" | "room-placement" | "corridor-generation" | "faction-generation" | "encounter-entity-generation" | "scenario-generation";
+  stage: "input-preparation" | "preflight" | "room-composition" | "dungeon-graph" | "room-placement" | "corridor-generation" | "faction-generation" | "encounter-entity-generation" | "scenario-generation" | "integrated-generation";
   state: Feasibility;
   context?: Record<string, string | number>;
 }

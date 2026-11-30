@@ -45,7 +45,7 @@ export function prepareConnectionScene(
     const result = results.get(connection.id);
     if (!result) continue;
     const drawing: ConnectionDrawing = { connection, result };
-    if (connection.type === 'corridor' && result.status === 'success') {
+    if ((connection.type === 'corridor' || connection.fixedRoute) && result.status === 'success') {
       const geometry = connectionGeometry(connection, rooms);
       if (geometry) {
         const signature = JSON.stringify([result.route.points, geometry]);
@@ -76,7 +76,7 @@ export function createConnectionSceneResolver() {
   return (rooms: PlacedRoom[], connections: Connection[]): ConnectionScene => {
     const layout = JSON.stringify(rooms.map(r => [r.id, r.position.x, r.position.y, r.rotation,
       r.piece.cells.map(c => [c.x, c.y]), r.piece.connectors.map(c => [c.id, c.position.x, c.position.y, c.direction, c.width, c.kind])]));
-    const links = JSON.stringify(connections.map(c => [c.id, c.fromRoomId, c.fromConnectorId, c.toRoomId, c.toConnectorId, c.type]));
+    const links = JSON.stringify(connections.map(c => [c.id, c.fromRoomId, c.fromConnectorId, c.toRoomId, c.toConnectorId, c.type, c.fixedRoute]));
     if (scene && layout === previousLayout && links === previousConnections) return scene;
     if (!grid || layout !== previousLayout) grid = createOccupancyGrid(rooms);
     const results = routeConnections(connections, rooms, grid);

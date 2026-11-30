@@ -14,12 +14,12 @@ export function CorridorNetworkRenderer({ network }: { network: CorridorNetwork 
   })));
   const [activeKey, setActiveKey] = useState<string | null>(null);
   const [focused, setFocused] = useState(false);
-  const cells = useMemo(() => network.cells.filter(cell => cell.type === 'corridor'), [network]);
+  const cells = useMemo(() => network.cells, [network]);
   const ids = useMemo(() => [...new Set(cells.flatMap(cell => cell.sourceConnectionIds))].sort(), [cells]);
   const selectedKeys = useMemo(() => new Set(cells.filter(cell => selectedConnectionId !== null
     && cell.sourceConnectionIds.includes(selectedConnectionId)).map(cell => `${cell.x},${cell.y}`)), [cells, selectedConnectionId]);
   if (cells.length === 0) return null;
-  const active = (activeKey ? network.byCoordinate.get(activeKey)?.find(cell => cell.type === 'corridor') : null) ?? cells[0];
+  const active = (activeKey ? network.byCoordinate.get(activeKey)?.[0] : null) ?? cells[0];
   const interactive = editorMode !== 'place';
 
   const choose = (cell: CorridorNetworkCell) => {
@@ -34,7 +34,7 @@ export function CorridorNetworkRenderer({ network }: { network: CorridorNetwork 
     point.x = event.clientX; point.y = event.clientY;
     const world = point.matrixTransform(matrix.inverse());
     const key = `${Math.floor(world.x / GRID_SIZE)},${Math.floor(world.y / GRID_SIZE)}`;
-    const cell = network.byCoordinate.get(key)?.find(candidate => candidate.type === 'corridor');
+    const cell = network.byCoordinate.get(key)?.[0];
     if (cell) setActiveKey(key);
     return cell;
   };

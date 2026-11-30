@@ -1,11 +1,12 @@
 import { v4 as uuid } from 'uuid';
-import { normalizeContent } from './content';
+import { normalizeContent, CONTENT_KINDS } from './content';
 import type { ContentDefinition } from './content';
 
 export type EntityVisibility = 'gm-only' | 'public';
 export interface RoomThemeEntityOrigin { type: 'room-theme-required'; sourceRoomThemeId: string; requiredEntryId: string }
 export interface EncounterEntityOrigin {type:'encounter';encounterInstanceId:string;entryId:string}
-export type EntityOrigin=RoomThemeEntityOrigin|EncounterEntityOrigin;
+export interface OptionalGeneratedEntityOrigin {type:'optional-generated';generationRuleKey:ContentDefinition['kind'];slotIndex:number}
+export type EntityOrigin=RoomThemeEntityOrigin|EncounterEntityOrigin|OptionalGeneratedEntityOrigin;
 export interface EntityInstance {
   id: string; roomId: string; sourceContentId: string; contentSnapshot: ContentDefinition;
   quantity: number; customName: string; publicDescription: string; gmNotes: string; visibility: EntityVisibility;
@@ -46,8 +47,11 @@ export function normalizeEntity(value: unknown, roomIds: ReadonlySet<string>): E
   if (raw.origin !== undefined) {
     if (!raw.origin || typeof raw.origin !== 'object' || Array.isArray(raw.origin)) throw new Error('Entityの由来情報が不正です。');
     const o = raw.origin as Record<string, unknown>;
-    if (o.type !== 'room-theme-required'&&o.type!=='encounter') throw new Error('Entityの由来種別が不正です。');
-    origin = o.type==='encounter'?{type:o.type,encounterInstanceId:string(o.encounterInstanceId,'Encounter Instance ID',128,true),entryId:string(o.entryId,'Encounter Entry ID',128,true)}:{ type: o.type, sourceRoomThemeId: string(o.sourceRoomThemeId, '由来Theme ID', 128, true), requiredEntryId: string(o.requiredEntryId, '必須構成項目ID', 128, true) };
+    if (o.type !== 'room-theme-required'&&o.type!=='encounter'&&o.type!=='optional-generated') throw new Error('Entityの由来種別が不正です。');
+    if(o.type==='optional-generated') {
+      if(!CONTENT_KINDS.includes(o.generationRuleKey as ContentDefinition['kind'])||!Number.isSafeInteger(o.slotIndex)||(o.slotIndex as number)<0||o.generationRuleKey!==contentSnapshot.kind)throw new Error('任意生成の由来が不正です。');
+      origin={type:o.type,generationRuleKey:o.generationRuleKey as ContentDefinition['kind'],slotIndex:o.slotIndex as number};
+    } else origin = o.type==='encounter'?{type:o.type,encounterInstanceId:string(o.encounterInstanceId,'Encounter Instance ID',128,true),entryId:string(o.entryId,'Encounter Entry ID',128,true)}:{ type: o.type, sourceRoomThemeId: string(o.sourceRoomThemeId, '由来Theme ID', 128, true), requiredEntryId: string(o.requiredEntryId, '必須構成項目ID', 128, true) };
   }
   const factionId=raw.factionId===undefined?undefined:string(raw.factionId,'所属勢力ID',128,true);
   if(factionId&&!['monster','npc'].includes(contentSnapshot.kind))throw new Error('勢力への所属はMonsterまたはNPCのみです。');
@@ -76,8 +80,8 @@ export function normalizeEntities(values: unknown, rooms: readonly { id: string 
   });
   checkEntityLimits(entities); return entities;
 }
-export function createEntityInstance(roomId: string, content: ContentDefinition, rooms: readonly { id: string }[], quantity = 1): EntityInstance {
-  return normalizeEntity({ id: uuid(), roomId, sourceContentId: content.id, contentSnapshot: content,
+export function createEntityInstance(roomId: string, content: ContentDefinition, rooms: readonly { id: string }[], quantity = 1, id = uuid()): EntityInstance {
+  return normalizeEntity({ id, roomId, sourceContentId: content.id, contentSnapshot: content,
     quantity, customName: '', publicDescription: '', gmNotes: '', visibility: 'gm-only' }, new Set(rooms.map(r => r.id)));
 }
 export const entityDisplayName = (entity: EntityInstance) => entity.customName.trim() || entity.contentSnapshot.name;

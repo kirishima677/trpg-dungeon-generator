@@ -50,8 +50,8 @@ export function parseImport(raw: unknown): ExportEnvelope {
     || (dungeon.markdown !== undefined && typeof dungeon.markdown !== 'string')) {
     throw new Error('Invalid dungeon document');
   }
-  if(['1.6.0',SCHEMA_VERSION].includes(envelope.schemaVersion)&&['factions','factionRelations','roomFactionAssignments'].some(k=>!Array.isArray((dungeon as unknown as Record<string,unknown>)[k])))throw new Error('Faction配列が不足しています。');
-  if(envelope.schemaVersion===SCHEMA_VERSION&&!Array.isArray(dungeon.encounters))throw new Error('Encounter配列が不足しています。');
+  if(['1.6.0','1.7.0',SCHEMA_VERSION].includes(envelope.schemaVersion)&&['factions','factionRelations','roomFactionAssignments'].some(k=>!Array.isArray((dungeon as unknown as Record<string,unknown>)[k])))throw new Error('Faction配列が不足しています。');
+  if(['1.7.0',SCHEMA_VERSION].includes(envelope.schemaVersion)&&!Array.isArray(dungeon.encounters))throw new Error('Encounter配列が不足しています。');
   const document = assertDungeonDocument(dungeon, { requireRoomInformation: !['1.0.0','1.1.0'].includes(envelope.schemaVersion) });
   return {
     formatId: FORMAT_ID,

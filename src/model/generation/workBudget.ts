@@ -35,3 +35,23 @@ export function createGenerationWorkBudget(
   budgets.add(budget);
   return budget;
 }
+
+/** A branded, non-refundable local view. Every accepted unit is charged to the parent exactly once. */
+export function createGenerationWorkBudgetView(parent: GenerationWorkBudget, limit: number): GenerationWorkBudget {
+  if (!isGenerationWorkBudget(parent) || !Number.isSafeInteger(limit) || limit < 0)
+    throw new Error("局所予算には有効な親予算と0以上の安全整数が必要です。");
+  let used = 0;
+  const view = Object.freeze({
+    limit,
+    get used() { return used; },
+    get remaining() { return Math.min(limit - used, parent.remaining); },
+    consume(units: number) {
+      if (!Number.isSafeInteger(units) || units < 0) throw new Error("処理単位が不正です。");
+      if (units > limit - used || !parent.consume(units)) return false;
+      used += units;
+      return true;
+    },
+  });
+  budgets.add(view);
+  return view;
+}
