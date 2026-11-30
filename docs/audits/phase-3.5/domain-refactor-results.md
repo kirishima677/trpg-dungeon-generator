@@ -189,3 +189,7 @@ Documentation Status: Updated。README、Domain Model、Module Catalog、Change 
 | characterization-testing | 変更前の全出力/失敗/副作用trace、境界を記録 | 20+30ケースはこの2関数専用、全不正shapeを網羅する証明ではない |
 
 一事例だけで完成した汎用Skillとは扱わず、正式なSkillファイルや独自管理方式は追加していない。工程の適用可否は今後の複数事例で評価する。
+
+## GitHub検証と引き渡し
+
+`codex/domain-generator-refactoring`へpush済み。実装・テスト・最終資料を含む`4a98601`の[CI](https://github.com/kirishima677/trpg-dungeon-generator/actions/runs/46536823368)で、code / tests / regression / build / browser / docsと集約Quality Gateの7 jobがすべて成功した。[機械記録](../../../reports/quality/domain-refactor/remote-ci.json)にjob IDとcommitを保存する。この記録の追記は文書のみの別commitとし、その最新headのCIも確認して引き渡す。PR作成・マージは利用者が行う。
