@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "observedAt": "2026-11-30T17:43:49.753097+00:00",
+  "repository": "kirishima677/trpg-dungeon-generator",
+  "run": {
+    "id": 46475781894,
+    "head_sha": "1c1f3eb7499764a9952aa13873c41ec9faeea574",
+    "head_branch": "codex/quality-tooling-and-architecture-governance",
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/kirishima677/trpg-dungeon-generator/actions/runs/46475781894",
+    "created_at": "2026-11-30T17:39:42Z",
+    "updated_at": "2026-11-30T17:42:21Z"
+  },
+  "platform": "GitHub hosted ubuntu-latest / Chromium",
+  "node": "26.13.1",
+  "jobs": [
+    {
+      "id": 142049439937,
+      "name": "Quality regression",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-30T17:39:44Z",
+      "completed_at": "2026-11-30T17:41:12Z",
+      "html_url": "https://github.com/kirishima677/trpg-dungeon-generator/actions/runs/46475781894/job/142049439937"
+    },
+    {
+      "id": 142049440434,
+      "name": "Quality tests",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-30T17:39:44Z",
+      "completed_at": "2026-11-30T17:42:15Z",
+      "html_url": "https://github.com/kirishima677/trpg-dungeon-generator/actions/runs/46475781894/job/142049440434"
+    },
+    {
+      "id": 142049440443,
+      "name": "Quality code",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-30T17:39:45Z",
+      "completed_at": "2026-11-30T17:41:00Z",
+      "html_url": "https://github.com/kirishima677/trpg-dungeon-generator/actions/runs/46475781894/job/142049440443"
+    },
+    {
+      "id": 142049440462,
+      "name": "Quality browser",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-30T17:39:44Z",
+      "completed_at": "2026-11-30T17:41:08Z",
+      "html_url": "https://github.com/kirishima677/trpg-dungeon-generator/actions/runs/46475781894/job/142049440462"
+    },
+    {
+      "id": 142049440548,
+      "name": "Quality docs",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-30T17:39:44Z",
+      "completed_at": "2026-11-30T17:40:12Z",
+      "html_url": "https://github.com/kirishima677/trpg-dungeon-generator/actions/runs/46475781894/job/142049440548"
+    },
+    {
+      "id": 142049440745,
+      "name": "Quality build",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-30T17:39:44Z",
+      "completed_at": "2026-11-30T17:40:14Z",
+      "html_url": "https://github.com/kirishima677/trpg-dungeon-generator/actions/runs/46475781894/job/142049440745"
+    },
+    {
+      "id": 142051101661,
+      "name": "Quality Gate",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-30T17:42:17Z",
+      "completed_at": "2026-11-30T17:42:20Z",
+      "html_url": "https://github.com/kirishima677/trpg-dungeon-generator/actions/runs/46475781894/job/142051101661"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 15406420213,
+      "name": "quality-regression-1c1f3eb7499764a9952aa13873c41ec9faeea574",
+      "size_in_bytes": 208329,
+      "expired": false,
+      "expires_at": "2026-12-14T17:41:07Z"
+    },
+    {
+      "id": 15406110121,
+      "name": "quality-build-1c1f3eb7499764a9952aa13873c41ec9faeea574",
+      "size_in_bytes": 185872,
+      "expired": false,
+      "expires_at": "2026-12-14T17:40:09Z"
+    },
+    {
+      "id": 15405456317,
+      "name": "quality-docs-1c1f3eb7499764a9952aa13873c41ec9faeea574",
+      "size_in_bytes": 199811,
+      "expired": false,
+      "expires_at": "2026-12-14T17:40:10Z"
+    },
+    {
+      "id": 15405057158,
+      "name": "quality-tests-1c1f3eb7499764a9952aa13873c41ec9faeea574",
+      "size_in_bytes": 225601,
+      "expired": false,
+      "expires_at": "2026-12-14T17:42:11Z"
+    },
+    {
+      "id": 15404304925,
+      "name": "quality-browser-1c1f3eb7499764a9952aa13873c41ec9faeea574",
+      "size_in_bytes": 673929,
+      "expired": false,
+      "expires_at": "2026-12-14T17:41:05Z"
+    },
+    {
+      "id": 15404299955,
+      "name": "quality-code-1c1f3eb7499764a9952aa13873c41ec9faeea574",
+      "size_in_bytes": 1297464,
+      "expired": false,
+      "expires_at": "2026-12-14T17:40:55Z"
+    }
+  ],
+  "ruleset": {
+    "id": 28412680,
+    "name": "required-quality-gate",
+    "enforcement": "active",
+    "url": "https://github.com/kirishima677/trpg-dungeon-generator/rules/28412680",
+    "conditions": {
+      "ref_name": {
+        "exclude": [],
+        "include": [
+          "refs/heads/master"
+        ]
+      }
+    },
+    "bypass_actors": [],
+    "rules": [
+      {
+        "type": "required_status_checks",
+        "parameters": {
+          "strict_required_status_checks_policy": false,
+          "do_not_enforce_on_create": false,
+          "required_status_checks": [
+            {
+              "context": "Quality Gate",
+              "integration_id": 15368
+            }
+          ]
+        }
+      }
+    ],
+    "effectiveMasterRules": [
+      {
+        "type": "required_status_checks",
+        "parameters": {
+          "strict_required_status_checks_policy": false,
+          "do_not_enforce_on_create": false,
+          "required_status_checks": [
+            {
+              "context": "Quality Gate",
+              "integration_id": 15368
+            }
+          ]
+        },
+        "ruleset_source_type": "Repository",
+        "ruleset_source": "kirishima677/trpg-dungeon-generator",
+        "ruleset_id": 28412680
+      }
+    ],
+    "previousDisabledRuleset": {
+      "id": 28089646,
+      "enforcement": "disabled",
+      "unchanged": true
+    }
+  },
+  "limits": [
+    "This record reports the checked implementation commit; the evidence-only follow-up commit is checked by its own later run.",
+    "No pull request or merge was created; a deliberately failing PR was not submitted.",
+    "Manual workflows are supplied; optional tools were executed locally, not dispatched on GitHub before merging the workflow into the default branch."
+  ]
+}

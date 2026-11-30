@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "status": "implemented; owner activation of Required Check is separate",
+  "status": "implemented; local full audit and remote required gate passed; master Required Check active",
   "startCommit": "7403d0c",
   "measuredAt": "2026-11-30T17:34:55.934565+00:00",
   "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
@@ -1598,15 +1598,19 @@
   ],
   "ci": {
     "localGatePassed": true,
-    "remote": "pending push",
+    "remote": "success",
     "requiredCheck": "Quality Gate",
     "masterProtectedAtStart": false,
     "existingRuleset": "disabled",
-    "repositorySettingsChanged": false,
-    "reason": "do not enable unreviewed repository rules before the new check exists; owner procedure documented"
+    "repositorySettingsChanged": true,
+    "reason": "After real remote Quality Gate success, activate only its GitHub Actions check on master as requested by specification section 115; existing disabled ruleset untouched.",
+    "remoteEvidence": "reports/quality/manifests/remote-ci.json",
+    "verifiedCommit": "1c1f3eb7499764a9952aa13873c41ec9faeea574",
+    "runUrl": "https://github.com/kirishima677/trpg-dungeon-generator/actions/runs/46475781894",
+    "activeRulesetId": 28412680
   },
   "limitations": [
-    "Only Chromium/macOS local browser so far; remote Linux recorded separately after push",
+    "Chromium passed on local macOS and remote Linux; Safari/Firefox and other platforms remain untested",
     "CPU and retained/peak memory not sampled; wall clocks are observations",
     "Full test/CLI strict migration diagnostics remain individual accepted debt; checkJs false for JS tooling with typed lint",
     "Security candidates are not confirmed vulnerabilities; no all-input proof",

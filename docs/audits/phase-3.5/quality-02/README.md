@@ -27,10 +27,14 @@ macOS arm64/Node v26.13.1で各1回。cacheはwarmになり得て、外部負荷
 - [Tool比較](tool-evaluation.md)、[Coverage](coverage-analysis.md)、[Finding追跡](complexity-and-findings.md)
 - [改訂工程3.5-03〜08](../../../development/quality/phase-3.5-roadmap.md)、[AGENTS](../../../../AGENTS.md)、[PR Template](../../../../.github/pull_request_template.md)
 
-## 制約・未達
+## GitHubでの検証とマージ制御
 
-masterの保護は開始時無効、既存rulesetもdisabledでした。今回Repository設定は変更していません。必須check名は`Quality Gate`で、所有者の設定手順を[CI運用](../../../development/quality/ci-workflows.md)へ記録しました。リモートCI結果はpush後に追記し、Workflow配置だけでマージ禁止が有効とは報告しません。
+2026-12-01、実装commit `1c1f3eb7499764a9952aa13873c41ec9faeea574`の[GitHub CI](https://github.com/kirishima677/trpg-dungeon-generator/actions/runs/46475781894)でcode/tests/regression/build/browser/docsと集約Quality Gateの全7jobが成功しました。Linux/Chromiumでも確認でき、各groupのArtifactを保存しています。この記録を加える後続commitは、別のCI実行で検証されます。
+
+成功後、仕様115に従いmasterにQuality Gateを要求する[active ruleset](https://github.com/kirishima677/trpg-dungeon-generator/rules/28412680)を追加し、適用規則をAPIで再確認しました。既存disabled rulesetは変更していません。[CI運用](../../../development/quality/ci-workflows.md)と[remote manifest](../../../../reports/quality/manifests/remote-ci.json)に設定・実行・Artifact・未確認範囲を記録しました。PR作成・マージ、意図的な失敗PRでのUI確認、GitHubでの任意Workflowの起動は行っていません。
+
+## 制約・未達
 
 新規type-aware範囲の既存型診断59件（tests52、legacy scripts7）とMarkdown102件を個別基準へ固定しました。追加strict migration診断やunsafe/複雑度/未使用/SAST候補はAdvisoryです。JS toolingはcheckJs=falseで型付きLintを利用し、完全なJS型保証とは呼びません。Lost Update修正は今回行わず、新Phase 3.5-03へ分離しています。
 
-Source CoverageはNodeの範囲で、E2E/一部Workerを無条件mergeしません。外部リンク/textlintは任意で、言語上の候補や通信状態を意味的誤りと同一視しません。Safari/Firefox/他OS/保持heap/大規模Candidate性能は引き続き未評価です。Toolから得た新候補を、根拠なく全て新規不具合とみなしません。
+Source CoverageはNodeの範囲で、E2E/一部Workerを無条件mergeしません。外部リンク/textlintは任意で、言語上の候補や通信状態を意味的誤りと同一視しません。Safari/Firefox、macOS/Linux以外のOS、保持heap/大規模Candidate性能は引き続き未評価です。Toolから得た新候補を、根拠なく全て新規不具合とみなしません。

@@ -41,7 +41,7 @@ CIの境界と変更時に保護する条件を、コードと根拠から追跡
 
 ## Consequences
 
-再現できる検証が得られるが、Workflow配置とBranch Protectionの有効化は別である。保護設定は所有者の運用判断後に適用する。
+再現できる検証が得られるが、Workflow配置とRequired Status Checkの有効化は別である。仕様115に従い、導入branchの実CI成功後、masterにQuality Gateのみを要求する新規rulesetを有効にした。既存disabled rulesetを変更せず、他の運用制約は追加していない。実設定と限界はCI運用記録を参照する。
 
 ## Invariants
 
