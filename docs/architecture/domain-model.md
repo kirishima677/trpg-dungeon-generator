@@ -1,6 +1,6 @@
 # Domain Modelと参照関係
 
-対象: 現行TRPG Dungeon Editor。調査基準: `211d221`（2026-11-30）。以下はAs-Isです。改善案は[監査Finding](../audits/phase-3.5/findings.md)へ分離します。
+対象: 現行TRPG Dungeon Editor。調査基準: `211d221`（2026-11-30）。基本モデルは同基準、Preflight/Validatorの内部構造はPhase 3.5-04（2026-12-01）で更新。[検証の読解順序](generation/ordered-validation.md)を参照します。
 
 Definitionは再利用する素材、Instanceは一つのダンジョン内の配置・状態、Snapshotは利用時点の定義の独立コピー、Planは生成途中の決定的な結果です。同じ文字列型のIDでも用途は違います。Room番号は表示用であり、内部参照キーではありません。
 
@@ -19,6 +19,7 @@ Definitionは再利用する素材、Instanceは一つのダンジョン内の�
 | GenerationProfile | `generation/profile.ts` | 範囲、重み、探索上限などの保存可能な設定。UI Draftとは別 |
 | GenerationRecipe | `generation/recipe.ts` | 正規化Seed、乱数版、Input Snapshot、実効設定、Fingerprint |
 | GenerationContext | `generation/context.ts` | Recipeから作る一時的なcatalog index、乱数factory、preflight。保存用データではない |
+| GenerationPreflight | `generation/preflight.ts`（公開）、`preflight/types.ts`（型宣言） | 必要条件の診断と順序付き候補。探索成功の保証ではなく、Room/Faction/Encounterの後段入力 |
 | IntegratedDungeonPlan / ScenarioPlan | `generation/integrated/types.ts`, `scenario/types.ts` | Stage Planの連鎖、attempt、統計、構造化されたシナリオ参照 |
 | GeneratedDungeonCandidate | `application/generation/generationService.ts` | 検証済みPlan・Document・Mapping・Scenario・Reportを保持し、明示Applyへ渡す |
 | PublishDocument / PublishSnapshot | `publishing/publishDocumentBuilder.ts`, `snapshotChannel.ts` | PublishSnapshotはGMの全Documentを別窓へ渡す内部envelope。PublishDocumentはaudience抽出後のデータで、両者を同じ公開安全性とはみなさない |

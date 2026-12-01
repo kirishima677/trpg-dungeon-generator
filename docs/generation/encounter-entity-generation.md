@@ -553,3 +553,7 @@ algorithm just to produce this report.
 Memory maxRSS is a cumulative process maximum converted from KiB to bytes, not an
 isolated per-case or per-subphase peak. Heap deltas include GC and can be negative.
 The observed cumulative process maximum was 501.75 MiB. No per-subphase peak-memory claim is made.
+
+## Phase 3.5-04: independent Validator structure
+
+The public validation entry points remain unchanged. Internal modules now separate envelope/index checks, Encounter references, shared Entity conditions, required/Encounter/optional origins, room decisions, entry coverage, and the existing final recomputation. Existing first errors, diagnostic order, Work tick order, limits and cancellation are preserved. Search/generator predicates were not moved into shared validation helpers. See the [ordered validation guide](../architecture/generation/ordered-validation.md), [ADR-0020](../adr/0020-ordered-independent-validation.md), and the [before/after record](../audits/phase-3.5/domain-refactor-results.md).

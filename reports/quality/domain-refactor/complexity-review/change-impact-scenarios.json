@@ -1,0 +1,400 @@
+{
+  "schemaVersion": 1,
+  "refs": {
+    "before": "e1622cd7cf601ed3c7c941ad4ee30a86fdf403b5",
+    "prHeadAtStart": "315a4f4079270cb17547b67096c4c696f5e094f2",
+    "master": "e1622cd7cf601ed3c7c941ad4ee30a86fdf403b5",
+    "mergeBase": "e1622cd7cf601ed3c7c941ad4ee30a86fdf403b5",
+    "pr": {
+      "number": 42,
+      "url": "https://github.com/kirishima677/trpg-dungeon-generator/pull/42",
+      "state": "open",
+      "merged": false
+    },
+    "beforeReason": "Phase 3.5-04 base and current PR merge-base; src, tests and tooling read as immutable Git blobs",
+    "afterReason": "Actual PR head at review start; review-only commits do not change evaluated code"
+  },
+  "definition": "Required files are the concrete review envelope chosen for each scenario. Full file LOC is an upper envelope for reading those files, not function LOC, tokens, cognition or elapsed time. All edits hypothetical; source/tests are unchanged. S2 entire-system cost unknown.",
+  "scenarios": [
+    {
+      "id": "S1",
+      "task": "既存設定を使う床面積の必要条件をPreflightへ追加",
+      "beforeSource": [
+        "src/model/generation/preflight.ts",
+        "src/model/generation/profile.ts",
+        "src/model/generation/snapshot.ts"
+      ],
+      "afterSource": [
+        "src/model/generation/preflight.ts",
+        "src/model/generation/preflight/constraints.ts",
+        "src/model/generation/preflight/rooms.ts",
+        "src/model/generation/preflight/types.ts",
+        "src/model/generation/preflight/diagnostics.ts",
+        "src/model/generation/profile.ts",
+        "src/model/generation/snapshot.ts"
+      ],
+      "beforeEdit": [
+        "src/model/generation/preflight.ts"
+      ],
+      "afterEdit": [
+        "src/model/generation/preflight/constraints.ts"
+      ],
+      "beforeSymbols": [
+        "preflightGeneration"
+      ],
+      "afterSymbols": [
+        "checkRoomArea"
+      ],
+      "types": [
+        "GenerationInputSnapshot",
+        "EffectiveGenerationSettings",
+        "PreflightRooms",
+        "GenerationDiagnostic"
+      ],
+      "tests": [
+        "tests/generationPreflight.test.ts",
+        "tests/generationRecipe.test.ts",
+        "tests/domainRefactorCharacterization.test.ts"
+      ],
+      "invariants": "必要条件のみ、候補/診断順、凍結、Recipe、全Golden。新仕様の診断差は別承認が必要",
+      "additional": "Graph/Composition側で同じ条件が既に保証されているか、UIでの診断表示。独立Validatorへpredicateを共有しない",
+      "beforeDocuments": [
+        "docs/architecture/change-guide.md",
+        "docs/architecture/generation/algorithms.md",
+        "docs/adr/0006-independent-validators.md"
+      ],
+      "beforeMeasures": {
+        "reviewFiles": 3,
+        "reviewSourcePhysicalLOC": 1522,
+        "editFilesLowerBound": 1,
+        "editSymbolsLowerBound": 1,
+        "documents": 3,
+        "documentPhysicalLOC": 206,
+        "reviewFunctionsEnvelope": 96
+      },
+      "afterDocuments": [
+        "docs/architecture/change-guide.md",
+        "docs/architecture/generation/algorithms.md",
+        "docs/adr/0006-independent-validators.md",
+        "docs/architecture/generation/ordered-validation.md",
+        "docs/adr/0020-ordered-independent-validation.md"
+      ],
+      "afterMeasures": {
+        "reviewFiles": 7,
+        "reviewSourcePhysicalLOC": 1379,
+        "editFilesLowerBound": 1,
+        "editSymbolsLowerBound": 1,
+        "documents": 5,
+        "documentPhysicalLOC": 376,
+        "reviewFunctionsEnvelope": 84
+      },
+      "countsAre": "scoped minimum review file envelope and lower bound edit estimates, not an experiment or exhaustive full-system impact"
+    },
+    {
+      "id": "S2",
+      "task": "ContentKind追加時の材料候補・設定・由来の漏れを確認",
+      "beforeSource": [
+        "src/model/content.ts",
+        "src/model/entity.ts",
+        "src/model/roomThemeResolver.ts",
+        "src/model/generation/profile.ts",
+        "src/model/generation/preflight.ts",
+        "src/model/generation/encounters/types.ts",
+        "src/model/generation/encounters/validation.ts"
+      ],
+      "afterSource": [
+        "src/model/content.ts",
+        "src/model/entity.ts",
+        "src/model/roomThemeResolver.ts",
+        "src/model/generation/profile.ts",
+        "src/model/generation/preflight.ts",
+        "src/model/generation/preflight/materials.ts",
+        "src/model/generation/preflight/types.ts",
+        "src/model/generation/encounters/types.ts",
+        "src/model/generation/encounters/validation.ts",
+        "src/model/generation/encounters/validation/entities.ts",
+        "src/model/generation/encounters/validation/origins.ts",
+        "src/model/generation/encounters/validation/decisions.ts"
+      ],
+      "beforeEdit": [
+        "src/model/content.ts"
+      ],
+      "afterEdit": [
+        "src/model/content.ts",
+        "src/model/generation/preflight/materials.ts"
+      ],
+      "beforeSymbols": [
+        "CONTENT_KINDS",
+        "CONTENT_LABELS"
+      ],
+      "afterSymbols": [
+        "CONTENT_KINDS",
+        "CONTENT_LABELS",
+        "resolveRoomMaterials"
+      ],
+      "types": [
+        "ContentKind",
+        "ContentDefinition",
+        "PlannedEntityOrigin",
+        "GenerationRoomMaterials",
+        "EffectiveGenerationSettings"
+      ],
+      "tests": [
+        "tests/contentLibrary.test.ts",
+        "tests/generationPreflight.test.ts",
+        "tests/encounterGenerationValidation.test.ts",
+        "tests/domainRefactorCharacterization.test.ts"
+      ],
+      "invariants": "有限kind網羅、候補の順序、必須/任意、旧JSON、公開情報、Schema/versionの明示判断",
+      "additional": "実際の全実装変更数は未評価。Profile/ResolverはCONTENT_KINDSを列挙するため編集必須とは数えず確認対象。Content/Theme/Encounter UI、Import/Export/出版の全kind参照を追加調査。表は最低限の編集候補で、Afterでは有限Record追加が必要",
+      "beforeDocuments": [
+        "docs/architecture/change-guide.md",
+        "docs/architecture/generation/algorithms.md",
+        "docs/adr/0006-independent-validators.md"
+      ],
+      "beforeMeasures": {
+        "reviewFiles": 7,
+        "reviewSourcePhysicalLOC": 2488,
+        "editFilesLowerBound": 1,
+        "editSymbolsLowerBound": 2,
+        "documents": 3,
+        "documentPhysicalLOC": 206,
+        "reviewFunctionsEnvelope": 153
+      },
+      "afterDocuments": [
+        "docs/architecture/change-guide.md",
+        "docs/architecture/generation/algorithms.md",
+        "docs/adr/0006-independent-validators.md",
+        "docs/architecture/generation/ordered-validation.md",
+        "docs/adr/0020-ordered-independent-validation.md"
+      ],
+      "afterMeasures": {
+        "reviewFiles": 12,
+        "reviewSourcePhysicalLOC": 1967,
+        "editFilesLowerBound": 2,
+        "editSymbolsLowerBound": 3,
+        "documents": 5,
+        "documentPhysicalLOC": 376,
+        "reviewFunctionsEnvelope": 114
+      },
+      "countsAre": "scoped minimum review file envelope and lower bound edit estimates, not an experiment or exhaustive full-system impact"
+    },
+    {
+      "id": "S3",
+      "task": "必須Room Content由来の整合性検査を変更",
+      "beforeSource": [
+        "src/model/generation/encounters/validation.ts",
+        "src/model/generation/encounters/model.ts",
+        "src/model/generation/encounters/types.ts",
+        "src/model/entity.ts"
+      ],
+      "afterSource": [
+        "src/model/generation/encounters/validation.ts",
+        "src/model/generation/encounters/validation/entities.ts",
+        "src/model/generation/encounters/validation/origins.ts",
+        "src/model/generation/encounters/validation/state.ts",
+        "src/model/generation/encounters/model.ts",
+        "src/model/generation/encounters/types.ts",
+        "src/model/entity.ts"
+      ],
+      "beforeEdit": [
+        "src/model/generation/encounters/validation.ts"
+      ],
+      "afterEdit": [
+        "src/model/generation/encounters/validation/origins.ts"
+      ],
+      "beforeSymbols": [
+        "validateEncounterEntitiesUsingModel"
+      ],
+      "afterSymbols": [
+        "checkRequiredOrigin"
+      ],
+      "types": [
+        "PlannedEntityOrigin",
+        "GenerationRoomContext",
+        "RequiredContentEntry",
+        "EntityChecks"
+      ],
+      "tests": [
+        "tests/encounterGenerationValidation.test.ts",
+        "tests/encounterGenerationOracle.test.ts",
+        "tests/domainRefactorCharacterization.test.ts"
+      ],
+      "invariants": "requiredとoptionalの独立、最初のError、originKeys一意性、Work/tick、quantity/公開条件",
+      "additional": "checkRoomDecisionsの必須存在確認とGeneratorが作るOrigin。判定実装は共有せず契約とテストで対応させる",
+      "beforeDocuments": [
+        "docs/architecture/change-guide.md",
+        "docs/architecture/generation/algorithms.md",
+        "docs/adr/0006-independent-validators.md"
+      ],
+      "beforeMeasures": {
+        "reviewFiles": 4,
+        "reviewSourcePhysicalLOC": 1201,
+        "editFilesLowerBound": 1,
+        "editSymbolsLowerBound": 1,
+        "documents": 3,
+        "documentPhysicalLOC": 206,
+        "reviewFunctionsEnvelope": 65
+      },
+      "afterDocuments": [
+        "docs/architecture/change-guide.md",
+        "docs/architecture/generation/algorithms.md",
+        "docs/adr/0006-independent-validators.md",
+        "docs/architecture/generation/ordered-validation.md",
+        "docs/adr/0020-ordered-independent-validation.md"
+      ],
+      "afterMeasures": {
+        "reviewFiles": 7,
+        "reviewSourcePhysicalLOC": 1027,
+        "editFilesLowerBound": 1,
+        "editSymbolsLowerBound": 1,
+        "documents": 5,
+        "documentPhysicalLOC": 376,
+        "reviewFunctionsEnvelope": 62
+      },
+      "countsAre": "scoped minimum review file envelope and lower bound edit estimates, not an experiment or exhaustive full-system impact"
+    },
+    {
+      "id": "S4",
+      "task": "EntityのcontentDefinitionIdとkindの参照整合性検査を変更",
+      "beforeSource": [
+        "src/model/generation/encounters/validation.ts",
+        "src/model/generation/encounters/model.ts",
+        "src/model/generation/encounters/types.ts",
+        "src/model/entity.ts",
+        "src/model/content.ts"
+      ],
+      "afterSource": [
+        "src/model/generation/encounters/validation.ts",
+        "src/model/generation/encounters/validation/entities.ts",
+        "src/model/generation/encounters/validation/envelope.ts",
+        "src/model/generation/encounters/validation/state.ts",
+        "src/model/generation/encounters/model.ts",
+        "src/model/generation/encounters/types.ts",
+        "src/model/entity.ts",
+        "src/model/content.ts"
+      ],
+      "beforeEdit": [
+        "src/model/generation/encounters/validation.ts"
+      ],
+      "afterEdit": [
+        "src/model/generation/encounters/validation/entities.ts"
+      ],
+      "beforeSymbols": [
+        "validateEncounterEntitiesUsingModel"
+      ],
+      "afterSymbols": [
+        "checkEntities"
+      ],
+      "types": [
+        "EncounterModel",
+        "PlanIndexes",
+        "PlannedEntity",
+        "ContentDefinition"
+      ],
+      "tests": [
+        "tests/encounterGenerationValidation.test.ts",
+        "tests/encounterGenerationOracle.test.ts",
+        "tests/domainRefactorCharacterization.test.ts"
+      ],
+      "invariants": "未知PlanのRuntime拒否、catalogに存在するID、kind整合性、bytes/Work、最初のError",
+      "additional": "ModelのentityCompatible集合を作る規則、Schema/Assembly/公開Projection。TS型だけで未知JSONの妥当性を仮定しない",
+      "beforeDocuments": [
+        "docs/architecture/change-guide.md",
+        "docs/architecture/generation/algorithms.md",
+        "docs/adr/0006-independent-validators.md"
+      ],
+      "beforeMeasures": {
+        "reviewFiles": 5,
+        "reviewSourcePhysicalLOC": 1287,
+        "editFilesLowerBound": 1,
+        "editSymbolsLowerBound": 1,
+        "documents": 3,
+        "documentPhysicalLOC": 206,
+        "reviewFunctionsEnvelope": 77
+      },
+      "afterDocuments": [
+        "docs/architecture/change-guide.md",
+        "docs/architecture/generation/algorithms.md",
+        "docs/adr/0006-independent-validators.md",
+        "docs/architecture/generation/ordered-validation.md",
+        "docs/adr/0020-ordered-independent-validation.md"
+      ],
+      "afterMeasures": {
+        "reviewFiles": 8,
+        "reviewSourcePhysicalLOC": 1025,
+        "editFilesLowerBound": 1,
+        "editSymbolsLowerBound": 1,
+        "documents": 5,
+        "documentPhysicalLOC": 376,
+        "reviewFunctionsEnvelope": 71
+      },
+      "countsAre": "scoped minimum review file envelope and lower bound edit estimates, not an experiment or exhaustive full-system impact"
+    },
+    {
+      "id": "S5",
+      "task": "既存Preflight診断のcategory決定規則を変更",
+      "beforeSource": [
+        "src/model/generation/preflight.ts"
+      ],
+      "afterSource": [
+        "src/model/generation/preflight.ts",
+        "src/model/generation/preflight/diagnostics.ts",
+        "src/model/generation/preflight/types.ts"
+      ],
+      "beforeEdit": [
+        "src/model/generation/preflight.ts"
+      ],
+      "afterEdit": [
+        "src/model/generation/preflight/diagnostics.ts"
+      ],
+      "beforeSymbols": [
+        "preflightGeneration/report"
+      ],
+      "afterSymbols": [
+        "createPreflightReporter/report"
+      ],
+      "types": [
+        "GenerationDiagnostic",
+        "Feasibility"
+      ],
+      "tests": [
+        "tests/generationPreflight.test.ts",
+        "tests/domainRefactorCharacterization.test.ts"
+      ],
+      "invariants": "code/severity/state/context/構築順/最終sort、全Golden。診断意味の変更は純refactorではない",
+      "additional": "Generator UIとReport表示のcategory使用。旧実装にもreport局所関数があり、その関数自体の複雑度改善とは評価しない",
+      "beforeDocuments": [
+        "docs/architecture/change-guide.md",
+        "docs/architecture/generation/algorithms.md",
+        "docs/adr/0006-independent-validators.md"
+      ],
+      "beforeMeasures": {
+        "reviewFiles": 1,
+        "reviewSourcePhysicalLOC": 619,
+        "editFilesLowerBound": 1,
+        "editSymbolsLowerBound": 1,
+        "documents": 3,
+        "documentPhysicalLOC": 206,
+        "reviewFunctionsEnvelope": 46
+      },
+      "afterDocuments": [
+        "docs/architecture/change-guide.md",
+        "docs/architecture/generation/algorithms.md",
+        "docs/adr/0006-independent-validators.md",
+        "docs/architecture/generation/ordered-validation.md",
+        "docs/adr/0020-ordered-independent-validation.md"
+      ],
+      "afterMeasures": {
+        "reviewFiles": 3,
+        "reviewSourcePhysicalLOC": 146,
+        "editFilesLowerBound": 1,
+        "editSymbolsLowerBound": 1,
+        "documents": 5,
+        "documentPhysicalLOC": 376,
+        "reviewFunctionsEnvelope": 8
+      },
+      "countsAre": "scoped minimum review file envelope and lower bound edit estimates, not an experiment or exhaustive full-system impact"
+    }
+  ]
+}

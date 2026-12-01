@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "evaluatedCodeRef": "315a4f4079270cb17547b67096c4c696f5e094f2",
+  "checks": {
+    "distribution_and_lineage": "passed",
+    "threshold_all_120_rows": "passed",
+    "tool_config_and_coverage_tree": "passed",
+    "scenario_paths": "passed",
+    "protected_product_test_tool_baseline_paths": "unchanged",
+    "fresh_after_metrics_equal_cached": "5763 measurements match",
+    "fresh_before_old_bodies_equal_cached": "89 measurements match",
+    "git_diff_check": "passed"
+  },
+  "reviewOnly": true,
+  "fast": {
+    "command": "npm run quality:fast",
+    "status": "passed",
+    "elapsedMs": 42700,
+    "measuredCommit": "315a4f4079270cb17547b67096c4c696f5e094f2",
+    "configurationFingerprint": "2c0a42fb54e18a8babfa1f4a20cac1a696b061406af2a26d1306923414e7a3c1",
+    "mandatoryTools": [
+      "source-typecheck",
+      "typescript",
+      "oxlint",
+      "eslint",
+      "architecture",
+      "runtime-dependencies",
+      "quality-unit-tests",
+      "quality-fixtures",
+      "tests"
+    ],
+    "newFindings": 0
+  },
+  "gate": {
+    "command": "npm run quality:gate",
+    "status": "passed",
+    "elapsedMs": 94260,
+    "measuredCommit": "315a4f4079270cb17547b67096c4c696f5e094f2",
+    "configurationFingerprint": "2c0a42fb54e18a8babfa1f4a20cac1a696b061406af2a26d1306923414e7a3c1",
+    "mandatoryTools": [
+      "source-typecheck",
+      "typescript",
+      "oxlint",
+      "eslint",
+      "architecture",
+      "runtime-dependencies",
+      "quality-unit-tests",
+      "quality-fixtures",
+      "tests",
+      "compatibility",
+      "determinism",
+      "build",
+      "e2e",
+      "markdownlint",
+      "documents"
+    ],
+    "newFindings": 0
+  },
+  "docsCheck": {
+    "command": "npm run docs:check",
+    "status": "passed",
+    "scope": "current analysis documents; final link/format recheck before commit"
+  },
+  "golden": {
+    "schemaVersion": 1,
+    "commit": "315a4f4079270cb17547b67096c4c696f5e094f2",
+    "measuredAt": "2026-12-01T00:32:29.975Z",
+    "toolVersions": {
+      "node": "v26.13.1",
+      "typescript": "6.0.3",
+      "method": "codebase-audit-v1"
+    },
+    "source": "independent execution of the verified working product and fixtures against captured deterministic hashes",
+    "expectedFingerprint": "9f33e72f5db513db41499e2ee15f64f25fdc3dad337f74a2d9d8449522fcf871",
+    "actualFingerprint": "9f33e72f5db513db41499e2ee15f64f25fdc3dad337f74a2d9d8449522fcf871",
+    "equal": true,
+    "differences": []
+  },
+  "counts": {
+    "nodeTests": 1323,
+    "e2e": 7,
+    "qualityUnit": 11,
+    "toolFixtures": 12,
+    "compatibilitySubset": 129,
+    "golden": 105
+  },
+  "changesAllowed": [
+    "docs/**",
+    "reports/quality/domain-refactor/complexity-review/**"
+  ],
+  "noProductTestsBaselineGoldenConfigChange": true
+}

@@ -297,3 +297,7 @@ Theme／Profile／Requestから部屋とPieceを固定ストリームで重み�
 大ケースはProfile一覧約24ms、保存1ms未満、整合読み取り約7ms、Snapshot正規化約32ms、canonical約10ms、SHA-256約1ms未満、Catalog約0.2ms、事前検証約0.45秒、Recipe出力約55ms、読み込み約68ms。
 時間は環境に依存する観測値で、CIの閾値には使わない。
 現段階で圧縮・差分Snapshot・Content Addressable Storageは追加しない。最大規模でのUI応答性やWorker化は、後続の正式生成UIで実測して判断する。
+
+## Phase 3.5-04: 内部の責務分離
+
+`preflightGeneration`と既存のtype import入口を維持したまま、材料・部屋候補・隣接/Graph/床面積・勢力/Encounter・診断を内部moduleへ分けました。Profile/Recipeの形式、Default/Validation順、候補順、診断codeと順序、0重みと必須Contentの意味は変更していません。実装を読む場合は[順序付き検証ガイド](../architecture/generation/ordered-validation.md)と[ADR-0020](../adr/0020-ordered-independent-validation.md)を参照してください。

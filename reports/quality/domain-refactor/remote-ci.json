@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-01",
+  "repository": "kirishima677/trpg-dungeon-generator",
+  "runId": 46536823368,
+  "headSha": "4a9860110885f0120c1c675e43ef74f6156faad9",
+  "url": "https://github.com/kirishima677/trpg-dungeon-generator/actions/runs/46536823368",
+  "event": "push",
+  "jobs": [
+    {
+      "id": 142264844662,
+      "name": "Quality docs",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142264844851,
+      "name": "Quality regression",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142264844907,
+      "name": "Quality build",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142264844974,
+      "name": "Quality code",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142264844977,
+      "name": "Quality browser",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142264845088,
+      "name": "Quality tests",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142266202269,
+      "name": "Quality Gate",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "note": "Full six-group CI and aggregate Quality Gate succeeded for the complete code, tests, architecture documents and measured reports. A later documentation-only commit records this evidence; latest-head check must also be verified."
+}

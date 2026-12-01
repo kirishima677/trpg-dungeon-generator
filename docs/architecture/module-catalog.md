@@ -473,3 +473,16 @@ Phase 3.5-02で追加した`scripts/quality`はTool実行・正規化・比較�
 | Presentation | PersistenceNoticeとSavedDungeonPreview、MenuBar/Markdownの再読込・退避、useDungeonChangesとbeforeunload | dungeonSaveUi / e2e persistence |
 
 [契約と依存方向](document-persistence.md)に従い、DomainやWorkerへ永続化実装を追加しません。
+
+## Phase 3.5-04のDomain内部構造
+
+数量は[Before/After](../audits/phase-3.5/domain-refactor-results.md)へ分離し、上の旧監査数値を上書きしません。
+
+| Module | 現行責務・入口 | 検証 |
+|---|---|---|
+| Generation preflight facade | `preflightGeneration`と互換type export、段階の順序と最終凍結 | generationPreflight / generationRecipe / Characterization |
+| preflight内部module | 材料、部屋候補、重み参照、必要条件、Faction/Encounter候補、診断 | 20ケースの全出力・順序・参照・入力不変、105 Golden |
+| Encounter validation facade | 既存public validation、サイズ/正規化、順序付き検査と最終再計算 | 既存不正Plan/独立Oracle、公開Validator |
+| validation内部module | 索引、Encounter、Entity、Origin、抽選、Entry網羅性。検索側へ新しい共通判定を提供しない | 30ケースの最初のError・全Work・予算/中断/サイズ |
+
+まず[検証の読解順序](generation/ordered-validation.md)を読み、対象の責務だけへ進んでください。巨大な全Domain Contextや汎用Base Classは追加していません。

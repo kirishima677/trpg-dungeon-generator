@@ -26,3 +26,7 @@
 テスト名は`tests/`内の`.test.ts`ファイルです。各段階の成功は次段階の解の存在を保証しません。特にGraphは論理構造、Placementは物理配置の適格性、Corridorは確定経路を別々に評価します。
 
 関連: [Architecture索引](../README.md) / [固定Seed基準](../../../reports/audit/generation-baseline.json)。計算量の一般論は実測の成功保証ではありません。
+
+## Phase 3.5-04の事前検証・Validator内部構造
+
+[順序を保つ検証の読解順序](ordered-validation.md)に、公開facade、内部moduleの責務、型の絞り込み、Work/診断/候補順、Characterizationと独立Validatorの境界をまとめています。Algorithm・Stageの入力/出力・Random/Retry/Workは変更していません。
