@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "method": "Manual own-location review using original-TS Istanbul branchMap; no file-rate to function-rate apportionment",
+  "gaps": [
+    {
+      "path": "src/application/generation/assemblyReport.ts",
+      "branchId": "2",
+      "interpretation": "budget-exceeded assembly result remains unobserved through public generation entry; equivalent old status branch also unobserved",
+      "classification": "Existing test gap; follow up if editing assembly budget contracts",
+      "counts": [
+        0,
+        2
+      ],
+      "location": {
+        "loc": {
+          "start": {
+            "line": 19,
+            "column": 12
+          },
+          "end": {
+            "line": 21,
+            "column": 33
+          }
+        },
+        "type": "cond-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 20,
+              "column": 14
+            },
+            "end": {
+              "line": 20,
+              "column": 31
+            }
+          },
+          {
+            "start": {
+              "line": 21,
+              "column": 14
+            },
+            "end": {
+              "line": 21,
+              "column": 33
+            }
+          }
+        ],
+        "line": 19
+      }
+    },
+    {
+      "path": "src/application/generation/assemblyReport.ts",
+      "branchId": "6",
+      "interpretation": "inner assembled.success branch is unreachable when outer assemblyStatus is non-success under current mapping; retained from original expression",
+      "classification": "Existing defensive/redundant path; not removed to game coverage/CC",
+      "counts": [
+        0,
+        3
+      ],
+      "location": {
+        "loc": {
+          "start": {
+            "line": 38,
+            "column": 10
+          },
+          "end": {
+            "line": 40,
+            "column": 52
+          }
+        },
+        "type": "cond-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 39,
+              "column": 12
+            },
+            "end": {
+              "line": 39,
+              "column": 14
+            }
+          },
+          {
+            "start": {
+              "line": 40,
+              "column": 12
+            },
+            "end": {
+              "line": 40,
+              "column": 52
+            }
+          }
+        ],
+        "line": 38
+      }
+    },
+    {
+      "path": "src/repository/mainEditorSnapshot.ts",
+      "branchId": "4",
+      "interpretation": "final empty entities fallback is unobserved; old normalizer has the same missing fallback path",
+      "classification": "Existing test gap; legacy-create input deserves targeted case on future adapter policy change",
+      "counts": [
+        35,
+        3,
+        0
+      ],
+      "location": {
+        "loc": {
+          "start": {
+            "line": 15,
+            "column": 22
+          },
+          "end": {
+            "line": 15,
+            "column": 62
+          }
+        },
+        "type": "binary-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 15,
+              "column": 22
+            },
+            "end": {
+              "line": 15,
+              "column": 38
+            }
+          },
+          {
+            "start": {
+              "line": 15,
+              "column": 40
+            },
+            "end": {
+              "line": 15,
+              "column": 58
+            }
+          },
+          {
+            "start": {
+              "line": 15,
+              "column": 60
+            },
+            "end": {
+              "line": 15,
+              "column": 62
+            }
+          }
+        ],
+        "line": 15
+      }
+    }
+  ],
+  "automaticHighCCBranchJoin": false,
+  "note": "AUDIT-002-F1 unchanged and open; its modified Plan reachability is not inferred from unrelated coverage increases"
+}

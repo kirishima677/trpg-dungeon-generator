@@ -30,3 +30,5 @@ Artifactはcommit/group別、14日保存です。RawとHTMLはignored cacheへ�
 既存disabled ruleset（`28089646`）は変更していません。今回の新規規則には必須Status Checkだけを含め、現行branchのcheckが存在する前に有効化してマージを妨げることを避けました。check名・発行元を変更する場合は、所有者がSettings → Rules → Rulesetsで実checkとの対応を確認して更新します。他のprotectionとの重複も確認してください。
 
 集約Jobは各groupの失敗・skip・取消を成功扱いしません。意図的な失敗PRの提出やマージ操作は行っておらず、実際の失敗PRでのUI確認は未実施です。リモート実行結果・Artifact・規則の機械可読記録は[remote manifest](../../../reports/quality/manifests/remote-ci.json)、実装全体は[実行記録](../../audits/phase-3.5/quality-02/README.md)を参照してください。
+
+Phase 3.5-05の`codex/refactor-application-and-repository`もpush対象へ追加し、PR作成前に同じ6群とQuality Gateを実行する。Required Check・実行権限・ToolのFail基準は変更しない。

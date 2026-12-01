@@ -42,3 +42,5 @@ Phase 3.5-02では`analyze:coverage`で、元TS/TSXをIstanbulでinstrumentし�
 コード: [package.json](../../package.json)、[playwright config](../../playwright.config.ts)、[fixtures](../../tests/fixtures)、[baseline runner](../../scripts/audit/baseline.ts)、[独立oracle例](../../tests/corridorGenerationOracle.test.ts)。
 
 関連: [Architecture索引](README.md) / [制約](../audits/phase-3.5/limitations.md)。
+
+Phase 3.5-05はapplicationRefactorCharacterizationの2テストでRepository10/Application6ケースを変更前へ比較する。applicationOwnershipの1テストは隔離したreadonly正負fixtureをcompileし、許可されたReader/Writerと6つの禁止Mutationを確認する。Fixtureの意図的な型エラーは通常の全体型/Lint対象へ混入させない。Quality Unitはcomplexity.test.mjsの8ケースも実行し、分位境界・基礎値・scope分離・取得不能・座標衝突を確認する。ケース数とテスト数を混同しない。

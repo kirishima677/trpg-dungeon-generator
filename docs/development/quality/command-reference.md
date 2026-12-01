@@ -54,3 +54,13 @@ Phase 3.5-01の`audit:codebase`/`audit:baseline`/`audit:generation`/`audit:compa
 | `audit:verify` | Phase 3.5-01の固定基準と保護対象差分の検査を維持。今回の意図したlock/型設定変更も差として報告する | 現行文書の必須検証はdocs:check |
 
 旧履歴検証の差分を消すために過去Baselineや期待値を書き換えません。
+
+## 複雑度の補助集計と比較
+
+`analyze:complexity`の`tools/complexity.json`は既存のcyclomatic / cognitiveAboveZeroを保ち、lineとcolumn、scope別summaryを追加する。Production/Application/Repository/Generator/Test/Toolingを分け、Function数、CC総和、Adjusted、分布、nearest-rank順位・分位点、strict >15の件数/割合を記録する。Cognitiveは正値母集団のみで全関数統計はnull。`filesWithFunctions`は解析対象全file数ではない。
+
+`quality:compare -- --before <quality-report.json> --after <quality-report.json>`は既存comparison.jsonに加え、complexity-comparison.jsonを出力する。両reportが同じTool/config/scopeでcomplexityを持つ場合だけ比較し、取得不能/不一致はnot-evaluated。Sourceの分岐総量と基礎値、p95境界以下の数、原因調査のtriggerを併記する。Triggerを新たなgate失敗条件にはしない。
+
+既存の古いmetricsにも同じ補助計算を適用できる。新規設備は[scripts/quality/complexityMetrics.ts](../../../scripts/quality/complexityMetrics.ts)、[正負・境界fixture](../../../scripts/quality/complexity.test.mjs)。Nodeは既存指定の26系を使い、ToolingのTypeScriptはNodeの型除去で読み込む。製品のruntime依存・build工程は増やさない。
+
+Functionの意味的Lineage、完全なcall graph、Cognitiveの0関数、関数別Coverageの按分、状態/順序の意味保証は自動化していない。必要な場合は[分析Skill](../../../.agents/skills/complexity-change-analysis/SKILL.md)の段階的手順でGit/AST/契約/Testを確認する。

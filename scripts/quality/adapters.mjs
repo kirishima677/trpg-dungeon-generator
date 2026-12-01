@@ -1,3 +1,4 @@
+import { complexityMetricOutput } from './complexityMetrics.ts';
 import { layerOf } from '../../tools/quality/configs/layers.mjs';
 import ts from 'typescript';
 import { workerEdges } from './worker-edges.mjs';
@@ -52,6 +53,7 @@ export function compiler(project = 'tsconfig.quality.json', id = 'typescript') {
       : statusOf(r, rows.length ? [0, 2] : [0]),
   });
 }
+/** @returns {unknown} Tool output is normalized by the runner. */
 export function eslint(metrics = false) {
   const paths = filesFor(/\.(?:tsx?|[cm]?js)$/);
   const id = metrics ? 'complexity' : 'eslint';
@@ -100,32 +102,13 @@ export function eslint(metrics = false) {
   const fatal = parsed.some(
     (f) => f.fatalErrorCount || f.messages.some((m) => !m.ruleId),
   );
-  const values = (rule) =>
-    findings
-      .filter((f) => f.ruleId === rule)
-      .map((f) => ({
-        path: f.path,
-        symbol: f.symbol,
-        line: f.line,
-        value: +(
-          f.message
-            .match(/complexity of (\d+)|from (\d+) to/)
-            ?.slice(1)
-            .find(Boolean) ?? NaN
-        ),
-      }));
   return result(r, {
     findings,
     mode: metrics ? 'advisory' : 'mandatory',
     version: version(metrics ? 'eslint-plugin-sonarjs' : 'eslint'),
     status: fatal ? 'configuration-error' : statusOf(r, [0, 1]),
     metrics: metrics
-      ? {
-          cyclomatic: values('complexity'),
-          cognitiveAboveZero: values('sonarjs/cognitive-complexity'),
-          cognitiveThreshold: 0,
-          cognitiveAllFunctionMean: null,
-        }
+      ? complexityMetricOutput(findings)
       : {
           files: parsed.length,
           errors: findings.filter((f) => f.gate === 'mandatory').length,

@@ -33,6 +33,12 @@ AUDIT-008の未使用候補は評価したが、削除効果・旧案内/APIの�
 | ID / 状態 | 根拠・影響 | 後続 |
 |---|---|---|
 | AUDIT-002-F1 / Open / Medium / Confirmed | drawの4つの拒否ifやEntry欠落/Skip理由の一部が未到達。旧実装にもある検証gap。矛盾Characterizationが前段で拒否されるため、後段検査の検証になっていない | 3.5-07。対象の拒否へ到達する改変Planとfirst-error/tickを検討 |
-| AUDIT-002-F2 / Open / Low / Confirmed contract limitation | 抽出helperのphase順とmutable Map/Setの前提を型/内部import Ruleでは強制しない。元のlocal順序依存がfileを跨ぐ費用 | 3.5-05/07。readonly入力/限定bundle/内部境界の必要性を評価。新たなRuntime拒否やgeneric化を先行しない |
+| AUDIT-002-F2 / Partially Addressed / Low / Confirmed contract limitation | 抽出helperのphase順とmutable Map/Setの前提を型/内部import Ruleでは強制しない。元のlocal順序依存がfileを跨ぐ費用 | 3.5-05/07。readonly入力/限定bundle/内部境界の必要性を評価。新たなRuntime拒否やgeneric化を先行しない |
 
 新規の確認済み製品不具合やマージ前の製品修正必須事項は確認されなかった。実装には別途承認が必要。[判定根拠と残存リスク](domain-refactor-review/merge-assessment.md)を参照。
+
+### Phase 3.5-05の所有権・保存境界評価
+
+[実装・前後比較](application-refactor/results.md)と[ADR-0021](../../adr/0021-readonly-state-ownership.md)でF2の読取権限を局所改善した。完了Map/SetはReadonlyMap/ReadonlySet、producerのWriter bundleだけmutable、Session metadataはreadonly。正例と6つの負操作のコンパイルを検証した。phase順、Map値/generic draftの深い不変性、内部import統制は完全強制しておらず、F2はPartially Addressedで3.5-07へ残す。F1の拒否経路は今回変更せずOpenを維持する。
+
+AUDIT-001のCAS/DB v8/旧writer隔離/未保存編集保護は回帰対象として保持した。新たな確認済み製品不具合は今回見つかっていない。Library通知callbackがcommit後例外を伝える既存契約差は調査事項として記録し、一括仕様変更しない。Source Adjusted/Cognitiveは不変で、責務分離を条件数削減と呼ばない。新Tooling高CCと依存増加の説明を含め[判定B](application-refactor/merge-assessment.md)。品質/Golden Baseline変更なし。AUDIT-003/004/013/014は06、既存型59やF1/残るF2/設備候補は07で評価する。

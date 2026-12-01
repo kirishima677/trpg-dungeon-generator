@@ -1,3 +1,4 @@
+import { compareReportComplexity } from './complexityMetrics.ts';
 import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import {
@@ -65,6 +66,11 @@ async function add(fn) {
     );
   }
 }
+/** @returns {unknown} Raw command output is recorded by the runner. */
+function qualityUnitTests() {
+  return command('quality-unit-tests', ['node', '--test', 'scripts/quality/core.test.mjs', 'scripts/quality/complexity.test.mjs']);
+}
+
 const stages = {
   code: async () => {
     await add(() =>
@@ -75,13 +81,7 @@ const stages = {
     await add(() => eslint());
     await add(() => dependencies());
     await add(() => dependencies(true));
-    await add(() =>
-      command('quality-unit-tests', [
-        'node',
-        '--test',
-        'scripts/quality/core.test.mjs',
-      ]),
-    );
+    await add(qualityUnitTests);
     await add(() =>
       command('quality-fixtures', [
         'node',
@@ -299,6 +299,7 @@ if (mode === 'baseline') {
     timingEnvironmentEqual:
       JSON.stringify(a.environment) === JSON.stringify(b.environment),
   });
+  save('complexity-comparison.json', compareReportComplexity(a, b, comparable));
   console.log(JSON.stringify({ comparable }));
 } else {
   const one = {

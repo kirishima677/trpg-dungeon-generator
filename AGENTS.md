@@ -7,6 +7,7 @@ React/TypeScript/Viteのダンジョン制作・生成・出版ツールです�
 - Gitの状態・commit、仕様、変更対象Module、関連資料/ADR、代表テスト、既存Findingを確認する。
 - 他者の変更を上書きしない。既存の適切なcheckoutを優先する。
 - 古いレポートはcommit・Tool版・設定・対象変更を確認し、必要な個別分析だけ再実行する。
+- 関数/Module分割、所有権・順序変更、指標悪化は[Complexity Change Analysis](.agents/skills/complexity-change-analysis/SKILL.md)を参照し、通常比較→原因分析→独立評価の必要な深さだけ実施する。軽微な変更へ全量監査を要求しない。
 
 ## 不変条件
 

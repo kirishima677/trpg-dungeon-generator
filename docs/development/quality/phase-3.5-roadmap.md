@@ -8,7 +8,7 @@ Phase 3.5-02で品質基盤を先行する利用者の仕様に合わせた計�
 | 3.5-02 | 静的解析・CI・Coverage・ADR・文書 | 旧05の品質基盤部分を先行 | 検出fixture、正確な分母、失敗を隠さないgate、再実行手順 |
 | 3.5-03 | Lost Update独立修正 | 旧03のAUDIT-001 | [実装・検証記録](../../audits/phase-3.5/lost-update-results.md)。原子的CAS、未保存編集保護、Markdown/Apply分離の回帰 |
 | 3.5-04 | Domain・Generator整理 | 旧02 | [実装・前後比較](../../audits/phase-3.5/domain-refactor-results.md)。AUDIT-002を責務分離、008は個別評価を継続。診断順・Work・乱数・独立Validatorを維持 |
-| 3.5-05 | Application・Repository整理 | 旧03の責務整理部分 | 必要な境界だけ整理、保存/Assembly/互換性/rollback維持 |
+| 3.5-05 | Application・Repository整理 | 旧03の責務整理部分 | [実装・比較と判定B](../../audits/phase-3.5/application-refactor/results.md)。保存補完/会計/readonly権限、保存/互換性/rollback維持、F2部分対応 |
 | 3.5-06 | React・Store・Worker整理 | 旧04 | AUDIT-003/004/013/014、Window寿命と大規模実測、公開分離維持 |
 | 3.5-07 | Test・Fixture・Tooling整理 | 旧05の残り | 既存型/Lint負債の解消、不要候補の個別確認、Oracleの検出力維持 |
 | 3.5-08 | 全体回帰・定量比較 | 旧06 | 全Golden/互換性/公開/Worker、同条件品質・性能比較、未達開示 |
@@ -19,3 +19,5 @@ AUDIT-001は新Phase 3.5-03でDocument CAS、原子的transaction、別Window、
 後続工程では`quality:gate`、必要な個別解析、Before/After、関連ADR、Documentation Policyを使います。Generatorの意味が変わった差をrefactorとして隠さず、Coverageの率だけを上げるための無意味なテストや期待値の自動更新を行いません。
 
 Phase 3.5-04-Aは[複雑度・構造の独立評価](../../audits/phase-3.5/domain-refactor-review/complexity-review.md)と[判定Bの根拠](../../audits/phase-3.5/domain-refactor-review/merge-assessment.md)を追加しました。AUDIT-002-F1（未到達拒否経路）は3.5-07、F2（分散したphase契約）は3.5-05/07へ追跡します。追加リファクタリングはこの分析に含めません。
+
+Phase 3.5-05はF2のreadonly読取境界を部分対応した。phase順/内部importとF1は07で引き続き評価する。[Skillと計測設備](../../audits/phase-3.5/application-refactor/reproduction.md)は初期版で、全変更への全量監査や新しいfail条件にはしない。UI/Store/Workerは06のまま。

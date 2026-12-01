@@ -1,3 +1,4 @@
+import { buildAssemblyReport } from './assemblyReport';
 import type { GenerationRecipe } from "../../model/generation/recipe";
 import { buildGenerationContext } from "../../model/generation/context";
 import type {
@@ -137,66 +138,7 @@ export async function generateDungeonCandidate(
       clock: options.clock,
     });
   measured("assembly", phaseStart);
-  const report = structuredClone(result.report),
-    status: GenerationStatus =
-      assembled.status === "success"
-        ? "success"
-        : assembled.status === "cancelled"
-          ? "cancelled"
-          : assembled.status === "budget-exceeded"
-            ? "budget-exceeded"
-            : "validation-failed";
-  report.status = status;
-  const assemblyStatus =
-    assembled.status === "success" ||
-    assembled.failedStage === "document-validation"
-      ? "success"
-      : status;
-  report.stages.push({
-    stage: "document-assembly",
-    attemptPath: { ...result.plan.selectedAttempts },
-    inputIdentity: result.plan.recipeIdentity,
-    status: assemblyStatus,
-    allocatedWorkUnits: budget.limit - before,
-    consumedWorkUnits: assembled.phaseWork.assembly,
-    diagnosticCodes:
-      assemblyStatus === "success"
-        ? []
-        : assembled.status === "success"
-          ? []
-          : assembled.diagnostics.map((d) => d.code),
-    reusedCheckpoints: [],
-  });
-  if (
-    assembled.status === "success" ||
-    assembled.failedStage === "document-validation"
-  )
-    report.stages.push({
-      stage: "document-validation",
-      attemptPath: { ...result.plan.selectedAttempts },
-      inputIdentity: result.plan.recipeIdentity,
-      status,
-      allocatedWorkUnits: budget.limit - before - assembled.phaseWork.assembly,
-      consumedWorkUnits: assembled.phaseWork.validation,
-      diagnosticCodes:
-        assembled.status === "success"
-          ? []
-          : assembled.diagnostics.map((d) => d.code),
-      reusedCheckpoints: [],
-    });
-  report.budget = {
-    ...report.budget,
-    used: budget.used,
-    remaining: budget.remaining,
-    successfulAttempts:
-      report.budget.successfulAttempts +
-      (assemblyStatus === "success" ? assembled.phaseWork.assembly : 0) +
-      (status === "success" ? assembled.phaseWork.validation : 0),
-    failedAttempts:
-      report.budget.failedAttempts +
-      (assemblyStatus !== "success" ? assembled.phaseWork.assembly : 0) +
-      (status !== "success" ? assembled.phaseWork.validation : 0),
-  };
+  const { report, status } = buildAssemblyReport(result.report, result.plan, assembled, budget, before);
   if (assembled.status !== "success") {
     for (const d of assembled.diagnostics) {
       if (report.diagnostics.length >= 100) {

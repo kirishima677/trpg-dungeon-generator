@@ -716,3 +716,5 @@ Phase 3.5-04では、生成結果と既存契約を維持しながら、事前�
 - [公開入口と内部moduleの読解順序](docs/architecture/generation/ordered-validation.md)
 - [対象選定・変更前の振る舞い固定](docs/audits/phase-3.5/domain-refactor-plan.md)
 - [Before/After・回帰・既知の制約](docs/audits/phase-3.5/domain-refactor-results.md)
+
+Phase 3.5-05のApplication・Repository改善は[結果・定量比較](docs/audits/phase-3.5/application-refactor/results.md)、[状態所有権](docs/architecture/application-persistence.md)、[ADR-0021](docs/adr/0021-readonly-state-ownership.md)、[再現手順](docs/audits/phase-3.5/application-refactor/reproduction.md)を参照してください。保存のCAS/生成結果/公開境界を維持し、F2の読取権限を部分改善しました。

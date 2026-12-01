@@ -48,4 +48,6 @@
 
 Phase 3.5-04のAUDIT-002は、[対象選定とCharacterization](domain-refactor-plan.md)、[構造改善とBefore/After](domain-refactor-results.md)、[Finding対応状態](finding-status.md)へ記録しています。
 
-未マージPR #42のPhase 3.5-04-A評価は、[複雑度の独立分析](domain-refactor-review/complexity-review.md)、[変更課題比較](domain-refactor-review/change-impact-scenarios.md)、[マージ判定](domain-refactor-review/merge-assessment.md)、[再現手順](domain-refactor-review/reproduction.md)です。判定B、追加実装なし、最終判断は利用者が行います。
+マージ済みPR #42のPhase 3.5-04-A評価は、[複雑度の独立分析](domain-refactor-review/complexity-review.md)、[変更課題比較](domain-refactor-review/change-impact-scenarios.md)、[マージ判定](domain-refactor-review/merge-assessment.md)、[再現手順](domain-refactor-review/reproduction.md)です。判定B、追加実装なし、最終判断は利用者が行います。
+
+Phase 3.5-05は[計画](application-refactor/plan.md)、[実装と定量比較](application-refactor/results.md)、[仮想変更](application-refactor/change-impact.md)、[マージ評価B](application-refactor/merge-assessment.md)、[再現手順](application-refactor/reproduction.md)、[機械可読資料](../../../reports/quality/application-refactor/README.md)へ記録した。保存/会計境界とreadonly権限を改善し、AUDIT-002-F2は部分対応、F1は07で継続する。

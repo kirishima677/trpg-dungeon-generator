@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "refs": {
+    "before": "c3bf78078dca129234d25b0af7388d58b335d734",
+    "after": "98cf737b7433fd7db30992efff2d173c4829c156"
+  },
+  "changed": [
+    ".agents/skills/complexity-change-analysis/SKILL.md",
+    "AGENTS.md",
+    "docs/audits/phase-3.5/application-refactor/plan.md",
+    "package.json",
+    "scripts/quality/adapters.mjs",
+    "scripts/quality/complexity.test.mjs",
+    "scripts/quality/complexityMetrics.ts",
+    "scripts/quality/run.mjs",
+    "src/application/generation/assemblyReport.ts",
+    "src/application/generation/generationService.ts",
+    "src/application/persistence/editingSession.ts",
+    "src/model/generation/encounters/validation/decisions.ts",
+    "src/model/generation/encounters/validation/state.ts",
+    "src/repository/dungeonRepository.ts",
+    "src/repository/mainEditorSnapshot.ts",
+    "tests/applicationOwnership.test.ts",
+    "tests/applicationRefactorCharacterization.test.ts",
+    "tests/fixtures/applicationRefactorCases.ts",
+    "tests/fixtures/applicationRefactorCharacterization.ts",
+    "tools/quality/fixtures/readonly-contracts/negative.ts",
+    "tools/quality/fixtures/readonly-contracts/positive.ts"
+  ],
+  "protected": [
+    {
+      "path": "package-lock.json",
+      "changed": false
+    },
+    {
+      "path": "src/db/db.ts",
+      "changed": false
+    },
+    {
+      "path": "src/repository/dungeonPersistence.ts",
+      "changed": false
+    },
+    {
+      "path": "src/repository/definitionRepository.ts",
+      "changed": false
+    },
+    {
+      "path": "src/generation/worker",
+      "changed": false
+    },
+    {
+      "path": "src/model/random",
+      "changed": false
+    },
+    {
+      "path": "src/publishing",
+      "changed": false
+    },
+    {
+      "path": "reports/audit/generation-baseline.json",
+      "changed": false
+    },
+    {
+      "path": "reports/quality/baseline",
+      "changed": false
+    },
+    {
+      "path": "tools/quality/configs",
+      "changed": false
+    },
+    {
+      "path": "eslint.config.mjs",
+      "changed": false
+    },
+    {
+      "path": ".c8rc.json",
+      "changed": false
+    }
+  ],
+  "existingTestsModified": [],
+  "note": "Protection is supplemented by regression and schema/DB/Worker/publication review; unchanged source is not proof of all historical behavior."
+}

@@ -11,29 +11,31 @@ export function invalid(
   throw new EncounterStop('invalid-input', encounterIssue(code, message));
 }
 export const same = (a: unknown, b: unknown) => canonicalSerialize(a) === canonicalSerialize(b);
+/** Read views of completed steps. Producers retain the mutable collections they own. */
 export interface PlanIndexes {
-  encounters: Map<string, PlannedEncounter>;
-  entities: Map<string, PlannedEntity>;
-  decisions: Map<string, EncounterRoomDecision>;
-  optional: Map<string, OptionalContentDecision>;
+  readonly encounters: ReadonlyMap<string, PlannedEncounter>;
+  readonly entities: ReadonlyMap<string, PlannedEntity>;
+  readonly decisions: ReadonlyMap<string, EncounterRoomDecision>;
+  readonly optional: ReadonlyMap<string, OptionalContentDecision>;
 }
 export interface EncounterChecks {
-  resolutions: Map<string, ReturnType<typeof resolveGenerationEncounter>>;
-  roomCounts: Map<string, number>;
+  readonly resolutions: ReadonlyMap<string, ReturnType<typeof resolveGenerationEncounter>>;
+  readonly roomCounts: ReadonlyMap<string, number>;
 }
 export interface EntityChecks {
-  originKeys: Set<string>;
-  entityCounts: Map<string, number>;
-  entryKeys: Map<string, string>;
-  optionalCounts: Map<string, number>;
+  readonly originKeys: ReadonlySet<string>;
+  readonly entityCounts: ReadonlyMap<string, number>;
+  readonly entryKeys: ReadonlyMap<string, string>;
+  readonly optionalCounts: ReadonlyMap<string, number>;
 }
+/** Writer bundles borrowed only by checkEntities while its owned step is in progress. */
 export interface EncounterOriginReferences {
-  encounters: PlanIndexes['encounters'];
-  resolutions: EncounterChecks['resolutions'];
-  entryKeys: EntityChecks['entryKeys'];
+  readonly encounters: PlanIndexes['encounters'];
+  readonly resolutions: EncounterChecks['resolutions'];
+  readonly entryKeys: Map<string, string>;
 }
 export interface OptionalOriginReferences {
-  optional: PlanIndexes['optional'];
-  originKeys: EntityChecks['originKeys'];
-  optionalCounts: EntityChecks['optionalCounts'];
+  readonly optional: PlanIndexes['optional'];
+  readonly originKeys: Set<string>;
+  readonly optionalCounts: Map<string, number>;
 }
