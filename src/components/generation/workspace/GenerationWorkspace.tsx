@@ -1,5 +1,6 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import { useStore } from "zustand";
+import { useShallow } from "zustand/shallow";
 import { createGenerationWorkspace } from "../../../generation/workspace/store";
 import type { GenerationWorkspaceController } from "../../../generation/workspace/store";
 import { createGenerationInputReader } from "../../../repository/generationInputReader";
@@ -7,7 +8,6 @@ import { dungeonRepository } from "../../../repository/dungeonRepository";
 import { db } from "../../../db";
 import { openEditorWindow } from "../../../editor/editorWindows";
 import { buildRecipeExport } from "../../../model/generation/recipe";
-import { GENERATION_LIMITS } from "../../../model/generation/profile";
 import { buildExportEnvelope, downloadJson } from "../../../utils/exportImport";
 import { GenerationSettings } from "./GenerationSettings";
 import { GenerationPreviewPanel, downloadText } from "./GenerationPreviewPanel";
@@ -16,23 +16,8 @@ import {
   renderGenerationReportMarkdown,
   exportIntegratedDebugJson,
 } from "../../../model/generation/integrated";
-import {
-  STAGE_LABELS,
-  PHASE_LABELS,
-} from "../../../generation/workspace/labels";
-const STATUS_LABELS = {
-  idle: "設定を編集中",
-  preparing: "入力の事前検証中",
-  ready: "生成を開始できます",
-  starting: "生成用Workerを起動中",
-  running: "ダンジョンを生成中",
-  cancelling: "生成を停止中",
-  cancelled: "生成を中断しました",
-  succeeded: "生成候補を確認できます",
-  failed: "処理を完了できませんでした",
-  applying: "新しいDocumentを保存中",
-  applied: "新しいDocumentを保存しました",
-};
+import { GenerationJobControls } from "./GenerationJobControls";
+
 export function GenerationWorkspaceWindow() {
   const [controller, setController] =
     useState<GenerationWorkspaceController | null>(null);
@@ -66,13 +51,21 @@ export function GenerationWorkspace({
 }: {
   controller: GenerationWorkspaceController;
 }) {
-  const s = useStore(controller.store),
+  const s = useStore(controller.store, useShallow(state => ({
+      status: state.status,
+      entries: state.entries,
+      selected: state.selected,
+      revision: state.revision,
+      name: state.name,
+      navigationError: state.navigationError,
+      failureReport: state.failureReport,
+      history: state.history,
+    }))),
     { actions } = controller,
     [audience, setAudience] = useState<"gm" | "player">("gm"),
     [error, setError] = useState("");
-  const file = useRef<HTMLInputElement>(null),
-    busy = actions.busy(),
-    entry = s.entries[s.selected],
+  const busy = actions.busy(),
+    entry = s.entries.find((_, index) => index === s.selected),
     candidate = entry?.candidate,
     gm = audience === "gm";
   const execute = async (fn: () => void | Promise<void>) => {
@@ -83,7 +76,6 @@ export function GenerationWorkspace({
       setError(e instanceof Error ? e.message : "操作に失敗しました。");
     }
   };
-  const recipe = candidate?.recipe ?? s.recipe;
   const focusSettings = () =>
     document
       .getElementById("generation-settings")
@@ -123,139 +115,8 @@ export function GenerationWorkspace({
         <div className="generation-workspace-layout">
           <GenerationSettings controller={controller} />
           <div className="generation-workspace-main">
-            <section className="generation-job" aria-label="生成操作">
-              <h2>入力を確認して生成</h2>
-              <div className="generation-actions">
-                <button disabled={busy} onClick={() => void actions.prepare()}>
-                  設定を確認・最新素材でRecipe作成
-                </button>
-                <button
-                  className="generation-primary"
-                  disabled={
-                    busy ||
-                    s.status !== "ready" ||
-                    !s.recipe ||
-                    (s.preparedRevision !== null &&
-                      s.preparedRevision !== s.revision)
-                  }
-                  onClick={() => void actions.run()}
-                >
-                  生成開始
-                </button>
-                <button
-                  disabled={!busy || s.status === "applying"}
-                  onClick={actions.cancel}
-                >
-                  中断
-                </button>
-                <button disabled={busy} onClick={() => file.current?.click()}>
-                  Recipe JSONを読み込む
-                </button>
-                <button
-                  disabled={!s.recipe || busy}
-                  onClick={() =>
-                    void execute(async () =>
-                      downloadJson(
-                        await buildRecipeExport(s.recipe!),
-                        "prepared-recipe.gm.json",
-                      ),
-                    )
-                  }
-                >
-                  準備したRecipeを出力（GM専用）
-                </button>
-              </div>
-              <input
-                hidden
-                type="file"
-                accept=".json,application/json"
-                ref={file}
-                aria-label="Recipe JSONファイル"
-                onChange={(e) => {
-                  const f = e.target.files?.[0];
-                  e.target.value = "";
-                  if (f)
-                    void execute(async () => {
-                      if (f.size > GENERATION_LIMITS.recipeBytes)
-                        throw new Error("Recipeは32 MiBまでです。");
-                      await actions.importRecipe(await f.text());
-                    });
-                }}
-              />
-              <p role="status" aria-live="polite">
-                {STATUS_LABELS[s.status]}
-                {s.status === "ready" && s.preparedRevision === null
-                  ? "（読み込んだRecipeの固定素材を使用）"
-                  : ""}
-              </p>
-              {s.recipe && (
-                <details>
-                  <summary>準備したRecipe・確定設定</summary>
-                  <p>
-                    シード: <code>{s.recipe.seed}</code> / Fingerprint:{" "}
-                    <code>{s.recipe.inputFingerprint.value}</code>
-                  </p>
-                  <p>
-                    入力確認時の素材を固定しています。生成中の設定変更は実行中のJobへ反映しません。
-                  </p>
-                  {s.preparedRevision !== null &&
-                    s.preparedRevision !== s.revision && (
-                      <p>
-                        設定が変更されています。新しい設定で生成するには再度、事前検証してください。
-                      </p>
-                    )}
-                  <pre>
-                    {JSON.stringify(
-                      s.recipe.inputSnapshot.effectiveSettings,
-                      null,
-                      2,
-                    )}
-                  </pre>
-                </details>
-              )}
-              {s.progress && (
-                <div aria-label="生成進捗">
-                  <p>
-                    {STAGE_LABELS[s.progress.stage]} ·{" "}
-                    {PHASE_LABELS[s.progress.phase]}
-                  </p>
-                  <progress
-                    aria-label="Work予算の消費"
-                    value={s.progress.workUnits}
-                    max={s.progress.totalWorkBudget}
-                  />
-                  <p>
-                    観測した処理量 {s.progress.workUnits.toLocaleString()} /{" "}
-                    {s.progress.totalWorkBudget.toLocaleString()} Work ·
-                    生成工程 {s.progress.successfulStages} / 7
-                    成功（組み立て・検証を除く）
-                  </p>
-                  <p>
-                    処理量は完成率ではありません。中断時は最後に届いた値で、最終消費量ではありません。
-                  </p>
-                </div>
-              )}
-              {s.diagnostics.length > 0 && (
-                <ul aria-label="事前検証の診断">
-                  {s.diagnostics.map((d, i) => (
-                    <li key={i}>
-                      <strong>
-                        {d.state === "NOT_EVALUATED"
-                          ? "未評価"
-                          : d.severity === "error"
-                            ? "エラー"
-                            : d.severity === "warning"
-                              ? "警告"
-                              : "情報"}
-                      </strong>{" "}
-                      {d.message} <code>{d.code}</code>
-                    </li>
-                  ))}
-                </ul>
-              )}
-              {(s.error || error) && <p role="alert">{s.error || error}</p>}
-            </section>
-            {candidate && entry && (
+            <GenerationJobControls controller={controller} error={error} execute={execute} />
+            {candidate && (
               <>
                 <section aria-label="生成候補の比較">
                   <h2>生成候補</h2>
@@ -449,7 +310,7 @@ export function GenerationWorkspace({
                     onClick={() =>
                       void execute(async () =>
                         downloadJson(
-                          await buildRecipeExport(recipe!),
+                          await buildRecipeExport(candidate.recipe),
                           "candidate-recipe.gm.json",
                         ),
                       )
