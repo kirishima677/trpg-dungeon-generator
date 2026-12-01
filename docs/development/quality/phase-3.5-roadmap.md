@@ -11,8 +11,8 @@ Phase 3.5-02で品質基盤を先行する利用者の仕様に合わせた計�
 | 3.5-05 | Application・Repository整理 | 旧03の責務整理部分 | [実装・比較と判定B](../../audits/phase-3.5/application-refactor/results.md)。保存補完/会計/readonly権限、保存/互換性/rollback維持、F2部分対応 |
 | 3.5-06 | React・Store・Worker整理 | 旧04 | [結果と判定B](../../audits/phase-3.5/react-worker/results.md)。003/014を改善、004/013は評価・追跡、公開分離を回帰 |
 | 3.5-07 | Test・Fixture・Tooling整理 | 旧05の残り | [検証結果](../../audits/phase-3.5/tooling-refactor/results.md)。F1・Report/CI証拠・解析Goldenを検証、既存型を6件解消。F2の順序保証等は追跡 |
-| 3.5-08 | 全体回帰・定量比較 | 旧06 | 全Golden/互換性/公開/Worker、同条件品質・性能比較、未達開示 |
-| Phase 4 | 実用評価・UX・Library | 後続 | 実測と利用者の優先順位に基づく |
+| 3.5-08 | 全体回帰・定量比較 | 旧06 | [最終評価と判定B](../../audits/phase-3.5/final-assessment/README.md)。105 Golden、3エンジン、同条件比較、残存リスク |
+| Phase 4 | 実用評価・UX・Library | 後続 | [移行判定B・引継ぎ](../../audits/phase-3.5/final-assessment/assurance-and-phase-4.md)。現行上限内から進め、対象境界の変更時に再評価 |
 
 AUDIT-001は新Phase 3.5-03でDocument CAS、原子的transaction、別Window、Markdown部分保存、競合通知、再試行、未保存編集の保護を実装しました。[対応状態](../../audits/phase-3.5/finding-status.md)と回帰結果を確認してから3.5-04へ進みます。
 

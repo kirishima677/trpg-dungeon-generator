@@ -1,0 +1,658 @@
+{
+  "schemaVersion": 1,
+  "final": "c76d149c2e229f00dd60e1b721ebc8b74acb16e9",
+  "gateReports": {
+    "fast": {
+      "commit": "c76d149c2e229f00dd60e1b721ebc8b74acb16e9",
+      "measuredAt": "2026-12-01T21:13:54.125Z",
+      "gate": {
+        "passed": true,
+        "status": "passed",
+        "comparable": true,
+        "errors": [],
+        "scope": "fast",
+        "complete": false,
+        "evaluatedMandatory": [
+          "source-typecheck",
+          "typescript",
+          "oxlint",
+          "eslint",
+          "architecture",
+          "runtime-dependencies",
+          "quality-unit-tests",
+          "quality-fixtures",
+          "tests"
+        ],
+        "changedSeverity": []
+      },
+      "tools": [
+        {
+          "id": "source-typecheck",
+          "status": "success",
+          "findingCount": 0,
+          "version": null,
+          "elapsedMs": 2740.0204169999997
+        },
+        {
+          "id": "typescript",
+          "status": "findings-detected",
+          "findingCount": 53,
+          "version": "6.0.3",
+          "elapsedMs": 3787.601125
+        },
+        {
+          "id": "oxlint",
+          "status": "success",
+          "findingCount": 0,
+          "version": null,
+          "elapsedMs": 185.62420800000018
+        },
+        {
+          "id": "eslint",
+          "status": "findings-detected",
+          "findingCount": 2383,
+          "version": "10.16.0",
+          "elapsedMs": 8951.499583
+        },
+        {
+          "id": "architecture",
+          "status": "success",
+          "findingCount": 0,
+          "version": "18.9.0",
+          "elapsedMs": 1263.8652909999983
+        },
+        {
+          "id": "runtime-dependencies",
+          "status": "success",
+          "findingCount": 0,
+          "version": "18.9.0",
+          "elapsedMs": 1129.6092500000013
+        },
+        {
+          "id": "quality-unit-tests",
+          "status": "success",
+          "findingCount": 0,
+          "version": null,
+          "elapsedMs": 4032.0777080000007
+        },
+        {
+          "id": "quality-fixtures",
+          "status": "success",
+          "findingCount": 0,
+          "version": null,
+          "elapsedMs": 3836.0682500000003
+        },
+        {
+          "id": "tests",
+          "status": "success",
+          "findingCount": 0,
+          "version": null,
+          "elapsedMs": 17840.517625
+        }
+      ]
+    },
+    "gate": {
+      "commit": "c76d149c2e229f00dd60e1b721ebc8b74acb16e9",
+      "measuredAt": "2026-12-01T21:15:33.774Z",
+      "gate": {
+        "passed": true,
+        "status": "passed",
+        "comparable": true,
+        "errors": [],
+        "scope": "gate",
+        "complete": true,
+        "evaluatedMandatory": [
+          "source-typecheck",
+          "typescript",
+          "oxlint",
+          "eslint",
+          "architecture",
+          "runtime-dependencies",
+          "quality-unit-tests",
+          "quality-fixtures",
+          "tests",
+          "compatibility",
+          "determinism",
+          "build",
+          "e2e",
+          "markdownlint",
+          "documents"
+        ],
+        "changedSeverity": []
+      },
+      "tools": [
+        {
+          "id": "source-typecheck",
+          "status": "success",
+          "findingCount": 0,
+          "version": null,
+          "elapsedMs": 2694.54075
+        },
+        {
+          "id": "typescript",
+          "status": "findings-detected",
+          "findingCount": 53,
+          "version": "6.0.3",
+          "elapsedMs": 3836.7316670000005
+        },
+        {
+          "id": "oxlint",
+          "status": "success",
+          "findingCount": 0,
+          "version": null,
+          "elapsedMs": 185.52654100000018
+        },
+        {
+          "id": "eslint",
+          "status": "findings-detected",
+          "findingCount": 2383,
+          "version": "10.16.0",
+          "elapsedMs": 8476.086374999999
+        },
+        {
+          "id": "architecture",
+          "status": "success",
+          "findingCount": 0,
+          "version": "18.9.0",
+          "elapsedMs": 1260.2631250000013
+        },
+        {
+          "id": "runtime-dependencies",
+          "status": "success",
+          "findingCount": 0,
+          "version": "18.9.0",
+          "elapsedMs": 1112.3927089999997
+        },
+        {
+          "id": "quality-unit-tests",
+          "status": "success",
+          "findingCount": 0,
+          "version": null,
+          "elapsedMs": 3912.8981249999997
+        },
+        {
+          "id": "quality-fixtures",
+          "status": "success",
+          "findingCount": 0,
+          "version": null,
+          "elapsedMs": 3177.795374999998
+        },
+        {
+          "id": "tests",
+          "status": "success",
+          "findingCount": 0,
+          "version": null,
+          "elapsedMs": 18068.744
+        },
+        {
+          "id": "compatibility",
+          "status": "success",
+          "findingCount": 0,
+          "version": null,
+          "elapsedMs": 1477.3193329999995
+        },
+        {
+          "id": "determinism",
+          "status": "success",
+          "findingCount": 0,
+          "version": null,
+          "elapsedMs": 20884.5535
+        },
+        {
+          "id": "build",
+          "status": "success",
+          "findingCount": 0,
+          "version": null,
+          "elapsedMs": 3051.920084000012
+        },
+        {
+          "id": "e2e",
+          "status": "success",
+          "findingCount": 0,
+          "version": null,
+          "elapsedMs": 26789.920874999996
+        },
+        {
+          "id": "markdownlint",
+          "status": "findings-detected",
+          "findingCount": 102,
+          "version": "0.24.2",
+          "elapsedMs": 621.4138749999984
+        },
+        {
+          "id": "documents",
+          "status": "success",
+          "findingCount": 0,
+          "version": "12.4.0",
+          "elapsedMs": 1863.7849170000118
+        }
+      ]
+    },
+    "all": {
+      "commit": "c76d149c2e229f00dd60e1b721ebc8b74acb16e9",
+      "measuredAt": "2026-12-01T21:17:09.598Z",
+      "gate": {
+        "passed": null,
+        "status": "not-run",
+        "comparable": true,
+        "errors": [],
+        "scope": "all",
+        "complete": false,
+        "evaluatedMandatory": [],
+        "changedSeverity": []
+      },
+      "tools": [
+        {
+          "id": "strict-options-probe",
+          "status": "findings-detected",
+          "findingCount": 2458,
+          "version": "6.0.3",
+          "elapsedMs": 3993.6067089999997
+        },
+        {
+          "id": "complexity",
+          "status": "findings-detected",
+          "findingCount": 11469,
+          "version": "4.2.3",
+          "elapsedMs": 3533.306290999999
+        },
+        {
+          "id": "madge",
+          "status": "success",
+          "findingCount": 0,
+          "version": "8.0.0",
+          "elapsedMs": 1139.267416999999
+        },
+        {
+          "id": "knip",
+          "status": "findings-detected",
+          "findingCount": 377,
+          "version": "6.49.0",
+          "elapsedMs": 655.0993330000019
+        },
+        {
+          "id": "jscpd-src",
+          "status": "findings-detected",
+          "findingCount": 55,
+          "version": "5.4.3",
+          "elapsedMs": 95.32804100000067
+        },
+        {
+          "id": "jscpd-tests",
+          "status": "findings-detected",
+          "findingCount": 61,
+          "version": "5.4.3",
+          "elapsedMs": 72.04129199999807
+        },
+        {
+          "id": "semgrep",
+          "status": "findings-detected",
+          "findingCount": 32,
+          "version": "1.187.0",
+          "elapsedMs": 3253.685833000003
+        },
+        {
+          "id": "codeql",
+          "status": "findings-detected",
+          "findingCount": 226,
+          "version": "2.27.6",
+          "elapsedMs": 23954.746541999997
+        },
+        {
+          "id": "cloc-src",
+          "status": "success",
+          "findingCount": 0,
+          "version": "2.10",
+          "elapsedMs": 246.4718339999963
+        },
+        {
+          "id": "tokei-src",
+          "status": "success",
+          "findingCount": 0,
+          "version": "tokei 15.0.0 compiled with serialization support: json",
+          "elapsedMs": 15.542958999998518
+        },
+        {
+          "id": "cloc-tests",
+          "status": "success",
+          "findingCount": 0,
+          "version": "2.10",
+          "elapsedMs": 132.46245899999485
+        },
+        {
+          "id": "tokei-tests",
+          "status": "success",
+          "findingCount": 0,
+          "version": "tokei 15.0.0 compiled with serialization support: json",
+          "elapsedMs": 6.436792000000423
+        },
+        {
+          "id": "cloc-docs",
+          "status": "success",
+          "findingCount": 0,
+          "version": "2.10",
+          "elapsedMs": 126.73641599999974
+        },
+        {
+          "id": "tokei-docs",
+          "status": "success",
+          "findingCount": 0,
+          "version": "tokei 15.0.0 compiled with serialization support: json",
+          "elapsedMs": 6.917999999997846
+        },
+        {
+          "id": "coverage",
+          "status": "success",
+          "findingCount": 0,
+          "version": "6.0.3",
+          "elapsedMs": 34849.473375
+        },
+        {
+          "id": "bundle",
+          "status": "success",
+          "findingCount": 0,
+          "version": "7.3.0",
+          "elapsedMs": 3295.197708000007
+        },
+        {
+          "id": "git-hotspots",
+          "status": "success",
+          "findingCount": 0,
+          "version": null,
+          "elapsedMs": 190.85304099999485
+        },
+        {
+          "id": "npm-audit",
+          "status": "findings-detected",
+          "findingCount": 9,
+          "version": "11.20.0",
+          "elapsedMs": 748.2381250000035
+        },
+        {
+          "id": "textlint",
+          "status": "findings-detected",
+          "findingCount": 716,
+          "version": "16.1.4",
+          "elapsedMs": 1502.267458000002
+        },
+        {
+          "id": "custom-audit",
+          "status": "success",
+          "findingCount": 0,
+          "version": null,
+          "elapsedMs": 6259.939083999998
+        }
+      ]
+    },
+    "repeat": {
+      "commit": "c76d149c2e229f00dd60e1b721ebc8b74acb16e9",
+      "measuredAt": "2026-12-01T21:17:21.077Z",
+      "gate": {
+        "passed": null,
+        "status": "not-run",
+        "comparable": true,
+        "errors": [],
+        "scope": "complexity",
+        "complete": false,
+        "evaluatedMandatory": [],
+        "changedSeverity": []
+      },
+      "tools": [
+        {
+          "id": "complexity",
+          "status": "findings-detected",
+          "findingCount": 11469,
+          "version": "4.2.3",
+          "elapsedMs": 3579.796291
+        }
+      ]
+    }
+  },
+  "golden": {
+    "schemaVersion": 1,
+    "commit": "c76d149c2e229f00dd60e1b721ebc8b74acb16e9",
+    "measuredAt": "2026-12-01T21:15:01.361Z",
+    "toolVersions": {
+      "node": "v26.13.1",
+      "typescript": "6.0.3",
+      "method": "codebase-audit-v1"
+    },
+    "source": "independent execution of the verified working product and fixtures against captured deterministic hashes",
+    "expectedFingerprint": "9f33e72f5db513db41499e2ee15f64f25fdc3dad337f74a2d9d8449522fcf871",
+    "actualFingerprint": "9f33e72f5db513db41499e2ee15f64f25fdc3dad337f74a2d9d8449522fcf871",
+    "equal": true,
+    "differences": [],
+    "initial": "211d2218f24e4244bb0134c2b7437443150abf3f",
+    "cases": {
+      "cases": 105,
+      "success": 86,
+      "fixed100Success": 84,
+      "fixed100Failure": 16
+    }
+  },
+  "testSummary": {
+    "node": 1339,
+    "equipmentUnit": 28,
+    "equipmentFixture": 12,
+    "compatibilitySubset": 129,
+    "chromiumE2E": 7,
+    "F1HistoricalNegativeControls": 6,
+    "ReactSettingsProfiler": {
+      "progressWrites": 3,
+      "settingsCommitsOnProgressOnly": 0,
+      "settingEditCommits": "positive",
+      "workDisplay": [
+        30,
+        40,
+        null
+      ]
+    }
+  },
+  "fixtures": {
+    "schemaVersion": 1,
+    "commit": "c76d149c2e229f00dd60e1b721ebc8b74acb16e9",
+    "measuredAt": "2026-12-01T21:20:33.693Z",
+    "mode": "full",
+    "elapsedMs": 17496.688416,
+    "passed": true,
+    "cases": [
+      {
+        "id": "typescript-positive",
+        "status": "passed",
+        "elapsedMs": 173.47191700000002
+      },
+      {
+        "id": "typescript-negative",
+        "status": "passed",
+        "elapsedMs": 173.52120900000006
+      },
+      {
+        "id": "eslint-positive",
+        "status": "passed",
+        "elapsedMs": 976.2117499999999
+      },
+      {
+        "id": "eslint-negative",
+        "status": "passed",
+        "elapsedMs": 548.8546249999999
+      },
+      {
+        "id": "dependency-negative",
+        "status": "passed",
+        "elapsedMs": 0.08575000000018917
+      },
+      {
+        "id": "dependency-type-dynamic-worker",
+        "status": "passed",
+        "elapsedMs": 0.04266700000016499
+      },
+      {
+        "id": "dependency-positive",
+        "status": "passed",
+        "elapsedMs": 319.10287500000004
+      },
+      {
+        "id": "documents-positive",
+        "status": "passed",
+        "elapsedMs": 408.0708330000002
+      },
+      {
+        "id": "documents-negative",
+        "status": "passed",
+        "elapsedMs": 2.623290999999881
+      },
+      {
+        "id": "worker-supplement",
+        "status": "passed",
+        "elapsedMs": 6.880999999999858
+      },
+      {
+        "id": "document-symbols",
+        "status": "passed",
+        "elapsedMs": 126.67200000000003
+      },
+      {
+        "id": "adr-positive-negative",
+        "status": "passed",
+        "elapsedMs": 2.6101669999998194
+      },
+      {
+        "id": "madge-dependencies",
+        "status": "passed",
+        "elapsedMs": 97.05345800000032
+      },
+      {
+        "id": "complexity",
+        "status": "passed",
+        "elapsedMs": 508.77016600000024
+      },
+      {
+        "id": "unused",
+        "status": "passed",
+        "elapsedMs": 200.68670799999927
+      },
+      {
+        "id": "duplicates",
+        "status": "passed",
+        "elapsedMs": 71.70474999999988
+      },
+      {
+        "id": "coverage",
+        "status": "passed",
+        "elapsedMs": 266.6139579999999
+      },
+      {
+        "id": "security",
+        "status": "passed",
+        "elapsedMs": 2319.329791
+      },
+      {
+        "id": "codeql-security",
+        "status": "passed",
+        "elapsedMs": 10578.631916
+      }
+    ]
+  },
+  "bundle": {
+    "initial": {
+      "javascriptRaw": 1628766,
+      "javascriptGzip": 529300,
+      "cssRaw": 34870,
+      "cssGzip": 10328,
+      "javascriptChunks": 67,
+      "worker": [
+        {
+          "file": "assets/generation.worker-nTsBWD9s.js",
+          "rawBytes": 345694,
+          "gzipBytes": 97084,
+          "brotliBytes": 78015,
+          "sha256": "92a65d01fd2d96ede347db605ddc894ec0e6d79317482381d25b931d09e9a752",
+          "source": "on-disk npm run build artifact; separate worker pipeline"
+        }
+      ]
+    },
+    "final": {
+      "javascriptRaw": 1642099,
+      "javascriptGzip": 534441,
+      "cssRaw": 34870,
+      "cssGzip": 10328,
+      "javascriptChunks": 67,
+      "worker": [
+        {
+          "file": "assets/generation.worker-3Od9pYu0.js",
+          "rawBytes": 347929,
+          "gzipBytes": 98018,
+          "brotliBytes": 78720,
+          "sha256": "060194c09c6b10bca45ef7f2abd085ef99f35dd51d7f6f721d5ac9ba5edfdd7b",
+          "source": "on-disk npm run build artifact; separate worker pipeline"
+        }
+      ]
+    },
+    "source": "audit:bundle, sum of independently compressed chunks; Worker measured separately"
+  },
+  "npmAudit": {
+    "vulnerabilities": {
+      "info": 0,
+      "low": 4,
+      "moderate": 5,
+      "high": 0,
+      "critical": 0,
+      "total": 9
+    },
+    "dependencies": {
+      "prod": 22,
+      "dev": 1041,
+      "optional": 130,
+      "peer": 0,
+      "peerOptional": 0,
+      "total": 1063
+    },
+    "scope": "all-including-dev"
+  },
+  "targetedCoverage": {
+    "AUDIT-002-F1": [
+      {
+        "file": "src/model/generation/encounters/validation/decisions.ts",
+        "kind": "if true",
+        "startLine": 18,
+        "counter": 1,
+        "rejection": "Encounter draw record"
+      },
+      {
+        "file": "src/model/generation/encounters/validation/decisions.ts",
+        "kind": "if true",
+        "startLine": 37,
+        "counter": 1,
+        "rejection": "Encounter draw chance"
+      },
+      {
+        "file": "src/model/generation/encounters/validation/decisions.ts",
+        "kind": "if true",
+        "startLine": 59,
+        "counter": 1,
+        "rejection": "Optional draw record"
+      },
+      {
+        "file": "src/model/generation/encounters/validation/decisions.ts",
+        "kind": "if true",
+        "startLine": 78,
+        "counter": 1,
+        "rejection": "Optional draw chance"
+      },
+      {
+        "file": "src/model/generation/encounters/validation/coverage.ts",
+        "kind": "if true",
+        "startLine": 72,
+        "counter": 2,
+        "rejection": "Entry missing"
+      },
+      {
+        "file": "src/model/generation/encounters/validation/coverage.ts",
+        "kind": "if true",
+        "startLine": 38,
+        "counter": 3,
+        "rejection": "Invalid Skip reason"
+      }
+    ]
+  }
+}

@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 1,
+  "final": "c76d149c2e229f00dd60e1b721ebc8b74acb16e9",
+  "mergeAssessment": {
+    "rating": "B",
+    "status": "Merge with Follow-up"
+  },
+  "phase4Readiness": {
+    "rating": "B",
+    "status": "Ready with Follow-up",
+    "releaseScope": "not assessed",
+    "humanAcceptance": "pending",
+    "conditions": [
+      "Preserve current contracts and limits until re-evaluated",
+      "Use risk-based verification for changes affecting persistence, generation, publication, lifecycle or quality evidence"
+    ]
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "claim": "既存Generation契約",
+      "argument": "fixed seedを再実行し、独立Validatorへ不正Planを渡す",
+      "evidence": "決定的な105 Golden、互換性129、独立Oracle、F1の診断・Work",
+      "limitation": "新しいSchema、未指定入力への外挿は別評価",
+      "status": "Established"
+    },
+    {
+      "id": "C2",
+      "claim": "既知の保存消失経路",
+      "argument": "更新と削除時に同一transaction内で期待revisionを確認する",
+      "evidence": "決定的なRepository試験、3エンジンのIndexedDB/Markdown/移行E2E、ADR-0019",
+      "limitation": "端末間同期や自動マージは契約範囲外",
+      "status": "Established"
+    },
+    {
+      "id": "C3",
+      "claim": "GM/Player分離",
+      "argument": "Player projectionと公開アダプタのsentinel漏れを検出する",
+      "evidence": "独立投影のテスト、実Workerのrich Recipe、DOM/SVG/Markdown/ZIPの確認",
+      "limitation": "新規出力とfieldは都度追加検証",
+      "status": "Established"
+    },
+    {
+      "id": "C4",
+      "claim": "構造的複雑性の説明",
+      "argument": "同じ構文規則でimmutable blobsを計測し、主要抽出の依存と責務を追跡",
+      "evidence": "構造実測・座標再現、04-A/05/06のコードレビューとlineage、07の曖昧性fixture",
+      "limitation": "一般semantic lineage、全実行時call graph、保守費用の実測は未評価",
+      "status": "Partial"
+    },
+    {
+      "id": "C5",
+      "claim": "Workerと主要Resource",
+      "argument": "実Jobの開始・進捗・終了に加え、cycle後の状態とheapを観測",
+      "evidence": "実Browser、ストアの取消試験、32起動/終了、別窓反復、direct Worker CDP",
+      "limitation": "稼働中peak・長期保持・全端末の即時解放は未評価",
+      "status": "Partial"
+    },
+    {
+      "id": "C6",
+      "claim": "設備の検出能力",
+      "argument": "正負例と既知の変異に対するfingerprint、診断、検出結果を照合",
+      "evidence": "全19 Fixture、設備Unit、Micro/Historical Golden、隔離変異の失敗",
+      "limitation": "既知の観点に限定。一般的な意味判定器は未実装",
+      "status": "Established"
+    },
+    {
+      "id": "C7",
+      "claim": "設備失敗の伝播",
+      "argument": "終了理由と欠落を検査し、集約時に必須groupと証拠を要求",
+      "evidence": "失敗/timeout/signal/欠損の実プロセス、Reportの欠落・古いGoldenの負対照、GitHub CI",
+      "limitation": "全OS故障・GitHub上の破壊的障害注入は未実施",
+      "status": "Established"
+    },
+    {
+      "id": "C8",
+      "claim": "開発時の設計知識",
+      "argument": "仕様取得、契約と所有権、該当検査、ADRをたどれる",
+      "evidence": "README、Module CatalogとADR、変更ガイド、07と08の再現、docs:check",
+      "limitation": "開発者交代時の独立作業時間と判断の一致率は未計測",
+      "status": "Established"
+    }
+  ],
+  "findings": [
+    {
+      "id": "AUDIT-001",
+      "initialSeverity": "High",
+      "dispositionAndEvidence": "Fixed。CAS、transaction、旧writer隔離。実IndexedDB・Markdown・v7→v8の回帰",
+      "followUp": "同期や自動mergeは契約変更"
+    },
+    {
+      "id": "AUDIT-002",
+      "initialSeverity": "Medium",
+      "dispositionAndEvidence": "Addressed（重点2関数）。責務分離と独立性、順序・診断・Workは現行のGoldenで一致",
+      "followUp": "拡張時にphase契約、分割の結合を再評価"
+    },
+    {
+      "id": "AUDIT-002-F1",
+      "initialSeverity": "Medium",
+      "dispositionAndEvidence": "Resolved（指摘された経路）。Encounter/Optional drawの4拒否、Entry欠落2件、Skip理由3件。最初の診断とWorkを固定し、最終のNodeとCoverageで到達",
+      "followUp": "新規拒否と全Validatorの網羅は別。07の6負対照が陰性結果を検出"
+    },
+    {
+      "id": "AUDIT-002-F2",
+      "initialSeverity": "Low",
+      "dispositionAndEvidence": "Partially Addressed。完了後の入力はreadonly、writerとreadersの型契約を検証",
+      "followUp": "phase順、深い不変性・内部importの完全強制は残る"
+    },
+    {
+      "id": "AUDIT-003",
+      "initialSeverity": "Medium",
+      "dispositionAndEvidence": "Addressed。設定変更はcommit、進捗だけで設定commit 0、Work表示は更新",
+      "followUp": "本番ブラウザ全体の描画とcommit費用は未測定"
+    },
+    {
+      "id": "AUDIT-004",
+      "initialSeverity": "Medium",
+      "dispositionAndEvidence": "Partially Addressed。実40室、合成Catalogで約19 MBの候補を再検証し、予算停止後の再試行・保存も確認",
+      "followUp": "100・200室の有効候補と低メモリ・長期の負荷"
+    },
+    {
+      "id": "AUDIT-005",
+      "initialSeverity": "Medium",
+      "dispositionAndEvidence": "Addressed（Node authored）。Istanbul元TS/TSXの分母、F1 branch、未実行ファイルも確認",
+      "followUp": "BrowserのCoverage統合"
+    },
+    {
+      "id": "AUDIT-006",
+      "initialSeverity": "Medium",
+      "dispositionAndEvidence": "Addressed。CI 6 group＋集約、必須証拠検査と負対照",
+      "followUp": "設備の版更新、Repository設定更新時は再評価"
+    },
+    {
+      "id": "AUDIT-007",
+      "initialSeverity": "Medium",
+      "dispositionAndEvidence": "Partially Addressed。製品型0、全体型59→53、test/tool/e2eの診断を取得",
+      "followUp": "既存53件。strict probeは任意"
+    },
+    {
+      "id": "AUDIT-008",
+      "initialSeverity": "Low",
+      "dispositionAndEvidence": "Evaluated / Open。Knip 377候補、旧connector helperと依存候補を07で確認",
+      "followUp": "公開型、動的入口、CLI、設計上残す参照を削除時に再調査"
+    },
+    {
+      "id": "AUDIT-009",
+      "initialSeverity": "Low",
+      "dispositionAndEvidence": "Partially Addressed。現行Architecture、ADR、品質運用への導線を整備",
+      "followUp": "初期Model例などREADME内の歴史的記述を追跡"
+    },
+    {
+      "id": "AUDIT-010",
+      "initialSeverity": "Info",
+      "dispositionAndEvidence": "Observed。型のみSCC 2→2、製品runtime SCC 0→0",
+      "followUp": "型barrelや動的入口を変更する際に再計測"
+    },
+    {
+      "id": "AUDIT-011",
+      "initialSeverity": "Info",
+      "dispositionAndEvidence": "Observed。固定100の84成功・16失敗と規模試験のWork停止を保持",
+      "followUp": "生成方式や予算変更は別評価"
+    },
+    {
+      "id": "AUDIT-012",
+      "initialSeverity": "Info",
+      "dispositionAndEvidence": "Accepted design constraint。Validator/Oracle、GM/Playerの独立を維持。jscpdで候補を観測",
+      "followUp": "重複削除では独立性を改めて立証"
+    },
+    {
+      "id": "AUDIT-013",
+      "initialSeverity": "Medium",
+      "dispositionAndEvidence": "Partially Addressed。32 MiBの構造境界、約19 MBの実Worker復元を確認",
+      "followUp": "有効結果の32 MiB近傍、Chrome以外での負荷と拒否後の状態"
+    },
+    {
+      "id": "AUDIT-014",
+      "initialSeverity": "Medium",
+      "dispositionAndEvidence": "Addressed for repeated opens。次回openでclosed登録を掃除し、短い反復でheapを再現",
+      "followUp": "最後のclosed参照の即時解放、retaining pathと長時間"
+    }
+  ],
+  "risks": [
+    {
+      "id": "R01",
+      "priority": "高",
+      "impact": "phase順の変更による診断、Work、独立性の変化（F2）",
+      "controlAndEvidence": "facade、readonly、負操作型テスト、50 + 16ケース、F1、Golden",
+      "trigger": "phase追加、内部import、Validator再編",
+      "status": "Partially Controlled",
+      "owner": "Unassigned"
+    },
+    {
+      "id": "R02",
+      "priority": "中",
+      "impact": "Test/E2Eの型診断が欠陥を隠す（007）",
+      "controlAndEvidence": "製品型検査と例外identityの比較。既存53件を明示",
+      "trigger": "TS更新、対象ファイル変更",
+      "status": "Partially Controlled",
+      "owner": "Unassigned"
+    },
+    {
+      "id": "R03",
+      "priority": "低",
+      "impact": "旧APIや動的入口の誤削除（008・009）",
+      "controlAndEvidence": "Knip/依存資料と、公開型・CLIを含む手動分類",
+      "trigger": "削除や移植、公開契約の更新",
+      "status": "Partially Controlled",
+      "owner": "Unassigned"
+    },
+    {
+      "id": "R04",
+      "priority": "中",
+      "impact": "関数の対応誤認・Reportの欠損を成功として扱う（006）",
+      "controlAndEvidence": "座標・Git・14手動lineage、必須属性と異常の負対照",
+      "trigger": "parser、Report schema、比較方式、CIの変更",
+      "status": "Partially Controlled",
+      "owner": "Unassigned"
+    },
+    {
+      "id": "R05",
+      "priority": "中",
+      "impact": "Browserにしかない分岐の計測漏れ（005）",
+      "controlAndEvidence": "Node元TS/TSX、3ブラウザE2E",
+      "trigger": "Coverage統合、Browser対応の追加",
+      "status": "Partially Controlled",
+      "owner": "Unassigned"
+    },
+    {
+      "id": "R06",
+      "priority": "高",
+      "impact": "大規模候補の失敗・停止・入力の重さ（004・011）",
+      "controlAndEvidence": "Work上限、候補保持、40室/100・200室停止の回帰",
+      "trigger": "100室以上の実生成、Geometry、Entity数・Catalog上限変更",
+      "status": "Partially Controlled",
+      "owner": "Unassigned"
+    },
+    {
+      "id": "R07",
+      "priority": "高",
+      "impact": "32 MiB近傍の引き継ぎと長いMain処理（013）",
+      "controlAndEvidence": "構造/サイズ拒否、既存上限、合成Catalogの約19 MBで復元",
+      "trigger": "Worker protocol、32 MiBやSnapshot上限の変更",
+      "status": "Partially Controlled",
+      "owner": "Unassigned"
+    },
+    {
+      "id": "R08",
+      "priority": "中",
+      "impact": "Workerが稼働中に保持するheapやpeak（004・013）",
+      "controlAndEvidence": "起動近傍のCDP計測と終了の個別ログ",
+      "trigger": "Workerプール化、取消の順序変更、結果の大型化",
+      "status": "Undetermined",
+      "owner": "Unassigned"
+    },
+    {
+      "id": "R09",
+      "priority": "中",
+      "impact": "E2E外のエンジン/配布版の環境差（004・014）",
+      "controlAndEvidence": "Playwright各7件。CI既定Chromium",
+      "trigger": "対応ブラウザの拡大、Safariやモバイルでの公開",
+      "status": "Partially Controlled",
+      "owner": "Unassigned"
+    },
+    {
+      "id": "R10",
+      "priority": "中",
+      "impact": "最後のclosed窓参照と長時間の蓄積（014）",
+      "controlAndEvidence": "次回openで閉じた登録を掃除。10回反復とページ数・GC後JS heap",
+      "trigger": "Close時の設計変更、開窓頻度増、印刷/編集反復の拡大",
+      "status": "Partially Controlled",
+      "owner": "Unassigned"
+    },
+    {
+      "id": "R11",
+      "priority": "高",
+      "impact": "CAS・旧writer隔離・公開境界の退行（001・012）",
+      "controlAndEvidence": "実IndexedDB、Validator/Oracle、Player sentinel、ADR",
+      "trigger": "DB移行、Repository transaction、公開field追加",
+      "status": "Controlled",
+      "owner": "Unassigned"
+    }
+  ]
+}

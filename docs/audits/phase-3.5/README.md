@@ -55,3 +55,5 @@ Phase 3.5-05は[計画](application-refactor/plan.md)、[実装と定量比較](
 Phase 3.5-06は[改善結果・マージ評価](react-worker/results.md)、[実行時・静的計測](react-worker/measurements.md)、[再現手順](react-worker/reproduction.md)へ記録した。購読範囲と閉じた窓の参照を改善し、大規模候補・Worker heap・ブラウザ差は継続評価。
 
 Phase 3.5-07の[結果](tooling-refactor/results.md)、[検出能力と計測](tooling-refactor/equipment.md)、[再現手順](tooling-refactor/reproduction.md)を追加。F1の拒否経路、品質証拠と解析Goldenを確認した。F2の残存範囲は後続で再評価する。
+
+Phase 3.5-08の[最終評価](final-assessment/README.md)で、初期と最終の同条件比較、製品回帰、容量と実行時、各Finding、Phase 4の移行条件を確認できる。

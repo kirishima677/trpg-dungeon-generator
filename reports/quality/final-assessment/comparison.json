@@ -1,0 +1,4505 @@
+{
+  "schemaVersion": 1,
+  "initial": "211d2218f24e4244bb0134c2b7437443150abf3f",
+  "final": "c76d149c2e229f00dd60e1b721ebc8b74acb16e9",
+  "equipment": "c76d149c2e229f00dd60e1b721ebc8b74acb16e9",
+  "harmonizedStructure": {
+    "size": {
+      "initial": {
+        "totalFiles": 630,
+        "classification": {
+          "Benchmark": {
+            "files": 11,
+            "codeModules": 11,
+            "sloc": 3279,
+            "physical": 3286,
+            "largest": "scripts/corridor-generation-benchmark.ts"
+          },
+          "Configuration": {
+            "files": 7,
+            "codeModules": 2,
+            "sloc": 51,
+            "physical": 135,
+            "largest": "playwright.config.ts"
+          },
+          "Dependency Metadata": {
+            "files": 2,
+            "codeModules": 0,
+            "sloc": null,
+            "physical": 2579,
+            "largest": "package-lock.json"
+          },
+          "Development Tool": {
+            "files": 8,
+            "codeModules": 8,
+            "sloc": 1163,
+            "physical": 1177,
+            "largest": "scripts/corridor-generation-smoke.ts"
+          },
+          "Documentation": {
+            "files": 41,
+            "codeModules": 0,
+            "sloc": null,
+            "physical": 7547,
+            "largest": "README.md"
+          },
+          "Generated Artifact": {
+            "files": 28,
+            "codeModules": 0,
+            "sloc": null,
+            "physical": 54322,
+            "largest": "docs/generation/encounter-entity-performance-baseline.json"
+          },
+          "Production Source": {
+            "files": 348,
+            "codeModules": 337,
+            "sloc": 36356,
+            "physical": 37342,
+            "largest": "src/model/generation/profile.ts"
+          },
+          "Sample Data": {
+            "files": 3,
+            "codeModules": 0,
+            "sloc": null,
+            "physical": 8263,
+            "largest": "docs/generation/integrated-sample-dungeon.json"
+          },
+          "Static Asset": {
+            "files": 54,
+            "codeModules": 0,
+            "sloc": null,
+            "physical": 488,
+            "largest": "docs/images/integrated-dungeon-debug.svg"
+          },
+          "Test Fixture": {
+            "files": 31,
+            "codeModules": 24,
+            "sloc": 1451,
+            "physical": 1620,
+            "largest": "tests/fixtures/compositionFixture.ts"
+          },
+          "Test Source": {
+            "files": 97,
+            "codeModules": 97,
+            "sloc": 19294,
+            "physical": 19547,
+            "largest": "tests/corridorGeneration.test.ts"
+          }
+        }
+      },
+      "final": {
+        "totalFiles": 968,
+        "classification": {
+          "Benchmark": {
+            "files": 11,
+            "codeModules": 11,
+            "sloc": 3279,
+            "physical": 3286,
+            "largest": "scripts/corridor-generation-benchmark.ts"
+          },
+          "Configuration": {
+            "files": 70,
+            "codeModules": 41,
+            "sloc": 457,
+            "physical": 1541,
+            "largest": "tools/quality/fixtures/complexity-history/domain-review.json"
+          },
+          "Dependency Metadata": {
+            "files": 3,
+            "codeModules": 0,
+            "sloc": null,
+            "physical": 15241,
+            "largest": "package-lock.json"
+          },
+          "Development Tool": {
+            "files": 45,
+            "codeModules": 41,
+            "sloc": 7747,
+            "physical": 7987,
+            "largest": "scripts/audit/analyze.ts"
+          },
+          "Documentation": {
+            "files": 152,
+            "codeModules": 0,
+            "sloc": null,
+            "physical": 14751,
+            "largest": "README.md"
+          },
+          "Excluded": {
+            "files": 5,
+            "codeModules": 4,
+            "sloc": 19,
+            "physical": 28,
+            "largest": "tools/quality/fixtures/coverage/source.ts"
+          },
+          "Generated Artifact": {
+            "files": 111,
+            "codeModules": 0,
+            "sloc": null,
+            "physical": 232607,
+            "largest": "reports/quality/baseline/quality-baseline.json"
+          },
+          "Production Source": {
+            "files": 371,
+            "codeModules": 360,
+            "sloc": 37000,
+            "physical": 38044,
+            "largest": "src/model/generation/profile.ts"
+          },
+          "Sample Data": {
+            "files": 3,
+            "codeModules": 0,
+            "sloc": null,
+            "physical": 8263,
+            "largest": "docs/generation/integrated-sample-dungeon.json"
+          },
+          "Static Asset": {
+            "files": 54,
+            "codeModules": 0,
+            "sloc": null,
+            "physical": 488,
+            "largest": "docs/images/integrated-dungeon-debug.svg"
+          },
+          "Test Fixture": {
+            "files": 35,
+            "codeModules": 28,
+            "sloc": 5899,
+            "physical": 6077,
+            "largest": "tests/fixtures/domainRefactorCharacterization.ts"
+          },
+          "Test Source": {
+            "files": 108,
+            "codeModules": 108,
+            "sloc": 20512,
+            "physical": 20812,
+            "largest": "tests/corridorGeneration.test.ts"
+          }
+        }
+      }
+    },
+    "dependency": {
+      "initial": {
+        "scc": {
+          "runtimeStatic": 0,
+          "runtimeIncludingDynamic": 0,
+          "typeOnly": 2,
+          "combined": 3
+        },
+        "distinctRuntimeImportPairs": 1749,
+        "moduleCoupling": {
+          "Application": {
+            "afferent": 6,
+            "efferent": 6,
+            "instability": 0.5
+          },
+          "Database": {
+            "afferent": 4,
+            "efferent": 0,
+            "instability": 0
+          },
+          "Repository": {
+            "afferent": 3,
+            "efferent": 7,
+            "instability": 0.7
+          },
+          "Worker": {
+            "afferent": 3,
+            "efferent": 2,
+            "instability": 0.4
+          }
+        },
+        "files": {
+          "generationService": {
+            "path": "src/application/generation/generationService.ts",
+            "in": 9,
+            "out": 13,
+            "reachable": 153
+          },
+          "dungeonRepository": {
+            "path": "src/repository/dungeonRepository.ts",
+            "in": 6,
+            "out": 6,
+            "reachable": 26
+          },
+          "workspace": {
+            "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+            "in": 1,
+            "out": 13,
+            "reachable": 201
+          },
+          "workerClient": {
+            "path": "src/generation/worker/client.ts",
+            "in": 1,
+            "out": 6,
+            "reachable": 157
+          }
+        }
+      },
+      "final": {
+        "scc": {
+          "runtimeStatic": 0,
+          "runtimeIncludingDynamic": 0,
+          "typeOnly": 2,
+          "combined": 3
+        },
+        "distinctRuntimeImportPairs": 1853,
+        "moduleCoupling": {
+          "Application": {
+            "afferent": 7,
+            "efferent": 7,
+            "instability": 0.5
+          },
+          "Database": {
+            "afferent": 5,
+            "efferent": 0,
+            "instability": 0
+          },
+          "Repository": {
+            "afferent": 6,
+            "efferent": 7,
+            "instability": 0.5384615384615384
+          },
+          "Worker": {
+            "afferent": 3,
+            "efferent": 2,
+            "instability": 0.4
+          }
+        },
+        "files": {
+          "generationService": {
+            "path": "src/application/generation/generationService.ts",
+            "in": 9,
+            "out": 14,
+            "reachable": 168
+          },
+          "dungeonRepository": {
+            "path": "src/repository/dungeonRepository.ts",
+            "in": 7,
+            "out": 7,
+            "reachable": 29
+          },
+          "workspace": {
+            "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+            "in": 1,
+            "out": 12,
+            "reachable": 220
+          },
+          "workerClient": {
+            "path": "src/generation/worker/client.ts",
+            "in": 1,
+            "out": 6,
+            "reachable": 172
+          }
+        }
+      }
+    },
+    "complexity": {
+      "method": "immutable Git UTF-8 blobs, current ESLint config with parser project:false; own-function rules are syntax only, same path filters",
+      "inputs": {
+        "initial": 479,
+        "final": 557
+      },
+      "scopes": {
+        "initial": {
+          "production": {
+            "filesWithFunctions": 297,
+            "cyclomatic": {
+              "count": 4271,
+              "total": 11918,
+              "mean": 2.7904472020604074,
+              "median": 1,
+              "p75": {
+                "rank": 3204,
+                "value": 2
+              },
+              "p90": {
+                "rank": 3844,
+                "value": 6
+              },
+              "p95": {
+                "rank": 4058,
+                "value": 9
+              },
+              "p99": {
+                "rank": 4229,
+                "value": 25
+              },
+              "max": 186,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 109,
+                "percentage": 2.5520955279793958
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 2634
+                },
+                {
+                  "band": "2-5",
+                  "count": 1204
+                },
+                {
+                  "band": "6-10",
+                  "count": 254
+                },
+                {
+                  "band": "11-15",
+                  "count": 70
+                },
+                {
+                  "band": "16-20",
+                  "count": 39
+                },
+                {
+                  "band": "21-30",
+                  "count": 42
+                },
+                {
+                  "band": "31-50",
+                  "count": 20
+                },
+                {
+                  "band": "51-100",
+                  "count": 7
+                },
+                {
+                  "band": "101+",
+                  "count": 1
+                }
+              ],
+              "adjustedTotal": 7647
+            },
+            "cognitivePositive": {
+              "count": 1369,
+              "total": 7105,
+              "mean": 5.189919649379108,
+              "median": 2,
+              "p75": {
+                "rank": 1027,
+                "value": 5
+              },
+              "p90": {
+                "rank": 1233,
+                "value": 12
+              },
+              "p95": {
+                "rank": 1301,
+                "value": 22
+              },
+              "p99": {
+                "rank": 1356,
+                "value": 50
+              },
+              "max": 125,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 100,
+                "percentage": 7.304601899196494
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 630
+                },
+                {
+                  "band": "2-5",
+                  "count": 428
+                },
+                {
+                  "band": "6-10",
+                  "count": 154
+                },
+                {
+                  "band": "11-15",
+                  "count": 57
+                },
+                {
+                  "band": "16-20",
+                  "count": 25
+                },
+                {
+                  "band": "21-30",
+                  "count": 36
+                },
+                {
+                  "band": "31-50",
+                  "count": 26
+                },
+                {
+                  "band": "51-100",
+                  "count": 10
+                },
+                {
+                  "band": "101+",
+                  "count": 3
+                }
+              ]
+            },
+            "cognitiveAllFunctionMean": null,
+            "cognitiveAllFunctionPercentiles": null
+          },
+          "application": {
+            "filesWithFunctions": 8,
+            "cyclomatic": {
+              "count": 78,
+              "total": 252,
+              "mean": 3.230769230769231,
+              "median": 1,
+              "p75": {
+                "rank": 59,
+                "value": 3
+              },
+              "p90": {
+                "rank": 71,
+                "value": 7
+              },
+              "p95": {
+                "rank": 75,
+                "value": 15
+              },
+              "p99": {
+                "rank": 78,
+                "value": 24
+              },
+              "max": 24,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 3,
+                "percentage": 3.8461538461538463
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 43
+                },
+                {
+                  "band": "2-5",
+                  "count": 25
+                },
+                {
+                  "band": "6-10",
+                  "count": 5
+                },
+                {
+                  "band": "11-15",
+                  "count": 2
+                },
+                {
+                  "band": "16-20",
+                  "count": 1
+                },
+                {
+                  "band": "21-30",
+                  "count": 2
+                },
+                {
+                  "band": "31-50",
+                  "count": 0
+                },
+                {
+                  "band": "51-100",
+                  "count": 0
+                },
+                {
+                  "band": "101+",
+                  "count": 0
+                }
+              ],
+              "adjustedTotal": 174
+            },
+            "cognitivePositive": {
+              "count": 30,
+              "total": 166,
+              "mean": 5.533333333333333,
+              "median": 1,
+              "p75": {
+                "rank": 23,
+                "value": 6
+              },
+              "p90": {
+                "rank": 27,
+                "value": 14
+              },
+              "p95": {
+                "rank": 29,
+                "value": 26
+              },
+              "p99": {
+                "rank": 30,
+                "value": 31
+              },
+              "max": 31,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 3,
+                "percentage": 10
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 16
+                },
+                {
+                  "band": "2-5",
+                  "count": 4
+                },
+                {
+                  "band": "6-10",
+                  "count": 5
+                },
+                {
+                  "band": "11-15",
+                  "count": 2
+                },
+                {
+                  "band": "16-20",
+                  "count": 0
+                },
+                {
+                  "band": "21-30",
+                  "count": 2
+                },
+                {
+                  "band": "31-50",
+                  "count": 1
+                },
+                {
+                  "band": "51-100",
+                  "count": 0
+                },
+                {
+                  "band": "101+",
+                  "count": 0
+                }
+              ]
+            },
+            "cognitiveAllFunctionMean": null,
+            "cognitiveAllFunctionPercentiles": null
+          },
+          "repository": {
+            "filesWithFunctions": 10,
+            "cyclomatic": {
+              "count": 66,
+              "total": 178,
+              "mean": 2.696969696969697,
+              "median": 1,
+              "p75": {
+                "rank": 50,
+                "value": 3
+              },
+              "p90": {
+                "rank": 60,
+                "value": 6
+              },
+              "p95": {
+                "rank": 63,
+                "value": 7
+              },
+              "p99": {
+                "rank": 66,
+                "value": 25
+              },
+              "max": 25,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 1,
+                "percentage": 1.5151515151515151
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 34
+                },
+                {
+                  "band": "2-5",
+                  "count": 25
+                },
+                {
+                  "band": "6-10",
+                  "count": 5
+                },
+                {
+                  "band": "11-15",
+                  "count": 1
+                },
+                {
+                  "band": "16-20",
+                  "count": 0
+                },
+                {
+                  "band": "21-30",
+                  "count": 1
+                },
+                {
+                  "band": "31-50",
+                  "count": 0
+                },
+                {
+                  "band": "51-100",
+                  "count": 0
+                },
+                {
+                  "band": "101+",
+                  "count": 0
+                }
+              ],
+              "adjustedTotal": 112
+            },
+            "cognitivePositive": {
+              "count": 22,
+              "total": 77,
+              "mean": 3.5,
+              "median": 1.5,
+              "p75": {
+                "rank": 17,
+                "value": 5
+              },
+              "p90": {
+                "rank": 20,
+                "value": 9
+              },
+              "p95": {
+                "rank": 21,
+                "value": 9
+              },
+              "p99": {
+                "rank": 22,
+                "value": 12
+              },
+              "max": 12,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 0,
+                "percentage": 0
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 11
+                },
+                {
+                  "band": "2-5",
+                  "count": 6
+                },
+                {
+                  "band": "6-10",
+                  "count": 4
+                },
+                {
+                  "band": "11-15",
+                  "count": 1
+                },
+                {
+                  "band": "16-20",
+                  "count": 0
+                },
+                {
+                  "band": "21-30",
+                  "count": 0
+                },
+                {
+                  "band": "31-50",
+                  "count": 0
+                },
+                {
+                  "band": "51-100",
+                  "count": 0
+                },
+                {
+                  "band": "101+",
+                  "count": 0
+                }
+              ]
+            },
+            "cognitiveAllFunctionMean": null,
+            "cognitiveAllFunctionPercentiles": null
+          },
+          "generator": {
+            "filesWithFunctions": 81,
+            "cyclomatic": {
+              "count": 1296,
+              "total": 4172,
+              "mean": 3.2191358024691357,
+              "median": 1,
+              "p75": {
+                "rank": 972,
+                "value": 2
+              },
+              "p90": {
+                "rank": 1167,
+                "value": 7
+              },
+              "p95": {
+                "rank": 1232,
+                "value": 12
+              },
+              "p99": {
+                "rank": 1284,
+                "value": 32
+              },
+              "max": 186,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 49,
+                "percentage": 3.7808641975308643
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 843
+                },
+                {
+                  "band": "2-5",
+                  "count": 296
+                },
+                {
+                  "band": "6-10",
+                  "count": 88
+                },
+                {
+                  "band": "11-15",
+                  "count": 20
+                },
+                {
+                  "band": "16-20",
+                  "count": 15
+                },
+                {
+                  "band": "21-30",
+                  "count": 19
+                },
+                {
+                  "band": "31-50",
+                  "count": 10
+                },
+                {
+                  "band": "51-100",
+                  "count": 4
+                },
+                {
+                  "band": "101+",
+                  "count": 1
+                }
+              ],
+              "adjustedTotal": 2876
+            },
+            "cognitivePositive": {
+              "count": 366,
+              "total": 3341,
+              "mean": 9.128415300546449,
+              "median": 2,
+              "p75": {
+                "rank": 275,
+                "value": 9
+              },
+              "p90": {
+                "rank": 330,
+                "value": 28
+              },
+              "p95": {
+                "rank": 348,
+                "value": 40
+              },
+              "p99": {
+                "rank": 363,
+                "value": 80
+              },
+              "max": 125,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 59,
+                "percentage": 16.120218579234972
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 144
+                },
+                {
+                  "band": "2-5",
+                  "count": 94
+                },
+                {
+                  "band": "6-10",
+                  "count": 52
+                },
+                {
+                  "band": "11-15",
+                  "count": 17
+                },
+                {
+                  "band": "16-20",
+                  "count": 11
+                },
+                {
+                  "band": "21-30",
+                  "count": 20
+                },
+                {
+                  "band": "31-50",
+                  "count": 15
+                },
+                {
+                  "band": "51-100",
+                  "count": 10
+                },
+                {
+                  "band": "101+",
+                  "count": 3
+                }
+              ]
+            },
+            "cognitiveAllFunctionMean": null,
+            "cognitiveAllFunctionPercentiles": null
+          },
+          "tests": {
+            "filesWithFunctions": 120,
+            "cyclomatic": {
+              "count": 3675,
+              "total": 5371,
+              "mean": 1.4614965986394557,
+              "median": 1,
+              "p75": {
+                "rank": 2757,
+                "value": 1
+              },
+              "p90": {
+                "rank": 3308,
+                "value": 2
+              },
+              "p95": {
+                "rank": 3492,
+                "value": 3
+              },
+              "p99": {
+                "rank": 3639,
+                "value": 7
+              },
+              "max": 20,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 4,
+                "percentage": 0.10884353741496598
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 2877
+                },
+                {
+                  "band": "2-5",
+                  "count": 732
+                },
+                {
+                  "band": "6-10",
+                  "count": 50
+                },
+                {
+                  "band": "11-15",
+                  "count": 12
+                },
+                {
+                  "band": "16-20",
+                  "count": 4
+                },
+                {
+                  "band": "21-30",
+                  "count": 0
+                },
+                {
+                  "band": "31-50",
+                  "count": 0
+                },
+                {
+                  "band": "51-100",
+                  "count": 0
+                },
+                {
+                  "band": "101+",
+                  "count": 0
+                }
+              ],
+              "adjustedTotal": 1696
+            },
+            "cognitivePositive": {
+              "count": 629,
+              "total": 1713,
+              "mean": 2.7233704292527823,
+              "median": 1,
+              "p75": {
+                "rank": 472,
+                "value": 3
+              },
+              "p90": {
+                "rank": 567,
+                "value": 6
+              },
+              "p95": {
+                "rank": 598,
+                "value": 9
+              },
+              "p99": {
+                "rank": 623,
+                "value": 25
+              },
+              "max": 42,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 15,
+                "percentage": 2.384737678855326
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 380
+                },
+                {
+                  "band": "2-5",
+                  "count": 179
+                },
+                {
+                  "band": "6-10",
+                  "count": 46
+                },
+                {
+                  "band": "11-15",
+                  "count": 9
+                },
+                {
+                  "band": "16-20",
+                  "count": 6
+                },
+                {
+                  "band": "21-30",
+                  "count": 5
+                },
+                {
+                  "band": "31-50",
+                  "count": 4
+                },
+                {
+                  "band": "51-100",
+                  "count": 0
+                },
+                {
+                  "band": "101+",
+                  "count": 0
+                }
+              ]
+            },
+            "cognitiveAllFunctionMean": null,
+            "cognitiveAllFunctionPercentiles": null
+          },
+          "tooling": {
+            "filesWithFunctions": 17,
+            "cyclomatic": {
+              "count": 176,
+              "total": 281,
+              "mean": 1.5965909090909092,
+              "median": 1,
+              "p75": {
+                "rank": 132,
+                "value": 1
+              },
+              "p90": {
+                "rank": 159,
+                "value": 2
+              },
+              "p95": {
+                "rank": 168,
+                "value": 5
+              },
+              "p99": {
+                "rank": 175,
+                "value": 11
+              },
+              "max": 25,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 1,
+                "percentage": 0.5681818181818182
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 140
+                },
+                {
+                  "band": "2-5",
+                  "count": 30
+                },
+                {
+                  "band": "6-10",
+                  "count": 4
+                },
+                {
+                  "band": "11-15",
+                  "count": 1
+                },
+                {
+                  "band": "16-20",
+                  "count": 0
+                },
+                {
+                  "band": "21-30",
+                  "count": 1
+                },
+                {
+                  "band": "31-50",
+                  "count": 0
+                },
+                {
+                  "band": "51-100",
+                  "count": 0
+                },
+                {
+                  "band": "101+",
+                  "count": 0
+                }
+              ],
+              "adjustedTotal": 105
+            },
+            "cognitivePositive": {
+              "count": 33,
+              "total": 123,
+              "mean": 3.727272727272727,
+              "median": 1,
+              "p75": {
+                "rank": 25,
+                "value": 4
+              },
+              "p90": {
+                "rank": 30,
+                "value": 6
+              },
+              "p95": {
+                "rank": 32,
+                "value": 11
+              },
+              "p99": {
+                "rank": 33,
+                "value": 43
+              },
+              "max": 43,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 1,
+                "percentage": 3.0303030303030303
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 20
+                },
+                {
+                  "band": "2-5",
+                  "count": 8
+                },
+                {
+                  "band": "6-10",
+                  "count": 3
+                },
+                {
+                  "band": "11-15",
+                  "count": 1
+                },
+                {
+                  "band": "16-20",
+                  "count": 0
+                },
+                {
+                  "band": "21-30",
+                  "count": 0
+                },
+                {
+                  "band": "31-50",
+                  "count": 1
+                },
+                {
+                  "band": "51-100",
+                  "count": 0
+                },
+                {
+                  "band": "101+",
+                  "count": 0
+                }
+              ]
+            },
+            "cognitiveAllFunctionMean": null,
+            "cognitiveAllFunctionPercentiles": null
+          },
+          "domain": {
+            "inputFiles": 132,
+            "filesWithFunctions": 111,
+            "cyclomatic": {
+              "count": 1724,
+              "total": 5564,
+              "mean": 3.2273781902552203,
+              "median": 1,
+              "p75": {
+                "rank": 1293,
+                "value": 3
+              },
+              "p90": {
+                "rank": 1552,
+                "value": 7
+              },
+              "p95": {
+                "rank": 1638,
+                "value": 11
+              },
+              "p99": {
+                "rank": 1707,
+                "value": 30
+              },
+              "max": 186,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 60,
+                "percentage": 3.480278422273782
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 1063
+                },
+                {
+                  "band": "2-5",
+                  "count": 439
+                },
+                {
+                  "band": "6-10",
+                  "count": 131
+                },
+                {
+                  "band": "11-15",
+                  "count": 31
+                },
+                {
+                  "band": "16-20",
+                  "count": 20
+                },
+                {
+                  "band": "21-30",
+                  "count": 23
+                },
+                {
+                  "band": "31-50",
+                  "count": 11
+                },
+                {
+                  "band": "51-100",
+                  "count": 5
+                },
+                {
+                  "band": "101+",
+                  "count": 1
+                }
+              ],
+              "adjustedTotal": 3840
+            },
+            "cognitivePositive": {
+              "count": 549,
+              "total": 4135,
+              "mean": 7.531876138433516,
+              "median": 2,
+              "p75": {
+                "rank": 412,
+                "value": 7
+              },
+              "p90": {
+                "rank": 495,
+                "value": 22
+              },
+              "p95": {
+                "rank": 522,
+                "value": 31
+              },
+              "p99": {
+                "rank": 544,
+                "value": 69
+              },
+              "max": 125,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 69,
+                "percentage": 12.568306010928962
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 222
+                },
+                {
+                  "band": "2-5",
+                  "count": 158
+                },
+                {
+                  "band": "6-10",
+                  "count": 74
+                },
+                {
+                  "band": "11-15",
+                  "count": 26
+                },
+                {
+                  "band": "16-20",
+                  "count": 14
+                },
+                {
+                  "band": "21-30",
+                  "count": 25
+                },
+                {
+                  "band": "31-50",
+                  "count": 17
+                },
+                {
+                  "band": "51-100",
+                  "count": 10
+                },
+                {
+                  "band": "101+",
+                  "count": 3
+                }
+              ]
+            },
+            "cognitiveAllFunctionMean": null,
+            "cognitiveAllFunctionPercentiles": null
+          },
+          "validator": {
+            "inputFiles": 9,
+            "filesWithFunctions": 9,
+            "cyclomatic": {
+              "count": 161,
+              "total": 882,
+              "mean": 5.478260869565218,
+              "median": 1,
+              "p75": {
+                "rank": 121,
+                "value": 2
+              },
+              "p90": {
+                "rank": 145,
+                "value": 7
+              },
+              "p95": {
+                "rank": 153,
+                "value": 22
+              },
+              "p99": {
+                "rank": 160,
+                "value": 92
+              },
+              "max": 186,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 9,
+                "percentage": 5.590062111801243
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 100
+                },
+                {
+                  "band": "2-5",
+                  "count": 37
+                },
+                {
+                  "band": "6-10",
+                  "count": 15
+                },
+                {
+                  "band": "11-15",
+                  "count": 0
+                },
+                {
+                  "band": "16-20",
+                  "count": 0
+                },
+                {
+                  "band": "21-30",
+                  "count": 3
+                },
+                {
+                  "band": "31-50",
+                  "count": 2
+                },
+                {
+                  "band": "51-100",
+                  "count": 3
+                },
+                {
+                  "band": "101+",
+                  "count": 1
+                }
+              ],
+              "adjustedTotal": 721
+            },
+            "cognitivePositive": {
+              "count": 48,
+              "total": 690,
+              "mean": 14.375,
+              "median": 3,
+              "p75": {
+                "rank": 36,
+                "value": 10
+              },
+              "p90": {
+                "rank": 44,
+                "value": 44
+              },
+              "p95": {
+                "rank": 46,
+                "value": 105
+              },
+              "p99": {
+                "rank": 48,
+                "value": 125
+              },
+              "max": 125,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 9,
+                "percentage": 18.75
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 16
+                },
+                {
+                  "band": "2-5",
+                  "count": 11
+                },
+                {
+                  "band": "6-10",
+                  "count": 11
+                },
+                {
+                  "band": "11-15",
+                  "count": 1
+                },
+                {
+                  "band": "16-20",
+                  "count": 1
+                },
+                {
+                  "band": "21-30",
+                  "count": 3
+                },
+                {
+                  "band": "31-50",
+                  "count": 2
+                },
+                {
+                  "band": "51-100",
+                  "count": 0
+                },
+                {
+                  "band": "101+",
+                  "count": 3
+                }
+              ]
+            },
+            "cognitiveAllFunctionMean": null,
+            "cognitiveAllFunctionPercentiles": null
+          },
+          "react": {
+            "inputFiles": 92,
+            "filesWithFunctions": 83,
+            "cyclomatic": {
+              "count": 1630,
+              "total": 3406,
+              "mean": 2.089570552147239,
+              "median": 1,
+              "p75": {
+                "rank": 1223,
+                "value": 2
+              },
+              "p90": {
+                "rank": 1467,
+                "value": 3
+              },
+              "p95": {
+                "rank": 1549,
+                "value": 5
+              },
+              "p99": {
+                "rank": 1614,
+                "value": 18
+              },
+              "max": 51,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 21,
+                "percentage": 1.2883435582822085
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 1093
+                },
+                {
+                  "band": "2-5",
+                  "count": 462
+                },
+                {
+                  "band": "6-10",
+                  "count": 37
+                },
+                {
+                  "band": "11-15",
+                  "count": 17
+                },
+                {
+                  "band": "16-20",
+                  "count": 6
+                },
+                {
+                  "band": "21-30",
+                  "count": 8
+                },
+                {
+                  "band": "31-50",
+                  "count": 6
+                },
+                {
+                  "band": "51-100",
+                  "count": 1
+                },
+                {
+                  "band": "101+",
+                  "count": 0
+                }
+              ],
+              "adjustedTotal": 1776
+            },
+            "cognitivePositive": {
+              "count": 437,
+              "total": 1159,
+              "mean": 2.652173913043478,
+              "median": 1,
+              "p75": {
+                "rank": 328,
+                "value": 3
+              },
+              "p90": {
+                "rank": 394,
+                "value": 6
+              },
+              "p95": {
+                "rank": 416,
+                "value": 9
+              },
+              "p99": {
+                "rank": 433,
+                "value": 18
+              },
+              "max": 42,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 5,
+                "percentage": 1.1441647597254005
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 257
+                },
+                {
+                  "band": "2-5",
+                  "count": 128
+                },
+                {
+                  "band": "6-10",
+                  "count": 33
+                },
+                {
+                  "band": "11-15",
+                  "count": 14
+                },
+                {
+                  "band": "16-20",
+                  "count": 2
+                },
+                {
+                  "band": "21-30",
+                  "count": 1
+                },
+                {
+                  "band": "31-50",
+                  "count": 2
+                },
+                {
+                  "band": "51-100",
+                  "count": 0
+                },
+                {
+                  "band": "101+",
+                  "count": 0
+                }
+              ]
+            },
+            "cognitiveAllFunctionMean": null,
+            "cognitiveAllFunctionPercentiles": null
+          },
+          "zustand": {
+            "inputFiles": 3,
+            "filesWithFunctions": 2,
+            "cyclomatic": {
+              "count": 81,
+              "total": 249,
+              "mean": 3.074074074074074,
+              "median": 2,
+              "p75": {
+                "rank": 61,
+                "value": 3
+              },
+              "p90": {
+                "rank": 73,
+                "value": 7
+              },
+              "p95": {
+                "rank": 77,
+                "value": 9
+              },
+              "p99": {
+                "rank": 81,
+                "value": 25
+              },
+              "max": 25,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 2,
+                "percentage": 2.4691358024691357
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 37
+                },
+                {
+                  "band": "2-5",
+                  "count": 33
+                },
+                {
+                  "band": "6-10",
+                  "count": 8
+                },
+                {
+                  "band": "11-15",
+                  "count": 1
+                },
+                {
+                  "band": "16-20",
+                  "count": 1
+                },
+                {
+                  "band": "21-30",
+                  "count": 1
+                },
+                {
+                  "band": "31-50",
+                  "count": 0
+                },
+                {
+                  "band": "51-100",
+                  "count": 0
+                },
+                {
+                  "band": "101+",
+                  "count": 0
+                }
+              ],
+              "adjustedTotal": 168
+            },
+            "cognitivePositive": {
+              "count": 43,
+              "total": 143,
+              "mean": 3.3255813953488373,
+              "median": 2,
+              "p75": {
+                "rank": 33,
+                "value": 4
+              },
+              "p90": {
+                "rank": 39,
+                "value": 7
+              },
+              "p95": {
+                "rank": 41,
+                "value": 8
+              },
+              "p99": {
+                "rank": 43,
+                "value": 20
+              },
+              "max": 20,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 1,
+                "percentage": 2.3255813953488373
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 17
+                },
+                {
+                  "band": "2-5",
+                  "count": 19
+                },
+                {
+                  "band": "6-10",
+                  "count": 5
+                },
+                {
+                  "band": "11-15",
+                  "count": 1
+                },
+                {
+                  "band": "16-20",
+                  "count": 1
+                },
+                {
+                  "band": "21-30",
+                  "count": 0
+                },
+                {
+                  "band": "31-50",
+                  "count": 0
+                },
+                {
+                  "band": "51-100",
+                  "count": 0
+                },
+                {
+                  "band": "101+",
+                  "count": 0
+                }
+              ]
+            },
+            "cognitiveAllFunctionMean": null,
+            "cognitiveAllFunctionPercentiles": null
+          },
+          "worker": {
+            "inputFiles": 4,
+            "filesWithFunctions": 4,
+            "cyclomatic": {
+              "count": 22,
+              "total": 82,
+              "mean": 3.727272727272727,
+              "median": 1,
+              "p75": {
+                "rank": 17,
+                "value": 4
+              },
+              "p90": {
+                "rank": 20,
+                "value": 8
+              },
+              "p95": {
+                "rank": 21,
+                "value": 18
+              },
+              "p99": {
+                "rank": 22,
+                "value": 22
+              },
+              "max": 22,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 2,
+                "percentage": 9.090909090909092
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 15
+                },
+                {
+                  "band": "2-5",
+                  "count": 3
+                },
+                {
+                  "band": "6-10",
+                  "count": 2
+                },
+                {
+                  "band": "11-15",
+                  "count": 0
+                },
+                {
+                  "band": "16-20",
+                  "count": 1
+                },
+                {
+                  "band": "21-30",
+                  "count": 1
+                },
+                {
+                  "band": "31-50",
+                  "count": 0
+                },
+                {
+                  "band": "51-100",
+                  "count": 0
+                },
+                {
+                  "band": "101+",
+                  "count": 0
+                }
+              ],
+              "adjustedTotal": 60
+            },
+            "cognitivePositive": {
+              "count": 7,
+              "total": 61,
+              "mean": 8.714285714285714,
+              "median": 4,
+              "p75": {
+                "rank": 6,
+                "value": 18
+              },
+              "p90": {
+                "rank": 7,
+                "value": 25
+              },
+              "p95": {
+                "rank": 7,
+                "value": 25
+              },
+              "p99": {
+                "rank": 7,
+                "value": 25
+              },
+              "max": 25,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 2,
+                "percentage": 28.571428571428573
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 1
+                },
+                {
+                  "band": "2-5",
+                  "count": 4
+                },
+                {
+                  "band": "6-10",
+                  "count": 0
+                },
+                {
+                  "band": "11-15",
+                  "count": 0
+                },
+                {
+                  "band": "16-20",
+                  "count": 1
+                },
+                {
+                  "band": "21-30",
+                  "count": 1
+                },
+                {
+                  "band": "31-50",
+                  "count": 0
+                },
+                {
+                  "band": "51-100",
+                  "count": 0
+                },
+                {
+                  "band": "101+",
+                  "count": 0
+                }
+              ]
+            },
+            "cognitiveAllFunctionMean": null,
+            "cognitiveAllFunctionPercentiles": null
+          },
+          "fixture": {
+            "inputFiles": 24,
+            "filesWithFunctions": 24,
+            "cyclomatic": {
+              "count": 145,
+              "total": 303,
+              "mean": 2.089655172413793,
+              "median": 1,
+              "p75": {
+                "rank": 109,
+                "value": 3
+              },
+              "p90": {
+                "rank": 131,
+                "value": 4
+              },
+              "p95": {
+                "rank": 138,
+                "value": 5
+              },
+              "p99": {
+                "rank": 144,
+                "value": 10
+              },
+              "max": 12,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 0,
+                "percentage": 0
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 76
+                },
+                {
+                  "band": "2-5",
+                  "count": 62
+                },
+                {
+                  "band": "6-10",
+                  "count": 6
+                },
+                {
+                  "band": "11-15",
+                  "count": 1
+                },
+                {
+                  "band": "16-20",
+                  "count": 0
+                },
+                {
+                  "band": "21-30",
+                  "count": 0
+                },
+                {
+                  "band": "31-50",
+                  "count": 0
+                },
+                {
+                  "band": "51-100",
+                  "count": 0
+                },
+                {
+                  "band": "101+",
+                  "count": 0
+                }
+              ],
+              "adjustedTotal": 158
+            },
+            "cognitivePositive": {
+              "count": 41,
+              "total": 111,
+              "mean": 2.707317073170732,
+              "median": 2,
+              "p75": {
+                "rank": 31,
+                "value": 3
+              },
+              "p90": {
+                "rank": 37,
+                "value": 6
+              },
+              "p95": {
+                "rank": 39,
+                "value": 7
+              },
+              "p99": {
+                "rank": 41,
+                "value": 13
+              },
+              "max": 13,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 0,
+                "percentage": 0
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 20
+                },
+                {
+                  "band": "2-5",
+                  "count": 15
+                },
+                {
+                  "band": "6-10",
+                  "count": 5
+                },
+                {
+                  "band": "11-15",
+                  "count": 1
+                },
+                {
+                  "band": "16-20",
+                  "count": 0
+                },
+                {
+                  "band": "21-30",
+                  "count": 0
+                },
+                {
+                  "band": "31-50",
+                  "count": 0
+                },
+                {
+                  "band": "51-100",
+                  "count": 0
+                },
+                {
+                  "band": "101+",
+                  "count": 0
+                }
+              ]
+            },
+            "cognitiveAllFunctionMean": null,
+            "cognitiveAllFunctionPercentiles": null
+          }
+        },
+        "final": {
+          "production": {
+            "filesWithFunctions": 318,
+            "cyclomatic": {
+              "count": 4357,
+              "total": 12119,
+              "mean": 2.7815010328207483,
+              "median": 1,
+              "p75": {
+                "rank": 3268,
+                "value": 2
+              },
+              "p90": {
+                "rank": 3922,
+                "value": 6
+              },
+              "p95": {
+                "rank": 4140,
+                "value": 10
+              },
+              "p99": {
+                "rank": 4314,
+                "value": 24
+              },
+              "max": 88,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 118,
+                "percentage": 2.7082855175579525
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 2666
+                },
+                {
+                  "band": "2-5",
+                  "count": 1230
+                },
+                {
+                  "band": "6-10",
+                  "count": 268
+                },
+                {
+                  "band": "11-15",
+                  "count": 75
+                },
+                {
+                  "band": "16-20",
+                  "count": 44
+                },
+                {
+                  "band": "21-30",
+                  "count": 47
+                },
+                {
+                  "band": "31-50",
+                  "count": 22
+                },
+                {
+                  "band": "51-100",
+                  "count": 5
+                },
+                {
+                  "band": "101+",
+                  "count": 0
+                }
+              ],
+              "adjustedTotal": 7762
+            },
+            "cognitivePositive": {
+              "count": 1418,
+              "total": 7175,
+              "mean": 5.059943582510578,
+              "median": 2,
+              "p75": {
+                "rank": 1064,
+                "value": 5
+              },
+              "p90": {
+                "rank": 1277,
+                "value": 12
+              },
+              "p95": {
+                "rank": 1348,
+                "value": 22
+              },
+              "p99": {
+                "rank": 1404,
+                "value": 46
+              },
+              "max": 105,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 104,
+                "percentage": 7.3342736248236955
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 652
+                },
+                {
+                  "band": "2-5",
+                  "count": 438
+                },
+                {
+                  "band": "6-10",
+                  "count": 164
+                },
+                {
+                  "band": "11-15",
+                  "count": 60
+                },
+                {
+                  "band": "16-20",
+                  "count": 28
+                },
+                {
+                  "band": "21-30",
+                  "count": 38
+                },
+                {
+                  "band": "31-50",
+                  "count": 27
+                },
+                {
+                  "band": "51-100",
+                  "count": 10
+                },
+                {
+                  "band": "101+",
+                  "count": 1
+                }
+              ]
+            },
+            "cognitiveAllFunctionMean": null,
+            "cognitiveAllFunctionPercentiles": null
+          },
+          "application": {
+            "filesWithFunctions": 10,
+            "cyclomatic": {
+              "count": 89,
+              "total": 284,
+              "mean": 3.191011235955056,
+              "median": 1,
+              "p75": {
+                "rank": 67,
+                "value": 3
+              },
+              "p90": {
+                "rank": 81,
+                "value": 8
+              },
+              "p95": {
+                "rank": 85,
+                "value": 12
+              },
+              "p99": {
+                "rank": 89,
+                "value": 24
+              },
+              "max": 24,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 2,
+                "percentage": 2.247191011235955
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 46
+                },
+                {
+                  "band": "2-5",
+                  "count": 30
+                },
+                {
+                  "band": "6-10",
+                  "count": 8
+                },
+                {
+                  "band": "11-15",
+                  "count": 3
+                },
+                {
+                  "band": "16-20",
+                  "count": 1
+                },
+                {
+                  "band": "21-30",
+                  "count": 1
+                },
+                {
+                  "band": "31-50",
+                  "count": 0
+                },
+                {
+                  "band": "51-100",
+                  "count": 0
+                },
+                {
+                  "band": "101+",
+                  "count": 0
+                }
+              ],
+              "adjustedTotal": 195
+            },
+            "cognitivePositive": {
+              "count": 38,
+              "total": 191,
+              "mean": 5.026315789473684,
+              "median": 1.5,
+              "p75": {
+                "rank": 29,
+                "value": 6
+              },
+              "p90": {
+                "rank": 35,
+                "value": 16
+              },
+              "p95": {
+                "rank": 37,
+                "value": 26
+              },
+              "p99": {
+                "rank": 38,
+                "value": 31
+              },
+              "max": 31,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 4,
+                "percentage": 10.526315789473685
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 19
+                },
+                {
+                  "band": "2-5",
+                  "count": 7
+                },
+                {
+                  "band": "6-10",
+                  "count": 6
+                },
+                {
+                  "band": "11-15",
+                  "count": 2
+                },
+                {
+                  "band": "16-20",
+                  "count": 2
+                },
+                {
+                  "band": "21-30",
+                  "count": 1
+                },
+                {
+                  "band": "31-50",
+                  "count": 1
+                },
+                {
+                  "band": "51-100",
+                  "count": 0
+                },
+                {
+                  "band": "101+",
+                  "count": 0
+                }
+              ]
+            },
+            "cognitiveAllFunctionMean": null,
+            "cognitiveAllFunctionPercentiles": null
+          },
+          "repository": {
+            "filesWithFunctions": 13,
+            "cyclomatic": {
+              "count": 83,
+              "total": 221,
+              "mean": 2.6626506024096384,
+              "median": 2,
+              "p75": {
+                "rank": 63,
+                "value": 3
+              },
+              "p90": {
+                "rank": 75,
+                "value": 6
+              },
+              "p95": {
+                "rank": 79,
+                "value": 7
+              },
+              "p99": {
+                "rank": 83,
+                "value": 21
+              },
+              "max": 21,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 1,
+                "percentage": 1.2048192771084338
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 36
+                },
+                {
+                  "band": "2-5",
+                  "count": 38
+                },
+                {
+                  "band": "6-10",
+                  "count": 7
+                },
+                {
+                  "band": "11-15",
+                  "count": 1
+                },
+                {
+                  "band": "16-20",
+                  "count": 0
+                },
+                {
+                  "band": "21-30",
+                  "count": 1
+                },
+                {
+                  "band": "31-50",
+                  "count": 0
+                },
+                {
+                  "band": "51-100",
+                  "count": 0
+                },
+                {
+                  "band": "101+",
+                  "count": 0
+                }
+              ],
+              "adjustedTotal": 138
+            },
+            "cognitivePositive": {
+              "count": 33,
+              "total": 93,
+              "mean": 2.8181818181818183,
+              "median": 1,
+              "p75": {
+                "rank": 25,
+                "value": 3
+              },
+              "p90": {
+                "rank": 30,
+                "value": 9
+              },
+              "p95": {
+                "rank": 32,
+                "value": 9
+              },
+              "p99": {
+                "rank": 33,
+                "value": 10
+              },
+              "max": 10,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 0,
+                "percentage": 0
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 21
+                },
+                {
+                  "band": "2-5",
+                  "count": 6
+                },
+                {
+                  "band": "6-10",
+                  "count": 6
+                },
+                {
+                  "band": "11-15",
+                  "count": 0
+                },
+                {
+                  "band": "16-20",
+                  "count": 0
+                },
+                {
+                  "band": "21-30",
+                  "count": 0
+                },
+                {
+                  "band": "31-50",
+                  "count": 0
+                },
+                {
+                  "band": "51-100",
+                  "count": 0
+                },
+                {
+                  "band": "101+",
+                  "count": 0
+                }
+              ]
+            },
+            "cognitiveAllFunctionMean": null,
+            "cognitiveAllFunctionPercentiles": null
+          },
+          "generator": {
+            "filesWithFunctions": 94,
+            "cyclomatic": {
+              "count": 1315,
+              "total": 4192,
+              "mean": 3.1878326996197717,
+              "median": 1,
+              "p75": {
+                "rank": 987,
+                "value": 2
+              },
+              "p90": {
+                "rank": 1184,
+                "value": 7
+              },
+              "p95": {
+                "rank": 1250,
+                "value": 13
+              },
+              "p99": {
+                "rank": 1302,
+                "value": 31
+              },
+              "max": 88,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 58,
+                "percentage": 4.4106463878327
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 847
+                },
+                {
+                  "band": "2-5",
+                  "count": 298
+                },
+                {
+                  "band": "6-10",
+                  "count": 90
+                },
+                {
+                  "band": "11-15",
+                  "count": 22
+                },
+                {
+                  "band": "16-20",
+                  "count": 19
+                },
+                {
+                  "band": "21-30",
+                  "count": 25
+                },
+                {
+                  "band": "31-50",
+                  "count": 11
+                },
+                {
+                  "band": "51-100",
+                  "count": 3
+                },
+                {
+                  "band": "101+",
+                  "count": 0
+                }
+              ],
+              "adjustedTotal": 2877
+            },
+            "cognitivePositive": {
+              "count": 381,
+              "total": 3321,
+              "mean": 8.716535433070867,
+              "median": 3,
+              "p75": {
+                "rank": 286,
+                "value": 10
+              },
+              "p90": {
+                "rank": 343,
+                "value": 26
+              },
+              "p95": {
+                "rank": 362,
+                "value": 35
+              },
+              "p99": {
+                "rank": 378,
+                "value": 69
+              },
+              "max": 105,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 62,
+                "percentage": 16.27296587926509
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 146
+                },
+                {
+                  "band": "2-5",
+                  "count": 97
+                },
+                {
+                  "band": "6-10",
+                  "count": 54
+                },
+                {
+                  "band": "11-15",
+                  "count": 22
+                },
+                {
+                  "band": "16-20",
+                  "count": 12
+                },
+                {
+                  "band": "21-30",
+                  "count": 23
+                },
+                {
+                  "band": "31-50",
+                  "count": 16
+                },
+                {
+                  "band": "51-100",
+                  "count": 10
+                },
+                {
+                  "band": "101+",
+                  "count": 1
+                }
+              ]
+            },
+            "cognitiveAllFunctionMean": null,
+            "cognitiveAllFunctionPercentiles": null
+          },
+          "tests": {
+            "filesWithFunctions": 133,
+            "cyclomatic": {
+              "count": 3982,
+              "total": 5848,
+              "mean": 1.4686087393269713,
+              "median": 1,
+              "p75": {
+                "rank": 2987,
+                "value": 1
+              },
+              "p90": {
+                "rank": 3584,
+                "value": 2
+              },
+              "p95": {
+                "rank": 3783,
+                "value": 4
+              },
+              "p99": {
+                "rank": 3943,
+                "value": 7
+              },
+              "max": 20,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 4,
+                "percentage": 0.10045203415369161
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 3112
+                },
+                {
+                  "band": "2-5",
+                  "count": 794
+                },
+                {
+                  "band": "6-10",
+                  "count": 59
+                },
+                {
+                  "band": "11-15",
+                  "count": 13
+                },
+                {
+                  "band": "16-20",
+                  "count": 4
+                },
+                {
+                  "band": "21-30",
+                  "count": 0
+                },
+                {
+                  "band": "31-50",
+                  "count": 0
+                },
+                {
+                  "band": "51-100",
+                  "count": 0
+                },
+                {
+                  "band": "101+",
+                  "count": 0
+                }
+              ],
+              "adjustedTotal": 1866
+            },
+            "cognitivePositive": {
+              "count": 677,
+              "total": 1803,
+              "mean": 2.6632200886262924,
+              "median": 1,
+              "p75": {
+                "rank": 508,
+                "value": 3
+              },
+              "p90": {
+                "rank": 610,
+                "value": 6
+              },
+              "p95": {
+                "rank": 644,
+                "value": 8
+              },
+              "p99": {
+                "rank": 671,
+                "value": 25
+              },
+              "max": 42,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 15,
+                "percentage": 2.2156573116691285
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 413
+                },
+                {
+                  "band": "2-5",
+                  "count": 192
+                },
+                {
+                  "band": "6-10",
+                  "count": 48
+                },
+                {
+                  "band": "11-15",
+                  "count": 9
+                },
+                {
+                  "band": "16-20",
+                  "count": 6
+                },
+                {
+                  "band": "21-30",
+                  "count": 5
+                },
+                {
+                  "band": "31-50",
+                  "count": 4
+                },
+                {
+                  "band": "51-100",
+                  "count": 0
+                },
+                {
+                  "band": "101+",
+                  "count": 0
+                }
+              ]
+            },
+            "cognitiveAllFunctionMean": null,
+            "cognitiveAllFunctionPercentiles": null
+          },
+          "tooling": {
+            "filesWithFunctions": 50,
+            "cyclomatic": {
+              "count": 817,
+              "total": 2013,
+              "mean": 2.463892288861689,
+              "median": 1,
+              "p75": {
+                "rank": 613,
+                "value": 2
+              },
+              "p90": {
+                "rank": 736,
+                "value": 4
+              },
+              "p95": {
+                "rank": 777,
+                "value": 8
+              },
+              "p99": {
+                "rank": 809,
+                "value": 19
+              },
+              "max": 75,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 12,
+                "percentage": 1.4687882496940023
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 535
+                },
+                {
+                  "band": "2-5",
+                  "count": 220
+                },
+                {
+                  "band": "6-10",
+                  "count": 36
+                },
+                {
+                  "band": "11-15",
+                  "count": 14
+                },
+                {
+                  "band": "16-20",
+                  "count": 4
+                },
+                {
+                  "band": "21-30",
+                  "count": 4
+                },
+                {
+                  "band": "31-50",
+                  "count": 1
+                },
+                {
+                  "band": "51-100",
+                  "count": 3
+                },
+                {
+                  "band": "101+",
+                  "count": 0
+                }
+              ],
+              "adjustedTotal": 1196
+            },
+            "cognitivePositive": {
+              "count": 217,
+              "total": 1135,
+              "mean": 5.2304147465437785,
+              "median": 1,
+              "p75": {
+                "rank": 163,
+                "value": 4
+              },
+              "p90": {
+                "rank": 196,
+                "value": 10
+              },
+              "p95": {
+                "rank": 207,
+                "value": 18
+              },
+              "p99": {
+                "rank": 215,
+                "value": 101
+              },
+              "max": 143,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 12,
+                "percentage": 5.529953917050691
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 124
+                },
+                {
+                  "band": "2-5",
+                  "count": 56
+                },
+                {
+                  "band": "6-10",
+                  "count": 17
+                },
+                {
+                  "band": "11-15",
+                  "count": 8
+                },
+                {
+                  "band": "16-20",
+                  "count": 5
+                },
+                {
+                  "band": "21-30",
+                  "count": 1
+                },
+                {
+                  "band": "31-50",
+                  "count": 2
+                },
+                {
+                  "band": "51-100",
+                  "count": 1
+                },
+                {
+                  "band": "101+",
+                  "count": 3
+                }
+              ]
+            },
+            "cognitiveAllFunctionMean": null,
+            "cognitiveAllFunctionPercentiles": null
+          },
+          "domain": {
+            "inputFiles": 146,
+            "filesWithFunctions": 124,
+            "cyclomatic": {
+              "count": 1743,
+              "total": 5584,
+              "mean": 3.2036718301778544,
+              "median": 1,
+              "p75": {
+                "rank": 1308,
+                "value": 3
+              },
+              "p90": {
+                "rank": 1569,
+                "value": 7
+              },
+              "p95": {
+                "rank": 1656,
+                "value": 13
+              },
+              "p99": {
+                "rank": 1726,
+                "value": 28
+              },
+              "max": 88,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 69,
+                "percentage": 3.9586919104991396
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 1067
+                },
+                {
+                  "band": "2-5",
+                  "count": 441
+                },
+                {
+                  "band": "6-10",
+                  "count": 133
+                },
+                {
+                  "band": "11-15",
+                  "count": 33
+                },
+                {
+                  "band": "16-20",
+                  "count": 24
+                },
+                {
+                  "band": "21-30",
+                  "count": 29
+                },
+                {
+                  "band": "31-50",
+                  "count": 12
+                },
+                {
+                  "band": "51-100",
+                  "count": 4
+                },
+                {
+                  "band": "101+",
+                  "count": 0
+                }
+              ],
+              "adjustedTotal": 3841
+            },
+            "cognitivePositive": {
+              "count": 564,
+              "total": 4115,
+              "mean": 7.296099290780142,
+              "median": 2,
+              "p75": {
+                "rank": 423,
+                "value": 8
+              },
+              "p90": {
+                "rank": 508,
+                "value": 21
+              },
+              "p95": {
+                "rank": 536,
+                "value": 31
+              },
+              "p99": {
+                "rank": 559,
+                "value": 65
+              },
+              "max": 105,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 72,
+                "percentage": 12.76595744680851
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 224
+                },
+                {
+                  "band": "2-5",
+                  "count": 161
+                },
+                {
+                  "band": "6-10",
+                  "count": 76
+                },
+                {
+                  "band": "11-15",
+                  "count": 31
+                },
+                {
+                  "band": "16-20",
+                  "count": 15
+                },
+                {
+                  "band": "21-30",
+                  "count": 28
+                },
+                {
+                  "band": "31-50",
+                  "count": 18
+                },
+                {
+                  "band": "51-100",
+                  "count": 10
+                },
+                {
+                  "band": "101+",
+                  "count": 1
+                }
+              ]
+            },
+            "cognitiveAllFunctionMean": null,
+            "cognitiveAllFunctionPercentiles": null
+          },
+          "validator": {
+            "inputFiles": 23,
+            "filesWithFunctions": 22,
+            "cyclomatic": {
+              "count": 180,
+              "total": 902,
+              "mean": 5.011111111111111,
+              "median": 1,
+              "p75": {
+                "rank": 135,
+                "value": 3
+              },
+              "p90": {
+                "rank": 162,
+                "value": 15
+              },
+              "p95": {
+                "rank": 171,
+                "value": 24
+              },
+              "p99": {
+                "rank": 179,
+                "value": 56
+              },
+              "max": 88,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 18,
+                "percentage": 10
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 104
+                },
+                {
+                  "band": "2-5",
+                  "count": 39
+                },
+                {
+                  "band": "6-10",
+                  "count": 17
+                },
+                {
+                  "band": "11-15",
+                  "count": 2
+                },
+                {
+                  "band": "16-20",
+                  "count": 4
+                },
+                {
+                  "band": "21-30",
+                  "count": 9
+                },
+                {
+                  "band": "31-50",
+                  "count": 3
+                },
+                {
+                  "band": "51-100",
+                  "count": 2
+                },
+                {
+                  "band": "101+",
+                  "count": 0
+                }
+              ],
+              "adjustedTotal": 722
+            },
+            "cognitivePositive": {
+              "count": 63,
+              "total": 670,
+              "mean": 10.634920634920634,
+              "median": 5,
+              "p75": {
+                "rank": 48,
+                "value": 12
+              },
+              "p90": {
+                "rank": 57,
+                "value": 26
+              },
+              "p95": {
+                "rank": 60,
+                "value": 44
+              },
+              "p99": {
+                "rank": 63,
+                "value": 105
+              },
+              "max": 105,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 12,
+                "percentage": 19.047619047619047
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 18
+                },
+                {
+                  "band": "2-5",
+                  "count": 14
+                },
+                {
+                  "band": "6-10",
+                  "count": 13
+                },
+                {
+                  "band": "11-15",
+                  "count": 6
+                },
+                {
+                  "band": "16-20",
+                  "count": 2
+                },
+                {
+                  "band": "21-30",
+                  "count": 6
+                },
+                {
+                  "band": "31-50",
+                  "count": 3
+                },
+                {
+                  "band": "51-100",
+                  "count": 0
+                },
+                {
+                  "band": "101+",
+                  "count": 1
+                }
+              ]
+            },
+            "cognitiveAllFunctionMean": null,
+            "cognitiveAllFunctionPercentiles": null
+          },
+          "react": {
+            "inputFiles": 95,
+            "filesWithFunctions": 86,
+            "cyclomatic": {
+              "count": 1667,
+              "total": 3511,
+              "mean": 2.106178764247151,
+              "median": 1,
+              "p75": {
+                "rank": 1251,
+                "value": 2
+              },
+              "p90": {
+                "rank": 1501,
+                "value": 4
+              },
+              "p95": {
+                "rank": 1584,
+                "value": 6
+              },
+              "p99": {
+                "rank": 1651,
+                "value": 18
+              },
+              "max": 48,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 22,
+                "percentage": 1.3197360527894422
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 1116
+                },
+                {
+                  "band": "2-5",
+                  "count": 466
+                },
+                {
+                  "band": "6-10",
+                  "count": 44
+                },
+                {
+                  "band": "11-15",
+                  "count": 19
+                },
+                {
+                  "band": "16-20",
+                  "count": 7
+                },
+                {
+                  "band": "21-30",
+                  "count": 8
+                },
+                {
+                  "band": "31-50",
+                  "count": 7
+                },
+                {
+                  "band": "51-100",
+                  "count": 0
+                },
+                {
+                  "band": "101+",
+                  "count": 0
+                }
+              ],
+              "adjustedTotal": 1844
+            },
+            "cognitivePositive": {
+              "count": 451,
+              "total": 1204,
+              "mean": 2.669623059866962,
+              "median": 1,
+              "p75": {
+                "rank": 339,
+                "value": 3
+              },
+              "p90": {
+                "rank": 406,
+                "value": 6
+              },
+              "p95": {
+                "rank": 429,
+                "value": 9
+              },
+              "p99": {
+                "rank": 447,
+                "value": 18
+              },
+              "max": 42,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 5,
+                "percentage": 1.1086474501108647
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 263
+                },
+                {
+                  "band": "2-5",
+                  "count": 133
+                },
+                {
+                  "band": "6-10",
+                  "count": 37
+                },
+                {
+                  "band": "11-15",
+                  "count": 13
+                },
+                {
+                  "band": "16-20",
+                  "count": 2
+                },
+                {
+                  "band": "21-30",
+                  "count": 1
+                },
+                {
+                  "band": "31-50",
+                  "count": 2
+                },
+                {
+                  "band": "51-100",
+                  "count": 0
+                },
+                {
+                  "band": "101+",
+                  "count": 0
+                }
+              ]
+            },
+            "cognitiveAllFunctionMean": null,
+            "cognitiveAllFunctionPercentiles": null
+          },
+          "zustand": {
+            "inputFiles": 3,
+            "filesWithFunctions": 2,
+            "cyclomatic": {
+              "count": 81,
+              "total": 250,
+              "mean": 3.0864197530864197,
+              "median": 2,
+              "p75": {
+                "rank": 61,
+                "value": 3
+              },
+              "p90": {
+                "rank": 73,
+                "value": 7
+              },
+              "p95": {
+                "rank": 77,
+                "value": 9
+              },
+              "p99": {
+                "rank": 81,
+                "value": 25
+              },
+              "max": 25,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 2,
+                "percentage": 2.4691358024691357
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 37
+                },
+                {
+                  "band": "2-5",
+                  "count": 33
+                },
+                {
+                  "band": "6-10",
+                  "count": 8
+                },
+                {
+                  "band": "11-15",
+                  "count": 1
+                },
+                {
+                  "band": "16-20",
+                  "count": 1
+                },
+                {
+                  "band": "21-30",
+                  "count": 1
+                },
+                {
+                  "band": "31-50",
+                  "count": 0
+                },
+                {
+                  "band": "51-100",
+                  "count": 0
+                },
+                {
+                  "band": "101+",
+                  "count": 0
+                }
+              ],
+              "adjustedTotal": 169
+            },
+            "cognitivePositive": {
+              "count": 43,
+              "total": 143,
+              "mean": 3.3255813953488373,
+              "median": 2,
+              "p75": {
+                "rank": 33,
+                "value": 4
+              },
+              "p90": {
+                "rank": 39,
+                "value": 7
+              },
+              "p95": {
+                "rank": 41,
+                "value": 8
+              },
+              "p99": {
+                "rank": 43,
+                "value": 20
+              },
+              "max": 20,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 1,
+                "percentage": 2.3255813953488373
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 17
+                },
+                {
+                  "band": "2-5",
+                  "count": 19
+                },
+                {
+                  "band": "6-10",
+                  "count": 5
+                },
+                {
+                  "band": "11-15",
+                  "count": 1
+                },
+                {
+                  "band": "16-20",
+                  "count": 1
+                },
+                {
+                  "band": "21-30",
+                  "count": 0
+                },
+                {
+                  "band": "31-50",
+                  "count": 0
+                },
+                {
+                  "band": "51-100",
+                  "count": 0
+                },
+                {
+                  "band": "101+",
+                  "count": 0
+                }
+              ]
+            },
+            "cognitiveAllFunctionMean": null,
+            "cognitiveAllFunctionPercentiles": null
+          },
+          "worker": {
+            "inputFiles": 4,
+            "filesWithFunctions": 4,
+            "cyclomatic": {
+              "count": 22,
+              "total": 82,
+              "mean": 3.727272727272727,
+              "median": 1,
+              "p75": {
+                "rank": 17,
+                "value": 4
+              },
+              "p90": {
+                "rank": 20,
+                "value": 8
+              },
+              "p95": {
+                "rank": 21,
+                "value": 18
+              },
+              "p99": {
+                "rank": 22,
+                "value": 22
+              },
+              "max": 22,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 2,
+                "percentage": 9.090909090909092
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 15
+                },
+                {
+                  "band": "2-5",
+                  "count": 3
+                },
+                {
+                  "band": "6-10",
+                  "count": 2
+                },
+                {
+                  "band": "11-15",
+                  "count": 0
+                },
+                {
+                  "band": "16-20",
+                  "count": 1
+                },
+                {
+                  "band": "21-30",
+                  "count": 1
+                },
+                {
+                  "band": "31-50",
+                  "count": 0
+                },
+                {
+                  "band": "51-100",
+                  "count": 0
+                },
+                {
+                  "band": "101+",
+                  "count": 0
+                }
+              ],
+              "adjustedTotal": 60
+            },
+            "cognitivePositive": {
+              "count": 7,
+              "total": 61,
+              "mean": 8.714285714285714,
+              "median": 4,
+              "p75": {
+                "rank": 6,
+                "value": 18
+              },
+              "p90": {
+                "rank": 7,
+                "value": 25
+              },
+              "p95": {
+                "rank": 7,
+                "value": 25
+              },
+              "p99": {
+                "rank": 7,
+                "value": 25
+              },
+              "max": 25,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 2,
+                "percentage": 28.571428571428573
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 1
+                },
+                {
+                  "band": "2-5",
+                  "count": 4
+                },
+                {
+                  "band": "6-10",
+                  "count": 0
+                },
+                {
+                  "band": "11-15",
+                  "count": 0
+                },
+                {
+                  "band": "16-20",
+                  "count": 1
+                },
+                {
+                  "band": "21-30",
+                  "count": 1
+                },
+                {
+                  "band": "31-50",
+                  "count": 0
+                },
+                {
+                  "band": "51-100",
+                  "count": 0
+                },
+                {
+                  "band": "101+",
+                  "count": 0
+                }
+              ]
+            },
+            "cognitiveAllFunctionMean": null,
+            "cognitiveAllFunctionPercentiles": null
+          },
+          "fixture": {
+            "inputFiles": 28,
+            "filesWithFunctions": 26,
+            "cyclomatic": {
+              "count": 239,
+              "total": 445,
+              "mean": 1.8619246861924685,
+              "median": 1,
+              "p75": {
+                "rank": 180,
+                "value": 2
+              },
+              "p90": {
+                "rank": 216,
+                "value": 4
+              },
+              "p95": {
+                "rank": 228,
+                "value": 5
+              },
+              "p99": {
+                "rank": 237,
+                "value": 8
+              },
+              "max": 12,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 0,
+                "percentage": 0
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 144
+                },
+                {
+                  "band": "2-5",
+                  "count": 85
+                },
+                {
+                  "band": "6-10",
+                  "count": 9
+                },
+                {
+                  "band": "11-15",
+                  "count": 1
+                },
+                {
+                  "band": "16-20",
+                  "count": 0
+                },
+                {
+                  "band": "21-30",
+                  "count": 0
+                },
+                {
+                  "band": "31-50",
+                  "count": 0
+                },
+                {
+                  "band": "51-100",
+                  "count": 0
+                },
+                {
+                  "band": "101+",
+                  "count": 0
+                }
+              ],
+              "adjustedTotal": 206
+            },
+            "cognitivePositive": {
+              "count": 65,
+              "total": 160,
+              "mean": 2.4615384615384617,
+              "median": 1,
+              "p75": {
+                "rank": 49,
+                "value": 3
+              },
+              "p90": {
+                "rank": 59,
+                "value": 6
+              },
+              "p95": {
+                "rank": 62,
+                "value": 8
+              },
+              "p99": {
+                "rank": 65,
+                "value": 13
+              },
+              "max": 13,
+              "aboveThreshold": {
+                "threshold": 15,
+                "count": 0,
+                "percentage": 0
+              },
+              "distribution": [
+                {
+                  "band": "1",
+                  "count": 38
+                },
+                {
+                  "band": "2-5",
+                  "count": 19
+                },
+                {
+                  "band": "6-10",
+                  "count": 7
+                },
+                {
+                  "band": "11-15",
+                  "count": 1
+                },
+                {
+                  "band": "16-20",
+                  "count": 0
+                },
+                {
+                  "band": "21-30",
+                  "count": 0
+                },
+                {
+                  "band": "31-50",
+                  "count": 0
+                },
+                {
+                  "band": "51-100",
+                  "count": 0
+                },
+                {
+                  "band": "101+",
+                  "count": 0
+                }
+              ]
+            },
+            "cognitiveAllFunctionMean": null,
+            "cognitiveAllFunctionPercentiles": null
+          }
+        }
+      },
+      "full": {
+        "schemaVersion": 1,
+        "scopes": {
+          "production": {
+            "functionDelta": 86,
+            "totalDelta": 201,
+            "baseValueDelta": 86,
+            "adjustedDelta": 115,
+            "p95Delta": 1,
+            "p99Delta": -1,
+            "maxDelta": -98,
+            "thresholdDelta": 9,
+            "cognitivePositiveTotalDelta": 70,
+            "p95Boundary": {
+              "beforeRank": 4058,
+              "afterRank": 4140,
+              "beforeValue": 9,
+              "afterValue": 10,
+              "afterAtMostBeforeValue": 4131
+            },
+            "investigationTriggers": {
+              "adjustedIncreased": true,
+              "p95Increased": true,
+              "p99Increased": false,
+              "maxIncreased": false,
+              "thresholdCountIncreased": true,
+              "cognitivePositiveTotalIncreased": true
+            }
+          },
+          "application": {
+            "functionDelta": 11,
+            "totalDelta": 32,
+            "baseValueDelta": 11,
+            "adjustedDelta": 21,
+            "p95Delta": -3,
+            "p99Delta": 0,
+            "maxDelta": 0,
+            "thresholdDelta": -1,
+            "cognitivePositiveTotalDelta": 25,
+            "p95Boundary": {
+              "beforeRank": 75,
+              "afterRank": 85,
+              "beforeValue": 15,
+              "afterValue": 12,
+              "afterAtMostBeforeValue": 87
+            },
+            "investigationTriggers": {
+              "adjustedIncreased": true,
+              "p95Increased": false,
+              "p99Increased": false,
+              "maxIncreased": false,
+              "thresholdCountIncreased": false,
+              "cognitivePositiveTotalIncreased": true
+            }
+          },
+          "repository": {
+            "functionDelta": 17,
+            "totalDelta": 43,
+            "baseValueDelta": 17,
+            "adjustedDelta": 26,
+            "p95Delta": 0,
+            "p99Delta": -4,
+            "maxDelta": -4,
+            "thresholdDelta": 0,
+            "cognitivePositiveTotalDelta": 16,
+            "p95Boundary": {
+              "beforeRank": 63,
+              "afterRank": 79,
+              "beforeValue": 7,
+              "afterValue": 7,
+              "afterAtMostBeforeValue": 79
+            },
+            "investigationTriggers": {
+              "adjustedIncreased": true,
+              "p95Increased": false,
+              "p99Increased": false,
+              "maxIncreased": false,
+              "thresholdCountIncreased": false,
+              "cognitivePositiveTotalIncreased": true
+            }
+          },
+          "generator": {
+            "functionDelta": 19,
+            "totalDelta": 20,
+            "baseValueDelta": 19,
+            "adjustedDelta": 1,
+            "p95Delta": 1,
+            "p99Delta": -1,
+            "maxDelta": -98,
+            "thresholdDelta": 9,
+            "cognitivePositiveTotalDelta": -20,
+            "p95Boundary": {
+              "beforeRank": 1232,
+              "afterRank": 1250,
+              "beforeValue": 12,
+              "afterValue": 13,
+              "afterAtMostBeforeValue": 1241
+            },
+            "investigationTriggers": {
+              "adjustedIncreased": true,
+              "p95Increased": true,
+              "p99Increased": false,
+              "maxIncreased": false,
+              "thresholdCountIncreased": true,
+              "cognitivePositiveTotalIncreased": false
+            }
+          },
+          "tests": {
+            "functionDelta": 307,
+            "totalDelta": 477,
+            "baseValueDelta": 307,
+            "adjustedDelta": 170,
+            "p95Delta": 1,
+            "p99Delta": 0,
+            "maxDelta": 0,
+            "thresholdDelta": 0,
+            "cognitivePositiveTotalDelta": 90,
+            "p95Boundary": {
+              "beforeRank": 3492,
+              "afterRank": 3783,
+              "beforeValue": 3,
+              "afterValue": 4,
+              "afterAtMostBeforeValue": 3780
+            },
+            "investigationTriggers": {
+              "adjustedIncreased": true,
+              "p95Increased": true,
+              "p99Increased": false,
+              "maxIncreased": false,
+              "thresholdCountIncreased": false,
+              "cognitivePositiveTotalIncreased": true
+            }
+          },
+          "tooling": {
+            "functionDelta": 641,
+            "totalDelta": 1732,
+            "baseValueDelta": 641,
+            "adjustedDelta": 1091,
+            "p95Delta": 3,
+            "p99Delta": 8,
+            "maxDelta": 50,
+            "thresholdDelta": 11,
+            "cognitivePositiveTotalDelta": 1012,
+            "p95Boundary": {
+              "beforeRank": 168,
+              "afterRank": 777,
+              "beforeValue": 5,
+              "afterValue": 8,
+              "afterAtMostBeforeValue": 755
+            },
+            "investigationTriggers": {
+              "adjustedIncreased": true,
+              "p95Increased": true,
+              "p99Increased": true,
+              "maxIncreased": true,
+              "thresholdCountIncreased": true,
+              "cognitivePositiveTotalIncreased": true
+            }
+          }
+        },
+        "lineage": {
+          "status": "not-evaluated",
+          "reason": "Use path/line/column, Git and AST evidence; summaries do not establish function identity."
+        }
+      },
+      "fixedUnchangedSource": {
+        "files": 323,
+        "filesWithFunctions": 283,
+        "cyclomatic": {
+          "count": 3929,
+          "total": 10856,
+          "mean": 2.7630440315601934,
+          "median": 1,
+          "p75": {
+            "rank": 2947,
+            "value": 2
+          },
+          "p90": {
+            "rank": 3537,
+            "value": 6
+          },
+          "p95": {
+            "rank": 3733,
+            "value": 10
+          },
+          "p99": {
+            "rank": 3890,
+            "value": 24
+          },
+          "max": 88,
+          "aboveThreshold": {
+            "threshold": 15,
+            "count": 102,
+            "percentage": 2.5960804275897176
+          },
+          "distribution": [
+            {
+              "band": "1",
+              "count": 2427
+            },
+            {
+              "band": "2-5",
+              "count": 1092
+            },
+            {
+              "band": "6-10",
+              "count": 238
+            },
+            {
+              "band": "11-15",
+              "count": 70
+            },
+            {
+              "band": "16-20",
+              "count": 38
+            },
+            {
+              "band": "21-30",
+              "count": 39
+            },
+            {
+              "band": "31-50",
+              "count": 20
+            },
+            {
+              "band": "51-100",
+              "count": 5
+            },
+            {
+              "band": "101+",
+              "count": 0
+            }
+          ],
+          "adjustedTotal": 6927
+        },
+        "cognitivePositive": {
+          "count": 1252,
+          "total": 6525,
+          "mean": 5.211661341853035,
+          "median": 2,
+          "p75": {
+            "rank": 939,
+            "value": 5
+          },
+          "p90": {
+            "rank": 1127,
+            "value": 12
+          },
+          "p95": {
+            "rank": 1190,
+            "value": 23
+          },
+          "p99": {
+            "rank": 1240,
+            "value": 47
+          },
+          "max": 105,
+          "aboveThreshold": {
+            "threshold": 15,
+            "count": 96,
+            "percentage": 7.667731629392971
+          },
+          "distribution": [
+            {
+              "band": "1",
+              "count": 577
+            },
+            {
+              "band": "2-5",
+              "count": 381
+            },
+            {
+              "band": "6-10",
+              "count": 143
+            },
+            {
+              "band": "11-15",
+              "count": 55
+            },
+            {
+              "band": "16-20",
+              "count": 25
+            },
+            {
+              "band": "21-30",
+              "count": 34
+            },
+            {
+              "band": "31-50",
+              "count": 26
+            },
+            {
+              "band": "51-100",
+              "count": 10
+            },
+            {
+              "band": "101+",
+              "count": 1
+            }
+          ]
+        },
+        "cognitiveAllFunctionMean": null,
+        "cognitiveAllFunctionPercentiles": null
+      },
+      "changedSource": {
+        "initial": {
+          "filesWithFunctions": 14,
+          "cyclomatic": {
+            "count": 342,
+            "total": 1062,
+            "mean": 3.1052631578947367,
+            "median": 1,
+            "p75": {
+              "rank": 257,
+              "value": 2
+            },
+            "p90": {
+              "rank": 308,
+              "value": 4
+            },
+            "p95": {
+              "rank": 325,
+              "value": 7
+            },
+            "p99": {
+              "rank": 339,
+              "value": 25
+            },
+            "max": 186,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 7,
+              "percentage": 2.046783625730994
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 207
+              },
+              {
+                "band": "2-5",
+                "count": 112
+              },
+              {
+                "band": "6-10",
+                "count": 16
+              },
+              {
+                "band": "11-15",
+                "count": 0
+              },
+              {
+                "band": "16-20",
+                "count": 1
+              },
+              {
+                "band": "21-30",
+                "count": 3
+              },
+              {
+                "band": "31-50",
+                "count": 0
+              },
+              {
+                "band": "51-100",
+                "count": 2
+              },
+              {
+                "band": "101+",
+                "count": 1
+              }
+            ],
+            "adjustedTotal": 720
+          },
+          "cognitivePositive": {
+            "count": 117,
+            "total": 580,
+            "mean": 4.957264957264957,
+            "median": 2,
+            "p75": {
+              "rank": 88,
+              "value": 3
+            },
+            "p90": {
+              "rank": 106,
+              "value": 6
+            },
+            "p95": {
+              "rank": 112,
+              "value": 12
+            },
+            "p99": {
+              "rank": 116,
+              "value": 125
+            },
+            "max": 125,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 4,
+              "percentage": 3.4188034188034186
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 53
+              },
+              {
+                "band": "2-5",
+                "count": 47
+              },
+              {
+                "band": "6-10",
+                "count": 11
+              },
+              {
+                "band": "11-15",
+                "count": 2
+              },
+              {
+                "band": "16-20",
+                "count": 0
+              },
+              {
+                "band": "21-30",
+                "count": 2
+              },
+              {
+                "band": "31-50",
+                "count": 0
+              },
+              {
+                "band": "51-100",
+                "count": 0
+              },
+              {
+                "band": "101+",
+                "count": 2
+              }
+            ]
+          },
+          "cognitiveAllFunctionMean": null,
+          "cognitiveAllFunctionPercentiles": null
+        },
+        "final": {
+          "filesWithFunctions": 35,
+          "cyclomatic": {
+            "count": 428,
+            "total": 1263,
+            "mean": 2.9509345794392523,
+            "median": 1,
+            "p75": {
+              "rank": 321,
+              "value": 3
+            },
+            "p90": {
+              "rank": 386,
+              "value": 7
+            },
+            "p95": {
+              "rank": 407,
+              "value": 10
+            },
+            "p99": {
+              "rank": 424,
+              "value": 24
+            },
+            "max": 37,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 16,
+              "percentage": 3.7383177570093458
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 239
+              },
+              {
+                "band": "2-5",
+                "count": 138
+              },
+              {
+                "band": "6-10",
+                "count": 30
+              },
+              {
+                "band": "11-15",
+                "count": 5
+              },
+              {
+                "band": "16-20",
+                "count": 6
+              },
+              {
+                "band": "21-30",
+                "count": 8
+              },
+              {
+                "band": "31-50",
+                "count": 2
+              },
+              {
+                "band": "51-100",
+                "count": 0
+              },
+              {
+                "band": "101+",
+                "count": 0
+              }
+            ],
+            "adjustedTotal": 835
+          },
+          "cognitivePositive": {
+            "count": 166,
+            "total": 650,
+            "mean": 3.9156626506024095,
+            "median": 2,
+            "p75": {
+              "rank": 125,
+              "value": 4
+            },
+            "p90": {
+              "rank": 150,
+              "value": 9
+            },
+            "p95": {
+              "rank": 158,
+              "value": 13
+            },
+            "p99": {
+              "rank": 165,
+              "value": 29
+            },
+            "max": 49,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 8,
+              "percentage": 4.819277108433735
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 75
+              },
+              {
+                "band": "2-5",
+                "count": 57
+              },
+              {
+                "band": "6-10",
+                "count": 21
+              },
+              {
+                "band": "11-15",
+                "count": 5
+              },
+              {
+                "band": "16-20",
+                "count": 3
+              },
+              {
+                "band": "21-30",
+                "count": 4
+              },
+              {
+                "band": "31-50",
+                "count": 1
+              },
+              {
+                "band": "51-100",
+                "count": 0
+              },
+              {
+                "band": "101+",
+                "count": 0
+              }
+            ]
+          },
+          "cognitiveAllFunctionMean": null,
+          "cognitiveAllFunctionPercentiles": null
+        }
+      }
+    },
+    "highestObservedScores": {
+      "cyclomatic": {
+        "initial": [
+          {
+            "path": "src/model/generation/encounters/validation.ts",
+            "symbol": null,
+            "line": 45,
+            "column": 8,
+            "value": 186
+          },
+          {
+            "path": "src/model/generation/preflight.ts",
+            "symbol": null,
+            "line": 72,
+            "column": 8,
+            "value": 92
+          },
+          {
+            "path": "src/model/generation/scenario/validation.ts",
+            "symbol": null,
+            "line": 50,
+            "column": 8,
+            "value": 88
+          },
+          {
+            "path": "src/model/generation/factions/validation.ts",
+            "symbol": null,
+            "line": 31,
+            "column": 8,
+            "value": 56
+          },
+          {
+            "path": "src/model/encounter/resolver.ts",
+            "symbol": null,
+            "line": 41,
+            "column": 8,
+            "value": 52
+          },
+          {
+            "path": "src/model/generation/corridors/network.ts",
+            "symbol": null,
+            "line": 124,
+            "column": 8,
+            "value": 52
+          },
+          {
+            "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+            "symbol": null,
+            "line": 64,
+            "column": 8,
+            "value": 51
+          },
+          {
+            "path": "src/editor/connectors/routing/aStarRouter.ts",
+            "symbol": null,
+            "line": 105,
+            "column": 8,
+            "value": 51
+          }
+        ],
+        "final": [
+          {
+            "path": "src/model/generation/scenario/validation.ts",
+            "symbol": "validateScenarioUsingModel",
+            "line": 50,
+            "column": 8,
+            "value": 88
+          },
+          {
+            "path": "src/model/generation/factions/validation.ts",
+            "symbol": "validateFactionsUsingModel",
+            "line": 31,
+            "column": 8,
+            "value": 56
+          },
+          {
+            "path": "src/model/encounter/resolver.ts",
+            "symbol": "resolveEncounterFacts",
+            "line": 41,
+            "column": 8,
+            "value": 52
+          },
+          {
+            "path": "src/model/generation/corridors/network.ts",
+            "symbol": "analyzePhysicalNetwork",
+            "line": 124,
+            "column": 8,
+            "value": 52
+          },
+          {
+            "path": "src/editor/connectors/routing/aStarRouter.ts",
+            "symbol": "aStarRoute",
+            "line": 105,
+            "column": 8,
+            "value": 51
+          },
+          {
+            "path": "src/components/publishing/PublishingWorkspace.tsx",
+            "symbol": "PublishingView",
+            "line": 18,
+            "column": 8,
+            "value": 48
+          },
+          {
+            "path": "src/components/themes/ThemeEditorWorkbench.tsx",
+            "symbol": "ThemeEditorWorkbench",
+            "line": 21,
+            "column": 8,
+            "value": 44
+          },
+          {
+            "path": "src/model/dungeonValidation.ts",
+            "symbol": "validateDungeonDocument",
+            "line": 16,
+            "column": 8,
+            "value": 44
+          }
+        ]
+      },
+      "cognitiveAboveZero": {
+        "initial": [
+          {
+            "path": "src/model/generation/encounters/validation.ts",
+            "symbol": null,
+            "line": 45,
+            "column": 17,
+            "value": 125
+          },
+          {
+            "path": "src/model/generation/preflight.ts",
+            "symbol": null,
+            "line": 72,
+            "column": 17,
+            "value": 125
+          },
+          {
+            "path": "src/model/generation/scenario/validation.ts",
+            "symbol": null,
+            "line": 50,
+            "column": 17,
+            "value": 105
+          },
+          {
+            "path": "src/model/generation/corridors/network.ts",
+            "symbol": null,
+            "line": 124,
+            "column": 17,
+            "value": 80
+          },
+          {
+            "path": "src/model/generation/placement/debugExport.ts",
+            "symbol": null,
+            "line": 22,
+            "column": 17,
+            "value": 73
+          },
+          {
+            "path": "src/model/generation/graph/model.ts",
+            "symbol": null,
+            "line": 48,
+            "column": 17,
+            "value": 69
+          },
+          {
+            "path": "src/model/generation/composition/feasibility.ts",
+            "symbol": null,
+            "line": 25,
+            "column": 17,
+            "value": 67
+          },
+          {
+            "path": "src/model/generation/encounters/search.ts",
+            "symbol": null,
+            "line": 325,
+            "column": 23,
+            "value": 65
+          }
+        ],
+        "final": [
+          {
+            "path": "src/model/generation/scenario/validation.ts",
+            "symbol": "validateScenarioUsingModel",
+            "line": 50,
+            "column": 17,
+            "value": 105
+          },
+          {
+            "path": "src/model/generation/corridors/network.ts",
+            "symbol": "analyzePhysicalNetwork",
+            "line": 124,
+            "column": 17,
+            "value": 80
+          },
+          {
+            "path": "src/model/generation/placement/debugExport.ts",
+            "symbol": "renderRoomPlacementSvg",
+            "line": 22,
+            "column": 17,
+            "value": 73
+          },
+          {
+            "path": "src/model/generation/graph/model.ts",
+            "symbol": "buildGraphModel",
+            "line": 48,
+            "column": 17,
+            "value": 69
+          },
+          {
+            "path": "src/model/generation/composition/feasibility.ts",
+            "symbol": "evaluateComposition",
+            "line": 25,
+            "column": 17,
+            "value": 67
+          },
+          {
+            "path": "src/model/generation/encounters/search.ts",
+            "symbol": "generateEncounterEntities",
+            "line": 325,
+            "column": 23,
+            "value": 65
+          },
+          {
+            "path": "src/model/generation/corridors/debugExport.ts",
+            "symbol": "renderCorridorDebugSvg",
+            "line": 24,
+            "column": 17,
+            "value": 62
+          },
+          {
+            "path": "src/model/generation/composition/candidates.ts",
+            "symbol": "buildCompositionCandidates",
+            "line": 71,
+            "column": 17,
+            "value": 56
+          }
+        ]
+      }
+    }
+  },
+  "analysisReplay": {
+    "cyclomatic": {
+      "coordinates": 9156,
+      "syntaxOnlyMatchesNormal": true,
+      "sameRefExactMatchIncludingSymbols": true
+    },
+    "cognitiveAboveZero": {
+      "coordinates": 2312,
+      "syntaxOnlyMatchesNormal": true,
+      "sameRefExactMatchIncludingSymbols": true
+    },
+    "sameRefSummaryEqual": true,
+    "historicalAndMicroGolden": "passed by quality-unit-tests",
+    "priorToolingRef": "7f321773fe26e47a6ae34ae9562ed542ec8c8398",
+    "qualityCompare": {
+      "comparable": true,
+      "findingStatus": {
+        "existing": 15398,
+        "new": 5
+      },
+      "changedSeverity": 0,
+      "changedMetrics": 45,
+      "timingEnvironmentEqual": true
+    }
+  },
+  "sourceCoverage": {
+    "lines": {
+      "total": 12133,
+      "covered": 10570,
+      "skipped": 0,
+      "pct": 87.11
+    },
+    "statements": {
+      "total": 16386,
+      "covered": 13917,
+      "skipped": 0,
+      "pct": 84.93
+    },
+    "functions": {
+      "total": 4291,
+      "covered": 3486,
+      "skipped": 0,
+      "pct": 81.23
+    },
+    "branches": {
+      "total": 11950,
+      "covered": 9598,
+      "skipped": 0,
+      "pct": 80.31
+    }
+  }
+}
