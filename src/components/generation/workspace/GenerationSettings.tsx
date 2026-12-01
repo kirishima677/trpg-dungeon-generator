@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { useStore } from "zustand";
+import { useShallow } from "zustand/shallow";
 import type { GenerationWorkspaceController } from "../../../generation/workspace/store";
 import {
   patchProfileForm,
@@ -29,7 +30,12 @@ export function GenerationSettings({
 }: {
   controller: GenerationWorkspaceController;
 }) {
-  const s = useStore(controller.store),
+  const s = useStore(controller.store, useShallow(state => ({
+      baseline: state.baseline,
+      form: state.form,
+      seed: state.seed,
+      themeId: state.themeId,
+    }))),
     { actions } = controller,
     materials = useGenerationMaterials();
   const [advanced, setAdvanced] = useState(false),

@@ -260,3 +260,61 @@ test("StrictMode creates no automatic job and closing a running workspace termin
     Object.assign(globalThis, { Worker: previousWorker });
   }
 });
+
+test("progress-only writes keep the settings subscription idle and still update the Work indicator", async () => {
+  const { input } = await fixture;
+  const { Profiler } = await import("react");
+  const { GenerationSettings } = await import(
+    "../src/components/generation/workspace/GenerationSettings"
+  );
+  const c = createGenerationWorkspace({
+    readerFactory: (profile) => ({
+      read: async () => ({ ...input, profile }),
+    }),
+    repository: { createGenerated: async () => "created" },
+  });
+  const root = createRoot(doc.getElementById("root")!);
+  let settingsCommits = 0;
+  try {
+    await act(async () => {
+      root.render(createElement(Profiler, {
+        id: "settings-only",
+        onRender: () => { settingsCommits++; },
+      }, createElement(GenerationSettings, { controller: c })));
+    });
+    const beforeEdit = settingsCommits;
+    await act(async () => { c.actions.edit({ seed: "progress-scope" }); });
+    assert.ok(settingsCommits > beforeEdit);
+    const before = settingsCommits;
+    for (const workUnits of [10, 20, 30]) {
+      await act(async () => {
+        c.store.setState({
+          progress: {
+            stage: "graph",
+            phase: "started",
+            attemptPath: { composition: 0, graph: 0, placement: 0, routing: 0, faction: 0, "encounter-entity": 0, scenario: 0 },
+            workUnits,
+            totalWorkBudget: 100,
+            successfulStages: 0,
+          },
+        });
+      });
+    }
+    assert.equal(settingsCommits - before, 0);
+    await act(async () => { root.render(createElement(GenerationWorkspace, { controller: c })); });
+    const meter = doc.querySelector("progress");
+    assert.ok(meter);
+    assert.equal(meter.value, 30);
+    await act(async () => {
+      c.store.setState(state => ({
+        progress: state.progress && { ...state.progress, workUnits: 40 },
+      }));
+    });
+    assert.equal(meter.value, 40);
+    await act(async () => { c.store.setState({ progress: null }); });
+    assert.equal(doc.querySelector("progress"), null);
+  } finally {
+    await act(async () => { root.unmount(); });
+    c.actions.dispose();
+  }
+});

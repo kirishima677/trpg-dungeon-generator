@@ -236,3 +236,24 @@ test("a valid candidate for a different Recipe cannot be accepted as the active 
   assert.equal(worker.count(), 0);
   assert.equal(worker.terminated, 1);
 });
+
+test("cancellation after receiving a valid result still rejects while Main restores it", async () => {
+  const { candidate } = await fixture;
+  const worker = new FakeWorker();
+  const job = runGenerationWorker(candidate.recipe, { factory: () => worker });
+  worker.ready();
+  const cancelled = assert.rejects(job.promise, { code: "WORKER_CANCELLED" });
+  worker.emit({
+    version: WORKER_PROTOCOL,
+    type: "result",
+    jobId: job.jobId,
+    result: { status: "success", candidate: structuredClone(candidate) },
+    elapsedMs: 1,
+  });
+  // The result reached restoration and the Worker has already detached.
+  assert.equal(worker.terminated, 1);
+  assert.equal(worker.count(), 0);
+  job.cancel();
+  await cancelled;
+  assert.equal(worker.terminated, 1);
+});

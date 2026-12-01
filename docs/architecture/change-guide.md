@@ -53,3 +53,5 @@
 - 組立後のReport会計は`application/generation/assemblyReport.ts#buildAssemblyReport`。Generator/Assemblyを再実行せず、既存Budgetを消費しない。Serviceの失敗診断上限・能力登録とは分けて確認する。
 - 読取のmetadata/phase viewはreadonly。Writer bundleをreadonly化して実際のMutationを壊さず、型fixtureと既存Work traceを確認する。
 - 構造/所有権/順序を変える場合は[分析Skill](../../.agents/skills/complexity-change-analysis/SKILL.md)と[状態所有権](application-persistence.md#状態所有権と順序)へ進む。正式なgate/閾値やBaselineを数値目的で変えない。
+
+生成進捗の表示変更はGenerationJobControls内のGenerationProgressを入口にします。通知の意味と順序に変更がある場合はWorkspace Controller・Worker client・protocolも確認します。閉じた窓の扱いはeditorWindows、保存と再読込は独立したDocument保存契約を参照してください。[React・State・Worker](react-state-worker.md)

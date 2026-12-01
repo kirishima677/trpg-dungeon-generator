@@ -1,0 +1,4704 @@
+{
+  "schemaVersion": 1,
+  "refs": {
+    "before": "055c639924f515aa01bef93b766cbfc451b02dc6",
+    "after": "273b1c3d90f4dcf4483e9d6ccf2484ffefdd6125"
+  },
+  "packageLockSHA256": "f0d356e42661ebc7e75e0569f01a7936625d32b7d0ffbe16ae67f070fbcd69c0",
+  "definitions": {
+    "source": "immutable Git blob SLOC; React App/main + components; Store src/store and generation Workspace Controller; Worker src/generation/worker",
+    "coverage": "Istanbul authored source from Node, separate browser execution. Counts not attributed from file to functions.",
+    "coupling": "resolved internal type/runtime/dynamic/worker imports; unique module reach, not runtime call depth",
+    "runtime": "per scenario 10 observations with Vite production assets; CDP main page renderer JS heap, no Worker heap/retained size/process RSS"
+  },
+  "side": {
+    "before": {
+      "commit": "055c639924f515aa01bef93b766cbfc451b02dc6",
+      "qualityConfiguration": "2c0a42fb54e18a8babfa1f4a20cac1a696b061406af2a26d1306923414e7a3c1",
+      "analysisScopeFingerprint": "37586439c9d8c34173b65d51be57b9f48081197de9dc7d7974c308aa00f830b0",
+      "environment": {
+        "node": "v26.13.1",
+        "platform": "darwin",
+        "arch": "arm64"
+      },
+      "tools": {
+        "strict-options-probe": {
+          "status": "findings-detected",
+          "version": "6.0.3"
+        },
+        "complexity": {
+          "status": "findings-detected",
+          "version": "4.2.3"
+        },
+        "madge": {
+          "status": "success",
+          "version": "8.0.0"
+        },
+        "knip": {
+          "status": "findings-detected",
+          "version": "6.49.0"
+        },
+        "jscpd-src": {
+          "status": "findings-detected",
+          "version": "5.4.3"
+        },
+        "jscpd-tests": {
+          "status": "findings-detected",
+          "version": "5.4.3"
+        },
+        "semgrep": {
+          "status": "findings-detected",
+          "version": "1.187.0"
+        },
+        "codeql": {
+          "status": "findings-detected",
+          "version": "2.27.6"
+        },
+        "cloc-src": {
+          "status": "success",
+          "version": "2.10"
+        },
+        "tokei-src": {
+          "status": "success",
+          "version": "tokei 15.0.0 compiled with serialization support: json"
+        },
+        "cloc-tests": {
+          "status": "success",
+          "version": "2.10"
+        },
+        "tokei-tests": {
+          "status": "success",
+          "version": "tokei 15.0.0 compiled with serialization support: json"
+        },
+        "cloc-docs": {
+          "status": "success",
+          "version": "2.10"
+        },
+        "tokei-docs": {
+          "status": "success",
+          "version": "tokei 15.0.0 compiled with serialization support: json"
+        },
+        "coverage": {
+          "status": "success",
+          "version": "6.0.3"
+        },
+        "bundle": {
+          "status": "success",
+          "version": "7.3.0"
+        },
+        "git-hotspots": {
+          "status": "success",
+          "version": null
+        },
+        "npm-audit": {
+          "status": "findings-detected",
+          "version": "11.20.0"
+        },
+        "textlint": {
+          "status": "findings-detected",
+          "version": "16.1.4"
+        },
+        "custom-audit": {
+          "status": "success",
+          "version": null
+        }
+      },
+      "production": {
+        "files": 370,
+        "codeModules": 359,
+        "sloc": 36952
+      },
+      "scopeMetrics": {
+        "react": {
+          "files": 103,
+          "sloc": 8337,
+          "cc": {
+            "count": 1660,
+            "sum": 3506,
+            "median": 1.0,
+            "p90": 4,
+            "p95": 6,
+            "p99": 18,
+            "max": 51,
+            "above15": 21
+          },
+          "adjusted": 1846,
+          "cognitivePositive": {
+            "count": 448,
+            "sum": 1203,
+            "median": 1.0,
+            "p90": 7,
+            "p95": 9,
+            "p99": 18,
+            "max": 42,
+            "above15": 5
+          },
+          "coverage": {
+            "lines": {
+              "total": 2458,
+              "covered": 1394
+            },
+            "statements": {
+              "total": 4093,
+              "covered": 2396
+            },
+            "functions": {
+              "total": 1659,
+              "covered": 949
+            },
+            "branches": {
+              "total": 2982,
+              "covered": 1709
+            }
+          }
+        },
+        "store": {
+          "files": 3,
+          "sloc": 814,
+          "cc": {
+            "count": 81,
+            "sum": 250,
+            "median": 2,
+            "p90": 7,
+            "p95": 9,
+            "p99": 25,
+            "max": 25,
+            "above15": 2
+          },
+          "adjusted": 169,
+          "cognitivePositive": {
+            "count": 43,
+            "sum": 143,
+            "median": 2,
+            "p90": 7,
+            "p95": 8,
+            "p99": 20,
+            "max": 20,
+            "above15": 1
+          },
+          "coverage": {
+            "lines": {
+              "total": 263,
+              "covered": 238
+            },
+            "statements": {
+              "total": 355,
+              "covered": 304
+            },
+            "functions": {
+              "total": 81,
+              "covered": 73
+            },
+            "branches": {
+              "total": 273,
+              "covered": 196
+            }
+          }
+        },
+        "worker": {
+          "files": 4,
+          "sloc": 426,
+          "cc": {
+            "count": 22,
+            "sum": 82,
+            "median": 1.0,
+            "p90": 8,
+            "p95": 18,
+            "p99": 22,
+            "max": 22,
+            "above15": 2
+          },
+          "adjusted": 60,
+          "cognitivePositive": {
+            "count": 7,
+            "sum": 61,
+            "median": 4,
+            "p90": 25,
+            "p95": 25,
+            "p99": 25,
+            "max": 25,
+            "above15": 2
+          },
+          "coverage": {
+            "lines": {
+              "total": 149,
+              "covered": 113
+            },
+            "statements": {
+              "total": 157,
+              "covered": 116
+            },
+            "functions": {
+              "total": 22,
+              "covered": 14
+            },
+            "branches": {
+              "total": 96,
+              "covered": 67
+            }
+          }
+        }
+      },
+      "complexity": {
+        "production": {
+          "filesWithFunctions": 317,
+          "cyclomatic": {
+            "count": 4350,
+            "total": 12112,
+            "mean": 2.784367816091954,
+            "median": 1,
+            "p75": {
+              "rank": 3263,
+              "value": 2
+            },
+            "p90": {
+              "rank": 3915,
+              "value": 6
+            },
+            "p95": {
+              "rank": 4133,
+              "value": 10
+            },
+            "p99": {
+              "rank": 4307,
+              "value": 24
+            },
+            "max": 88,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 117,
+              "percentage": 2.689655172413793
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 2662
+              },
+              {
+                "band": "2-5",
+                "count": 1229
+              },
+              {
+                "band": "6-10",
+                "count": 267
+              },
+              {
+                "band": "11-15",
+                "count": 75
+              },
+              {
+                "band": "16-20",
+                "count": 43
+              },
+              {
+                "band": "21-30",
+                "count": 47
+              },
+              {
+                "band": "31-50",
+                "count": 21
+              },
+              {
+                "band": "51-100",
+                "count": 6
+              },
+              {
+                "band": "101+",
+                "count": 0
+              }
+            ],
+            "adjustedTotal": 7762
+          },
+          "cognitivePositive": {
+            "count": 1415,
+            "total": 7171,
+            "mean": 5.067844522968198,
+            "median": 2,
+            "p75": {
+              "rank": 1062,
+              "value": 5
+            },
+            "p90": {
+              "rank": 1274,
+              "value": 12
+            },
+            "p95": {
+              "rank": 1345,
+              "value": 22
+            },
+            "p99": {
+              "rank": 1401,
+              "value": 46
+            },
+            "max": 105,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 104,
+              "percentage": 7.34982332155477
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 650
+              },
+              {
+                "band": "2-5",
+                "count": 438
+              },
+              {
+                "band": "6-10",
+                "count": 162
+              },
+              {
+                "band": "11-15",
+                "count": 61
+              },
+              {
+                "band": "16-20",
+                "count": 28
+              },
+              {
+                "band": "21-30",
+                "count": 38
+              },
+              {
+                "band": "31-50",
+                "count": 27
+              },
+              {
+                "band": "51-100",
+                "count": 10
+              },
+              {
+                "band": "101+",
+                "count": 1
+              }
+            ]
+          },
+          "cognitiveAllFunctionMean": null,
+          "cognitiveAllFunctionPercentiles": null
+        },
+        "application": {
+          "filesWithFunctions": 10,
+          "cyclomatic": {
+            "count": 89,
+            "total": 284,
+            "mean": 3.191011235955056,
+            "median": 1,
+            "p75": {
+              "rank": 67,
+              "value": 3
+            },
+            "p90": {
+              "rank": 81,
+              "value": 8
+            },
+            "p95": {
+              "rank": 85,
+              "value": 12
+            },
+            "p99": {
+              "rank": 89,
+              "value": 24
+            },
+            "max": 24,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 2,
+              "percentage": 2.247191011235955
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 46
+              },
+              {
+                "band": "2-5",
+                "count": 30
+              },
+              {
+                "band": "6-10",
+                "count": 8
+              },
+              {
+                "band": "11-15",
+                "count": 3
+              },
+              {
+                "band": "16-20",
+                "count": 1
+              },
+              {
+                "band": "21-30",
+                "count": 1
+              },
+              {
+                "band": "31-50",
+                "count": 0
+              },
+              {
+                "band": "51-100",
+                "count": 0
+              },
+              {
+                "band": "101+",
+                "count": 0
+              }
+            ],
+            "adjustedTotal": 195
+          },
+          "cognitivePositive": {
+            "count": 38,
+            "total": 191,
+            "mean": 5.026315789473684,
+            "median": 1.5,
+            "p75": {
+              "rank": 29,
+              "value": 6
+            },
+            "p90": {
+              "rank": 35,
+              "value": 16
+            },
+            "p95": {
+              "rank": 37,
+              "value": 26
+            },
+            "p99": {
+              "rank": 38,
+              "value": 31
+            },
+            "max": 31,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 4,
+              "percentage": 10.526315789473685
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 19
+              },
+              {
+                "band": "2-5",
+                "count": 7
+              },
+              {
+                "band": "6-10",
+                "count": 6
+              },
+              {
+                "band": "11-15",
+                "count": 2
+              },
+              {
+                "band": "16-20",
+                "count": 2
+              },
+              {
+                "band": "21-30",
+                "count": 1
+              },
+              {
+                "band": "31-50",
+                "count": 1
+              },
+              {
+                "band": "51-100",
+                "count": 0
+              },
+              {
+                "band": "101+",
+                "count": 0
+              }
+            ]
+          },
+          "cognitiveAllFunctionMean": null,
+          "cognitiveAllFunctionPercentiles": null
+        },
+        "repository": {
+          "filesWithFunctions": 13,
+          "cyclomatic": {
+            "count": 83,
+            "total": 221,
+            "mean": 2.6626506024096384,
+            "median": 2,
+            "p75": {
+              "rank": 63,
+              "value": 3
+            },
+            "p90": {
+              "rank": 75,
+              "value": 6
+            },
+            "p95": {
+              "rank": 79,
+              "value": 7
+            },
+            "p99": {
+              "rank": 83,
+              "value": 21
+            },
+            "max": 21,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 1,
+              "percentage": 1.2048192771084338
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 36
+              },
+              {
+                "band": "2-5",
+                "count": 38
+              },
+              {
+                "band": "6-10",
+                "count": 7
+              },
+              {
+                "band": "11-15",
+                "count": 1
+              },
+              {
+                "band": "16-20",
+                "count": 0
+              },
+              {
+                "band": "21-30",
+                "count": 1
+              },
+              {
+                "band": "31-50",
+                "count": 0
+              },
+              {
+                "band": "51-100",
+                "count": 0
+              },
+              {
+                "band": "101+",
+                "count": 0
+              }
+            ],
+            "adjustedTotal": 138
+          },
+          "cognitivePositive": {
+            "count": 33,
+            "total": 93,
+            "mean": 2.8181818181818183,
+            "median": 1,
+            "p75": {
+              "rank": 25,
+              "value": 3
+            },
+            "p90": {
+              "rank": 30,
+              "value": 9
+            },
+            "p95": {
+              "rank": 32,
+              "value": 9
+            },
+            "p99": {
+              "rank": 33,
+              "value": 10
+            },
+            "max": 10,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 0,
+              "percentage": 0
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 21
+              },
+              {
+                "band": "2-5",
+                "count": 6
+              },
+              {
+                "band": "6-10",
+                "count": 6
+              },
+              {
+                "band": "11-15",
+                "count": 0
+              },
+              {
+                "band": "16-20",
+                "count": 0
+              },
+              {
+                "band": "21-30",
+                "count": 0
+              },
+              {
+                "band": "31-50",
+                "count": 0
+              },
+              {
+                "band": "51-100",
+                "count": 0
+              },
+              {
+                "band": "101+",
+                "count": 0
+              }
+            ]
+          },
+          "cognitiveAllFunctionMean": null,
+          "cognitiveAllFunctionPercentiles": null
+        },
+        "generator": {
+          "filesWithFunctions": 94,
+          "cyclomatic": {
+            "count": 1315,
+            "total": 4192,
+            "mean": 3.1878326996197717,
+            "median": 1,
+            "p75": {
+              "rank": 987,
+              "value": 2
+            },
+            "p90": {
+              "rank": 1184,
+              "value": 7
+            },
+            "p95": {
+              "rank": 1250,
+              "value": 13
+            },
+            "p99": {
+              "rank": 1302,
+              "value": 31
+            },
+            "max": 88,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 58,
+              "percentage": 4.4106463878327
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 847
+              },
+              {
+                "band": "2-5",
+                "count": 298
+              },
+              {
+                "band": "6-10",
+                "count": 90
+              },
+              {
+                "band": "11-15",
+                "count": 22
+              },
+              {
+                "band": "16-20",
+                "count": 19
+              },
+              {
+                "band": "21-30",
+                "count": 25
+              },
+              {
+                "band": "31-50",
+                "count": 11
+              },
+              {
+                "band": "51-100",
+                "count": 3
+              },
+              {
+                "band": "101+",
+                "count": 0
+              }
+            ],
+            "adjustedTotal": 2877
+          },
+          "cognitivePositive": {
+            "count": 381,
+            "total": 3321,
+            "mean": 8.716535433070867,
+            "median": 3,
+            "p75": {
+              "rank": 286,
+              "value": 10
+            },
+            "p90": {
+              "rank": 343,
+              "value": 26
+            },
+            "p95": {
+              "rank": 362,
+              "value": 35
+            },
+            "p99": {
+              "rank": 378,
+              "value": 69
+            },
+            "max": 105,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 62,
+              "percentage": 16.27296587926509
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 146
+              },
+              {
+                "band": "2-5",
+                "count": 97
+              },
+              {
+                "band": "6-10",
+                "count": 54
+              },
+              {
+                "band": "11-15",
+                "count": 22
+              },
+              {
+                "band": "16-20",
+                "count": 12
+              },
+              {
+                "band": "21-30",
+                "count": 23
+              },
+              {
+                "band": "31-50",
+                "count": 16
+              },
+              {
+                "band": "51-100",
+                "count": 10
+              },
+              {
+                "band": "101+",
+                "count": 1
+              }
+            ]
+          },
+          "cognitiveAllFunctionMean": null,
+          "cognitiveAllFunctionPercentiles": null
+        },
+        "tests": {
+          "filesWithFunctions": 131,
+          "cyclomatic": {
+            "count": 3937,
+            "total": 5792,
+            "mean": 1.4711709423418846,
+            "median": 1,
+            "p75": {
+              "rank": 2953,
+              "value": 1
+            },
+            "p90": {
+              "rank": 3544,
+              "value": 3
+            },
+            "p95": {
+              "rank": 3741,
+              "value": 4
+            },
+            "p99": {
+              "rank": 3898,
+              "value": 7
+            },
+            "max": 20,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 4,
+              "percentage": 0.1016002032004064
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 3076
+              },
+              {
+                "band": "2-5",
+                "count": 785
+              },
+              {
+                "band": "6-10",
+                "count": 59
+              },
+              {
+                "band": "11-15",
+                "count": 13
+              },
+              {
+                "band": "16-20",
+                "count": 4
+              },
+              {
+                "band": "21-30",
+                "count": 0
+              },
+              {
+                "band": "31-50",
+                "count": 0
+              },
+              {
+                "band": "51-100",
+                "count": 0
+              },
+              {
+                "band": "101+",
+                "count": 0
+              }
+            ],
+            "adjustedTotal": 1855
+          },
+          "cognitivePositive": {
+            "count": 670,
+            "total": 1792,
+            "mean": 2.674626865671642,
+            "median": 1,
+            "p75": {
+              "rank": 503,
+              "value": 3
+            },
+            "p90": {
+              "rank": 603,
+              "value": 6
+            },
+            "p95": {
+              "rank": 637,
+              "value": 8
+            },
+            "p99": {
+              "rank": 664,
+              "value": 25
+            },
+            "max": 42,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 15,
+              "percentage": 2.2388059701492535
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 409
+              },
+              {
+                "band": "2-5",
+                "count": 189
+              },
+              {
+                "band": "6-10",
+                "count": 48
+              },
+              {
+                "band": "11-15",
+                "count": 9
+              },
+              {
+                "band": "16-20",
+                "count": 6
+              },
+              {
+                "band": "21-30",
+                "count": 5
+              },
+              {
+                "band": "31-50",
+                "count": 4
+              },
+              {
+                "band": "51-100",
+                "count": 0
+              },
+              {
+                "band": "101+",
+                "count": 0
+              }
+            ]
+          },
+          "cognitiveAllFunctionMean": null,
+          "cognitiveAllFunctionPercentiles": null
+        },
+        "tooling": {
+          "filesWithFunctions": 48,
+          "cyclomatic": {
+            "count": 777,
+            "total": 1907,
+            "mean": 2.4543114543114544,
+            "median": 1,
+            "p75": {
+              "rank": 583,
+              "value": 2
+            },
+            "p90": {
+              "rank": 700,
+              "value": 4
+            },
+            "p95": {
+              "rank": 739,
+              "value": 8
+            },
+            "p99": {
+              "rank": 770,
+              "value": 21
+            },
+            "max": 75,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 12,
+              "percentage": 1.5444015444015444
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 515
+              },
+              {
+                "band": "2-5",
+                "count": 203
+              },
+              {
+                "band": "6-10",
+                "count": 35
+              },
+              {
+                "band": "11-15",
+                "count": 12
+              },
+              {
+                "band": "16-20",
+                "count": 4
+              },
+              {
+                "band": "21-30",
+                "count": 4
+              },
+              {
+                "band": "31-50",
+                "count": 1
+              },
+              {
+                "band": "51-100",
+                "count": 3
+              },
+              {
+                "band": "101+",
+                "count": 0
+              }
+            ],
+            "adjustedTotal": 1130
+          },
+          "cognitivePositive": {
+            "count": 200,
+            "total": 1113,
+            "mean": 5.565,
+            "median": 1,
+            "p75": {
+              "rank": 150,
+              "value": 4
+            },
+            "p90": {
+              "rank": 180,
+              "value": 10
+            },
+            "p95": {
+              "rank": 190,
+              "value": 18
+            },
+            "p99": {
+              "rank": 198,
+              "value": 101
+            },
+            "max": 143,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 12,
+              "percentage": 6
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 113
+              },
+              {
+                "band": "2-5",
+                "count": 49
+              },
+              {
+                "band": "6-10",
+                "count": 18
+              },
+              {
+                "band": "11-15",
+                "count": 8
+              },
+              {
+                "band": "16-20",
+                "count": 5
+              },
+              {
+                "band": "21-30",
+                "count": 1
+              },
+              {
+                "band": "31-50",
+                "count": 2
+              },
+              {
+                "band": "51-100",
+                "count": 1
+              },
+              {
+                "band": "101+",
+                "count": 3
+              }
+            ]
+          },
+          "cognitiveAllFunctionMean": null,
+          "cognitiveAllFunctionPercentiles": null
+        }
+      },
+      "lineageMeasurements": {
+        "cyclomatic": [
+          {
+            "path": "src/components/generation/workspace/GenerationSettings.tsx",
+            "symbol": "GenerationSettings",
+            "line": 27,
+            "column": 8,
+            "value": 18
+          },
+          {
+            "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+            "symbol": "GenerationWorkspace",
+            "line": 64,
+            "column": 8,
+            "value": 51
+          },
+          {
+            "path": "src/editor/editorWindows.ts",
+            "symbol": "openEditorWindow",
+            "line": 3,
+            "column": 8,
+            "value": 5
+          },
+          {
+            "path": "src/generation/worker/client.ts",
+            "symbol": "runGenerationWorker",
+            "line": 41,
+            "column": 8,
+            "value": 8
+          },
+          {
+            "path": "src/generation/worker/client.ts",
+            "symbol": "runGenerationWorker",
+            "line": 78,
+            "column": 5,
+            "value": 1
+          },
+          {
+            "path": "src/generation/worker/client.ts",
+            "symbol": "runGenerationWorker",
+            "line": 81,
+            "column": 5,
+            "value": 1
+          },
+          {
+            "path": "src/generation/worker/client.ts",
+            "symbol": "runGenerationWorker",
+            "line": 88,
+            "column": 5,
+            "value": 1
+          },
+          {
+            "path": "src/generation/worker/client.ts",
+            "symbol": "runGenerationWorker",
+            "line": 214,
+            "column": 5,
+            "value": 1
+          },
+          {
+            "path": "src/generation/workspace/store.ts",
+            "symbol": "createGenerationWorkspace",
+            "line": 84,
+            "column": 8,
+            "value": 1
+          }
+        ],
+        "cognitiveAboveZero": [
+          {
+            "path": "src/components/generation/workspace/GenerationSettings.tsx",
+            "symbol": "GenerationSettings",
+            "line": 27,
+            "column": 17,
+            "value": 5
+          },
+          {
+            "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+            "symbol": "GenerationWorkspace",
+            "line": 64,
+            "column": 17,
+            "value": 12
+          },
+          {
+            "path": "src/editor/editorWindows.ts",
+            "symbol": "openEditorWindow",
+            "line": 3,
+            "column": 17,
+            "value": 3
+          },
+          {
+            "path": "src/generation/worker/client.ts",
+            "symbol": "runGenerationWorker",
+            "line": 41,
+            "column": 17,
+            "value": 4
+          }
+        ]
+      },
+      "ownedCodePaths": {
+        "src/components/generation/workspace/GenerationWorkspace.tsx": {
+          "edges": [
+            "src/components/generation/workspace/GenerationDetails.tsx",
+            "src/components/generation/workspace/GenerationPreviewPanel.tsx",
+            "src/components/generation/workspace/GenerationSettings.tsx",
+            "src/db/index.ts",
+            "src/editor/editorWindows.ts",
+            "src/generation/workspace/labels.ts",
+            "src/generation/workspace/store.ts",
+            "src/model/generation/integrated/index.ts",
+            "src/model/generation/profile.ts",
+            "src/model/generation/recipe.ts",
+            "src/repository/dungeonRepository.ts",
+            "src/repository/generationInputReader.ts",
+            "src/utils/exportImport.ts"
+          ],
+          "runtimeEdges": [
+            "src/components/generation/workspace/GenerationDetails.tsx",
+            "src/components/generation/workspace/GenerationPreviewPanel.tsx",
+            "src/components/generation/workspace/GenerationSettings.tsx",
+            "src/db/index.ts",
+            "src/editor/editorWindows.ts",
+            "src/generation/workspace/labels.ts",
+            "src/generation/workspace/store.ts",
+            "src/model/generation/integrated/index.ts",
+            "src/model/generation/profile.ts",
+            "src/model/generation/recipe.ts",
+            "src/repository/dungeonRepository.ts",
+            "src/repository/generationInputReader.ts",
+            "src/utils/exportImport.ts"
+          ],
+          "runtimeReach": 214,
+          "typeAndRuntimeReach": 219,
+          "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+          "fanIn": 3,
+          "fanOut": 13,
+          "instability": 0.8125,
+          "exports": 2
+        },
+        "src/components/generation/workspace/GenerationSettings.tsx": {
+          "edges": [
+            "src/components/generation/ProfileFields.tsx",
+            "src/components/generation/useGenerationMaterials.ts",
+            "src/editor/editorWindows.ts",
+            "src/generation/profileEvents.ts",
+            "src/generation/profileForm.ts",
+            "src/generation/workspace/store.ts",
+            "src/model/generation/profile.ts",
+            "src/model/random/index.ts",
+            "src/repository/generationProfileRepository.ts"
+          ],
+          "runtimeEdges": [
+            "src/components/generation/ProfileFields.tsx",
+            "src/components/generation/useGenerationMaterials.ts",
+            "src/editor/editorWindows.ts",
+            "src/generation/profileEvents.ts",
+            "src/generation/profileForm.ts",
+            "src/model/generation/profile.ts",
+            "src/model/random/index.ts",
+            "src/repository/generationProfileRepository.ts"
+          ],
+          "runtimeReach": 35,
+          "typeAndRuntimeReach": 192,
+          "path": "src/components/generation/workspace/GenerationSettings.tsx",
+          "fanIn": 1,
+          "fanOut": 9,
+          "instability": 0.9,
+          "exports": 1
+        },
+        "src/editor/editorWindows.ts": {
+          "edges": [],
+          "runtimeEdges": [],
+          "runtimeReach": 0,
+          "typeAndRuntimeReach": 0,
+          "path": "src/editor/editorWindows.ts",
+          "fanIn": 4,
+          "fanOut": 0,
+          "instability": 0,
+          "exports": 1
+        },
+        "src/generation/workspace/store.ts": {
+          "edges": [
+            "src/application/generation/generationService.ts",
+            "src/application/generation/prepareGeneration.ts",
+            "src/generation/profileForm.ts",
+            "src/generation/worker/client.ts",
+            "src/model/generation/context.ts",
+            "src/model/generation/integrated/index.ts",
+            "src/model/generation/preflight.ts",
+            "src/model/generation/profile.ts",
+            "src/model/generation/recipe.ts",
+            "src/model/generation/request.ts",
+            "src/model/random/index.ts"
+          ],
+          "runtimeEdges": [
+            "src/application/generation/generationService.ts",
+            "src/application/generation/prepareGeneration.ts",
+            "src/generation/profileForm.ts",
+            "src/generation/worker/client.ts",
+            "src/model/generation/context.ts",
+            "src/model/generation/profile.ts",
+            "src/model/generation/recipe.ts",
+            "src/model/random/index.ts"
+          ],
+          "runtimeReach": 170,
+          "typeAndRuntimeReach": 175,
+          "path": "src/generation/workspace/store.ts",
+          "fanIn": 6,
+          "fanOut": 11,
+          "instability": 0.6470588235294118,
+          "exports": 6
+        },
+        "src/generation/worker/client.ts": {
+          "edges": [
+            "src/application/generation/generationService.ts",
+            "src/generation/worker/generation.worker.ts",
+            "src/generation/worker/protocol.ts",
+            "src/model/generation/canonical.ts",
+            "src/model/generation/integrated/index.ts",
+            "src/model/generation/recipe.ts"
+          ],
+          "runtimeEdges": [
+            "src/application/generation/generationService.ts",
+            "src/generation/worker/generation.worker.ts",
+            "src/generation/worker/protocol.ts",
+            "src/model/generation/canonical.ts"
+          ],
+          "runtimeReach": 167,
+          "typeAndRuntimeReach": 172,
+          "path": "src/generation/worker/client.ts",
+          "fanIn": 8,
+          "fanOut": 6,
+          "instability": 0.42857142857142855,
+          "exports": 6
+        }
+      },
+      "coverage": {
+        "totals": {
+          "lines": {
+            "total": 12124,
+            "covered": 10546,
+            "skipped": 0,
+            "pct": 86.98
+          },
+          "statements": {
+            "total": 16370,
+            "covered": 13882,
+            "skipped": 0,
+            "pct": 84.8
+          },
+          "functions": {
+            "total": 4284,
+            "covered": 3478,
+            "skipped": 0,
+            "pct": 81.18
+          },
+          "branches": {
+            "total": 11949,
+            "covered": 9580,
+            "skipped": 0,
+            "pct": 80.17
+          },
+          "branchesTrue": {
+            "total": 0,
+            "covered": 0,
+            "skipped": 0,
+            "pct": "Unknown"
+          }
+        },
+        "files": 359,
+        "targetFiles": {
+          "src/components/generation/workspace/GenerationWorkspace.tsx": {
+            "lines": {
+              "total": 64,
+              "covered": 34,
+              "skipped": 0,
+              "pct": 53.12
+            },
+            "functions": {
+              "total": 36,
+              "covered": 12,
+              "skipped": 0,
+              "pct": 33.33
+            },
+            "statements": {
+              "total": 66,
+              "covered": 34,
+              "skipped": 0,
+              "pct": 51.51
+            },
+            "branches": {
+              "total": 86,
+              "covered": 56,
+              "skipped": 0,
+              "pct": 65.11
+            }
+          },
+          "src/components/generation/workspace/GenerationSettings.tsx": {
+            "lines": {
+              "total": 66,
+              "covered": 41,
+              "skipped": 0,
+              "pct": 62.12
+            },
+            "functions": {
+              "total": 38,
+              "covered": 15,
+              "skipped": 0,
+              "pct": 39.47
+            },
+            "statements": {
+              "total": 73,
+              "covered": 42,
+              "skipped": 0,
+              "pct": 57.53
+            },
+            "branches": {
+              "total": 45,
+              "covered": 28,
+              "skipped": 0,
+              "pct": 62.22
+            }
+          },
+          "src/editor/editorWindows.ts": {
+            "lines": {
+              "total": 10,
+              "covered": 1,
+              "skipped": 0,
+              "pct": 10
+            },
+            "functions": {
+              "total": 1,
+              "covered": 0,
+              "skipped": 0,
+              "pct": 0
+            },
+            "statements": {
+              "total": 13,
+              "covered": 1,
+              "skipped": 0,
+              "pct": 7.69
+            },
+            "branches": {
+              "total": 8,
+              "covered": 0,
+              "skipped": 0,
+              "pct": 0
+            }
+          },
+          "src/generation/workspace/store.ts": {
+            "lines": {
+              "total": 123,
+              "covered": 103,
+              "skipped": 0,
+              "pct": 83.73
+            },
+            "functions": {
+              "total": 28,
+              "covered": 25,
+              "skipped": 0,
+              "pct": 89.28
+            },
+            "statements": {
+              "total": 144,
+              "covered": 113,
+              "skipped": 0,
+              "pct": 78.47
+            },
+            "branches": {
+              "total": 151,
+              "covered": 95,
+              "skipped": 0,
+              "pct": 62.91
+            }
+          },
+          "src/generation/worker/client.ts": {
+            "lines": {
+              "total": 75,
+              "covered": 72,
+              "skipped": 0,
+              "pct": 96
+            },
+            "functions": {
+              "total": 14,
+              "covered": 12,
+              "skipped": 0,
+              "pct": 85.71
+            },
+            "statements": {
+              "total": 82,
+              "covered": 75,
+              "skipped": 0,
+              "pct": 91.46
+            },
+            "branches": {
+              "total": 49,
+              "covered": 38,
+              "skipped": 0,
+              "pct": 77.55
+            }
+          }
+        }
+      },
+      "selectedUnreachedBranchOffsets": [
+        {
+          "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+          "line": 83,
+          "type": "cond-expr",
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+          "line": 177,
+          "type": "if",
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+          "line": 179,
+          "type": "if",
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+          "line": 187,
+          "type": "cond-expr",
+          "counts": [
+            0,
+            16
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+          "line": 201,
+          "type": "binary-expr",
+          "counts": [
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+          "line": 216,
+          "type": "binary-expr",
+          "counts": [
+            16,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+          "line": 245,
+          "type": "cond-expr",
+          "counts": [
+            0,
+            6
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+          "line": 247,
+          "type": "cond-expr",
+          "counts": [
+            0,
+            6
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+          "line": 256,
+          "type": "binary-expr",
+          "counts": [
+            16,
+            16,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+          "line": 256,
+          "type": "binary-expr",
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+          "line": 274,
+          "type": "cond-expr",
+          "counts": [
+            2,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+          "line": 293,
+          "type": "binary-expr",
+          "counts": [
+            2,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+          "line": 402,
+          "type": "cond-expr",
+          "counts": [
+            0,
+            2
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+          "line": 428,
+          "type": "binary-expr",
+          "counts": [
+            2,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+          "line": 435,
+          "type": "binary-expr",
+          "counts": [
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+          "line": 441,
+          "type": "binary-expr",
+          "counts": [
+            2,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+          "line": 501,
+          "type": "binary-expr",
+          "counts": [
+            16,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+          "line": 507,
+          "type": "binary-expr",
+          "counts": [
+            16,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+          "line": 514,
+          "type": "cond-expr",
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+          "line": 517,
+          "type": "binary-expr",
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+          "line": 528,
+          "type": "cond-expr",
+          "counts": [
+            1,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationSettings.tsx",
+          "line": 56,
+          "type": "if",
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationSettings.tsx",
+          "line": 77,
+          "type": "if",
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationSettings.tsx",
+          "line": 86,
+          "type": "binary-expr",
+          "counts": [
+            26,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationSettings.tsx",
+          "line": 91,
+          "type": "cond-expr",
+          "counts": [
+            0,
+            42
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationSettings.tsx",
+          "line": 122,
+          "type": "if",
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationSettings.tsx",
+          "line": 127,
+          "type": "cond-expr",
+          "counts": [
+            104,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationSettings.tsx",
+          "line": 138,
+          "type": "cond-expr",
+          "counts": [
+            0,
+            26
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationSettings.tsx",
+          "line": 139,
+          "type": "cond-expr",
+          "counts": [
+            0,
+            26
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationSettings.tsx",
+          "line": 199,
+          "type": "binary-expr",
+          "counts": [
+            26,
+            0,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationSettings.tsx",
+          "line": 317,
+          "type": "binary-expr",
+          "counts": [
+            26,
+            26,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationSettings.tsx",
+          "line": 318,
+          "type": "binary-expr",
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationSettings.tsx",
+          "line": 320,
+          "type": "binary-expr",
+          "counts": [
+            26,
+            0
+          ]
+        },
+        {
+          "path": "src/editor/editorWindows.ts",
+          "line": 5,
+          "type": "if",
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "path": "src/editor/editorWindows.ts",
+          "line": 5,
+          "type": "binary-expr",
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "path": "src/editor/editorWindows.ts",
+          "line": 9,
+          "type": "if",
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "path": "src/editor/editorWindows.ts",
+          "line": 9,
+          "type": "binary-expr",
+          "counts": [
+            0,
+            0
+          ]
+        }
+      ],
+      "repeatMatches": {
+        "identityAndScoreRows": true,
+        "summary": true,
+        "toolVersion": "4.2.3"
+      },
+      "runtimeStats": {
+        "generations": {
+          "timeMs": {
+            "count": 10,
+            "sum": 2065.4963340000004,
+            "median": 205.96339549999993,
+            "p90": 211.78475000000026,
+            "p95": 216.88087500000006,
+            "p99": 216.88087500000006,
+            "max": 216.88087500000006,
+            "above15": 10
+          },
+          "heapBeforeGcBytes": {
+            "count": 10,
+            "sum": 201591388,
+            "median": 20311208.0,
+            "p90": 21126664,
+            "p95": 21177268,
+            "p99": 21177268,
+            "max": 21177268,
+            "above15": 10
+          },
+          "heapAfterGcBytes": {
+            "count": 10,
+            "sum": 98965772,
+            "median": 9863446.0,
+            "p90": 10227592,
+            "p95": 10285952,
+            "p99": 10285952,
+            "max": 10285952,
+            "above15": 10
+          },
+          "firstAfterGC": 9377636,
+          "lastAfterGC": 10285952
+        },
+        "cancellation": {
+          "timeMs": {
+            "count": 10,
+            "sum": 322.98316799999975,
+            "median": 27.42402100000004,
+            "p90": 44.450124999999844,
+            "p95": 45.24145800000042,
+            "p99": 45.24145800000042,
+            "max": 45.24145800000042,
+            "above15": 10
+          },
+          "heapBeforeGcBytes": {
+            "count": 10,
+            "sum": 121118908,
+            "median": 12113852.0,
+            "p90": 12359636,
+            "p95": 12719788,
+            "p99": 12719788,
+            "max": 12719788,
+            "above15": 10
+          },
+          "heapAfterGcBytes": {
+            "count": 10,
+            "sum": 99960372,
+            "median": 9997034.0,
+            "p90": 10050116,
+            "p95": 10054168,
+            "p99": 10054168,
+            "max": 10054168,
+            "above15": 10
+          },
+          "firstAfterGC": 9933936,
+          "lastAfterGC": 10054168
+        },
+        "editors": {
+          "timeMs": {
+            "count": 10,
+            "sum": 576.9335010000077,
+            "median": 54.97504200000003,
+            "p90": 64.43858300000284,
+            "p95": 69.75237500000003,
+            "p99": 69.75237500000003,
+            "max": 69.75237500000003,
+            "above15": 10
+          },
+          "heapBeforeGcBytes": {
+            "count": 10,
+            "sum": 595360688,
+            "median": 59030010.0,
+            "p90": 89113544,
+            "p95": 97291456,
+            "p99": 97291456,
+            "max": 97291456,
+            "above15": 10
+          },
+          "heapAfterGcBytes": {
+            "count": 10,
+            "sum": 554080656,
+            "median": 55391228.0,
+            "p90": 84232960,
+            "p95": 92426580,
+            "p99": 92426580,
+            "max": 92426580,
+            "above15": 10
+          },
+          "firstAfterGC": 18374540,
+          "lastAfterGC": 92426580
+        },
+        "hydrateMs": {
+          "count": 10,
+          "sum": 318.5,
+          "median": 31.6,
+          "p90": 32.7,
+          "p95": 33.2,
+          "p99": 33.2,
+          "max": 33.2,
+          "above15": 10
+        }
+      },
+      "bundle": {
+        "chunks": 67,
+        "raw": 1641345,
+        "gzip": 534099,
+        "brotli": 444980
+      },
+      "executionFast": {
+        "mode": "fast",
+        "elapsedMs": 40579.759542,
+        "gate": true,
+        "toolStates": [
+          {
+            "id": "source-typecheck",
+            "status": "success"
+          },
+          {
+            "id": "typescript",
+            "status": "findings-detected"
+          },
+          {
+            "id": "oxlint",
+            "status": "success"
+          },
+          {
+            "id": "eslint",
+            "status": "findings-detected"
+          },
+          {
+            "id": "architecture",
+            "status": "success"
+          },
+          {
+            "id": "runtime-dependencies",
+            "status": "success"
+          },
+          {
+            "id": "quality-unit-tests",
+            "status": "success"
+          },
+          {
+            "id": "quality-fixtures",
+            "status": "success"
+          },
+          {
+            "id": "tests",
+            "status": "success"
+          }
+        ],
+        "environment": {
+          "node": "v26.13.1",
+          "platform": "darwin",
+          "arch": "arm64"
+        }
+      },
+      "executionAnalysis": {
+        "mode": "all",
+        "elapsedMs": 89843.743291,
+        "gate": null,
+        "toolStates": [
+          {
+            "id": "strict-options-probe",
+            "status": "findings-detected"
+          },
+          {
+            "id": "complexity",
+            "status": "findings-detected"
+          },
+          {
+            "id": "madge",
+            "status": "success"
+          },
+          {
+            "id": "knip",
+            "status": "findings-detected"
+          },
+          {
+            "id": "jscpd-src",
+            "status": "findings-detected"
+          },
+          {
+            "id": "jscpd-tests",
+            "status": "findings-detected"
+          },
+          {
+            "id": "semgrep",
+            "status": "findings-detected"
+          },
+          {
+            "id": "codeql",
+            "status": "findings-detected"
+          },
+          {
+            "id": "cloc-src",
+            "status": "success"
+          },
+          {
+            "id": "tokei-src",
+            "status": "success"
+          },
+          {
+            "id": "cloc-tests",
+            "status": "success"
+          },
+          {
+            "id": "tokei-tests",
+            "status": "success"
+          },
+          {
+            "id": "cloc-docs",
+            "status": "success"
+          },
+          {
+            "id": "tokei-docs",
+            "status": "success"
+          },
+          {
+            "id": "coverage",
+            "status": "success"
+          },
+          {
+            "id": "bundle",
+            "status": "success"
+          },
+          {
+            "id": "git-hotspots",
+            "status": "success"
+          },
+          {
+            "id": "npm-audit",
+            "status": "findings-detected"
+          },
+          {
+            "id": "textlint",
+            "status": "findings-detected"
+          },
+          {
+            "id": "custom-audit",
+            "status": "success"
+          }
+        ],
+        "environment": {
+          "node": "v26.13.1",
+          "platform": "darwin",
+          "arch": "arm64"
+        }
+      },
+      "executionGate": {
+        "mode": "gate",
+        "elapsedMs": 93569.24704199999,
+        "gate": true,
+        "toolStates": [
+          {
+            "id": "source-typecheck",
+            "status": "success"
+          },
+          {
+            "id": "typescript",
+            "status": "findings-detected"
+          },
+          {
+            "id": "oxlint",
+            "status": "success"
+          },
+          {
+            "id": "eslint",
+            "status": "findings-detected"
+          },
+          {
+            "id": "architecture",
+            "status": "success"
+          },
+          {
+            "id": "runtime-dependencies",
+            "status": "success"
+          },
+          {
+            "id": "quality-unit-tests",
+            "status": "success"
+          },
+          {
+            "id": "quality-fixtures",
+            "status": "success"
+          },
+          {
+            "id": "tests",
+            "status": "success"
+          },
+          {
+            "id": "compatibility",
+            "status": "success"
+          },
+          {
+            "id": "determinism",
+            "status": "success"
+          },
+          {
+            "id": "build",
+            "status": "success"
+          },
+          {
+            "id": "e2e",
+            "status": "success"
+          },
+          {
+            "id": "markdownlint",
+            "status": "findings-detected"
+          },
+          {
+            "id": "documents",
+            "status": "success"
+          }
+        ],
+        "environment": {
+          "node": "v26.13.1",
+          "platform": "darwin",
+          "arch": "arm64"
+        }
+      }
+    },
+    "after": {
+      "commit": "273b1c3d90f4dcf4483e9d6ccf2484ffefdd6125",
+      "qualityConfiguration": "2c0a42fb54e18a8babfa1f4a20cac1a696b061406af2a26d1306923414e7a3c1",
+      "analysisScopeFingerprint": "37586439c9d8c34173b65d51be57b9f48081197de9dc7d7974c308aa00f830b0",
+      "environment": {
+        "node": "v26.13.1",
+        "platform": "darwin",
+        "arch": "arm64"
+      },
+      "tools": {
+        "strict-options-probe": {
+          "status": "findings-detected",
+          "version": "6.0.3"
+        },
+        "complexity": {
+          "status": "findings-detected",
+          "version": "4.2.3"
+        },
+        "madge": {
+          "status": "success",
+          "version": "8.0.0"
+        },
+        "knip": {
+          "status": "findings-detected",
+          "version": "6.49.0"
+        },
+        "jscpd-src": {
+          "status": "findings-detected",
+          "version": "5.4.3"
+        },
+        "jscpd-tests": {
+          "status": "findings-detected",
+          "version": "5.4.3"
+        },
+        "semgrep": {
+          "status": "findings-detected",
+          "version": "1.187.0"
+        },
+        "codeql": {
+          "status": "findings-detected",
+          "version": "2.27.6"
+        },
+        "cloc-src": {
+          "status": "success",
+          "version": "2.10"
+        },
+        "tokei-src": {
+          "status": "success",
+          "version": "tokei 15.0.0 compiled with serialization support: json"
+        },
+        "cloc-tests": {
+          "status": "success",
+          "version": "2.10"
+        },
+        "tokei-tests": {
+          "status": "success",
+          "version": "tokei 15.0.0 compiled with serialization support: json"
+        },
+        "cloc-docs": {
+          "status": "success",
+          "version": "2.10"
+        },
+        "tokei-docs": {
+          "status": "success",
+          "version": "tokei 15.0.0 compiled with serialization support: json"
+        },
+        "coverage": {
+          "status": "success",
+          "version": "6.0.3"
+        },
+        "bundle": {
+          "status": "success",
+          "version": "7.3.0"
+        },
+        "git-hotspots": {
+          "status": "success",
+          "version": null
+        },
+        "npm-audit": {
+          "status": "findings-detected",
+          "version": "11.20.0"
+        },
+        "textlint": {
+          "status": "findings-detected",
+          "version": "16.1.4"
+        },
+        "custom-audit": {
+          "status": "success",
+          "version": null
+        }
+      },
+      "production": {
+        "files": 371,
+        "codeModules": 360,
+        "sloc": 37000
+      },
+      "scopeMetrics": {
+        "react": {
+          "files": 104,
+          "sloc": 8382,
+          "cc": {
+            "count": 1667,
+            "sum": 3511,
+            "median": 1,
+            "p90": 4,
+            "p95": 6,
+            "p99": 18,
+            "max": 48,
+            "above15": 22
+          },
+          "adjusted": 1844,
+          "cognitivePositive": {
+            "count": 451,
+            "sum": 1204,
+            "median": 1,
+            "p90": 6,
+            "p95": 9,
+            "p99": 18,
+            "max": 42,
+            "above15": 5
+          },
+          "coverage": {
+            "lines": {
+              "total": 2465,
+              "covered": 1401
+            },
+            "statements": {
+              "total": 4106,
+              "covered": 2409
+            },
+            "functions": {
+              "total": 1666,
+              "covered": 956
+            },
+            "branches": {
+              "total": 2981,
+              "covered": 1707
+            }
+          }
+        },
+        "store": {
+          "files": 3,
+          "sloc": 814,
+          "cc": {
+            "count": 81,
+            "sum": 250,
+            "median": 2,
+            "p90": 7,
+            "p95": 9,
+            "p99": 25,
+            "max": 25,
+            "above15": 2
+          },
+          "adjusted": 169,
+          "cognitivePositive": {
+            "count": 43,
+            "sum": 143,
+            "median": 2,
+            "p90": 7,
+            "p95": 8,
+            "p99": 20,
+            "max": 20,
+            "above15": 1
+          },
+          "coverage": {
+            "lines": {
+              "total": 263,
+              "covered": 238
+            },
+            "statements": {
+              "total": 355,
+              "covered": 304
+            },
+            "functions": {
+              "total": 81,
+              "covered": 73
+            },
+            "branches": {
+              "total": 273,
+              "covered": 196
+            }
+          }
+        },
+        "worker": {
+          "files": 4,
+          "sloc": 426,
+          "cc": {
+            "count": 22,
+            "sum": 82,
+            "median": 1.0,
+            "p90": 8,
+            "p95": 18,
+            "p99": 22,
+            "max": 22,
+            "above15": 2
+          },
+          "adjusted": 60,
+          "cognitivePositive": {
+            "count": 7,
+            "sum": 61,
+            "median": 4,
+            "p90": 25,
+            "p95": 25,
+            "p99": 25,
+            "max": 25,
+            "above15": 2
+          },
+          "coverage": {
+            "lines": {
+              "total": 149,
+              "covered": 113
+            },
+            "statements": {
+              "total": 157,
+              "covered": 117
+            },
+            "functions": {
+              "total": 22,
+              "covered": 14
+            },
+            "branches": {
+              "total": 96,
+              "covered": 68
+            }
+          }
+        }
+      },
+      "complexity": {
+        "production": {
+          "filesWithFunctions": 318,
+          "cyclomatic": {
+            "count": 4357,
+            "total": 12119,
+            "mean": 2.7815010328207483,
+            "median": 1,
+            "p75": {
+              "rank": 3268,
+              "value": 2
+            },
+            "p90": {
+              "rank": 3922,
+              "value": 6
+            },
+            "p95": {
+              "rank": 4140,
+              "value": 10
+            },
+            "p99": {
+              "rank": 4314,
+              "value": 24
+            },
+            "max": 88,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 118,
+              "percentage": 2.7082855175579525
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 2666
+              },
+              {
+                "band": "2-5",
+                "count": 1230
+              },
+              {
+                "band": "6-10",
+                "count": 268
+              },
+              {
+                "band": "11-15",
+                "count": 75
+              },
+              {
+                "band": "16-20",
+                "count": 44
+              },
+              {
+                "band": "21-30",
+                "count": 47
+              },
+              {
+                "band": "31-50",
+                "count": 22
+              },
+              {
+                "band": "51-100",
+                "count": 5
+              },
+              {
+                "band": "101+",
+                "count": 0
+              }
+            ],
+            "adjustedTotal": 7762
+          },
+          "cognitivePositive": {
+            "count": 1418,
+            "total": 7175,
+            "mean": 5.059943582510578,
+            "median": 2,
+            "p75": {
+              "rank": 1064,
+              "value": 5
+            },
+            "p90": {
+              "rank": 1277,
+              "value": 12
+            },
+            "p95": {
+              "rank": 1348,
+              "value": 22
+            },
+            "p99": {
+              "rank": 1404,
+              "value": 46
+            },
+            "max": 105,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 104,
+              "percentage": 7.3342736248236955
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 652
+              },
+              {
+                "band": "2-5",
+                "count": 438
+              },
+              {
+                "band": "6-10",
+                "count": 164
+              },
+              {
+                "band": "11-15",
+                "count": 60
+              },
+              {
+                "band": "16-20",
+                "count": 28
+              },
+              {
+                "band": "21-30",
+                "count": 38
+              },
+              {
+                "band": "31-50",
+                "count": 27
+              },
+              {
+                "band": "51-100",
+                "count": 10
+              },
+              {
+                "band": "101+",
+                "count": 1
+              }
+            ]
+          },
+          "cognitiveAllFunctionMean": null,
+          "cognitiveAllFunctionPercentiles": null
+        },
+        "application": {
+          "filesWithFunctions": 10,
+          "cyclomatic": {
+            "count": 89,
+            "total": 284,
+            "mean": 3.191011235955056,
+            "median": 1,
+            "p75": {
+              "rank": 67,
+              "value": 3
+            },
+            "p90": {
+              "rank": 81,
+              "value": 8
+            },
+            "p95": {
+              "rank": 85,
+              "value": 12
+            },
+            "p99": {
+              "rank": 89,
+              "value": 24
+            },
+            "max": 24,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 2,
+              "percentage": 2.247191011235955
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 46
+              },
+              {
+                "band": "2-5",
+                "count": 30
+              },
+              {
+                "band": "6-10",
+                "count": 8
+              },
+              {
+                "band": "11-15",
+                "count": 3
+              },
+              {
+                "band": "16-20",
+                "count": 1
+              },
+              {
+                "band": "21-30",
+                "count": 1
+              },
+              {
+                "band": "31-50",
+                "count": 0
+              },
+              {
+                "band": "51-100",
+                "count": 0
+              },
+              {
+                "band": "101+",
+                "count": 0
+              }
+            ],
+            "adjustedTotal": 195
+          },
+          "cognitivePositive": {
+            "count": 38,
+            "total": 191,
+            "mean": 5.026315789473684,
+            "median": 1.5,
+            "p75": {
+              "rank": 29,
+              "value": 6
+            },
+            "p90": {
+              "rank": 35,
+              "value": 16
+            },
+            "p95": {
+              "rank": 37,
+              "value": 26
+            },
+            "p99": {
+              "rank": 38,
+              "value": 31
+            },
+            "max": 31,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 4,
+              "percentage": 10.526315789473685
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 19
+              },
+              {
+                "band": "2-5",
+                "count": 7
+              },
+              {
+                "band": "6-10",
+                "count": 6
+              },
+              {
+                "band": "11-15",
+                "count": 2
+              },
+              {
+                "band": "16-20",
+                "count": 2
+              },
+              {
+                "band": "21-30",
+                "count": 1
+              },
+              {
+                "band": "31-50",
+                "count": 1
+              },
+              {
+                "band": "51-100",
+                "count": 0
+              },
+              {
+                "band": "101+",
+                "count": 0
+              }
+            ]
+          },
+          "cognitiveAllFunctionMean": null,
+          "cognitiveAllFunctionPercentiles": null
+        },
+        "repository": {
+          "filesWithFunctions": 13,
+          "cyclomatic": {
+            "count": 83,
+            "total": 221,
+            "mean": 2.6626506024096384,
+            "median": 2,
+            "p75": {
+              "rank": 63,
+              "value": 3
+            },
+            "p90": {
+              "rank": 75,
+              "value": 6
+            },
+            "p95": {
+              "rank": 79,
+              "value": 7
+            },
+            "p99": {
+              "rank": 83,
+              "value": 21
+            },
+            "max": 21,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 1,
+              "percentage": 1.2048192771084338
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 36
+              },
+              {
+                "band": "2-5",
+                "count": 38
+              },
+              {
+                "band": "6-10",
+                "count": 7
+              },
+              {
+                "band": "11-15",
+                "count": 1
+              },
+              {
+                "band": "16-20",
+                "count": 0
+              },
+              {
+                "band": "21-30",
+                "count": 1
+              },
+              {
+                "band": "31-50",
+                "count": 0
+              },
+              {
+                "band": "51-100",
+                "count": 0
+              },
+              {
+                "band": "101+",
+                "count": 0
+              }
+            ],
+            "adjustedTotal": 138
+          },
+          "cognitivePositive": {
+            "count": 33,
+            "total": 93,
+            "mean": 2.8181818181818183,
+            "median": 1,
+            "p75": {
+              "rank": 25,
+              "value": 3
+            },
+            "p90": {
+              "rank": 30,
+              "value": 9
+            },
+            "p95": {
+              "rank": 32,
+              "value": 9
+            },
+            "p99": {
+              "rank": 33,
+              "value": 10
+            },
+            "max": 10,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 0,
+              "percentage": 0
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 21
+              },
+              {
+                "band": "2-5",
+                "count": 6
+              },
+              {
+                "band": "6-10",
+                "count": 6
+              },
+              {
+                "band": "11-15",
+                "count": 0
+              },
+              {
+                "band": "16-20",
+                "count": 0
+              },
+              {
+                "band": "21-30",
+                "count": 0
+              },
+              {
+                "band": "31-50",
+                "count": 0
+              },
+              {
+                "band": "51-100",
+                "count": 0
+              },
+              {
+                "band": "101+",
+                "count": 0
+              }
+            ]
+          },
+          "cognitiveAllFunctionMean": null,
+          "cognitiveAllFunctionPercentiles": null
+        },
+        "generator": {
+          "filesWithFunctions": 94,
+          "cyclomatic": {
+            "count": 1315,
+            "total": 4192,
+            "mean": 3.1878326996197717,
+            "median": 1,
+            "p75": {
+              "rank": 987,
+              "value": 2
+            },
+            "p90": {
+              "rank": 1184,
+              "value": 7
+            },
+            "p95": {
+              "rank": 1250,
+              "value": 13
+            },
+            "p99": {
+              "rank": 1302,
+              "value": 31
+            },
+            "max": 88,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 58,
+              "percentage": 4.4106463878327
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 847
+              },
+              {
+                "band": "2-5",
+                "count": 298
+              },
+              {
+                "band": "6-10",
+                "count": 90
+              },
+              {
+                "band": "11-15",
+                "count": 22
+              },
+              {
+                "band": "16-20",
+                "count": 19
+              },
+              {
+                "band": "21-30",
+                "count": 25
+              },
+              {
+                "band": "31-50",
+                "count": 11
+              },
+              {
+                "band": "51-100",
+                "count": 3
+              },
+              {
+                "band": "101+",
+                "count": 0
+              }
+            ],
+            "adjustedTotal": 2877
+          },
+          "cognitivePositive": {
+            "count": 381,
+            "total": 3321,
+            "mean": 8.716535433070867,
+            "median": 3,
+            "p75": {
+              "rank": 286,
+              "value": 10
+            },
+            "p90": {
+              "rank": 343,
+              "value": 26
+            },
+            "p95": {
+              "rank": 362,
+              "value": 35
+            },
+            "p99": {
+              "rank": 378,
+              "value": 69
+            },
+            "max": 105,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 62,
+              "percentage": 16.27296587926509
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 146
+              },
+              {
+                "band": "2-5",
+                "count": 97
+              },
+              {
+                "band": "6-10",
+                "count": 54
+              },
+              {
+                "band": "11-15",
+                "count": 22
+              },
+              {
+                "band": "16-20",
+                "count": 12
+              },
+              {
+                "band": "21-30",
+                "count": 23
+              },
+              {
+                "band": "31-50",
+                "count": 16
+              },
+              {
+                "band": "51-100",
+                "count": 10
+              },
+              {
+                "band": "101+",
+                "count": 1
+              }
+            ]
+          },
+          "cognitiveAllFunctionMean": null,
+          "cognitiveAllFunctionPercentiles": null
+        },
+        "tests": {
+          "filesWithFunctions": 132,
+          "cyclomatic": {
+            "count": 3961,
+            "total": 5821,
+            "mean": 1.4695783892956324,
+            "median": 1,
+            "p75": {
+              "rank": 2971,
+              "value": 1
+            },
+            "p90": {
+              "rank": 3565,
+              "value": 2
+            },
+            "p95": {
+              "rank": 3763,
+              "value": 4
+            },
+            "p99": {
+              "rank": 3922,
+              "value": 7
+            },
+            "max": 20,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 4,
+              "percentage": 0.1009845998485231
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 3096
+              },
+              {
+                "band": "2-5",
+                "count": 789
+              },
+              {
+                "band": "6-10",
+                "count": 59
+              },
+              {
+                "band": "11-15",
+                "count": 13
+              },
+              {
+                "band": "16-20",
+                "count": 4
+              },
+              {
+                "band": "21-30",
+                "count": 0
+              },
+              {
+                "band": "31-50",
+                "count": 0
+              },
+              {
+                "band": "51-100",
+                "count": 0
+              },
+              {
+                "band": "101+",
+                "count": 0
+              }
+            ],
+            "adjustedTotal": 1860
+          },
+          "cognitivePositive": {
+            "count": 674,
+            "total": 1797,
+            "mean": 2.666172106824926,
+            "median": 1,
+            "p75": {
+              "rank": 506,
+              "value": 3
+            },
+            "p90": {
+              "rank": 607,
+              "value": 6
+            },
+            "p95": {
+              "rank": 641,
+              "value": 8
+            },
+            "p99": {
+              "rank": 668,
+              "value": 25
+            },
+            "max": 42,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 15,
+              "percentage": 2.2255192878338277
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 412
+              },
+              {
+                "band": "2-5",
+                "count": 190
+              },
+              {
+                "band": "6-10",
+                "count": 48
+              },
+              {
+                "band": "11-15",
+                "count": 9
+              },
+              {
+                "band": "16-20",
+                "count": 6
+              },
+              {
+                "band": "21-30",
+                "count": 5
+              },
+              {
+                "band": "31-50",
+                "count": 4
+              },
+              {
+                "band": "51-100",
+                "count": 0
+              },
+              {
+                "band": "101+",
+                "count": 0
+              }
+            ]
+          },
+          "cognitiveAllFunctionMean": null,
+          "cognitiveAllFunctionPercentiles": null
+        },
+        "tooling": {
+          "filesWithFunctions": 48,
+          "cyclomatic": {
+            "count": 777,
+            "total": 1907,
+            "mean": 2.4543114543114544,
+            "median": 1,
+            "p75": {
+              "rank": 583,
+              "value": 2
+            },
+            "p90": {
+              "rank": 700,
+              "value": 4
+            },
+            "p95": {
+              "rank": 739,
+              "value": 8
+            },
+            "p99": {
+              "rank": 770,
+              "value": 21
+            },
+            "max": 75,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 12,
+              "percentage": 1.5444015444015444
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 515
+              },
+              {
+                "band": "2-5",
+                "count": 203
+              },
+              {
+                "band": "6-10",
+                "count": 35
+              },
+              {
+                "band": "11-15",
+                "count": 12
+              },
+              {
+                "band": "16-20",
+                "count": 4
+              },
+              {
+                "band": "21-30",
+                "count": 4
+              },
+              {
+                "band": "31-50",
+                "count": 1
+              },
+              {
+                "band": "51-100",
+                "count": 3
+              },
+              {
+                "band": "101+",
+                "count": 0
+              }
+            ],
+            "adjustedTotal": 1130
+          },
+          "cognitivePositive": {
+            "count": 200,
+            "total": 1113,
+            "mean": 5.565,
+            "median": 1,
+            "p75": {
+              "rank": 150,
+              "value": 4
+            },
+            "p90": {
+              "rank": 180,
+              "value": 10
+            },
+            "p95": {
+              "rank": 190,
+              "value": 18
+            },
+            "p99": {
+              "rank": 198,
+              "value": 101
+            },
+            "max": 143,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 12,
+              "percentage": 6
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 113
+              },
+              {
+                "band": "2-5",
+                "count": 49
+              },
+              {
+                "band": "6-10",
+                "count": 18
+              },
+              {
+                "band": "11-15",
+                "count": 8
+              },
+              {
+                "band": "16-20",
+                "count": 5
+              },
+              {
+                "band": "21-30",
+                "count": 1
+              },
+              {
+                "band": "31-50",
+                "count": 2
+              },
+              {
+                "band": "51-100",
+                "count": 1
+              },
+              {
+                "band": "101+",
+                "count": 3
+              }
+            ]
+          },
+          "cognitiveAllFunctionMean": null,
+          "cognitiveAllFunctionPercentiles": null
+        }
+      },
+      "lineageMeasurements": {
+        "cyclomatic": [
+          {
+            "path": "src/components/generation/workspace/GenerationJobControls.tsx",
+            "symbol": "GenerationJobControls",
+            "line": 29,
+            "column": 8,
+            "value": 16
+          },
+          {
+            "path": "src/components/generation/workspace/GenerationJobControls.tsx",
+            "symbol": "GenerationProgress",
+            "line": 157,
+            "column": 1,
+            "value": 2
+          },
+          {
+            "path": "src/components/generation/workspace/GenerationSettings.tsx",
+            "symbol": "GenerationSettings",
+            "line": 28,
+            "column": 8,
+            "value": 18
+          },
+          {
+            "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+            "symbol": "GenerationWorkspace",
+            "line": 49,
+            "column": 8,
+            "value": 32
+          },
+          {
+            "path": "src/editor/editorWindows.ts",
+            "symbol": "openEditorWindow",
+            "line": 3,
+            "column": 8,
+            "value": 7
+          },
+          {
+            "path": "src/generation/worker/client.ts",
+            "symbol": "runGenerationWorker",
+            "line": 41,
+            "column": 8,
+            "value": 8
+          },
+          {
+            "path": "src/generation/worker/client.ts",
+            "symbol": "runGenerationWorker",
+            "line": 78,
+            "column": 5,
+            "value": 1
+          },
+          {
+            "path": "src/generation/worker/client.ts",
+            "symbol": "runGenerationWorker",
+            "line": 81,
+            "column": 5,
+            "value": 1
+          },
+          {
+            "path": "src/generation/worker/client.ts",
+            "symbol": "runGenerationWorker",
+            "line": 88,
+            "column": 5,
+            "value": 1
+          },
+          {
+            "path": "src/generation/worker/client.ts",
+            "symbol": "runGenerationWorker",
+            "line": 214,
+            "column": 5,
+            "value": 1
+          },
+          {
+            "path": "src/generation/workspace/store.ts",
+            "symbol": "createGenerationWorkspace",
+            "line": 84,
+            "column": 8,
+            "value": 1
+          }
+        ],
+        "cognitiveAboveZero": [
+          {
+            "path": "src/components/generation/workspace/GenerationJobControls.tsx",
+            "symbol": "GenerationJobControls",
+            "line": 29,
+            "column": 17,
+            "value": 4
+          },
+          {
+            "path": "src/components/generation/workspace/GenerationJobControls.tsx",
+            "symbol": "GenerationProgress",
+            "line": 157,
+            "column": 10,
+            "value": 1
+          },
+          {
+            "path": "src/components/generation/workspace/GenerationSettings.tsx",
+            "symbol": "GenerationSettings",
+            "line": 28,
+            "column": 17,
+            "value": 5
+          },
+          {
+            "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+            "symbol": "GenerationWorkspace",
+            "line": 49,
+            "column": 17,
+            "value": 7
+          },
+          {
+            "path": "src/editor/editorWindows.ts",
+            "symbol": "openEditorWindow",
+            "line": 3,
+            "column": 17,
+            "value": 6
+          },
+          {
+            "path": "src/generation/worker/client.ts",
+            "symbol": "runGenerationWorker",
+            "line": 41,
+            "column": 17,
+            "value": 4
+          }
+        ]
+      },
+      "ownedCodePaths": {
+        "src/components/generation/workspace/GenerationWorkspace.tsx": {
+          "edges": [
+            "src/components/generation/workspace/GenerationDetails.tsx",
+            "src/components/generation/workspace/GenerationJobControls.tsx",
+            "src/components/generation/workspace/GenerationPreviewPanel.tsx",
+            "src/components/generation/workspace/GenerationSettings.tsx",
+            "src/db/index.ts",
+            "src/editor/editorWindows.ts",
+            "src/generation/workspace/store.ts",
+            "src/model/generation/integrated/index.ts",
+            "src/model/generation/recipe.ts",
+            "src/repository/dungeonRepository.ts",
+            "src/repository/generationInputReader.ts",
+            "src/utils/exportImport.ts"
+          ],
+          "runtimeEdges": [
+            "src/components/generation/workspace/GenerationDetails.tsx",
+            "src/components/generation/workspace/GenerationJobControls.tsx",
+            "src/components/generation/workspace/GenerationPreviewPanel.tsx",
+            "src/components/generation/workspace/GenerationSettings.tsx",
+            "src/db/index.ts",
+            "src/editor/editorWindows.ts",
+            "src/generation/workspace/store.ts",
+            "src/model/generation/integrated/index.ts",
+            "src/model/generation/recipe.ts",
+            "src/repository/dungeonRepository.ts",
+            "src/repository/generationInputReader.ts",
+            "src/utils/exportImport.ts"
+          ],
+          "runtimeReach": 215,
+          "typeAndRuntimeReach": 220,
+          "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+          "fanIn": 3,
+          "fanOut": 12,
+          "instability": 0.8,
+          "exports": 2
+        },
+        "src/components/generation/workspace/GenerationJobControls.tsx": {
+          "edges": [
+            "src/generation/workspace/labels.ts",
+            "src/generation/workspace/store.ts",
+            "src/model/generation/profile.ts",
+            "src/model/generation/recipe.ts",
+            "src/utils/exportImport.ts"
+          ],
+          "runtimeEdges": [
+            "src/generation/workspace/labels.ts",
+            "src/model/generation/profile.ts",
+            "src/model/generation/recipe.ts",
+            "src/utils/exportImport.ts"
+          ],
+          "runtimeReach": 37,
+          "typeAndRuntimeReach": 178,
+          "path": "src/components/generation/workspace/GenerationJobControls.tsx",
+          "fanIn": 1,
+          "fanOut": 5,
+          "instability": 0.8333333333333334,
+          "exports": 1
+        },
+        "src/components/generation/workspace/GenerationSettings.tsx": {
+          "edges": [
+            "src/components/generation/ProfileFields.tsx",
+            "src/components/generation/useGenerationMaterials.ts",
+            "src/editor/editorWindows.ts",
+            "src/generation/profileEvents.ts",
+            "src/generation/profileForm.ts",
+            "src/generation/workspace/store.ts",
+            "src/model/generation/profile.ts",
+            "src/model/random/index.ts",
+            "src/repository/generationProfileRepository.ts"
+          ],
+          "runtimeEdges": [
+            "src/components/generation/ProfileFields.tsx",
+            "src/components/generation/useGenerationMaterials.ts",
+            "src/editor/editorWindows.ts",
+            "src/generation/profileEvents.ts",
+            "src/generation/profileForm.ts",
+            "src/model/generation/profile.ts",
+            "src/model/random/index.ts",
+            "src/repository/generationProfileRepository.ts"
+          ],
+          "runtimeReach": 35,
+          "typeAndRuntimeReach": 192,
+          "path": "src/components/generation/workspace/GenerationSettings.tsx",
+          "fanIn": 2,
+          "fanOut": 9,
+          "instability": 0.8181818181818182,
+          "exports": 1
+        },
+        "src/editor/editorWindows.ts": {
+          "edges": [],
+          "runtimeEdges": [],
+          "runtimeReach": 0,
+          "typeAndRuntimeReach": 0,
+          "path": "src/editor/editorWindows.ts",
+          "fanIn": 5,
+          "fanOut": 0,
+          "instability": 0,
+          "exports": 1
+        },
+        "src/generation/workspace/store.ts": {
+          "edges": [
+            "src/application/generation/generationService.ts",
+            "src/application/generation/prepareGeneration.ts",
+            "src/generation/profileForm.ts",
+            "src/generation/worker/client.ts",
+            "src/model/generation/context.ts",
+            "src/model/generation/integrated/index.ts",
+            "src/model/generation/preflight.ts",
+            "src/model/generation/profile.ts",
+            "src/model/generation/recipe.ts",
+            "src/model/generation/request.ts",
+            "src/model/random/index.ts"
+          ],
+          "runtimeEdges": [
+            "src/application/generation/generationService.ts",
+            "src/application/generation/prepareGeneration.ts",
+            "src/generation/profileForm.ts",
+            "src/generation/worker/client.ts",
+            "src/model/generation/context.ts",
+            "src/model/generation/profile.ts",
+            "src/model/generation/recipe.ts",
+            "src/model/random/index.ts"
+          ],
+          "runtimeReach": 170,
+          "typeAndRuntimeReach": 175,
+          "path": "src/generation/workspace/store.ts",
+          "fanIn": 7,
+          "fanOut": 11,
+          "instability": 0.6111111111111112,
+          "exports": 6
+        },
+        "src/generation/worker/client.ts": {
+          "edges": [
+            "src/application/generation/generationService.ts",
+            "src/generation/worker/generation.worker.ts",
+            "src/generation/worker/protocol.ts",
+            "src/model/generation/canonical.ts",
+            "src/model/generation/integrated/index.ts",
+            "src/model/generation/recipe.ts"
+          ],
+          "runtimeEdges": [
+            "src/application/generation/generationService.ts",
+            "src/generation/worker/generation.worker.ts",
+            "src/generation/worker/protocol.ts",
+            "src/model/generation/canonical.ts"
+          ],
+          "runtimeReach": 167,
+          "typeAndRuntimeReach": 172,
+          "path": "src/generation/worker/client.ts",
+          "fanIn": 8,
+          "fanOut": 6,
+          "instability": 0.42857142857142855,
+          "exports": 6
+        }
+      },
+      "coverage": {
+        "totals": {
+          "lines": {
+            "total": 12133,
+            "covered": 10564,
+            "skipped": 0,
+            "pct": 87.06
+          },
+          "statements": {
+            "total": 16386,
+            "covered": 13910,
+            "skipped": 0,
+            "pct": 84.88
+          },
+          "functions": {
+            "total": 4291,
+            "covered": 3486,
+            "skipped": 0,
+            "pct": 81.23
+          },
+          "branches": {
+            "total": 11950,
+            "covered": 9588,
+            "skipped": 0,
+            "pct": 80.23
+          },
+          "branchesTrue": {
+            "total": 0,
+            "covered": 0,
+            "skipped": 0,
+            "pct": "Unknown"
+          }
+        },
+        "files": 360,
+        "targetFiles": {
+          "src/components/generation/workspace/GenerationWorkspace.tsx": {
+            "lines": {
+              "total": 48,
+              "covered": 28,
+              "skipped": 0,
+              "pct": 58.33
+            },
+            "functions": {
+              "total": 30,
+              "covered": 11,
+              "skipped": 0,
+              "pct": 36.66
+            },
+            "statements": {
+              "total": 52,
+              "covered": 30,
+              "skipped": 0,
+              "pct": 57.69
+            },
+            "branches": {
+              "total": 46,
+              "covered": 28,
+              "skipped": 0,
+              "pct": 60.86
+            }
+          },
+          "src/components/generation/workspace/GenerationJobControls.tsx": {
+            "lines": {
+              "total": 23,
+              "covered": 13,
+              "skipped": 0,
+              "pct": 56.52
+            },
+            "functions": {
+              "total": 12,
+              "covered": 7,
+              "skipped": 0,
+              "pct": 58.33
+            },
+            "statements": {
+              "total": 26,
+              "covered": 16,
+              "skipped": 0,
+              "pct": 61.53
+            },
+            "branches": {
+              "total": 39,
+              "covered": 26,
+              "skipped": 0,
+              "pct": 66.66
+            }
+          },
+          "src/components/generation/workspace/GenerationSettings.tsx": {
+            "lines": {
+              "total": 66,
+              "covered": 41,
+              "skipped": 0,
+              "pct": 62.12
+            },
+            "functions": {
+              "total": 39,
+              "covered": 16,
+              "skipped": 0,
+              "pct": 41.02
+            },
+            "statements": {
+              "total": 74,
+              "covered": 43,
+              "skipped": 0,
+              "pct": 58.1
+            },
+            "branches": {
+              "total": 45,
+              "covered": 28,
+              "skipped": 0,
+              "pct": 62.22
+            }
+          },
+          "src/editor/editorWindows.ts": {
+            "lines": {
+              "total": 12,
+              "covered": 12,
+              "skipped": 0,
+              "pct": 100
+            },
+            "functions": {
+              "total": 1,
+              "covered": 1,
+              "skipped": 0,
+              "pct": 100
+            },
+            "statements": {
+              "total": 16,
+              "covered": 15,
+              "skipped": 0,
+              "pct": 93.75
+            },
+            "branches": {
+              "total": 10,
+              "covered": 9,
+              "skipped": 0,
+              "pct": 90
+            }
+          },
+          "src/generation/workspace/store.ts": {
+            "lines": {
+              "total": 123,
+              "covered": 103,
+              "skipped": 0,
+              "pct": 83.73
+            },
+            "functions": {
+              "total": 28,
+              "covered": 25,
+              "skipped": 0,
+              "pct": 89.28
+            },
+            "statements": {
+              "total": 144,
+              "covered": 113,
+              "skipped": 0,
+              "pct": 78.47
+            },
+            "branches": {
+              "total": 151,
+              "covered": 95,
+              "skipped": 0,
+              "pct": 62.91
+            }
+          },
+          "src/generation/worker/client.ts": {
+            "lines": {
+              "total": 75,
+              "covered": 72,
+              "skipped": 0,
+              "pct": 96
+            },
+            "functions": {
+              "total": 14,
+              "covered": 12,
+              "skipped": 0,
+              "pct": 85.71
+            },
+            "statements": {
+              "total": 82,
+              "covered": 76,
+              "skipped": 0,
+              "pct": 92.68
+            },
+            "branches": {
+              "total": 49,
+              "covered": 39,
+              "skipped": 0,
+              "pct": 79.59
+            }
+          }
+        }
+      },
+      "selectedUnreachedBranchOffsets": [
+        {
+          "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+          "line": 76,
+          "type": "cond-expr",
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+          "line": 135,
+          "type": "cond-expr",
+          "counts": [
+            2,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+          "line": 154,
+          "type": "binary-expr",
+          "counts": [
+            2,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+          "line": 263,
+          "type": "cond-expr",
+          "counts": [
+            0,
+            2
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+          "line": 289,
+          "type": "binary-expr",
+          "counts": [
+            2,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+          "line": 296,
+          "type": "binary-expr",
+          "counts": [
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+          "line": 302,
+          "type": "binary-expr",
+          "counts": [
+            2,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+          "line": 362,
+          "type": "binary-expr",
+          "counts": [
+            17,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+          "line": 368,
+          "type": "binary-expr",
+          "counts": [
+            17,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+          "line": 375,
+          "type": "cond-expr",
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+          "line": 378,
+          "type": "binary-expr",
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationWorkspace.tsx",
+          "line": 389,
+          "type": "cond-expr",
+          "counts": [
+            1,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationJobControls.tsx",
+          "line": 74,
+          "type": "binary-expr",
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationJobControls.tsx",
+          "line": 94,
+          "type": "if",
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationJobControls.tsx",
+          "line": 96,
+          "type": "if",
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationJobControls.tsx",
+          "line": 104,
+          "type": "cond-expr",
+          "counts": [
+            0,
+            17
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationJobControls.tsx",
+          "line": 118,
+          "type": "binary-expr",
+          "counts": [
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationJobControls.tsx",
+          "line": 141,
+          "type": "cond-expr",
+          "counts": [
+            0,
+            6
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationJobControls.tsx",
+          "line": 143,
+          "type": "cond-expr",
+          "counts": [
+            0,
+            6
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationJobControls.tsx",
+          "line": 152,
+          "type": "binary-expr",
+          "counts": [
+            17,
+            17,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationJobControls.tsx",
+          "line": 152,
+          "type": "binary-expr",
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationSettings.tsx",
+          "line": 62,
+          "type": "if",
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationSettings.tsx",
+          "line": 83,
+          "type": "if",
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationSettings.tsx",
+          "line": 92,
+          "type": "binary-expr",
+          "counts": [
+            30,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationSettings.tsx",
+          "line": 97,
+          "type": "cond-expr",
+          "counts": [
+            0,
+            35
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationSettings.tsx",
+          "line": 128,
+          "type": "if",
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationSettings.tsx",
+          "line": 133,
+          "type": "cond-expr",
+          "counts": [
+            120,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationSettings.tsx",
+          "line": 144,
+          "type": "cond-expr",
+          "counts": [
+            0,
+            30
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationSettings.tsx",
+          "line": 145,
+          "type": "cond-expr",
+          "counts": [
+            0,
+            30
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationSettings.tsx",
+          "line": 205,
+          "type": "binary-expr",
+          "counts": [
+            30,
+            0,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationSettings.tsx",
+          "line": 323,
+          "type": "binary-expr",
+          "counts": [
+            30,
+            30,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationSettings.tsx",
+          "line": 324,
+          "type": "binary-expr",
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "path": "src/components/generation/workspace/GenerationSettings.tsx",
+          "line": 326,
+          "type": "binary-expr",
+          "counts": [
+            30,
+            0
+          ]
+        },
+        {
+          "path": "src/editor/editorWindows.ts",
+          "line": 14,
+          "type": "if",
+          "counts": [
+            0,
+            14
+          ]
+        }
+      ],
+      "repeatMatches": {
+        "identityAndScoreRows": true,
+        "summary": true,
+        "toolVersion": "4.2.3"
+      },
+      "runtimeStats": {
+        "generations": {
+          "timeMs": {
+            "count": 10,
+            "sum": 2064.4922080000006,
+            "median": 204.52052049999998,
+            "p90": 210.351042,
+            "p95": 221.6528330000001,
+            "p99": 221.6528330000001,
+            "max": 221.6528330000001,
+            "above15": 10
+          },
+          "heapBeforeGcBytes": {
+            "count": 10,
+            "sum": 191581492,
+            "median": 18967412.0,
+            "p90": 19919684,
+            "p95": 20047048,
+            "p99": 20047048,
+            "max": 20047048,
+            "above15": 10
+          },
+          "heapAfterGcBytes": {
+            "count": 10,
+            "sum": 98508740,
+            "median": 9826132.0,
+            "p90": 10190108,
+            "p95": 10227500,
+            "p99": 10227500,
+            "max": 10227500,
+            "above15": 10
+          },
+          "firstAfterGC": 9297892,
+          "lastAfterGC": 10227500
+        },
+        "cancellation": {
+          "timeMs": {
+            "count": 10,
+            "sum": 307.37758300000087,
+            "median": 27.391979000000447,
+            "p90": 44.830541999999696,
+            "p95": 47.477083000000675,
+            "p99": 47.477083000000675,
+            "max": 47.477083000000675,
+            "above15": 10
+          },
+          "heapBeforeGcBytes": {
+            "count": 10,
+            "sum": 118551208,
+            "median": 11764718.0,
+            "p90": 12231164,
+            "p95": 12381612,
+            "p99": 12381612,
+            "max": 12381612,
+            "above15": 10
+          },
+          "heapAfterGcBytes": {
+            "count": 10,
+            "sum": 99986680,
+            "median": 10002424.0,
+            "p90": 10069004,
+            "p95": 10072412,
+            "p99": 10072412,
+            "max": 10072412,
+            "above15": 10
+          },
+          "firstAfterGC": 9916828,
+          "lastAfterGC": 10072412
+        },
+        "editors": {
+          "timeMs": {
+            "count": 10,
+            "sum": 610.4947099999972,
+            "median": 62.776583000000755,
+            "p90": 66.85616699999991,
+            "p95": 67.60304200000246,
+            "p99": 67.60304200000246,
+            "max": 67.60304200000246,
+            "above15": 10
+          },
+          "heapBeforeGcBytes": {
+            "count": 10,
+            "sum": 306611656,
+            "median": 31690712.0,
+            "p90": 31796624,
+            "p95": 31829320,
+            "p99": 31829320,
+            "max": 31829320,
+            "above15": 10
+          },
+          "heapAfterGcBytes": {
+            "count": 10,
+            "sum": 164965568,
+            "median": 16524896.0,
+            "p90": 16652824,
+            "p95": 16664640,
+            "p99": 16664640,
+            "max": 16664640,
+            "above15": 10
+          },
+          "firstAfterGC": 16251756,
+          "lastAfterGC": 16664640
+        },
+        "hydrateMs": {
+          "count": 10,
+          "sum": 317.1,
+          "median": 31.45,
+          "p90": 32.3,
+          "p95": 32.9,
+          "p99": 32.9,
+          "max": 32.9,
+          "above15": 10
+        }
+      },
+      "bundle": {
+        "chunks": 67,
+        "raw": 1642099,
+        "gzip": 534441,
+        "brotli": 445224
+      },
+      "executionFast": {
+        "mode": "fast",
+        "elapsedMs": 41358.194833,
+        "gate": true,
+        "toolStates": [
+          {
+            "id": "source-typecheck",
+            "status": "success"
+          },
+          {
+            "id": "typescript",
+            "status": "findings-detected"
+          },
+          {
+            "id": "oxlint",
+            "status": "success"
+          },
+          {
+            "id": "eslint",
+            "status": "findings-detected"
+          },
+          {
+            "id": "architecture",
+            "status": "success"
+          },
+          {
+            "id": "runtime-dependencies",
+            "status": "success"
+          },
+          {
+            "id": "quality-unit-tests",
+            "status": "success"
+          },
+          {
+            "id": "quality-fixtures",
+            "status": "success"
+          },
+          {
+            "id": "tests",
+            "status": "success"
+          }
+        ],
+        "environment": {
+          "node": "v26.13.1",
+          "platform": "darwin",
+          "arch": "arm64"
+        }
+      },
+      "executionAnalysis": {
+        "mode": "all",
+        "elapsedMs": 92199.316709,
+        "gate": null,
+        "toolStates": [
+          {
+            "id": "strict-options-probe",
+            "status": "findings-detected"
+          },
+          {
+            "id": "complexity",
+            "status": "findings-detected"
+          },
+          {
+            "id": "madge",
+            "status": "success"
+          },
+          {
+            "id": "knip",
+            "status": "findings-detected"
+          },
+          {
+            "id": "jscpd-src",
+            "status": "findings-detected"
+          },
+          {
+            "id": "jscpd-tests",
+            "status": "findings-detected"
+          },
+          {
+            "id": "semgrep",
+            "status": "findings-detected"
+          },
+          {
+            "id": "codeql",
+            "status": "findings-detected"
+          },
+          {
+            "id": "cloc-src",
+            "status": "success"
+          },
+          {
+            "id": "tokei-src",
+            "status": "success"
+          },
+          {
+            "id": "cloc-tests",
+            "status": "success"
+          },
+          {
+            "id": "tokei-tests",
+            "status": "success"
+          },
+          {
+            "id": "cloc-docs",
+            "status": "success"
+          },
+          {
+            "id": "tokei-docs",
+            "status": "success"
+          },
+          {
+            "id": "coverage",
+            "status": "success"
+          },
+          {
+            "id": "bundle",
+            "status": "success"
+          },
+          {
+            "id": "git-hotspots",
+            "status": "success"
+          },
+          {
+            "id": "npm-audit",
+            "status": "findings-detected"
+          },
+          {
+            "id": "textlint",
+            "status": "findings-detected"
+          },
+          {
+            "id": "custom-audit",
+            "status": "success"
+          }
+        ],
+        "environment": {
+          "node": "v26.13.1",
+          "platform": "darwin",
+          "arch": "arm64"
+        }
+      },
+      "executionGate": {
+        "mode": "gate",
+        "elapsedMs": 95703.893084,
+        "gate": true,
+        "toolStates": [
+          {
+            "id": "source-typecheck",
+            "status": "success"
+          },
+          {
+            "id": "typescript",
+            "status": "findings-detected"
+          },
+          {
+            "id": "oxlint",
+            "status": "success"
+          },
+          {
+            "id": "eslint",
+            "status": "findings-detected"
+          },
+          {
+            "id": "architecture",
+            "status": "success"
+          },
+          {
+            "id": "runtime-dependencies",
+            "status": "success"
+          },
+          {
+            "id": "quality-unit-tests",
+            "status": "success"
+          },
+          {
+            "id": "quality-fixtures",
+            "status": "success"
+          },
+          {
+            "id": "tests",
+            "status": "success"
+          },
+          {
+            "id": "compatibility",
+            "status": "success"
+          },
+          {
+            "id": "determinism",
+            "status": "success"
+          },
+          {
+            "id": "build",
+            "status": "success"
+          },
+          {
+            "id": "e2e",
+            "status": "success"
+          },
+          {
+            "id": "markdownlint",
+            "status": "findings-detected"
+          },
+          {
+            "id": "documents",
+            "status": "success"
+          }
+        ],
+        "environment": {
+          "node": "v26.13.1",
+          "platform": "darwin",
+          "arch": "arm64"
+        }
+      }
+    }
+  },
+  "complexityDelta": {
+    "status": "evaluated",
+    "schemaVersion": 1,
+    "scopes": {
+      "production": {
+        "functionDelta": 7,
+        "totalDelta": 7,
+        "baseValueDelta": 7,
+        "adjustedDelta": 0,
+        "p95Delta": 0,
+        "p99Delta": 0,
+        "maxDelta": 0,
+        "thresholdDelta": 1,
+        "cognitivePositiveTotalDelta": 4,
+        "p95Boundary": {
+          "beforeRank": 4133,
+          "afterRank": 4140,
+          "beforeValue": 10,
+          "afterValue": 10,
+          "afterAtMostBeforeValue": 4164
+        },
+        "investigationTriggers": {
+          "adjustedIncreased": false,
+          "p95Increased": false,
+          "p99Increased": false,
+          "maxIncreased": false,
+          "thresholdCountIncreased": true,
+          "cognitivePositiveTotalIncreased": true
+        }
+      },
+      "application": {
+        "functionDelta": 0,
+        "totalDelta": 0,
+        "baseValueDelta": 0,
+        "adjustedDelta": 0,
+        "p95Delta": 0,
+        "p99Delta": 0,
+        "maxDelta": 0,
+        "thresholdDelta": 0,
+        "cognitivePositiveTotalDelta": 0,
+        "p95Boundary": {
+          "beforeRank": 85,
+          "afterRank": 85,
+          "beforeValue": 12,
+          "afterValue": 12,
+          "afterAtMostBeforeValue": 85
+        },
+        "investigationTriggers": {
+          "adjustedIncreased": false,
+          "p95Increased": false,
+          "p99Increased": false,
+          "maxIncreased": false,
+          "thresholdCountIncreased": false,
+          "cognitivePositiveTotalIncreased": false
+        }
+      },
+      "repository": {
+        "functionDelta": 0,
+        "totalDelta": 0,
+        "baseValueDelta": 0,
+        "adjustedDelta": 0,
+        "p95Delta": 0,
+        "p99Delta": 0,
+        "maxDelta": 0,
+        "thresholdDelta": 0,
+        "cognitivePositiveTotalDelta": 0,
+        "p95Boundary": {
+          "beforeRank": 79,
+          "afterRank": 79,
+          "beforeValue": 7,
+          "afterValue": 7,
+          "afterAtMostBeforeValue": 79
+        },
+        "investigationTriggers": {
+          "adjustedIncreased": false,
+          "p95Increased": false,
+          "p99Increased": false,
+          "maxIncreased": false,
+          "thresholdCountIncreased": false,
+          "cognitivePositiveTotalIncreased": false
+        }
+      },
+      "generator": {
+        "functionDelta": 0,
+        "totalDelta": 0,
+        "baseValueDelta": 0,
+        "adjustedDelta": 0,
+        "p95Delta": 0,
+        "p99Delta": 0,
+        "maxDelta": 0,
+        "thresholdDelta": 0,
+        "cognitivePositiveTotalDelta": 0,
+        "p95Boundary": {
+          "beforeRank": 1250,
+          "afterRank": 1250,
+          "beforeValue": 13,
+          "afterValue": 13,
+          "afterAtMostBeforeValue": 1250
+        },
+        "investigationTriggers": {
+          "adjustedIncreased": false,
+          "p95Increased": false,
+          "p99Increased": false,
+          "maxIncreased": false,
+          "thresholdCountIncreased": false,
+          "cognitivePositiveTotalIncreased": false
+        }
+      },
+      "tests": {
+        "functionDelta": 24,
+        "totalDelta": 29,
+        "baseValueDelta": 24,
+        "adjustedDelta": 5,
+        "p95Delta": 0,
+        "p99Delta": 0,
+        "maxDelta": 0,
+        "thresholdDelta": 0,
+        "cognitivePositiveTotalDelta": 5,
+        "p95Boundary": {
+          "beforeRank": 3741,
+          "afterRank": 3763,
+          "beforeValue": 4,
+          "afterValue": 4,
+          "afterAtMostBeforeValue": 3843
+        },
+        "investigationTriggers": {
+          "adjustedIncreased": true,
+          "p95Increased": false,
+          "p99Increased": false,
+          "maxIncreased": false,
+          "thresholdCountIncreased": false,
+          "cognitivePositiveTotalIncreased": true
+        }
+      },
+      "tooling": {
+        "functionDelta": 0,
+        "totalDelta": 0,
+        "baseValueDelta": 0,
+        "adjustedDelta": 0,
+        "p95Delta": 0,
+        "p99Delta": 0,
+        "maxDelta": 0,
+        "thresholdDelta": 0,
+        "cognitivePositiveTotalDelta": 0,
+        "p95Boundary": {
+          "beforeRank": 739,
+          "afterRank": 739,
+          "beforeValue": 8,
+          "afterValue": 8,
+          "afterAtMostBeforeValue": 741
+        },
+        "investigationTriggers": {
+          "adjustedIncreased": false,
+          "p95Increased": false,
+          "p99Increased": false,
+          "maxIncreased": false,
+          "thresholdCountIncreased": false,
+          "cognitivePositiveTotalIncreased": false
+        }
+      }
+    },
+    "lineage": {
+      "status": "not-evaluated",
+      "reason": "Use path/line/column, Git and AST evidence; summaries do not establish function identity."
+    }
+  },
+  "analysisComparable": true,
+  "lineageDecision": [
+    {
+      "before": "GenerationWorkspace",
+      "after": [
+        "GenerationWorkspace",
+        "GenerationJobControls",
+        "GenerationProgress"
+      ],
+      "kind": "split",
+      "evidence": "Git hunk relocation of Recipe controls, conditionally rendered progress and no new data origin. Settings-Commits 3 -> 0, UI and coverage distinguish ownership."
+    },
+    {
+      "before": "GenerationSettings",
+      "after": [
+        "GenerationSettings"
+      ],
+      "kind": "subscription scope",
+      "evidence": "UI and selection stay; shallow selector reads four fields only."
+    },
+    {
+      "before": "openEditorWindow",
+      "after": [
+        "openEditorWindow"
+      ],
+      "kind": "closed cleanup",
+      "evidence": "New loop plus closed branch before original focus/open, statically distinct from the moved JSX predicates."
+    }
+  ],
+  "historicalReplay": {
+    "phase04A": {
+      "functionDelta": 19,
+      "totalDelta": 20,
+      "baseValueDelta": 19,
+      "adjustedDelta": 1,
+      "p95Delta": 1,
+      "p99Delta": 0,
+      "maxDelta": -98,
+      "thresholdDelta": 9,
+      "cognitivePositiveTotalDelta": -20,
+      "p95Boundary": {
+        "beforeRank": 4114,
+        "afterRank": 4132,
+        "beforeValue": 9,
+        "afterValue": 10,
+        "afterAtMostBeforeValue": 4124
+      },
+      "investigationTriggers": {
+        "adjustedIncreased": true,
+        "p95Increased": true,
+        "p99Increased": false,
+        "maxIncreased": false,
+        "thresholdCountIncreased": true,
+        "cognitivePositiveTotalIncreased": false
+      }
+    },
+    "phase05": {
+      "functionDelta": 1,
+      "totalDelta": 1,
+      "baseValueDelta": 1,
+      "adjustedDelta": 0,
+      "p95Delta": 0,
+      "p99Delta": 0,
+      "maxDelta": 0,
+      "thresholdDelta": -1,
+      "cognitivePositiveTotalDelta": 0,
+      "p95Boundary": {
+        "beforeRank": 4132,
+        "afterRank": 4133,
+        "beforeValue": 10,
+        "afterValue": 10,
+        "afterAtMostBeforeValue": 4158
+      },
+      "investigationTriggers": {
+        "adjustedIncreased": false,
+        "p95Increased": false,
+        "p99Increased": false,
+        "maxIncreased": false,
+        "thresholdCountIncreased": false,
+        "cognitivePositiveTotalIncreased": false
+      }
+    }
+  },
+  "validation": {
+    "focusedWorkerAndWorkspaceTests": 24,
+    "negativeControls": {
+      "legacySettingsCommitsForThreeProgressUpdates": 3,
+      "currentSettingsCommitsForThreeProgressUpdates": 0,
+      "legacyPopupRegistryFailsClosedEvictionTest": true,
+      "currentPopupRegistryPasses": true
+    },
+    "finalGate": {
+      "passed": true,
+      "complete": true,
+      "evaluatedMandatory": [
+        "source-typecheck",
+        "typescript",
+        "oxlint",
+        "eslint",
+        "architecture",
+        "runtime-dependencies",
+        "quality-unit-tests",
+        "quality-fixtures",
+        "tests",
+        "compatibility",
+        "determinism",
+        "build",
+        "e2e",
+        "markdownlint",
+        "documents"
+      ],
+      "errors": []
+    },
+    "findings": {
+      "typescript": {
+        "beforeCount": 59,
+        "afterCount": 59,
+        "added": 0,
+        "resolved": 0
+      },
+      "eslint": {
+        "beforeCount": 2750,
+        "afterCount": 2742,
+        "added": 0,
+        "resolved": 8
+      },
+      "markdownlint": {
+        "beforeCount": 102,
+        "afterCount": 102,
+        "added": 0,
+        "resolved": 0
+      },
+      "runtime-dependencies": {
+        "beforeCount": 0,
+        "afterCount": 0,
+        "added": 0,
+        "resolved": 0
+      },
+      "architecture": {
+        "beforeCount": 0,
+        "afterCount": 0,
+        "added": 0,
+        "resolved": 0
+      }
+    },
+    "golden": {
+      "schemaVersion": 1,
+      "commit": "273b1c3d90f4dcf4483e9d6ccf2484ffefdd6125",
+      "measuredAt": "2026-12-01T13:28:02.333Z",
+      "toolVersions": {
+        "node": "v26.13.1",
+        "typescript": "6.0.3",
+        "method": "codebase-audit-v1"
+      },
+      "source": "independent execution of the verified working product and fixtures against captured deterministic hashes",
+      "expectedFingerprint": "9f33e72f5db513db41499e2ee15f64f25fdc3dad337f74a2d9d8449522fcf871",
+      "actualFingerprint": "9f33e72f5db513db41499e2ee15f64f25fdc3dad337f74a2d9d8449522fcf871",
+      "equal": true,
+      "differences": []
+    },
+    "nodeTests": 1329,
+    "browserTests": 7,
+    "qualityUnit": 19,
+    "toolFixtures": 12,
+    "compatibility": 129,
+    "docsCheck": true,
+    "determinismCases": {
+      "total": 105,
+      "success": 86,
+      "fixed100": {
+        "success": 84,
+        "failure": 16
+      }
+    },
+    "protectedPathsCompared": [
+      "src/model",
+      "src/application",
+      "src/repository",
+      "src/db",
+      "src/publishing",
+      "src/generation/worker",
+      "src/generation/workspace/store.ts",
+      "package.json",
+      "package-lock.json",
+      "reports/audit/generation-baseline.json",
+      "reports/quality/baseline",
+      "tools/quality/configs"
+    ],
+    "protectedPathsChanged": []
+  },
+  "limitations": [
+    "Worker heap, retained size and detached DOM retaining paths not measured",
+    "CDP heap sample max is not true peak",
+    "Only Chromium browser",
+    "Complete 40/100/200-room Worker restoration/apply not measured",
+    "Linear sweep leaves closed handles until next open",
+    "Whole browser listeners, timers, all store subscription totals, complete runtime call depth not measured"
+  ],
+  "packageManager": "npm 11.20.0"
+}
