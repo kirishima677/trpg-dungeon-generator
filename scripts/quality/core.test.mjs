@@ -6,6 +6,7 @@ import {
   statusOf,
   finding,
   result,
+  execute,
 } from './core.mjs';
 
 const f = (fingerprint, gate = 'mandatory', severity = 'high') => ({
@@ -21,7 +22,9 @@ const tool = (findings = [], status = 'success', mode = 'mandatory') => ({
   mode,
   findings,
 });
+/** @param {unknown[]} findings */
 const baseline = (findings) => ({
+  schemaVersion: 1,
   configurationFingerprint: 'config',
   findings,
 });
@@ -229,4 +232,33 @@ test('Markdown exceptions stay with their section, not merely the per-file viola
     false,
   );
   assert.deepEqual(documentContext(a, 3), documentContext('\n' + a, 4));
+});
+
+test('baseline shape is required even when the current tool reports zero findings', () => {
+  for (const invalid of [
+    { configurationFingerprint: 'config' },
+    { ...baseline([]), schemaVersion: 2 },
+    { ...baseline([]), findings: null },
+    baseline([{}]),
+  ]) {
+    const gate = evaluateGate([tool()], invalid, 'config');
+    assert.equal(gate.passed, false);
+    assert.deepEqual(gate.errors, ['mandatory baseline malformed']);
+  }
+  assert.equal(evaluateGate([tool()], baseline([]), 'config').passed, true);
+});
+
+test('real child process failures preserve executable, timeout, signal and exit distinctions', () => {
+  const missing = execute('control-executable', 'missing-phase07-tool-command');
+  const timeout = execute('control-timeout', process.execPath, ['-e', 'setInterval(() => {}, 1000)'], { timeout: 200 });
+  const signal = execute('control-signal', process.execPath, ['-e', 'process.kill(process.pid, "SIGTERM")']);
+  const findings = execute('control-findings', process.execPath, ['-e', 'process.exitCode = 1']);
+  assert.equal(statusOf(missing), 'unavailable');
+  assert.equal(statusOf(timeout), 'timeout');
+  assert.equal(statusOf(signal), 'execution-error');
+  assert.equal(statusOf(findings), 'execution-error');
+  const classified = result(findings, {
+    status: statusOf(findings, [0, 1]), findings: [f('detected')],
+  });
+  assert.equal(classified.status, 'findings-detected');
 });

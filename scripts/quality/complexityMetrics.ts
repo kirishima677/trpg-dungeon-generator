@@ -1,3 +1,5 @@
+import { measured } from './artifactContracts.ts';
+
 /** Observational summaries of existing ESLint/SonarJS results. No gate or threshold policy. */
 type Measurement = { path: string; value: number };
 const threshold = 15;
@@ -122,7 +124,8 @@ function reportMetrics(report: unknown): unknown {
   if (!report || typeof report !== 'object' || !('tools' in report) || !Array.isArray(report.tools)) return undefined;
   const entries: unknown[] = report.tools;
   for (const entry of entries)
-    if (entry && typeof entry === 'object' && 'id' in entry && entry.id === 'complexity' && 'metrics' in entry) return entry.metrics;
+    if (entry && typeof entry === 'object' && 'id' in entry && entry.id === 'complexity'
+      && 'status' in entry && measured(entry.status) && 'metrics' in entry) return entry.metrics;
   return undefined;
 }
 

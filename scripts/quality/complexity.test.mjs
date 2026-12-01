@@ -1,5 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import domainReview from '../../tools/quality/fixtures/complexity-history/domain-review.json' with { type: 'json' };
 import { summarizeComplexity, compareComplexity, compareReportComplexity, complexityValues } from './complexityMetrics.ts';
 
 /** @param {number[]} values */
@@ -48,19 +49,21 @@ test('invalid scores are not converted into successful zero findings', () => {
 });
 
 test('threshold counts use strict greater-than and retain full distributions', () => {
-  const result = summarizeComplexity(metrics([1, 5, 15, 16, 101])).scopes.production;
+  const result = summarizeComplexity(metrics([1, 5, 14, 15, 16, 101])).scopes.production;
   assert.equal(result.cyclomatic.aboveThreshold.count, 2);
-  assert.equal(result.cyclomatic.aboveThreshold.percentage, 40);
-  assert.equal(result.cyclomatic.distribution.reduce((n, row) => n + row.count, 0), 5);
+  assert.equal(result.cyclomatic.aboveThreshold.percentage, 100 * 2 / 6);
+  assert.equal(result.cyclomatic.distribution.reduce((n, row) => n + row.count, 0), 6);
   assert.equal(result.cognitivePositive.count, 2);
   assert.equal(result.cognitiveAllFunctionPercentiles, null);
 });
 
 test('report comparison skips missing or mismatched tools explicitly', () => {
   assert.equal(compareReportComplexity({}, {}, true).status, 'not-evaluated');
-  const report = { tools: [{ id: 'complexity', metrics: metrics([2, 5]) }] };
+  const report = { tools: [{ id: 'complexity', status: 'findings-detected', metrics: metrics([2, 5]) }] };
   assert.equal(compareReportComplexity(report, report, false).status, 'not-evaluated');
   assert.equal(compareReportComplexity(report, report, true).status, 'evaluated');
+  const partial = { tools: [{ ...report.tools[0], status: 'timeout' }] };
+  assert.equal(compareReportComplexity(report, partial, true).status, 'not-evaluated');
 });
 
 test('coordinate extraction preserves colliding callback names and rejects missing values', () => {
@@ -69,4 +72,55 @@ test('coordinate extraction preserves colliding callback names and rejects missi
   assert.deepEqual(actual.map(row => row.column), [4, 20]);
   assert.equal(actual.length, 2);
   assert.throws(() => complexityValues([{ ...rows[0], message: 'unsupported message' }], 'complexity'), /unavailable/);
+});
+
+test('nearest ranks on small unsorted, constant, empty and outlier populations match hand counts', () => {
+  const cases = [
+    { input: [], expected: { rank: null, value: null } },
+    { input: [8], expected: { rank: 1, value: 8 } },
+    { input: [9, 3], expected: { rank: 2, value: 9 } },
+    { input: [7, 7, 7], expected: { rank: 3, value: 7 } },
+    { input: [101, ...Array.from({ length: 19 }, () => 2)], expected: { rank: 19, value: 2 } },
+  ];
+  for (const { input, expected } of cases)
+    assert.deepEqual(summarizeComplexity(metrics(input)).scopes.production.cyclomatic.p95, expected);
+  const shrinking = compareComplexity(metrics(cases[4].input), metrics([9, 3])).scopes.production;
+  assert.equal(shrinking.functionDelta, -18);
+  assert.deepEqual(shrinking.p95Boundary, {
+    beforeRank: 19, afterRank: 2, beforeValue: 2, afterValue: 9, afterAtMostBeforeValue: 0,
+  });
+});
+
+test('historical 04-A replay reproduces the p95 increase, maximum drop, fixed cohort and positive Cognitive population', () => {
+  /** @param {Record<string, number>} histogram */
+  const expand = histogram => Object.entries(histogram).flatMap(([value, count]) =>
+    Array.from({ length: count }, () => ({ path: 'src/replayed.ts', value: Number(value) })));
+  /** @param {typeof domainReview.before.scoreHistogram | typeof domainReview.after.scoreHistogram} histogram */
+  const population = histogram => ({
+    cyclomatic: expand(histogram.cyclomatic), cognitiveAboveZero: expand(histogram.cognitiveAboveZero),
+  });
+  /** @param {ReturnType<typeof summarizeComplexity>['scopes'][string]} scope */
+  const visible = scope => {
+    assert.ok(scope);
+    const select = (/** @type {typeof scope.cognitivePositive} */ metric) => ({
+      n: metric.count, sum: metric.total, p95: metric.p95.value,
+      p99: metric.p99.value, max: metric.max, above15: metric.aboveThreshold.count,
+    });
+    return { cc: { ...select(scope.cyclomatic), adjusted: scope.cyclomatic.adjustedTotal },
+      cognitive: select(scope.cognitivePositive) };
+  };
+  for (const row of [domainReview.before, domainReview.after]) {
+    const scope = summarizeComplexity(population(row.scoreHistogram)).scopes.production;
+    assert.deepEqual(visible(scope), { cc: row.expected.cyclomatic, cognitive: row.expected.cognitiveAboveZero });
+    const fixed = summarizeComplexity({ cyclomatic: expand(row.scoreHistogram.fixedCyclomatic),
+      cognitiveAboveZero: [] }).scopes.production;
+    const { adjusted, ...fixedCC } = visible(fixed).cc;
+    assert.equal(adjusted, fixedCC.sum - fixedCC.n);
+    assert.deepEqual(fixedCC, row.expected.fixedCyclomatic);
+  }
+  const comparison = compareComplexity(population(domainReview.before.scoreHistogram),
+    population(domainReview.after.scoreHistogram)).scopes.production;
+  assert.deepEqual(comparison.p95Boundary, domainReview.expectedP95Boundary);
+  assert.equal(comparison.maxDelta, -98);
+  assert.equal(comparison.adjustedDelta, 1);
 });
