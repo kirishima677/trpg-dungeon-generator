@@ -135,7 +135,18 @@ test("production: default empty libraries, real Worker, exports, regeneration, P
   ).toBeVisible();
   expect(editor.url()).toBe(url);
   const navigationAndReloadMs = Date.now() - navigationStart;
+  const openEditor = page.getByRole("button", { name: "編集画面で開く", exact: true });
+  await editor.getByLabel("ダンジョン名").fill("未保存の編集を保持");
+  await openEditor.click();
+  expect(context.pages()).toHaveLength(2);
+  await expect(editor.getByLabel("ダンジョン名")).toHaveValue("未保存の編集を保持");
   await editor.close();
+  const reopenedPopup = page.waitForEvent("popup");
+  await openEditor.click();
+  const reopened = await reopenedPopup;
+  await expect(reopened.getByLabel("ダンジョン名")).toHaveValue("E2E 保存した新規ダンジョン");
+  expect(reopened.url()).toBe(url);
+  await reopened.close();
   expect(errors).toEqual([]);
   await page.getByText("この候補の設定・実測時間", { exact: true }).click();
   const workerTimes = await page
