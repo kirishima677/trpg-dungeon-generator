@@ -78,3 +78,7 @@ Composition、Graph、Placement、Routing、Faction、Encounter選択、Entity�
 [Characterization](../../../tests/domainRefactorCharacterization.test.ts)は20 preflight入力と30 Validator入力を、製品変更前に取得した期待値へ比較する。50ケースを2テストで実行し、候補の全出力hash、診断順、参照/入力不変、最初のError、全Work tick、サイズ・中断・予算を確認する。期待値の更新機能はない。
 
 [generationPreflight](../../../tests/generationPreflight.test.ts)、[改変Plan](../../../tests/encounterGenerationValidation.test.ts)、[独立Oracle](../../../tests/encounterGenerationOracle.test.ts)、全105 Golden、互換性・公開分離、AUDIT-001の保存競合と実ブラウザも回帰対象とする。
+
+## Phase 3.5-05の読取境界
+
+完了したPlanIndexes / EncounterChecks / EntityChecksはreadonly propertyとReadonlyMap/ReadonlySetで後段へ渡す。OriginのWriter bundleにはcheckEntitiesが所有する書込先だけを残す。Runtimeのfreeze/guard、tick/first-error、phase順は変更していない。[ADR-0021](../../adr/0021-readonly-state-ownership.md)と[型の正負検証](../../../tests/applicationOwnership.test.ts)を参照。Map値の深い不変性やphase順の完全な型保証は未達である。

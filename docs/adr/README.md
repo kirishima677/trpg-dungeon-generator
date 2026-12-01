@@ -24,6 +24,7 @@ Architecture資料は現在の構造、ADRは判断と再評価条件を扱い�
 | ADR-0018 | [TypeScript変換前のAST計測によるCoverage](0018-authored-source-coverage.md) | Accepted | 2026-12-01 | Contemporary | Quality / Coverage | None / None |
 | ADR-0019 | [Documentの原子的な楽観的競合制御](0019-document-optimistic-concurrency.md) | Accepted | 2026-12-01 | Contemporary | Repository / Application / Editor | None / None |
 | ADR-0020 | [順序を保つ事前検証と独立Validatorの責務分離](0020-ordered-independent-validation.md) | Accepted | 2026-12-01 | Contemporary | Domain / Generation / Validation | None / None |
+| ADR-0021 | [読取専用の状態viewと保存境界の所有権](0021-readonly-state-ownership.md) | Accepted | 2026-12-01 | Contemporary | Application / Repository / Domain.Generation | None / None |
 
 Historicalは確認した既存構造の記録であり、過去に承認された議論を意味しません。Acceptedは今回の明示方針の採用です。全ADRの構造は`npm run docs:adr`で検証します。
 

@@ -22,3 +22,5 @@ Phase 3.5-02で導入した品質基盤の入口です。製品コード、Gener
 | 実測と制約 | [Phase 3.5-02結果](../../audits/phase-3.5/quality-02/README.md) |
 
 <!-- code-ref: scripts/quality/core.mjs#evaluateGate -->
+
+Phase 3.5-05では既存のcomplexity結果へ[補助集計と比較](command-reference.md#複雑度の補助集計と比較)を追加した。[分析Skill](../../../.agents/skills/complexity-change-analysis/SKILL.md)は、通常比較・原因分析・独立評価を必要な深さで使う。単なる数値上昇を新規必須gateへ変更せず、意味的な説明と残存リスクを分けて報告する。

@@ -46,3 +46,10 @@
 通常Document保存へのCAS追加、Workerの受入容量契約の変更、候補選択規則の変更は、構造整理だけのPRとは分けます。GeneratorとValidator、GMとPlayer、PlanとDocument、Worker実行とApplyは、似た処理があっても独立性を維持します。
 
 関連: [Architecture索引](README.md) / [制約](../audits/phase-3.5/limitations.md)。
+
+## Phase 3.5-05の局所変更の入口
+
+- Main Editorの旧入力補完は`repository/mainEditorSnapshot.ts#normalizeMainEditorSnapshot`。CAS/通知は`dungeonRepository`に残す。補完をtransaction外へ動かさず、Markdown検証・保存済み本文保持・first-errorを確認する。
+- 組立後のReport会計は`application/generation/assemblyReport.ts#buildAssemblyReport`。Generator/Assemblyを再実行せず、既存Budgetを消費しない。Serviceの失敗診断上限・能力登録とは分けて確認する。
+- 読取のmetadata/phase viewはreadonly。Writer bundleをreadonly化して実際のMutationを壊さず、型fixtureと既存Work traceを確認する。
+- 構造/所有権/順序を変える場合は[分析Skill](../../.agents/skills/complexity-change-analysis/SKILL.md)と[状態所有権](application-persistence.md#状態所有権と順序)へ進む。正式なgate/閾値やBaselineを数値目的で変えない。

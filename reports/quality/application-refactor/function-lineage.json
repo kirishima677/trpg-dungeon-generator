@@ -1,0 +1,864 @@
+{
+  "schemaVersion": 1,
+  "refs": {
+    "before": "c3bf78078dca129234d25b0af7388d58b335d734",
+    "after": "98cf737b7433fd7db30992efff2d173c4829c156"
+  },
+  "normalizer": {
+    "before": {
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "normalizeStructure",
+      "line": 13
+    },
+    "after": {
+      "path": "src/repository/mainEditorSnapshot.ts",
+      "symbol": "normalizeMainEditorSnapshot",
+      "line": 7
+    },
+    "kind": "move-and-rename",
+    "evidence": "TypeScript scanner body token sequence identical; comments/whitespace excluded",
+    "bodyTokensEqual": true
+  },
+  "assembly": {
+    "kind": "partial-extraction",
+    "before": "generateDungeonCandidate",
+    "after": [
+      "generateDungeonCandidate",
+      "buildAssemblyReport"
+    ],
+    "evidence": "Git hunk inspection: status/stages/budget and their callbacks move; diagnostic cap loop remains; 6 pre-change public-entry cases + full Golden verify runtime equivalence",
+    "completeAutomaticLineage": false
+  },
+  "rows": [
+    {
+      "phase": "before",
+      "path": "src/application/generation/generationService.ts",
+      "symbol": "restoreGeneratedDungeonCandidate",
+      "line": 70,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "before",
+      "path": "src/application/generation/generationService.ts",
+      "symbol": "nameGeneratedDungeonCandidate",
+      "line": 79,
+      "value": 5,
+      "cognitive": 3
+    },
+    {
+      "phase": "before",
+      "path": "src/application/generation/generationService.ts",
+      "symbol": "generateDungeonCandidate",
+      "line": 95,
+      "value": 22,
+      "cognitive": 25
+    },
+    {
+      "phase": "before",
+      "path": "src/application/generation/generationService.ts",
+      "symbol": "generateDungeonCandidate/measured",
+      "line": 102,
+      "value": 3,
+      "cognitive": 1
+    },
+    {
+      "phase": "before",
+      "path": "src/application/generation/generationService.ts",
+      "symbol": "generateDungeonCandidate/callback:assembled.diagnostics.map",
+      "line": 167,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "before",
+      "path": "src/application/generation/generationService.ts",
+      "symbol": "generateDungeonCandidate/callback:assembled.diagnostics.map",
+      "line": 184,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "before",
+      "path": "src/application/generation/generationService.ts",
+      "symbol": "applyGeneratedDungeon",
+      "line": 225,
+      "value": 10,
+      "cognitive": 6
+    },
+    {
+      "phase": "before",
+      "path": "src/application/generation/generationService.ts",
+      "symbol": "applyGeneratedDungeon/callback",
+      "line": 249,
+      "value": 7,
+      "cognitive": 6
+    },
+    {
+      "phase": "before",
+      "path": "src/application/generation/generationService.ts",
+      "symbol": "createDungeonGenerationService",
+      "line": 285,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "before",
+      "path": "src/application/generation/generationService.ts",
+      "symbol": "createDungeonGenerationService",
+      "line": 292,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "before",
+      "path": "src/application/generation/generationService.ts",
+      "symbol": "createDungeonGenerationService",
+      "line": 294,
+      "value": 2,
+      "cognitive": 0
+    },
+    {
+      "phase": "before",
+      "path": "src/application/generation/generationService.ts",
+      "symbol": "createDungeonGenerationService",
+      "line": 303,
+      "value": 2,
+      "cognitive": 0
+    },
+    {
+      "phase": "before",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "normalizeStructure",
+      "line": 13,
+      "value": 21,
+      "cognitive": 10
+    },
+    {
+      "phase": "before",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "normalizeStructure/callback:dungeon.rooms.map",
+      "line": 16,
+      "value": 4,
+      "cognitive": 1
+    },
+    {
+      "phase": "before",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "normalizeStructure/callback:dungeon.rooms.map/callback:existing?.rooms.find",
+      "line": 17,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "before",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "normalizeStructure/callback:existing?.entities.map",
+      "line": 20,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "before",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "normalizeStructure/callback:(dungeon.entities??existing?.entities??[]).map",
+      "line": 21,
+      "value": 10,
+      "cognitive": 4
+    },
+    {
+      "phase": "before",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "normalizeStructure/callback:existing?.encounters.filter",
+      "line": 26,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "before",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "normalizeStructure/callback:existing?.encounters.filter/callback:rooms.some",
+      "line": 26,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "before",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "normalizeStructure/callback:existing?.roomFactionAssignments.filter",
+      "line": 28,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "before",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "normalizeStructure/callback:existing?.roomFactionAssignments.filter/callback:rooms.some",
+      "line": 28,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "before",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository",
+      "line": 32,
+      "value": 2,
+      "cognitive": 0
+    },
+    {
+      "phase": "before",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/transaction",
+      "line": 37,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "before",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/changed",
+      "line": 39,
+      "value": 2,
+      "cognitive": 1
+    },
+    {
+      "phase": "before",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/changed/emit",
+      "line": 40,
+      "value": 2,
+      "cognitive": 1
+    },
+    {
+      "phase": "before",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/revisionFor",
+      "line": 49,
+      "value": 2,
+      "cognitive": 1
+    },
+    {
+      "phase": "before",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/expected",
+      "line": 57,
+      "value": 6,
+      "cognitive": 9
+    },
+    {
+      "phase": "before",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/write",
+      "line": 68,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "before",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/load",
+      "line": 77,
+      "value": 2,
+      "cognitive": 1
+    },
+    {
+      "phase": "before",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/loadVersioned",
+      "line": 81,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "before",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/loadVersioned/callback:transaction",
+      "line": 82,
+      "value": 2,
+      "cognitive": 1
+    },
+    {
+      "phase": "before",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/list",
+      "line": 88,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "before",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/list/callback:(await dungeons.orderBy('updatedAt').reverse().toArray()).map",
+      "line": 89,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "before",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/save",
+      "line": 91,
+      "value": 2,
+      "cognitive": 0
+    },
+    {
+      "phase": "before",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/save/callback:transaction",
+      "line": 93,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "before",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/saveMainEditorSnapshot",
+      "line": 98,
+      "value": 2,
+      "cognitive": 0
+    },
+    {
+      "phase": "before",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/saveMainEditorSnapshot/callback:transaction",
+      "line": 99,
+      "value": 3,
+      "cognitive": 0
+    },
+    {
+      "phase": "before",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/saveMarkdown",
+      "line": 105,
+      "value": 3,
+      "cognitive": 1
+    },
+    {
+      "phase": "before",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/saveMarkdown/callback:transaction",
+      "line": 107,
+      "value": 2,
+      "cognitive": 1
+    },
+    {
+      "phase": "before",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/delete",
+      "line": 113,
+      "value": 3,
+      "cognitive": 1
+    },
+    {
+      "phase": "before",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/delete/callback:transaction",
+      "line": 115,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "before",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/saveAll",
+      "line": 122,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "before",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/saveAll/callback:values.map",
+      "line": 123,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "before",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/saveAll/callback:transaction",
+      "line": 124,
+      "value": 2,
+      "cognitive": 1
+    },
+    {
+      "phase": "before",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/createGenerated",
+      "line": 131,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "before",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/createGenerated/callback:transaction",
+      "line": 133,
+      "value": 3,
+      "cognitive": 3
+    },
+    {
+      "phase": "before",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "get",
+      "line": 146,
+      "value": 2,
+      "cognitive": 0
+    },
+    {
+      "phase": "before",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "set",
+      "line": 151,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "after",
+      "path": "src/application/generation/assemblyReport.ts",
+      "symbol": "buildAssemblyReport",
+      "line": 6,
+      "column": 8,
+      "value": 15,
+      "cognitive": 17
+    },
+    {
+      "phase": "after",
+      "path": "src/application/generation/assemblyReport.ts",
+      "symbol": "buildAssemblyReport/callback:assembled.diagnostics.map",
+      "line": 40,
+      "column": 43,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "after",
+      "path": "src/application/generation/assemblyReport.ts",
+      "symbol": "buildAssemblyReport/callback:assembled.diagnostics.map",
+      "line": 57,
+      "column": 43,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "after",
+      "path": "src/application/generation/generationService.ts",
+      "symbol": "restoreGeneratedDungeonCandidate",
+      "line": 71,
+      "column": 8,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "after",
+      "path": "src/application/generation/generationService.ts",
+      "symbol": "nameGeneratedDungeonCandidate",
+      "line": 80,
+      "column": 8,
+      "value": 5,
+      "cognitive": 3
+    },
+    {
+      "phase": "after",
+      "path": "src/application/generation/generationService.ts",
+      "symbol": "generateDungeonCandidate",
+      "line": 96,
+      "column": 8,
+      "value": 8,
+      "cognitive": 8
+    },
+    {
+      "phase": "after",
+      "path": "src/application/generation/generationService.ts",
+      "symbol": "generateDungeonCandidate/measured",
+      "line": 103,
+      "column": 5,
+      "value": 3,
+      "cognitive": 1
+    },
+    {
+      "phase": "after",
+      "path": "src/application/generation/generationService.ts",
+      "symbol": "applyGeneratedDungeon",
+      "line": 167,
+      "column": 8,
+      "value": 10,
+      "cognitive": 6
+    },
+    {
+      "phase": "after",
+      "path": "src/application/generation/generationService.ts",
+      "symbol": "applyGeneratedDungeon/callback",
+      "line": 191,
+      "column": 63,
+      "value": 7,
+      "cognitive": 6
+    },
+    {
+      "phase": "after",
+      "path": "src/application/generation/generationService.ts",
+      "symbol": "createDungeonGenerationService",
+      "line": 227,
+      "column": 8,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "after",
+      "path": "src/application/generation/generationService.ts",
+      "symbol": "createDungeonGenerationService",
+      "line": 234,
+      "column": 5,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "after",
+      "path": "src/application/generation/generationService.ts",
+      "symbol": "createDungeonGenerationService",
+      "line": 236,
+      "column": 5,
+      "value": 2,
+      "cognitive": 0
+    },
+    {
+      "phase": "after",
+      "path": "src/application/generation/generationService.ts",
+      "symbol": "createDungeonGenerationService",
+      "line": 245,
+      "column": 5,
+      "value": 2,
+      "cognitive": 0
+    },
+    {
+      "phase": "after",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository",
+      "line": 13,
+      "column": 8,
+      "value": 2,
+      "cognitive": 0
+    },
+    {
+      "phase": "after",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/transaction",
+      "line": 18,
+      "column": 51,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "after",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/changed",
+      "line": 20,
+      "column": 3,
+      "value": 2,
+      "cognitive": 1
+    },
+    {
+      "phase": "after",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/changed/emit",
+      "line": 21,
+      "column": 21,
+      "value": 2,
+      "cognitive": 1
+    },
+    {
+      "phase": "after",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/revisionFor",
+      "line": 30,
+      "column": 3,
+      "value": 2,
+      "cognitive": 1
+    },
+    {
+      "phase": "after",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/expected",
+      "line": 38,
+      "column": 3,
+      "value": 6,
+      "cognitive": 9
+    },
+    {
+      "phase": "after",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/write",
+      "line": 49,
+      "column": 3,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "after",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/load",
+      "line": 58,
+      "column": 5,
+      "value": 2,
+      "cognitive": 1
+    },
+    {
+      "phase": "after",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/loadVersioned",
+      "line": 62,
+      "column": 5,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "after",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/loadVersioned/callback:transaction",
+      "line": 63,
+      "column": 35,
+      "value": 2,
+      "cognitive": 1
+    },
+    {
+      "phase": "after",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/list",
+      "line": 69,
+      "column": 5,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "after",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/list/callback:(await dungeons.orderBy('updatedAt').reverse().toArray()).map",
+      "line": 70,
+      "column": 78,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "after",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/save",
+      "line": 72,
+      "column": 5,
+      "value": 2,
+      "cognitive": 0
+    },
+    {
+      "phase": "after",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/save/callback:transaction",
+      "line": 74,
+      "column": 35,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "after",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/saveMainEditorSnapshot",
+      "line": 79,
+      "column": 5,
+      "value": 2,
+      "cognitive": 0
+    },
+    {
+      "phase": "after",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/saveMainEditorSnapshot/callback:transaction",
+      "line": 80,
+      "column": 35,
+      "value": 3,
+      "cognitive": 0
+    },
+    {
+      "phase": "after",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/saveMarkdown",
+      "line": 86,
+      "column": 5,
+      "value": 3,
+      "cognitive": 1
+    },
+    {
+      "phase": "after",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/saveMarkdown/callback:transaction",
+      "line": 88,
+      "column": 35,
+      "value": 2,
+      "cognitive": 1
+    },
+    {
+      "phase": "after",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/delete",
+      "line": 94,
+      "column": 5,
+      "value": 3,
+      "cognitive": 1
+    },
+    {
+      "phase": "after",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/delete/callback:transaction",
+      "line": 96,
+      "column": 34,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "after",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/saveAll",
+      "line": 103,
+      "column": 5,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "after",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/saveAll/callback:values.map",
+      "line": 104,
+      "column": 38,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "after",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/saveAll/callback:transaction",
+      "line": 105,
+      "column": 34,
+      "value": 2,
+      "cognitive": 1
+    },
+    {
+      "phase": "after",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/createGenerated",
+      "line": 112,
+      "column": 5,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "after",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "createDungeonRepository/createGenerated/callback:transaction",
+      "line": 114,
+      "column": 35,
+      "value": 3,
+      "cognitive": 3
+    },
+    {
+      "phase": "after",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "get",
+      "line": 127,
+      "column": 3,
+      "value": 2,
+      "cognitive": 0
+    },
+    {
+      "phase": "after",
+      "path": "src/repository/dungeonRepository.ts",
+      "symbol": "set",
+      "line": 132,
+      "column": 3,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "after",
+      "path": "src/repository/mainEditorSnapshot.ts",
+      "symbol": "normalizeMainEditorSnapshot",
+      "line": 7,
+      "column": 8,
+      "value": 21,
+      "cognitive": 10
+    },
+    {
+      "phase": "after",
+      "path": "src/repository/mainEditorSnapshot.ts",
+      "symbol": "normalizeMainEditorSnapshot/callback:dungeon.rooms.map",
+      "line": 10,
+      "column": 97,
+      "value": 4,
+      "cognitive": 1
+    },
+    {
+      "phase": "after",
+      "path": "src/repository/mainEditorSnapshot.ts",
+      "symbol": "normalizeMainEditorSnapshot/callback:dungeon.rooms.map/callback:existing?.rooms.find",
+      "line": 11,
+      "column": 52,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "after",
+      "path": "src/repository/mainEditorSnapshot.ts",
+      "symbol": "normalizeMainEditorSnapshot/callback:existing?.entities.map",
+      "line": 14,
+      "column": 62,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "after",
+      "path": "src/repository/mainEditorSnapshot.ts",
+      "symbol": "normalizeMainEditorSnapshot/callback:(dungeon.entities??existing?.entities??[]).map",
+      "line": 15,
+      "column": 70,
+      "value": 10,
+      "cognitive": 4
+    },
+    {
+      "phase": "after",
+      "path": "src/repository/mainEditorSnapshot.ts",
+      "symbol": "normalizeMainEditorSnapshot/callback:existing?.encounters.filter",
+      "line": 20,
+      "column": 152,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "after",
+      "path": "src/repository/mainEditorSnapshot.ts",
+      "symbol": "normalizeMainEditorSnapshot/callback:existing?.encounters.filter/callback:rooms.some",
+      "line": 20,
+      "column": 166,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "after",
+      "path": "src/repository/mainEditorSnapshot.ts",
+      "symbol": "normalizeMainEditorSnapshot/callback:existing?.roomFactionAssignments.filter",
+      "line": 22,
+      "column": 124,
+      "value": 1,
+      "cognitive": 0
+    },
+    {
+      "phase": "after",
+      "path": "src/repository/mainEditorSnapshot.ts",
+      "symbol": "normalizeMainEditorSnapshot/callback:existing?.roomFactionAssignments.filter/callback:rooms.some",
+      "line": 22,
+      "column": 138,
+      "value": 1,
+      "cognitive": 0
+    }
+  ],
+  "limitations": [
+    "Historical ESLint results have no column; offsets cannot be backfilled as measured data",
+    "Unchanged AST callbacks can share a symbol/line; manual extraction group is not universal semantic identity",
+    "Cognitive zero rows here mean no positive finding in successfully measured file, not all-function Cognitive distribution"
+  ]
+}

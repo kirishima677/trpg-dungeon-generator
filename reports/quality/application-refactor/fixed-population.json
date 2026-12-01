@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "refs": {
+    "before": "c3bf78078dca129234d25b0af7388d58b335d734",
+    "after": "98cf737b7433fd7db30992efff2d173c4829c156"
+  },
+  "readonlyEmission": [
+    {
+      "path": "src/application/persistence/editingSession.ts",
+      "emittedJavaScriptEqual": true
+    },
+    {
+      "path": "src/model/generation/encounters/validation/state.ts",
+      "emittedJavaScriptEqual": true
+    },
+    {
+      "path": "src/model/generation/encounters/validation/decisions.ts",
+      "emittedJavaScriptEqual": true
+    }
+  ],
+  "unaffectedScope": {
+    "excludes": [
+      "src/application/generation/generationService.ts",
+      "src/application/generation/assemblyReport.ts",
+      "src/repository/dungeonRepository.ts",
+      "src/repository/mainEditorSnapshot.ts"
+    ],
+    "before": {
+      "functions": 4301,
+      "total": 11963,
+      "adjusted": 7662
+    },
+    "after": {
+      "functions": 4301,
+      "total": 11963,
+      "adjusted": 7662
+    }
+  },
+  "responsibilityGroups": {
+    "before": {
+      "functions": 48,
+      "total": 148,
+      "adjusted": 100
+    },
+    "after": {
+      "functions": 49,
+      "total": 149,
+      "adjusted": 100
+    }
+  },
+  "note": "Fixed unaffected source includes readonly-only files with identical emitted runtime code. Extraction groups are evaluated separately; callback identity is manual, not silently matched by name."
+}

@@ -1,0 +1,637 @@
+{
+  "schemaVersion": 1,
+  "status": "local-verification-passed",
+  "refs": {
+    "before": "c3bf78078dca129234d25b0af7388d58b335d734",
+    "afterCodeAndHarness": "98cf737b7433fd7db30992efff2d173c4829c156"
+  },
+  "commands": {
+    "before": {
+      "fast": {
+        "passed": true,
+        "elapsedMs": 43729
+      },
+      "gate": {
+        "passed": true,
+        "elapsedMs": 95555
+      },
+      "analysis": {
+        "completed": true,
+        "elapsedMs": 91809
+      }
+    },
+    "after": {
+      "fast": {
+        "passed": true,
+        "elapsedMs": 41294
+      },
+      "gate": {
+        "passed": true,
+        "complete": true,
+        "elapsedMs": 92293,
+        "evaluatedMandatory": [
+          "source-typecheck",
+          "typescript",
+          "oxlint",
+          "eslint",
+          "architecture",
+          "runtime-dependencies",
+          "quality-unit-tests",
+          "quality-fixtures",
+          "tests",
+          "compatibility",
+          "determinism",
+          "build",
+          "e2e",
+          "markdownlint",
+          "documents"
+        ]
+      },
+      "analysis": {
+        "completed": true,
+        "elapsedMs": 89253
+      },
+      "docs": {
+        "passed": true
+      },
+      "comparison": {
+        "comparable": true,
+        "complexity": "evaluated"
+      }
+    }
+  },
+  "mandatoryDifferences": [
+    {
+      "id": "typescript",
+      "before": 59,
+      "after": 59,
+      "added": 0,
+      "resolved": 0
+    },
+    {
+      "id": "eslint",
+      "before": 2772,
+      "after": 2750,
+      "added": 0,
+      "resolved": 22
+    },
+    {
+      "id": "markdownlint",
+      "before": 102,
+      "after": 102,
+      "added": 0,
+      "resolved": 0
+    }
+  ],
+  "advisory": [
+    {
+      "id": "strict-options-probe",
+      "version": "6.0.3",
+      "before": 2464,
+      "after": 2464,
+      "status": "findings-detected",
+      "added": 0,
+      "resolved": 0,
+      "note": ""
+    },
+    {
+      "id": "knip",
+      "version": "6.49.0",
+      "before": 378,
+      "after": 377,
+      "status": "findings-detected",
+      "added": 0,
+      "resolved": 1,
+      "note": ""
+    },
+    {
+      "id": "jscpd-src",
+      "version": "5.4.3",
+      "before": 55,
+      "after": 55,
+      "status": "findings-detected",
+      "added": 0,
+      "resolved": 0,
+      "note": ""
+    },
+    {
+      "id": "jscpd-tests",
+      "version": "5.4.3",
+      "before": 61,
+      "after": 61,
+      "status": "findings-detected",
+      "added": 0,
+      "resolved": 0,
+      "note": ""
+    },
+    {
+      "id": "semgrep",
+      "version": "1.187.0",
+      "before": 32,
+      "after": 32,
+      "status": "findings-detected",
+      "added": 0,
+      "resolved": 0,
+      "note": ""
+    },
+    {
+      "id": "codeql",
+      "version": "2.27.6",
+      "before": 226,
+      "after": 226,
+      "status": "findings-detected",
+      "added": 0,
+      "resolved": 0,
+      "note": ""
+    },
+    {
+      "id": "npm-audit",
+      "version": "11.20.0",
+      "before": 9,
+      "after": 9,
+      "status": "findings-detected",
+      "added": 0,
+      "resolved": 0,
+      "note": ""
+    },
+    {
+      "id": "textlint",
+      "version": "16.1.4",
+      "before": 697,
+      "after": 699,
+      "status": "findings-detected",
+      "added": 2,
+      "resolved": 0,
+      "note": "Measured before final audit prose; document gate separately validates final Markdown/links/ADR"
+    }
+  ],
+  "counts": {
+    "node": {
+      "before": 1323,
+      "after": 1326
+    },
+    "qualityUnit": {
+      "before": 11,
+      "after": 19
+    },
+    "mandatoryToolFixtures": 12,
+    "browserE2E": 7,
+    "compatibility": 129,
+    "characterization": {
+      "applicationAndRepository": {
+        "tests": 2,
+        "cases": 16
+      },
+      "previousDomain": {
+        "tests": 2,
+        "cases": 50
+      }
+    },
+    "readonlyFixture": {
+      "tests": 1,
+      "positiveErrors": 0,
+      "negativeErrors": {
+        "TS2339": 3,
+        "TS2540": 3
+      }
+    },
+    "golden": {
+      "total": 105,
+      "successes": 86,
+      "fixed100": {
+        "success": 84,
+        "failure": 16
+      },
+      "exactFingerprintMatch": true,
+      "fingerprint": "9f33e72f5db513db41499e2ee15f64f25fdc3dad337f74a2d9d8449522fcf871"
+    }
+  },
+  "coverage": {
+    "before": {
+      "files": 357,
+      "provider": "Istanbul AST before TypeScript lowering",
+      "totals": {
+        "lines": {
+          "total": 12122,
+          "covered": 10535,
+          "skipped": 0,
+          "pct": 86.9
+        },
+        "statements": {
+          "total": 16368,
+          "covered": 13871,
+          "skipped": 0,
+          "pct": 84.74
+        },
+        "functions": {
+          "total": 4283,
+          "covered": 3475,
+          "skipped": 0,
+          "pct": 81.13
+        },
+        "branches": {
+          "total": 11949,
+          "covered": 9557,
+          "skipped": 0,
+          "pct": 79.98
+        },
+        "branchesTrue": {
+          "total": 0,
+          "covered": 0,
+          "skipped": 0,
+          "pct": "Unknown"
+        }
+      },
+      "application": {
+        "lines": {
+          "total": 423,
+          "covered": 372,
+          "skipped": 0,
+          "pct": 87.94
+        },
+        "statements": {
+          "total": 448,
+          "covered": 394,
+          "skipped": 0,
+          "pct": 87.94
+        },
+        "functions": {
+          "total": 88,
+          "covered": 82,
+          "skipped": 0,
+          "pct": 93.18
+        },
+        "branches": {
+          "total": 307,
+          "covered": 240,
+          "skipped": 0,
+          "pct": 78.17
+        },
+        "branchesTrue": {
+          "total": 0,
+          "covered": 0,
+          "skipped": 0,
+          "pct": "Unknown"
+        }
+      },
+      "repositoryAndDB": {
+        "lines": {
+          "total": 206,
+          "covered": 202,
+          "skipped": 0,
+          "pct": 98.05
+        },
+        "statements": {
+          "total": 272,
+          "covered": 264,
+          "skipped": 0,
+          "pct": 97.05
+        },
+        "functions": {
+          "total": 85,
+          "covered": 83,
+          "skipped": 0,
+          "pct": 97.64
+        },
+        "branches": {
+          "total": 192,
+          "covered": 181,
+          "skipped": 0,
+          "pct": 94.27
+        },
+        "branchesTrue": {
+          "total": 0,
+          "covered": 0,
+          "skipped": 0,
+          "pct": "Unknown"
+        }
+      },
+      "targeted": {
+        "src/application/generation/generationService.ts": {
+          "lines": {
+            "total": 83,
+            "covered": 69,
+            "skipped": 0,
+            "pct": 83.13
+          },
+          "functions": {
+            "total": 12,
+            "covered": 10,
+            "skipped": 0,
+            "pct": 83.33
+          },
+          "statements": {
+            "total": 86,
+            "covered": 71,
+            "skipped": 0,
+            "pct": 82.55
+          },
+          "branches": {
+            "total": 72,
+            "covered": 45,
+            "skipped": 0,
+            "pct": 62.5
+          }
+        },
+        "src/repository/dungeonRepository.ts": {
+          "lines": {
+            "total": 77,
+            "covered": 74,
+            "skipped": 0,
+            "pct": 96.1
+          },
+          "functions": {
+            "total": 36,
+            "covered": 34,
+            "skipped": 0,
+            "pct": 94.44
+          },
+          "statements": {
+            "total": 96,
+            "covered": 92,
+            "skipped": 0,
+            "pct": 95.83
+          },
+          "branches": {
+            "total": 72,
+            "covered": 69,
+            "skipped": 0,
+            "pct": 95.83
+          }
+        }
+      }
+    },
+    "after": {
+      "files": 359,
+      "provider": "Istanbul AST before TypeScript lowering",
+      "totals": {
+        "lines": {
+          "total": 12124,
+          "covered": 10546,
+          "skipped": 0,
+          "pct": 86.98
+        },
+        "statements": {
+          "total": 16370,
+          "covered": 13882,
+          "skipped": 0,
+          "pct": 84.8
+        },
+        "functions": {
+          "total": 4284,
+          "covered": 3478,
+          "skipped": 0,
+          "pct": 81.18
+        },
+        "branches": {
+          "total": 11949,
+          "covered": 9580,
+          "skipped": 0,
+          "pct": 80.17
+        },
+        "branchesTrue": {
+          "total": 0,
+          "covered": 0,
+          "skipped": 0,
+          "pct": "Unknown"
+        }
+      },
+      "application": {
+        "lines": {
+          "total": 425,
+          "covered": 381,
+          "skipped": 0,
+          "pct": 89.64
+        },
+        "statements": {
+          "total": 450,
+          "covered": 403,
+          "skipped": 0,
+          "pct": 89.55
+        },
+        "functions": {
+          "total": 89,
+          "covered": 85,
+          "skipped": 0,
+          "pct": 95.5
+        },
+        "branches": {
+          "total": 307,
+          "covered": 258,
+          "skipped": 0,
+          "pct": 84.03
+        },
+        "branchesTrue": {
+          "total": 0,
+          "covered": 0,
+          "skipped": 0,
+          "pct": "Unknown"
+        }
+      },
+      "repositoryAndDB": {
+        "lines": {
+          "total": 206,
+          "covered": 202,
+          "skipped": 0,
+          "pct": 98.05
+        },
+        "statements": {
+          "total": 272,
+          "covered": 264,
+          "skipped": 0,
+          "pct": 97.05
+        },
+        "functions": {
+          "total": 85,
+          "covered": 83,
+          "skipped": 0,
+          "pct": 97.64
+        },
+        "branches": {
+          "total": 192,
+          "covered": 182,
+          "skipped": 0,
+          "pct": 94.79
+        },
+        "branchesTrue": {
+          "total": 0,
+          "covered": 0,
+          "skipped": 0,
+          "pct": "Unknown"
+        }
+      },
+      "targeted": {
+        "src/application/generation/assemblyReport.ts": {
+          "lines": {
+            "total": 11,
+            "covered": 11,
+            "skipped": 0,
+            "pct": 100
+          },
+          "functions": {
+            "total": 3,
+            "covered": 3,
+            "skipped": 0,
+            "pct": 100
+          },
+          "statements": {
+            "total": 11,
+            "covered": 11,
+            "skipped": 0,
+            "pct": 100
+          },
+          "branches": {
+            "total": 28,
+            "covered": 26,
+            "skipped": 0,
+            "pct": 92.85
+          }
+        },
+        "src/application/generation/generationService.ts": {
+          "lines": {
+            "total": 74,
+            "covered": 66,
+            "skipped": 0,
+            "pct": 89.18
+          },
+          "functions": {
+            "total": 10,
+            "covered": 10,
+            "skipped": 0,
+            "pct": 100
+          },
+          "statements": {
+            "total": 77,
+            "covered": 68,
+            "skipped": 0,
+            "pct": 88.31
+          },
+          "branches": {
+            "total": 44,
+            "covered": 36,
+            "skipped": 0,
+            "pct": 81.81
+          }
+        },
+        "src/repository/dungeonRepository.ts": {
+          "lines": {
+            "total": 66,
+            "covered": 63,
+            "skipped": 0,
+            "pct": 95.45
+          },
+          "functions": {
+            "total": 27,
+            "covered": 25,
+            "skipped": 0,
+            "pct": 92.59
+          },
+          "statements": {
+            "total": 80,
+            "covered": 76,
+            "skipped": 0,
+            "pct": 95
+          },
+          "branches": {
+            "total": 35,
+            "covered": 34,
+            "skipped": 0,
+            "pct": 97.14
+          }
+        },
+        "src/repository/mainEditorSnapshot.ts": {
+          "lines": {
+            "total": 11,
+            "covered": 11,
+            "skipped": 0,
+            "pct": 100
+          },
+          "functions": {
+            "total": 9,
+            "covered": 9,
+            "skipped": 0,
+            "pct": 100
+          },
+          "statements": {
+            "total": 16,
+            "covered": 16,
+            "skipped": 0,
+            "pct": 100
+          },
+          "branches": {
+            "total": 37,
+            "covered": 36,
+            "skipped": 0,
+            "pct": 97.29
+          }
+        }
+      }
+    }
+  },
+  "performance": {
+    "before": {
+      "conditions": {
+        "runs": 1,
+        "warmup": 0,
+        "parallelJobs": 1,
+        "heapMeasurement": "observed process heap, no forced GC; not a retained-memory measurement",
+        "stageTiming": "progress boundary wall time, repeated stage attempts summed"
+      },
+      "cases": 105,
+      "totalMs": {
+        "median": 146.95524999999998,
+        "p95": 244.9779579999995
+      },
+      "successes": 86,
+      "heap": "Observed processHeapUsed only; retained/peak not measured"
+    },
+    "after": {
+      "conditions": {
+        "runs": 1,
+        "warmup": 0,
+        "parallelJobs": 1,
+        "heapMeasurement": "observed process heap, no forced GC; not a retained-memory measurement",
+        "stageTiming": "progress boundary wall time, repeated stage attempts summed"
+      },
+      "cases": 105,
+      "totalMs": {
+        "median": 141.40537499999846,
+        "p95": 236.5049170000002
+      },
+      "successes": 86,
+      "heap": "Observed processHeapUsed only; retained/peak not measured"
+    }
+  },
+  "bundle": {
+    "before": {
+      "chunks": 67,
+      "raw": 1641345,
+      "gzip": 534178,
+      "brotli": 444928
+    },
+    "after": {
+      "chunks": 67,
+      "raw": 1641345,
+      "gzip": 534099,
+      "brotli": 444980
+    }
+  },
+  "executionNotes": [
+    "Initial browser attempt could not launch Chromium due to host permission restriction; rerun in permitted environment passed",
+    "Markdown blank-line findings were corrected; final mandatory differences are checked against the original baseline"
+  ],
+  "protectedHashes": {
+    "lock": "f0d356e42661ebc7e75e0569f01a7936625d32b7d0ffbe16ae67f070fbcd69c0",
+    "goldenBaseline": "431f7f361b7c06604ca38d2dd49ecb172b1033e946413ad5681886a185f03070",
+    "qualityBaseline": "0783a6f752ff70b822075270f70f6c0e521c8033f4c8132e0c02f73456cb97ad"
+  },
+  "configuration": "2c0a42fb54e18a8babfa1f4a20cac1a696b061406af2a26d1306923414e7a3c1",
+  "limitations": [
+    "One sequential observational performance run per ref, warmup0; no optimization inference or robust significance",
+    "No save/load-specific latency benchmark; transaction source order unchanged",
+    "No retained/peak heap or full runtime call graph",
+    "Readonly is shallow TypeScript authority, not runtime freeze",
+    "F1 refusal reachability and remaining F2 phase-order enforcement are follow-up",
+    "CI status is checked after push and reported with latest run URL outside this immutable local evidence"
+  ]
+}

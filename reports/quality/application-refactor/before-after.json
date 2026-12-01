@@ -1,0 +1,3551 @@
+{
+  "schemaVersion": 1,
+  "refs": {
+    "before": "c3bf78078dca129234d25b0af7388d58b335d734",
+    "after": "98cf737b7433fd7db30992efff2d173c4829c156"
+  },
+  "configuration": {
+    "fingerprint": "2c0a42fb54e18a8babfa1f4a20cac1a696b061406af2a26d1306923414e7a3c1",
+    "inputs": {
+      "eslint.config.mjs": "cd42544f88b9269b3d50e316334ba2cdef75b1cd7f0cc87c7ec3a2dd1c1df433",
+      ".oxlintrc.json": "ce3f46abc4677b867d44de9a36dd257d532fa907a171147544415f7af1a5dd8d",
+      "tsconfig.app.json": "9fe7c02ee4d0e9a661467072f948a603dc8cf2274986e7c75256c4fddfcdfb01",
+      "tsconfig.node.json": "7a7f75a5e220df554d0611ef457028500097811cfe5330f1d63cd2118971ad20",
+      "tsconfig.quality.json": "3d4336ca454cb736bc1cd760b14b36b526ab7cadc8328630778d0a6fbef9d32e",
+      "tools/quality/configs/runtime-dependencies.mjs": "9764798069f47229e0575ab10383470d2d9d6c602311594423ad42c02fbb7bab",
+      "tools/quality/configs/layers.mjs": "65557552af5a647be971f91c2518651c8d24bc70265bbd1e9c9f6edd207ee9f7",
+      "tools/quality/configs/dependencies.mjs": "61748aebe9718de5927a6c4c99da1a9da74eb9042a4739a1448af17774fdb459",
+      "tools/quality/configs/knip.json": "9c3e918ee0ca3821f0a9123895d61628a922fe950fd173605e7d4669e71289d6",
+      "tools/quality/configs/markdownlint.mjs": "3072399c552341f75e8b0f2adb38dc0bf1ba1d414477f8860f5cadaba6d79837",
+      ".c8rc.json": "b24d61c0c4bbb625c328e371c237a67fd37abc7c909247bf210fb5162d4429c3"
+    }
+  },
+  "versions": {
+    "node": "v26.13.1",
+    "platform": "darwin",
+    "arch": "arm64"
+  },
+  "definitions": {
+    "codebase": "immutable Git blobs; lexical SLOC; generated artifacts excluded from source",
+    "complexity": "ESLint classic; SonarJS positive own-function; overlapping scope views",
+    "coupling": "resolved static/dynamic/type edges; reachability is dependency reach, not runtime call depth"
+  },
+  "structure": {
+    "before": {
+      "source": {
+        "files": 368,
+        "codeModules": 357,
+        "productionSloc": 36935,
+        "testSloc": 0,
+        "fixtureSloc": 0,
+        "documentationPhysical": 0,
+        "bytes": 1698971,
+        "physical": 37968,
+        "blank": 698,
+        "comment": 335,
+        "sloc": 36935,
+        "largest": "src/model/generation/profile.ts",
+        "distribution": {
+          "count": 368,
+          "mean": 103.17391304347827,
+          "median": 63.5,
+          "p90": 239,
+          "p95": 324,
+          "p99": 522,
+          "max": 769
+        }
+      },
+      "modules": {
+        "Application": {
+          "files": 12,
+          "codeModules": 12,
+          "productionSloc": 1465,
+          "testSloc": 0,
+          "fixtureSloc": 0,
+          "documentationPhysical": 0,
+          "bytes": 50084,
+          "physical": 1480,
+          "blank": 4,
+          "comment": 11,
+          "sloc": 1465,
+          "largest": "src/application/generation/generationService.ts",
+          "distribution": {
+            "count": 12,
+            "mean": 123.33333333333333,
+            "median": 96,
+            "p90": 224,
+            "p95": 309,
+            "p99": 309,
+            "max": 309
+          }
+        },
+        "Repository": {
+          "files": 12,
+          "codeModules": 12,
+          "productionSloc": 563,
+          "testSloc": 0,
+          "fixtureSloc": 0,
+          "documentationPhysical": 0,
+          "bytes": 30494,
+          "physical": 597,
+          "blank": 25,
+          "comment": 9,
+          "sloc": 563,
+          "largest": "src/repository/dungeonRepository.ts",
+          "distribution": {
+            "count": 12,
+            "mean": 49.75,
+            "median": 29.5,
+            "p90": 101,
+            "p95": 154,
+            "p99": 154,
+            "max": 154
+          }
+        },
+        "Tooling": {
+          "files": 52,
+          "codeModules": 48,
+          "productionSloc": 0,
+          "testSloc": 0,
+          "fixtureSloc": 0,
+          "documentationPhysical": 0,
+          "bytes": 352697,
+          "physical": 10743,
+          "blank": 46,
+          "comment": 25,
+          "sloc": 10557,
+          "largest": "scripts/audit/analyze.ts",
+          "distribution": {
+            "count": 52,
+            "mean": 206.59615384615384,
+            "median": 127,
+            "p90": 540,
+            "p95": 582,
+            "p99": 782,
+            "max": 782
+          }
+        },
+        "Tests": {
+          "files": 100,
+          "codeModules": 100,
+          "productionSloc": 0,
+          "testSloc": 19718,
+          "fixtureSloc": 0,
+          "documentationPhysical": 0,
+          "bytes": 1066974,
+          "physical": 20000,
+          "blank": 264,
+          "comment": 18,
+          "sloc": 19718,
+          "largest": "tests/corridorGeneration.test.ts",
+          "distribution": {
+            "count": 100,
+            "mean": 200,
+            "median": 155.5,
+            "p90": 437,
+            "p95": 577,
+            "p99": 673,
+            "max": 765
+          }
+        },
+        "Fixtures": {
+          "files": 32,
+          "codeModules": 26,
+          "productionSloc": 0,
+          "testSloc": 0,
+          "fixtureSloc": 4181,
+          "documentationPhysical": 0,
+          "bytes": 146593,
+          "physical": 4355,
+          "blank": 15,
+          "comment": 5,
+          "sloc": 4181,
+          "largest": "tests/fixtures/domainRefactorCharacterization.ts",
+          "distribution": {
+            "count": 32,
+            "mean": 136.09375,
+            "median": 26.5,
+            "p90": 206,
+            "p95": 240,
+            "p99": 2598,
+            "max": 2598
+          }
+        }
+      },
+      "targetFiles": [
+        {
+          "path": "src/application/generation/generationService.ts",
+          "category": "Production Source",
+          "language": "TypeScript",
+          "module": "Application",
+          "bytes": 11083,
+          "binary": false,
+          "symlink": false,
+          "physical": 309,
+          "blank": 0,
+          "comment": 5,
+          "content": 304,
+          "sloc": 304
+        },
+        {
+          "path": "src/repository/dungeonRepository.ts",
+          "category": "Production Source",
+          "language": "TypeScript",
+          "module": "Repository",
+          "bytes": 7210,
+          "binary": false,
+          "symlink": false,
+          "physical": 154,
+          "blank": 11,
+          "comment": 1,
+          "content": 142,
+          "sloc": 142
+        }
+      ],
+      "moduleCoupling": {
+        "Application": {
+          "afferent": 7,
+          "efferent": 7,
+          "instability": 0.5
+        },
+        "Repository": {
+          "afferent": 5,
+          "efferent": 7,
+          "instability": 0.5833333333333334
+        },
+        "Tooling": {
+          "afferent": 1,
+          "efferent": 20,
+          "instability": 0.9523809523809523
+        }
+      },
+      "coupling": [
+        {
+          "path": "src/application/generation/generationService.ts",
+          "fanIn": 19,
+          "fanOut": 13,
+          "instability": 0.40625,
+          "exports": 12
+        },
+        {
+          "path": "src/repository/dungeonRepository.ts",
+          "fanIn": 37,
+          "fanOut": 8,
+          "instability": 0.17777777777777778,
+          "exports": 3
+        }
+      ],
+      "targetExports": [
+        {
+          "path": "src/application/generation/generationService.ts",
+          "name": "GeneratedDungeonCandidate",
+          "line": 28,
+          "kind": "InterfaceDeclaration"
+        },
+        {
+          "path": "src/application/generation/generationService.ts",
+          "name": "CandidateGenerationOptions",
+          "line": 37,
+          "kind": "InterfaceDeclaration"
+        },
+        {
+          "path": "src/application/generation/generationService.ts",
+          "name": "GeneratedCandidateResult",
+          "line": 48,
+          "kind": "TypeAliasDeclaration"
+        },
+        {
+          "path": "src/application/generation/generationService.ts",
+          "name": "GeneratedDungeonRepository",
+          "line": 51,
+          "kind": "InterfaceDeclaration"
+        },
+        {
+          "path": "src/application/generation/generationService.ts",
+          "name": "ApplyGenerationResult",
+          "line": 56,
+          "kind": "TypeAliasDeclaration"
+        },
+        {
+          "path": "src/application/generation/generationService.ts",
+          "name": "prepareDungeonGeneration",
+          "line": 68,
+          "kind": "variable"
+        },
+        {
+          "path": "src/application/generation/generationService.ts",
+          "name": "restoreGeneratedDungeonCandidate",
+          "line": 70,
+          "kind": "FunctionDeclaration"
+        },
+        {
+          "path": "src/application/generation/generationService.ts",
+          "name": "nameGeneratedDungeonCandidate",
+          "line": 79,
+          "kind": "FunctionDeclaration"
+        },
+        {
+          "path": "src/application/generation/generationService.ts",
+          "name": "generateDungeonCandidate",
+          "line": 95,
+          "kind": "FunctionDeclaration"
+        },
+        {
+          "path": "src/application/generation/generationService.ts",
+          "name": "applyGeneratedDungeon",
+          "line": 225,
+          "kind": "FunctionDeclaration"
+        },
+        {
+          "path": "src/application/generation/generationService.ts",
+          "name": "createDungeonGenerationService",
+          "line": 285,
+          "kind": "FunctionDeclaration"
+        },
+        {
+          "path": "src/application/generation/generationService.ts",
+          "name": "integratedDiagnostic",
+          "line": 309,
+          "kind": "reexport"
+        },
+        {
+          "path": "src/repository/dungeonRepository.ts",
+          "name": "createDungeonRepository",
+          "line": 32,
+          "kind": "FunctionDeclaration"
+        },
+        {
+          "path": "src/repository/dungeonRepository.ts",
+          "name": "dungeonRepository",
+          "line": 143,
+          "kind": "variable"
+        },
+        {
+          "path": "src/repository/dungeonRepository.ts",
+          "name": "settingsRepository",
+          "line": 145,
+          "kind": "variable"
+        }
+      ],
+      "reachable": {
+        "src/application/generation/generationService.ts": {
+          "all": [
+            "src/application/generation/assembly/assembler.ts",
+            "src/application/generation/assembly/document.ts",
+            "src/application/generation/assembly/idMapping.ts",
+            "src/application/generation/assembly/index.ts",
+            "src/application/generation/assembly/types.ts",
+            "src/application/generation/assembly/validation.ts",
+            "src/application/generation/prepareGeneration.ts",
+            "src/application/generation/transferValidation.ts",
+            "src/application/generation/transferredCandidate.ts",
+            "src/content/contentJson.ts",
+            "src/editor/connectors/connectionGeometry.ts",
+            "src/editor/connectors/corridor/connectionScene.ts",
+            "src/editor/connectors/corridor/corridorGeometry.ts",
+            "src/editor/connectors/corridor/corridorNetwork.ts",
+            "src/editor/connectors/corridor/corridorShape.ts",
+            "src/editor/connectors/corridor/directions.ts",
+            "src/editor/connectors/routing/aStarRouter.ts",
+            "src/editor/connectors/routing/connectionRouter.ts",
+            "src/editor/connectors/routing/obstacleAvoidingRouter.ts",
+            "src/editor/connectors/routing/occupancyGrid.ts",
+            "src/editor/connectors/routing/orthogonalRouter.ts",
+            "src/editor/connectors/routing/routeUtils.ts",
+            "src/editor/connectors/routing/types.ts",
+            "src/editor/pieces/pieceDefinition.ts",
+            "src/model/connections.ts",
+            "src/model/content.ts",
+            "src/model/diagnostic.ts",
+            "src/model/dungeonFactory.ts",
+            "src/model/dungeonSchema.ts",
+            "src/model/dungeonTheme.ts",
+            "src/model/dungeonValidation.ts",
+            "src/model/encounter/resolver.ts",
+            "src/model/encounter/state.ts",
+            "src/model/encounter/template.ts",
+            "src/model/entity.ts",
+            "src/model/faction.ts",
+            "src/model/factionResolver.ts",
+            "src/model/factionState.ts",
+            "src/model/generation/canonical.ts",
+            "src/model/generation/composition/candidates.ts",
+            "src/model/generation/composition/feasibility.ts",
+            "src/model/generation/composition/generator.ts",
+            "src/model/generation/composition/index.ts",
+            "src/model/generation/composition/plan.ts",
+            "src/model/generation/composition/runtime.ts",
+            "src/model/generation/composition/state.ts",
+            "src/model/generation/composition/types.ts",
+            "src/model/generation/composition/validation.ts",
+            "src/model/generation/context.ts",
+            "src/model/generation/corridors/debugExport.ts",
+            "src/model/generation/corridors/generator.ts",
+            "src/model/generation/corridors/geometry.ts",
+            "src/model/generation/corridors/index.ts",
+            "src/model/generation/corridors/model.ts",
+            "src/model/generation/corridors/network.ts",
+            "src/model/generation/corridors/occupancy.ts",
+            "src/model/generation/corridors/paths.ts",
+            "src/model/generation/corridors/plan.ts",
+            "src/model/generation/corridors/runtime.ts",
+            "src/model/generation/corridors/state.ts",
+            "src/model/generation/corridors/types.ts",
+            "src/model/generation/corridors/validation.ts",
+            "src/model/generation/encounters/debugExport.ts",
+            "src/model/generation/encounters/generator.ts",
+            "src/model/generation/encounters/index.ts",
+            "src/model/generation/encounters/model.ts",
+            "src/model/generation/encounters/plan.ts",
+            "src/model/generation/encounters/runtime.ts",
+            "src/model/generation/encounters/search.ts",
+            "src/model/generation/encounters/types.ts",
+            "src/model/generation/encounters/validation.ts",
+            "src/model/generation/encounters/validation/coverage.ts",
+            "src/model/generation/encounters/validation/decisions.ts",
+            "src/model/generation/encounters/validation/encounters.ts",
+            "src/model/generation/encounters/validation/entities.ts",
+            "src/model/generation/encounters/validation/envelope.ts",
+            "src/model/generation/encounters/validation/origins.ts",
+            "src/model/generation/encounters/validation/state.ts",
+            "src/model/generation/errors.ts",
+            "src/model/generation/factions/debugExport.ts",
+            "src/model/generation/factions/generator.ts",
+            "src/model/generation/factions/index.ts",
+            "src/model/generation/factions/model.ts",
+            "src/model/generation/factions/plan.ts",
+            "src/model/generation/factions/runtime.ts",
+            "src/model/generation/factions/search.ts",
+            "src/model/generation/factions/types.ts",
+            "src/model/generation/factions/validation.ts",
+            "src/model/generation/graph/connectorMatching.ts",
+            "src/model/generation/graph/debugExport.ts",
+            "src/model/generation/graph/generator.ts",
+            "src/model/generation/graph/graphUtils.ts",
+            "src/model/generation/graph/index.ts",
+            "src/model/generation/graph/input.ts",
+            "src/model/generation/graph/model.ts",
+            "src/model/generation/graph/plan.ts",
+            "src/model/generation/graph/runtime.ts",
+            "src/model/generation/graph/scoring.ts",
+            "src/model/generation/graph/state.ts",
+            "src/model/generation/graph/types.ts",
+            "src/model/generation/graph/validation.ts",
+            "src/model/generation/integrated/checkpoints.ts",
+            "src/model/generation/integrated/debug.ts",
+            "src/model/generation/integrated/generator.ts",
+            "src/model/generation/integrated/index.ts",
+            "src/model/generation/integrated/pipeline.ts",
+            "src/model/generation/integrated/retry.ts",
+            "src/model/generation/integrated/runtime.ts",
+            "src/model/generation/integrated/stages.ts",
+            "src/model/generation/integrated/types.ts",
+            "src/model/generation/integrated/validation.ts",
+            "src/model/generation/placement/assignment.ts",
+            "src/model/generation/placement/candidates.ts",
+            "src/model/generation/placement/connectors.ts",
+            "src/model/generation/placement/debugExport.ts",
+            "src/model/generation/placement/generator.ts",
+            "src/model/generation/placement/index.ts",
+            "src/model/generation/placement/model.ts",
+            "src/model/generation/placement/occupancy.ts",
+            "src/model/generation/placement/plan.ts",
+            "src/model/generation/placement/runtime.ts",
+            "src/model/generation/placement/state.ts",
+            "src/model/generation/placement/types.ts",
+            "src/model/generation/placement/validation.ts",
+            "src/model/generation/preflight.ts",
+            "src/model/generation/preflight/constraints.ts",
+            "src/model/generation/preflight/diagnostics.ts",
+            "src/model/generation/preflight/materials.ts",
+            "src/model/generation/preflight/population.ts",
+            "src/model/generation/preflight/rooms.ts",
+            "src/model/generation/preflight/selection.ts",
+            "src/model/generation/preflight/types.ts",
+            "src/model/generation/profile.ts",
+            "src/model/generation/recipe.ts",
+            "src/model/generation/request.ts",
+            "src/model/generation/scenario/composer.ts",
+            "src/model/generation/scenario/conditions.ts",
+            "src/model/generation/scenario/index.ts",
+            "src/model/generation/scenario/model.ts",
+            "src/model/generation/scenario/narrative.ts",
+            "src/model/generation/scenario/plan.ts",
+            "src/model/generation/scenario/projection.ts",
+            "src/model/generation/scenario/render.ts",
+            "src/model/generation/scenario/runtime.ts",
+            "src/model/generation/scenario/templates.ts",
+            "src/model/generation/scenario/types.ts",
+            "src/model/generation/scenario/validation.ts",
+            "src/model/generation/snapshot.ts",
+            "src/model/generation/workBudget.ts",
+            "src/model/normalizeDungeon.ts",
+            "src/model/pieceLibrary.ts",
+            "src/model/quantity.ts",
+            "src/model/random/contracts.ts",
+            "src/model/random/dice.ts",
+            "src/model/random/index.ts",
+            "src/model/random/quantity.ts",
+            "src/model/random/sampling.ts",
+            "src/model/random/seed.ts",
+            "src/model/random/weightedSampling.ts",
+            "src/model/random/xoshiro128ss.ts",
+            "src/model/roomInformation.ts",
+            "src/model/roomTheme.ts",
+            "src/model/roomThemeResolver.ts",
+            "src/model/selectionSets.ts",
+            "src/model/themeSelection.ts",
+            "src/model/types.ts",
+            "src/utils/geometry.ts"
+          ],
+          "runtime": [
+            "src/application/generation/assembly/assembler.ts",
+            "src/application/generation/assembly/document.ts",
+            "src/application/generation/assembly/idMapping.ts",
+            "src/application/generation/assembly/index.ts",
+            "src/application/generation/assembly/validation.ts",
+            "src/application/generation/prepareGeneration.ts",
+            "src/application/generation/transferValidation.ts",
+            "src/application/generation/transferredCandidate.ts",
+            "src/content/contentJson.ts",
+            "src/editor/connectors/connectionGeometry.ts",
+            "src/editor/connectors/corridor/connectionScene.ts",
+            "src/editor/connectors/corridor/corridorGeometry.ts",
+            "src/editor/connectors/corridor/corridorNetwork.ts",
+            "src/editor/connectors/corridor/corridorShape.ts",
+            "src/editor/connectors/corridor/directions.ts",
+            "src/editor/connectors/routing/aStarRouter.ts",
+            "src/editor/connectors/routing/connectionRouter.ts",
+            "src/editor/connectors/routing/obstacleAvoidingRouter.ts",
+            "src/editor/connectors/routing/occupancyGrid.ts",
+            "src/editor/connectors/routing/orthogonalRouter.ts",
+            "src/editor/connectors/routing/routeUtils.ts",
+            "src/editor/pieces/pieceDefinition.ts",
+            "src/model/connections.ts",
+            "src/model/content.ts",
+            "src/model/dungeonFactory.ts",
+            "src/model/dungeonSchema.ts",
+            "src/model/dungeonTheme.ts",
+            "src/model/dungeonValidation.ts",
+            "src/model/encounter/resolver.ts",
+            "src/model/encounter/state.ts",
+            "src/model/encounter/template.ts",
+            "src/model/entity.ts",
+            "src/model/faction.ts",
+            "src/model/factionResolver.ts",
+            "src/model/factionState.ts",
+            "src/model/generation/canonical.ts",
+            "src/model/generation/composition/candidates.ts",
+            "src/model/generation/composition/feasibility.ts",
+            "src/model/generation/composition/generator.ts",
+            "src/model/generation/composition/index.ts",
+            "src/model/generation/composition/plan.ts",
+            "src/model/generation/composition/runtime.ts",
+            "src/model/generation/composition/state.ts",
+            "src/model/generation/composition/types.ts",
+            "src/model/generation/composition/validation.ts",
+            "src/model/generation/context.ts",
+            "src/model/generation/corridors/debugExport.ts",
+            "src/model/generation/corridors/generator.ts",
+            "src/model/generation/corridors/geometry.ts",
+            "src/model/generation/corridors/index.ts",
+            "src/model/generation/corridors/model.ts",
+            "src/model/generation/corridors/network.ts",
+            "src/model/generation/corridors/occupancy.ts",
+            "src/model/generation/corridors/paths.ts",
+            "src/model/generation/corridors/plan.ts",
+            "src/model/generation/corridors/runtime.ts",
+            "src/model/generation/corridors/state.ts",
+            "src/model/generation/corridors/types.ts",
+            "src/model/generation/corridors/validation.ts",
+            "src/model/generation/encounters/debugExport.ts",
+            "src/model/generation/encounters/generator.ts",
+            "src/model/generation/encounters/index.ts",
+            "src/model/generation/encounters/model.ts",
+            "src/model/generation/encounters/plan.ts",
+            "src/model/generation/encounters/runtime.ts",
+            "src/model/generation/encounters/search.ts",
+            "src/model/generation/encounters/types.ts",
+            "src/model/generation/encounters/validation.ts",
+            "src/model/generation/encounters/validation/coverage.ts",
+            "src/model/generation/encounters/validation/decisions.ts",
+            "src/model/generation/encounters/validation/encounters.ts",
+            "src/model/generation/encounters/validation/entities.ts",
+            "src/model/generation/encounters/validation/envelope.ts",
+            "src/model/generation/encounters/validation/origins.ts",
+            "src/model/generation/encounters/validation/state.ts",
+            "src/model/generation/errors.ts",
+            "src/model/generation/factions/debugExport.ts",
+            "src/model/generation/factions/generator.ts",
+            "src/model/generation/factions/index.ts",
+            "src/model/generation/factions/model.ts",
+            "src/model/generation/factions/plan.ts",
+            "src/model/generation/factions/runtime.ts",
+            "src/model/generation/factions/search.ts",
+            "src/model/generation/factions/types.ts",
+            "src/model/generation/factions/validation.ts",
+            "src/model/generation/graph/connectorMatching.ts",
+            "src/model/generation/graph/debugExport.ts",
+            "src/model/generation/graph/generator.ts",
+            "src/model/generation/graph/graphUtils.ts",
+            "src/model/generation/graph/index.ts",
+            "src/model/generation/graph/input.ts",
+            "src/model/generation/graph/model.ts",
+            "src/model/generation/graph/plan.ts",
+            "src/model/generation/graph/runtime.ts",
+            "src/model/generation/graph/scoring.ts",
+            "src/model/generation/graph/state.ts",
+            "src/model/generation/graph/types.ts",
+            "src/model/generation/graph/validation.ts",
+            "src/model/generation/integrated/checkpoints.ts",
+            "src/model/generation/integrated/debug.ts",
+            "src/model/generation/integrated/generator.ts",
+            "src/model/generation/integrated/index.ts",
+            "src/model/generation/integrated/pipeline.ts",
+            "src/model/generation/integrated/retry.ts",
+            "src/model/generation/integrated/runtime.ts",
+            "src/model/generation/integrated/stages.ts",
+            "src/model/generation/integrated/types.ts",
+            "src/model/generation/integrated/validation.ts",
+            "src/model/generation/placement/assignment.ts",
+            "src/model/generation/placement/candidates.ts",
+            "src/model/generation/placement/connectors.ts",
+            "src/model/generation/placement/debugExport.ts",
+            "src/model/generation/placement/generator.ts",
+            "src/model/generation/placement/index.ts",
+            "src/model/generation/placement/model.ts",
+            "src/model/generation/placement/occupancy.ts",
+            "src/model/generation/placement/plan.ts",
+            "src/model/generation/placement/runtime.ts",
+            "src/model/generation/placement/state.ts",
+            "src/model/generation/placement/types.ts",
+            "src/model/generation/placement/validation.ts",
+            "src/model/generation/preflight.ts",
+            "src/model/generation/preflight/constraints.ts",
+            "src/model/generation/preflight/diagnostics.ts",
+            "src/model/generation/preflight/materials.ts",
+            "src/model/generation/preflight/population.ts",
+            "src/model/generation/preflight/rooms.ts",
+            "src/model/generation/preflight/selection.ts",
+            "src/model/generation/profile.ts",
+            "src/model/generation/recipe.ts",
+            "src/model/generation/request.ts",
+            "src/model/generation/scenario/composer.ts",
+            "src/model/generation/scenario/conditions.ts",
+            "src/model/generation/scenario/index.ts",
+            "src/model/generation/scenario/model.ts",
+            "src/model/generation/scenario/narrative.ts",
+            "src/model/generation/scenario/plan.ts",
+            "src/model/generation/scenario/projection.ts",
+            "src/model/generation/scenario/render.ts",
+            "src/model/generation/scenario/runtime.ts",
+            "src/model/generation/scenario/templates.ts",
+            "src/model/generation/scenario/types.ts",
+            "src/model/generation/scenario/validation.ts",
+            "src/model/generation/snapshot.ts",
+            "src/model/generation/workBudget.ts",
+            "src/model/normalizeDungeon.ts",
+            "src/model/pieceLibrary.ts",
+            "src/model/quantity.ts",
+            "src/model/random/contracts.ts",
+            "src/model/random/dice.ts",
+            "src/model/random/index.ts",
+            "src/model/random/quantity.ts",
+            "src/model/random/sampling.ts",
+            "src/model/random/seed.ts",
+            "src/model/random/weightedSampling.ts",
+            "src/model/random/xoshiro128ss.ts",
+            "src/model/roomInformation.ts",
+            "src/model/roomTheme.ts",
+            "src/model/roomThemeResolver.ts",
+            "src/model/selectionSets.ts",
+            "src/model/themeSelection.ts",
+            "src/utils/geometry.ts"
+          ]
+        },
+        "src/repository/dungeonRepository.ts": {
+          "all": [
+            "src/db/db.ts",
+            "src/db/index.ts",
+            "src/editor/pieces/pieceDefinition.ts",
+            "src/model/connections.ts",
+            "src/model/content.ts",
+            "src/model/diagnostic.ts",
+            "src/model/dungeonSchema.ts",
+            "src/model/dungeonTheme.ts",
+            "src/model/dungeonValidation.ts",
+            "src/model/encounter/resolver.ts",
+            "src/model/encounter/state.ts",
+            "src/model/encounter/template.ts",
+            "src/model/entity.ts",
+            "src/model/faction.ts",
+            "src/model/factionResolver.ts",
+            "src/model/factionState.ts",
+            "src/model/generation/canonical.ts",
+            "src/model/generation/profile.ts",
+            "src/model/normalizeDungeon.ts",
+            "src/model/pieceLibrary.ts",
+            "src/model/quantity.ts",
+            "src/model/roomInformation.ts",
+            "src/model/roomTheme.ts",
+            "src/model/selectionSets.ts",
+            "src/model/themeSelection.ts",
+            "src/model/types.ts",
+            "src/repository/dungeonEvents.ts",
+            "src/repository/dungeonPersistence.ts"
+          ],
+          "runtime": [
+            "src/db/db.ts",
+            "src/db/index.ts",
+            "src/editor/pieces/pieceDefinition.ts",
+            "src/model/connections.ts",
+            "src/model/content.ts",
+            "src/model/dungeonSchema.ts",
+            "src/model/dungeonTheme.ts",
+            "src/model/dungeonValidation.ts",
+            "src/model/encounter/resolver.ts",
+            "src/model/encounter/state.ts",
+            "src/model/encounter/template.ts",
+            "src/model/entity.ts",
+            "src/model/faction.ts",
+            "src/model/factionResolver.ts",
+            "src/model/factionState.ts",
+            "src/model/generation/canonical.ts",
+            "src/model/normalizeDungeon.ts",
+            "src/model/pieceLibrary.ts",
+            "src/model/quantity.ts",
+            "src/model/roomInformation.ts",
+            "src/model/roomTheme.ts",
+            "src/model/selectionSets.ts",
+            "src/model/themeSelection.ts",
+            "src/repository/dungeonEvents.ts",
+            "src/repository/dungeonPersistence.ts"
+          ]
+        }
+      }
+    },
+    "after": {
+      "source": {
+        "files": 370,
+        "codeModules": 359,
+        "productionSloc": 36952,
+        "testSloc": 0,
+        "fixtureSloc": 0,
+        "documentationPhysical": 0,
+        "bytes": 1700613,
+        "physical": 37990,
+        "blank": 699,
+        "comment": 339,
+        "sloc": 36952,
+        "largest": "src/model/generation/profile.ts",
+        "distribution": {
+          "count": 370,
+          "mean": 102.67567567567568,
+          "median": 63.5,
+          "p90": 238,
+          "p95": 324,
+          "p99": 522,
+          "max": 769
+        }
+      },
+      "modules": {
+        "Application": {
+          "files": 13,
+          "codeModules": 13,
+          "productionSloc": 1479,
+          "testSloc": 0,
+          "fixtureSloc": 0,
+          "documentationPhysical": 0,
+          "bytes": 51033,
+          "physical": 1496,
+          "blank": 5,
+          "comment": 12,
+          "sloc": 1479,
+          "largest": "src/application/generation/generationService.ts",
+          "distribution": {
+            "count": 13,
+            "mean": 115.07692307692308,
+            "median": 86,
+            "p90": 224,
+            "p95": 251,
+            "p99": 251,
+            "max": 251
+          }
+        },
+        "Repository": {
+          "files": 13,
+          "codeModules": 13,
+          "productionSloc": 566,
+          "testSloc": 0,
+          "fixtureSloc": 0,
+          "documentationPhysical": 0,
+          "bytes": 30800,
+          "physical": 601,
+          "blank": 25,
+          "comment": 10,
+          "sloc": 566,
+          "largest": "src/repository/dungeonRepository.ts",
+          "distribution": {
+            "count": 13,
+            "mean": 46.23076923076923,
+            "median": 23,
+            "p90": 101,
+            "p95": 135,
+            "p99": 135,
+            "max": 135
+          }
+        },
+        "Tooling": {
+          "files": 54,
+          "codeModules": 50,
+          "productionSloc": 0,
+          "testSloc": 0,
+          "fixtureSloc": 0,
+          "documentationPhysical": 0,
+          "bytes": 365981,
+          "physical": 10965,
+          "blank": 70,
+          "comment": 29,
+          "sloc": 10751,
+          "largest": "scripts/audit/analyze.ts",
+          "distribution": {
+            "count": 54,
+            "mean": 203.05555555555554,
+            "median": 127,
+            "p90": 523,
+            "p95": 582,
+            "p99": 782,
+            "max": 782
+          }
+        },
+        "Tests": {
+          "files": 102,
+          "codeModules": 102,
+          "productionSloc": 0,
+          "testSloc": 19749,
+          "fixtureSloc": 0,
+          "documentationPhysical": 0,
+          "bytes": 1069086,
+          "physical": 20034,
+          "blank": 267,
+          "comment": 18,
+          "sloc": 19749,
+          "largest": "tests/corridorGeneration.test.ts",
+          "distribution": {
+            "count": 102,
+            "mean": 196.41176470588235,
+            "median": 150.5,
+            "p90": 437,
+            "p95": 577,
+            "p99": 673,
+            "max": 765
+          }
+        },
+        "Fixtures": {
+          "files": 34,
+          "codeModules": 28,
+          "productionSloc": 0,
+          "testSloc": 0,
+          "fixtureSloc": 5888,
+          "documentationPhysical": 0,
+          "bytes": 201491,
+          "physical": 6066,
+          "blank": 18,
+          "comment": 6,
+          "sloc": 5888,
+          "largest": "tests/fixtures/domainRefactorCharacterization.ts",
+          "distribution": {
+            "count": 34,
+            "mean": 178.41176470588235,
+            "median": 27.5,
+            "p90": 230,
+            "p95": 1621,
+            "p99": 2598,
+            "max": 2598
+          }
+        }
+      },
+      "targetFiles": [
+        {
+          "path": "src/application/generation/assemblyReport.ts",
+          "category": "Production Source",
+          "language": "TypeScript",
+          "module": "Application",
+          "bytes": 2811,
+          "binary": false,
+          "symlink": false,
+          "physical": 74,
+          "blank": 1,
+          "comment": 1,
+          "content": 72,
+          "sloc": 72
+        },
+        {
+          "path": "src/application/generation/generationService.ts",
+          "category": "Production Source",
+          "language": "TypeScript",
+          "module": "Application",
+          "bytes": 9158,
+          "binary": false,
+          "symlink": false,
+          "physical": 251,
+          "blank": 0,
+          "comment": 5,
+          "content": 246,
+          "sloc": 246
+        },
+        {
+          "path": "src/repository/dungeonRepository.ts",
+          "category": "Production Source",
+          "language": "TypeScript",
+          "module": "Repository",
+          "bytes": 5447,
+          "binary": false,
+          "symlink": false,
+          "physical": 135,
+          "blank": 10,
+          "comment": 0,
+          "content": 125,
+          "sloc": 125
+        },
+        {
+          "path": "src/repository/mainEditorSnapshot.ts",
+          "category": "Production Source",
+          "language": "TypeScript",
+          "module": "Repository",
+          "bytes": 2069,
+          "binary": false,
+          "symlink": false,
+          "physical": 23,
+          "blank": 1,
+          "comment": 2,
+          "content": 20,
+          "sloc": 20
+        }
+      ],
+      "moduleCoupling": {
+        "Application": {
+          "afferent": 7,
+          "efferent": 7,
+          "instability": 0.5
+        },
+        "Repository": {
+          "afferent": 6,
+          "efferent": 7,
+          "instability": 0.5384615384615384
+        },
+        "Tooling": {
+          "afferent": 1,
+          "efferent": 20,
+          "instability": 0.9523809523809523
+        }
+      },
+      "coupling": [
+        {
+          "path": "src/application/generation/assemblyReport.ts",
+          "fanIn": 1,
+          "fanOut": 3,
+          "instability": 0.75,
+          "exports": 1
+        },
+        {
+          "path": "src/application/generation/generationService.ts",
+          "fanIn": 19,
+          "fanOut": 14,
+          "instability": 0.42424242424242425,
+          "exports": 12
+        },
+        {
+          "path": "src/repository/dungeonRepository.ts",
+          "fanIn": 38,
+          "fanOut": 7,
+          "instability": 0.15555555555555556,
+          "exports": 3
+        },
+        {
+          "path": "src/repository/mainEditorSnapshot.ts",
+          "fanIn": 1,
+          "fanOut": 4,
+          "instability": 0.8,
+          "exports": 1
+        }
+      ],
+      "targetExports": [
+        {
+          "path": "src/application/generation/assemblyReport.ts",
+          "name": "buildAssemblyReport",
+          "line": 6,
+          "kind": "FunctionDeclaration"
+        },
+        {
+          "path": "src/application/generation/generationService.ts",
+          "name": "GeneratedDungeonCandidate",
+          "line": 29,
+          "kind": "InterfaceDeclaration"
+        },
+        {
+          "path": "src/application/generation/generationService.ts",
+          "name": "CandidateGenerationOptions",
+          "line": 38,
+          "kind": "InterfaceDeclaration"
+        },
+        {
+          "path": "src/application/generation/generationService.ts",
+          "name": "GeneratedCandidateResult",
+          "line": 49,
+          "kind": "TypeAliasDeclaration"
+        },
+        {
+          "path": "src/application/generation/generationService.ts",
+          "name": "GeneratedDungeonRepository",
+          "line": 52,
+          "kind": "InterfaceDeclaration"
+        },
+        {
+          "path": "src/application/generation/generationService.ts",
+          "name": "ApplyGenerationResult",
+          "line": 57,
+          "kind": "TypeAliasDeclaration"
+        },
+        {
+          "path": "src/application/generation/generationService.ts",
+          "name": "prepareDungeonGeneration",
+          "line": 69,
+          "kind": "variable"
+        },
+        {
+          "path": "src/application/generation/generationService.ts",
+          "name": "restoreGeneratedDungeonCandidate",
+          "line": 71,
+          "kind": "FunctionDeclaration"
+        },
+        {
+          "path": "src/application/generation/generationService.ts",
+          "name": "nameGeneratedDungeonCandidate",
+          "line": 80,
+          "kind": "FunctionDeclaration"
+        },
+        {
+          "path": "src/application/generation/generationService.ts",
+          "name": "generateDungeonCandidate",
+          "line": 96,
+          "kind": "FunctionDeclaration"
+        },
+        {
+          "path": "src/application/generation/generationService.ts",
+          "name": "applyGeneratedDungeon",
+          "line": 167,
+          "kind": "FunctionDeclaration"
+        },
+        {
+          "path": "src/application/generation/generationService.ts",
+          "name": "createDungeonGenerationService",
+          "line": 227,
+          "kind": "FunctionDeclaration"
+        },
+        {
+          "path": "src/application/generation/generationService.ts",
+          "name": "integratedDiagnostic",
+          "line": 251,
+          "kind": "reexport"
+        },
+        {
+          "path": "src/repository/dungeonRepository.ts",
+          "name": "createDungeonRepository",
+          "line": 13,
+          "kind": "FunctionDeclaration"
+        },
+        {
+          "path": "src/repository/dungeonRepository.ts",
+          "name": "dungeonRepository",
+          "line": 124,
+          "kind": "variable"
+        },
+        {
+          "path": "src/repository/dungeonRepository.ts",
+          "name": "settingsRepository",
+          "line": 126,
+          "kind": "variable"
+        },
+        {
+          "path": "src/repository/mainEditorSnapshot.ts",
+          "name": "normalizeMainEditorSnapshot",
+          "line": 7,
+          "kind": "FunctionDeclaration"
+        }
+      ],
+      "reachable": {
+        "src/application/generation/generationService.ts": {
+          "all": [
+            "src/application/generation/assembly/assembler.ts",
+            "src/application/generation/assembly/document.ts",
+            "src/application/generation/assembly/idMapping.ts",
+            "src/application/generation/assembly/index.ts",
+            "src/application/generation/assembly/types.ts",
+            "src/application/generation/assembly/validation.ts",
+            "src/application/generation/assemblyReport.ts",
+            "src/application/generation/prepareGeneration.ts",
+            "src/application/generation/transferValidation.ts",
+            "src/application/generation/transferredCandidate.ts",
+            "src/content/contentJson.ts",
+            "src/editor/connectors/connectionGeometry.ts",
+            "src/editor/connectors/corridor/connectionScene.ts",
+            "src/editor/connectors/corridor/corridorGeometry.ts",
+            "src/editor/connectors/corridor/corridorNetwork.ts",
+            "src/editor/connectors/corridor/corridorShape.ts",
+            "src/editor/connectors/corridor/directions.ts",
+            "src/editor/connectors/routing/aStarRouter.ts",
+            "src/editor/connectors/routing/connectionRouter.ts",
+            "src/editor/connectors/routing/obstacleAvoidingRouter.ts",
+            "src/editor/connectors/routing/occupancyGrid.ts",
+            "src/editor/connectors/routing/orthogonalRouter.ts",
+            "src/editor/connectors/routing/routeUtils.ts",
+            "src/editor/connectors/routing/types.ts",
+            "src/editor/pieces/pieceDefinition.ts",
+            "src/model/connections.ts",
+            "src/model/content.ts",
+            "src/model/diagnostic.ts",
+            "src/model/dungeonFactory.ts",
+            "src/model/dungeonSchema.ts",
+            "src/model/dungeonTheme.ts",
+            "src/model/dungeonValidation.ts",
+            "src/model/encounter/resolver.ts",
+            "src/model/encounter/state.ts",
+            "src/model/encounter/template.ts",
+            "src/model/entity.ts",
+            "src/model/faction.ts",
+            "src/model/factionResolver.ts",
+            "src/model/factionState.ts",
+            "src/model/generation/canonical.ts",
+            "src/model/generation/composition/candidates.ts",
+            "src/model/generation/composition/feasibility.ts",
+            "src/model/generation/composition/generator.ts",
+            "src/model/generation/composition/index.ts",
+            "src/model/generation/composition/plan.ts",
+            "src/model/generation/composition/runtime.ts",
+            "src/model/generation/composition/state.ts",
+            "src/model/generation/composition/types.ts",
+            "src/model/generation/composition/validation.ts",
+            "src/model/generation/context.ts",
+            "src/model/generation/corridors/debugExport.ts",
+            "src/model/generation/corridors/generator.ts",
+            "src/model/generation/corridors/geometry.ts",
+            "src/model/generation/corridors/index.ts",
+            "src/model/generation/corridors/model.ts",
+            "src/model/generation/corridors/network.ts",
+            "src/model/generation/corridors/occupancy.ts",
+            "src/model/generation/corridors/paths.ts",
+            "src/model/generation/corridors/plan.ts",
+            "src/model/generation/corridors/runtime.ts",
+            "src/model/generation/corridors/state.ts",
+            "src/model/generation/corridors/types.ts",
+            "src/model/generation/corridors/validation.ts",
+            "src/model/generation/encounters/debugExport.ts",
+            "src/model/generation/encounters/generator.ts",
+            "src/model/generation/encounters/index.ts",
+            "src/model/generation/encounters/model.ts",
+            "src/model/generation/encounters/plan.ts",
+            "src/model/generation/encounters/runtime.ts",
+            "src/model/generation/encounters/search.ts",
+            "src/model/generation/encounters/types.ts",
+            "src/model/generation/encounters/validation.ts",
+            "src/model/generation/encounters/validation/coverage.ts",
+            "src/model/generation/encounters/validation/decisions.ts",
+            "src/model/generation/encounters/validation/encounters.ts",
+            "src/model/generation/encounters/validation/entities.ts",
+            "src/model/generation/encounters/validation/envelope.ts",
+            "src/model/generation/encounters/validation/origins.ts",
+            "src/model/generation/encounters/validation/state.ts",
+            "src/model/generation/errors.ts",
+            "src/model/generation/factions/debugExport.ts",
+            "src/model/generation/factions/generator.ts",
+            "src/model/generation/factions/index.ts",
+            "src/model/generation/factions/model.ts",
+            "src/model/generation/factions/plan.ts",
+            "src/model/generation/factions/runtime.ts",
+            "src/model/generation/factions/search.ts",
+            "src/model/generation/factions/types.ts",
+            "src/model/generation/factions/validation.ts",
+            "src/model/generation/graph/connectorMatching.ts",
+            "src/model/generation/graph/debugExport.ts",
+            "src/model/generation/graph/generator.ts",
+            "src/model/generation/graph/graphUtils.ts",
+            "src/model/generation/graph/index.ts",
+            "src/model/generation/graph/input.ts",
+            "src/model/generation/graph/model.ts",
+            "src/model/generation/graph/plan.ts",
+            "src/model/generation/graph/runtime.ts",
+            "src/model/generation/graph/scoring.ts",
+            "src/model/generation/graph/state.ts",
+            "src/model/generation/graph/types.ts",
+            "src/model/generation/graph/validation.ts",
+            "src/model/generation/integrated/checkpoints.ts",
+            "src/model/generation/integrated/debug.ts",
+            "src/model/generation/integrated/generator.ts",
+            "src/model/generation/integrated/index.ts",
+            "src/model/generation/integrated/pipeline.ts",
+            "src/model/generation/integrated/retry.ts",
+            "src/model/generation/integrated/runtime.ts",
+            "src/model/generation/integrated/stages.ts",
+            "src/model/generation/integrated/types.ts",
+            "src/model/generation/integrated/validation.ts",
+            "src/model/generation/placement/assignment.ts",
+            "src/model/generation/placement/candidates.ts",
+            "src/model/generation/placement/connectors.ts",
+            "src/model/generation/placement/debugExport.ts",
+            "src/model/generation/placement/generator.ts",
+            "src/model/generation/placement/index.ts",
+            "src/model/generation/placement/model.ts",
+            "src/model/generation/placement/occupancy.ts",
+            "src/model/generation/placement/plan.ts",
+            "src/model/generation/placement/runtime.ts",
+            "src/model/generation/placement/state.ts",
+            "src/model/generation/placement/types.ts",
+            "src/model/generation/placement/validation.ts",
+            "src/model/generation/preflight.ts",
+            "src/model/generation/preflight/constraints.ts",
+            "src/model/generation/preflight/diagnostics.ts",
+            "src/model/generation/preflight/materials.ts",
+            "src/model/generation/preflight/population.ts",
+            "src/model/generation/preflight/rooms.ts",
+            "src/model/generation/preflight/selection.ts",
+            "src/model/generation/preflight/types.ts",
+            "src/model/generation/profile.ts",
+            "src/model/generation/recipe.ts",
+            "src/model/generation/request.ts",
+            "src/model/generation/scenario/composer.ts",
+            "src/model/generation/scenario/conditions.ts",
+            "src/model/generation/scenario/index.ts",
+            "src/model/generation/scenario/model.ts",
+            "src/model/generation/scenario/narrative.ts",
+            "src/model/generation/scenario/plan.ts",
+            "src/model/generation/scenario/projection.ts",
+            "src/model/generation/scenario/render.ts",
+            "src/model/generation/scenario/runtime.ts",
+            "src/model/generation/scenario/templates.ts",
+            "src/model/generation/scenario/types.ts",
+            "src/model/generation/scenario/validation.ts",
+            "src/model/generation/snapshot.ts",
+            "src/model/generation/workBudget.ts",
+            "src/model/normalizeDungeon.ts",
+            "src/model/pieceLibrary.ts",
+            "src/model/quantity.ts",
+            "src/model/random/contracts.ts",
+            "src/model/random/dice.ts",
+            "src/model/random/index.ts",
+            "src/model/random/quantity.ts",
+            "src/model/random/sampling.ts",
+            "src/model/random/seed.ts",
+            "src/model/random/weightedSampling.ts",
+            "src/model/random/xoshiro128ss.ts",
+            "src/model/roomInformation.ts",
+            "src/model/roomTheme.ts",
+            "src/model/roomThemeResolver.ts",
+            "src/model/selectionSets.ts",
+            "src/model/themeSelection.ts",
+            "src/model/types.ts",
+            "src/utils/geometry.ts"
+          ],
+          "runtime": [
+            "src/application/generation/assembly/assembler.ts",
+            "src/application/generation/assembly/document.ts",
+            "src/application/generation/assembly/idMapping.ts",
+            "src/application/generation/assembly/index.ts",
+            "src/application/generation/assembly/validation.ts",
+            "src/application/generation/assemblyReport.ts",
+            "src/application/generation/prepareGeneration.ts",
+            "src/application/generation/transferValidation.ts",
+            "src/application/generation/transferredCandidate.ts",
+            "src/content/contentJson.ts",
+            "src/editor/connectors/connectionGeometry.ts",
+            "src/editor/connectors/corridor/connectionScene.ts",
+            "src/editor/connectors/corridor/corridorGeometry.ts",
+            "src/editor/connectors/corridor/corridorNetwork.ts",
+            "src/editor/connectors/corridor/corridorShape.ts",
+            "src/editor/connectors/corridor/directions.ts",
+            "src/editor/connectors/routing/aStarRouter.ts",
+            "src/editor/connectors/routing/connectionRouter.ts",
+            "src/editor/connectors/routing/obstacleAvoidingRouter.ts",
+            "src/editor/connectors/routing/occupancyGrid.ts",
+            "src/editor/connectors/routing/orthogonalRouter.ts",
+            "src/editor/connectors/routing/routeUtils.ts",
+            "src/editor/pieces/pieceDefinition.ts",
+            "src/model/connections.ts",
+            "src/model/content.ts",
+            "src/model/dungeonFactory.ts",
+            "src/model/dungeonSchema.ts",
+            "src/model/dungeonTheme.ts",
+            "src/model/dungeonValidation.ts",
+            "src/model/encounter/resolver.ts",
+            "src/model/encounter/state.ts",
+            "src/model/encounter/template.ts",
+            "src/model/entity.ts",
+            "src/model/faction.ts",
+            "src/model/factionResolver.ts",
+            "src/model/factionState.ts",
+            "src/model/generation/canonical.ts",
+            "src/model/generation/composition/candidates.ts",
+            "src/model/generation/composition/feasibility.ts",
+            "src/model/generation/composition/generator.ts",
+            "src/model/generation/composition/index.ts",
+            "src/model/generation/composition/plan.ts",
+            "src/model/generation/composition/runtime.ts",
+            "src/model/generation/composition/state.ts",
+            "src/model/generation/composition/types.ts",
+            "src/model/generation/composition/validation.ts",
+            "src/model/generation/context.ts",
+            "src/model/generation/corridors/debugExport.ts",
+            "src/model/generation/corridors/generator.ts",
+            "src/model/generation/corridors/geometry.ts",
+            "src/model/generation/corridors/index.ts",
+            "src/model/generation/corridors/model.ts",
+            "src/model/generation/corridors/network.ts",
+            "src/model/generation/corridors/occupancy.ts",
+            "src/model/generation/corridors/paths.ts",
+            "src/model/generation/corridors/plan.ts",
+            "src/model/generation/corridors/runtime.ts",
+            "src/model/generation/corridors/state.ts",
+            "src/model/generation/corridors/types.ts",
+            "src/model/generation/corridors/validation.ts",
+            "src/model/generation/encounters/debugExport.ts",
+            "src/model/generation/encounters/generator.ts",
+            "src/model/generation/encounters/index.ts",
+            "src/model/generation/encounters/model.ts",
+            "src/model/generation/encounters/plan.ts",
+            "src/model/generation/encounters/runtime.ts",
+            "src/model/generation/encounters/search.ts",
+            "src/model/generation/encounters/types.ts",
+            "src/model/generation/encounters/validation.ts",
+            "src/model/generation/encounters/validation/coverage.ts",
+            "src/model/generation/encounters/validation/decisions.ts",
+            "src/model/generation/encounters/validation/encounters.ts",
+            "src/model/generation/encounters/validation/entities.ts",
+            "src/model/generation/encounters/validation/envelope.ts",
+            "src/model/generation/encounters/validation/origins.ts",
+            "src/model/generation/encounters/validation/state.ts",
+            "src/model/generation/errors.ts",
+            "src/model/generation/factions/debugExport.ts",
+            "src/model/generation/factions/generator.ts",
+            "src/model/generation/factions/index.ts",
+            "src/model/generation/factions/model.ts",
+            "src/model/generation/factions/plan.ts",
+            "src/model/generation/factions/runtime.ts",
+            "src/model/generation/factions/search.ts",
+            "src/model/generation/factions/types.ts",
+            "src/model/generation/factions/validation.ts",
+            "src/model/generation/graph/connectorMatching.ts",
+            "src/model/generation/graph/debugExport.ts",
+            "src/model/generation/graph/generator.ts",
+            "src/model/generation/graph/graphUtils.ts",
+            "src/model/generation/graph/index.ts",
+            "src/model/generation/graph/input.ts",
+            "src/model/generation/graph/model.ts",
+            "src/model/generation/graph/plan.ts",
+            "src/model/generation/graph/runtime.ts",
+            "src/model/generation/graph/scoring.ts",
+            "src/model/generation/graph/state.ts",
+            "src/model/generation/graph/types.ts",
+            "src/model/generation/graph/validation.ts",
+            "src/model/generation/integrated/checkpoints.ts",
+            "src/model/generation/integrated/debug.ts",
+            "src/model/generation/integrated/generator.ts",
+            "src/model/generation/integrated/index.ts",
+            "src/model/generation/integrated/pipeline.ts",
+            "src/model/generation/integrated/retry.ts",
+            "src/model/generation/integrated/runtime.ts",
+            "src/model/generation/integrated/stages.ts",
+            "src/model/generation/integrated/types.ts",
+            "src/model/generation/integrated/validation.ts",
+            "src/model/generation/placement/assignment.ts",
+            "src/model/generation/placement/candidates.ts",
+            "src/model/generation/placement/connectors.ts",
+            "src/model/generation/placement/debugExport.ts",
+            "src/model/generation/placement/generator.ts",
+            "src/model/generation/placement/index.ts",
+            "src/model/generation/placement/model.ts",
+            "src/model/generation/placement/occupancy.ts",
+            "src/model/generation/placement/plan.ts",
+            "src/model/generation/placement/runtime.ts",
+            "src/model/generation/placement/state.ts",
+            "src/model/generation/placement/types.ts",
+            "src/model/generation/placement/validation.ts",
+            "src/model/generation/preflight.ts",
+            "src/model/generation/preflight/constraints.ts",
+            "src/model/generation/preflight/diagnostics.ts",
+            "src/model/generation/preflight/materials.ts",
+            "src/model/generation/preflight/population.ts",
+            "src/model/generation/preflight/rooms.ts",
+            "src/model/generation/preflight/selection.ts",
+            "src/model/generation/profile.ts",
+            "src/model/generation/recipe.ts",
+            "src/model/generation/request.ts",
+            "src/model/generation/scenario/composer.ts",
+            "src/model/generation/scenario/conditions.ts",
+            "src/model/generation/scenario/index.ts",
+            "src/model/generation/scenario/model.ts",
+            "src/model/generation/scenario/narrative.ts",
+            "src/model/generation/scenario/plan.ts",
+            "src/model/generation/scenario/projection.ts",
+            "src/model/generation/scenario/render.ts",
+            "src/model/generation/scenario/runtime.ts",
+            "src/model/generation/scenario/templates.ts",
+            "src/model/generation/scenario/types.ts",
+            "src/model/generation/scenario/validation.ts",
+            "src/model/generation/snapshot.ts",
+            "src/model/generation/workBudget.ts",
+            "src/model/normalizeDungeon.ts",
+            "src/model/pieceLibrary.ts",
+            "src/model/quantity.ts",
+            "src/model/random/contracts.ts",
+            "src/model/random/dice.ts",
+            "src/model/random/index.ts",
+            "src/model/random/quantity.ts",
+            "src/model/random/sampling.ts",
+            "src/model/random/seed.ts",
+            "src/model/random/weightedSampling.ts",
+            "src/model/random/xoshiro128ss.ts",
+            "src/model/roomInformation.ts",
+            "src/model/roomTheme.ts",
+            "src/model/roomThemeResolver.ts",
+            "src/model/selectionSets.ts",
+            "src/model/themeSelection.ts",
+            "src/utils/geometry.ts"
+          ]
+        },
+        "src/application/generation/assemblyReport.ts": {
+          "all": [
+            "src/application/generation/assembly/assembler.ts",
+            "src/application/generation/assembly/document.ts",
+            "src/application/generation/assembly/idMapping.ts",
+            "src/application/generation/assembly/index.ts",
+            "src/application/generation/assembly/types.ts",
+            "src/application/generation/assembly/validation.ts",
+            "src/content/contentJson.ts",
+            "src/editor/connectors/connectionGeometry.ts",
+            "src/editor/connectors/corridor/connectionScene.ts",
+            "src/editor/connectors/corridor/corridorGeometry.ts",
+            "src/editor/connectors/corridor/corridorNetwork.ts",
+            "src/editor/connectors/corridor/corridorShape.ts",
+            "src/editor/connectors/corridor/directions.ts",
+            "src/editor/connectors/routing/aStarRouter.ts",
+            "src/editor/connectors/routing/connectionRouter.ts",
+            "src/editor/connectors/routing/obstacleAvoidingRouter.ts",
+            "src/editor/connectors/routing/occupancyGrid.ts",
+            "src/editor/connectors/routing/orthogonalRouter.ts",
+            "src/editor/connectors/routing/routeUtils.ts",
+            "src/editor/connectors/routing/types.ts",
+            "src/editor/pieces/pieceDefinition.ts",
+            "src/model/connections.ts",
+            "src/model/content.ts",
+            "src/model/diagnostic.ts",
+            "src/model/dungeonFactory.ts",
+            "src/model/dungeonSchema.ts",
+            "src/model/dungeonTheme.ts",
+            "src/model/dungeonValidation.ts",
+            "src/model/encounter/resolver.ts",
+            "src/model/encounter/state.ts",
+            "src/model/encounter/template.ts",
+            "src/model/entity.ts",
+            "src/model/faction.ts",
+            "src/model/factionResolver.ts",
+            "src/model/factionState.ts",
+            "src/model/generation/canonical.ts",
+            "src/model/generation/composition/candidates.ts",
+            "src/model/generation/composition/feasibility.ts",
+            "src/model/generation/composition/generator.ts",
+            "src/model/generation/composition/index.ts",
+            "src/model/generation/composition/plan.ts",
+            "src/model/generation/composition/runtime.ts",
+            "src/model/generation/composition/state.ts",
+            "src/model/generation/composition/types.ts",
+            "src/model/generation/composition/validation.ts",
+            "src/model/generation/context.ts",
+            "src/model/generation/corridors/debugExport.ts",
+            "src/model/generation/corridors/generator.ts",
+            "src/model/generation/corridors/geometry.ts",
+            "src/model/generation/corridors/index.ts",
+            "src/model/generation/corridors/model.ts",
+            "src/model/generation/corridors/network.ts",
+            "src/model/generation/corridors/occupancy.ts",
+            "src/model/generation/corridors/paths.ts",
+            "src/model/generation/corridors/plan.ts",
+            "src/model/generation/corridors/runtime.ts",
+            "src/model/generation/corridors/state.ts",
+            "src/model/generation/corridors/types.ts",
+            "src/model/generation/corridors/validation.ts",
+            "src/model/generation/encounters/debugExport.ts",
+            "src/model/generation/encounters/generator.ts",
+            "src/model/generation/encounters/index.ts",
+            "src/model/generation/encounters/model.ts",
+            "src/model/generation/encounters/plan.ts",
+            "src/model/generation/encounters/runtime.ts",
+            "src/model/generation/encounters/search.ts",
+            "src/model/generation/encounters/types.ts",
+            "src/model/generation/encounters/validation.ts",
+            "src/model/generation/encounters/validation/coverage.ts",
+            "src/model/generation/encounters/validation/decisions.ts",
+            "src/model/generation/encounters/validation/encounters.ts",
+            "src/model/generation/encounters/validation/entities.ts",
+            "src/model/generation/encounters/validation/envelope.ts",
+            "src/model/generation/encounters/validation/origins.ts",
+            "src/model/generation/encounters/validation/state.ts",
+            "src/model/generation/errors.ts",
+            "src/model/generation/factions/debugExport.ts",
+            "src/model/generation/factions/generator.ts",
+            "src/model/generation/factions/index.ts",
+            "src/model/generation/factions/model.ts",
+            "src/model/generation/factions/plan.ts",
+            "src/model/generation/factions/runtime.ts",
+            "src/model/generation/factions/search.ts",
+            "src/model/generation/factions/types.ts",
+            "src/model/generation/factions/validation.ts",
+            "src/model/generation/graph/connectorMatching.ts",
+            "src/model/generation/graph/debugExport.ts",
+            "src/model/generation/graph/generator.ts",
+            "src/model/generation/graph/graphUtils.ts",
+            "src/model/generation/graph/index.ts",
+            "src/model/generation/graph/input.ts",
+            "src/model/generation/graph/model.ts",
+            "src/model/generation/graph/plan.ts",
+            "src/model/generation/graph/runtime.ts",
+            "src/model/generation/graph/scoring.ts",
+            "src/model/generation/graph/state.ts",
+            "src/model/generation/graph/types.ts",
+            "src/model/generation/graph/validation.ts",
+            "src/model/generation/integrated/checkpoints.ts",
+            "src/model/generation/integrated/debug.ts",
+            "src/model/generation/integrated/generator.ts",
+            "src/model/generation/integrated/index.ts",
+            "src/model/generation/integrated/pipeline.ts",
+            "src/model/generation/integrated/retry.ts",
+            "src/model/generation/integrated/runtime.ts",
+            "src/model/generation/integrated/stages.ts",
+            "src/model/generation/integrated/types.ts",
+            "src/model/generation/integrated/validation.ts",
+            "src/model/generation/placement/assignment.ts",
+            "src/model/generation/placement/candidates.ts",
+            "src/model/generation/placement/connectors.ts",
+            "src/model/generation/placement/debugExport.ts",
+            "src/model/generation/placement/generator.ts",
+            "src/model/generation/placement/index.ts",
+            "src/model/generation/placement/model.ts",
+            "src/model/generation/placement/occupancy.ts",
+            "src/model/generation/placement/plan.ts",
+            "src/model/generation/placement/runtime.ts",
+            "src/model/generation/placement/state.ts",
+            "src/model/generation/placement/types.ts",
+            "src/model/generation/placement/validation.ts",
+            "src/model/generation/preflight.ts",
+            "src/model/generation/preflight/constraints.ts",
+            "src/model/generation/preflight/diagnostics.ts",
+            "src/model/generation/preflight/materials.ts",
+            "src/model/generation/preflight/population.ts",
+            "src/model/generation/preflight/rooms.ts",
+            "src/model/generation/preflight/selection.ts",
+            "src/model/generation/preflight/types.ts",
+            "src/model/generation/profile.ts",
+            "src/model/generation/recipe.ts",
+            "src/model/generation/request.ts",
+            "src/model/generation/scenario/composer.ts",
+            "src/model/generation/scenario/conditions.ts",
+            "src/model/generation/scenario/index.ts",
+            "src/model/generation/scenario/model.ts",
+            "src/model/generation/scenario/narrative.ts",
+            "src/model/generation/scenario/plan.ts",
+            "src/model/generation/scenario/projection.ts",
+            "src/model/generation/scenario/render.ts",
+            "src/model/generation/scenario/runtime.ts",
+            "src/model/generation/scenario/templates.ts",
+            "src/model/generation/scenario/types.ts",
+            "src/model/generation/scenario/validation.ts",
+            "src/model/generation/snapshot.ts",
+            "src/model/generation/workBudget.ts",
+            "src/model/normalizeDungeon.ts",
+            "src/model/pieceLibrary.ts",
+            "src/model/quantity.ts",
+            "src/model/random/contracts.ts",
+            "src/model/random/dice.ts",
+            "src/model/random/index.ts",
+            "src/model/random/quantity.ts",
+            "src/model/random/sampling.ts",
+            "src/model/random/seed.ts",
+            "src/model/random/weightedSampling.ts",
+            "src/model/random/xoshiro128ss.ts",
+            "src/model/roomInformation.ts",
+            "src/model/roomTheme.ts",
+            "src/model/roomThemeResolver.ts",
+            "src/model/selectionSets.ts",
+            "src/model/themeSelection.ts",
+            "src/model/types.ts",
+            "src/utils/geometry.ts"
+          ],
+          "runtime": []
+        },
+        "src/repository/dungeonRepository.ts": {
+          "all": [
+            "src/db/db.ts",
+            "src/db/index.ts",
+            "src/editor/pieces/pieceDefinition.ts",
+            "src/model/connections.ts",
+            "src/model/content.ts",
+            "src/model/diagnostic.ts",
+            "src/model/dungeonSchema.ts",
+            "src/model/dungeonTheme.ts",
+            "src/model/dungeonValidation.ts",
+            "src/model/encounter/resolver.ts",
+            "src/model/encounter/state.ts",
+            "src/model/encounter/template.ts",
+            "src/model/entity.ts",
+            "src/model/faction.ts",
+            "src/model/factionResolver.ts",
+            "src/model/factionState.ts",
+            "src/model/generation/canonical.ts",
+            "src/model/generation/profile.ts",
+            "src/model/normalizeDungeon.ts",
+            "src/model/pieceLibrary.ts",
+            "src/model/quantity.ts",
+            "src/model/roomInformation.ts",
+            "src/model/roomTheme.ts",
+            "src/model/selectionSets.ts",
+            "src/model/themeSelection.ts",
+            "src/model/types.ts",
+            "src/repository/dungeonEvents.ts",
+            "src/repository/dungeonPersistence.ts",
+            "src/repository/mainEditorSnapshot.ts"
+          ],
+          "runtime": [
+            "src/db/db.ts",
+            "src/db/index.ts",
+            "src/editor/pieces/pieceDefinition.ts",
+            "src/model/connections.ts",
+            "src/model/content.ts",
+            "src/model/dungeonSchema.ts",
+            "src/model/dungeonTheme.ts",
+            "src/model/dungeonValidation.ts",
+            "src/model/encounter/resolver.ts",
+            "src/model/encounter/state.ts",
+            "src/model/encounter/template.ts",
+            "src/model/entity.ts",
+            "src/model/faction.ts",
+            "src/model/factionResolver.ts",
+            "src/model/factionState.ts",
+            "src/model/generation/canonical.ts",
+            "src/model/normalizeDungeon.ts",
+            "src/model/pieceLibrary.ts",
+            "src/model/quantity.ts",
+            "src/model/roomInformation.ts",
+            "src/model/roomTheme.ts",
+            "src/model/selectionSets.ts",
+            "src/model/themeSelection.ts",
+            "src/repository/dungeonEvents.ts",
+            "src/repository/dungeonPersistence.ts",
+            "src/repository/mainEditorSnapshot.ts"
+          ]
+        },
+        "src/repository/mainEditorSnapshot.ts": {
+          "all": [
+            "src/editor/pieces/pieceDefinition.ts",
+            "src/model/connections.ts",
+            "src/model/content.ts",
+            "src/model/diagnostic.ts",
+            "src/model/dungeonSchema.ts",
+            "src/model/dungeonTheme.ts",
+            "src/model/dungeonValidation.ts",
+            "src/model/encounter/resolver.ts",
+            "src/model/encounter/state.ts",
+            "src/model/encounter/template.ts",
+            "src/model/entity.ts",
+            "src/model/faction.ts",
+            "src/model/factionResolver.ts",
+            "src/model/factionState.ts",
+            "src/model/normalizeDungeon.ts",
+            "src/model/pieceLibrary.ts",
+            "src/model/quantity.ts",
+            "src/model/roomInformation.ts",
+            "src/model/roomTheme.ts",
+            "src/model/selectionSets.ts",
+            "src/model/themeSelection.ts",
+            "src/model/types.ts"
+          ],
+          "runtime": [
+            "src/editor/pieces/pieceDefinition.ts",
+            "src/model/connections.ts",
+            "src/model/content.ts",
+            "src/model/dungeonSchema.ts",
+            "src/model/dungeonTheme.ts",
+            "src/model/dungeonValidation.ts",
+            "src/model/encounter/resolver.ts",
+            "src/model/encounter/state.ts",
+            "src/model/encounter/template.ts",
+            "src/model/entity.ts",
+            "src/model/faction.ts",
+            "src/model/factionResolver.ts",
+            "src/model/factionState.ts",
+            "src/model/normalizeDungeon.ts",
+            "src/model/pieceLibrary.ts",
+            "src/model/quantity.ts",
+            "src/model/roomInformation.ts",
+            "src/model/roomTheme.ts",
+            "src/model/selectionSets.ts",
+            "src/model/themeSelection.ts"
+          ]
+        }
+      }
+    }
+  },
+  "complexity": {
+    "before": {
+      "schemaVersion": 1,
+      "definitions": {
+        "source": "Existing ESLint classic CC and SonarJS own-function positive scores",
+        "percentiles": "nearest rank; even median averages middle values",
+        "adjusted": "sum(CC - 1); not total execution paths or essential complexity",
+        "threshold": "strictly >15; observational, not a gate",
+        "cognitive": "positive-only population; all-function statistics unavailable",
+        "scopes": "production includes application/repository/generator; views overlap"
+      },
+      "scopes": {
+        "production": {
+          "filesWithFunctions": 315,
+          "cyclomatic": {
+            "count": 4349,
+            "total": 12111,
+            "mean": 2.784778109910324,
+            "median": 1,
+            "p75": {
+              "rank": 3262,
+              "value": 2
+            },
+            "p90": {
+              "rank": 3915,
+              "value": 6
+            },
+            "p95": {
+              "rank": 4132,
+              "value": 10
+            },
+            "p99": {
+              "rank": 4306,
+              "value": 24
+            },
+            "max": 88,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 118,
+              "percentage": 2.7132674177971947
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 2662
+              },
+              {
+                "band": "2-5",
+                "count": 1229
+              },
+              {
+                "band": "6-10",
+                "count": 266
+              },
+              {
+                "band": "11-15",
+                "count": 74
+              },
+              {
+                "band": "16-20",
+                "count": 43
+              },
+              {
+                "band": "21-30",
+                "count": 48
+              },
+              {
+                "band": "31-50",
+                "count": 21
+              },
+              {
+                "band": "51-100",
+                "count": 6
+              },
+              {
+                "band": "101+",
+                "count": 0
+              }
+            ],
+            "adjustedTotal": 7762
+          },
+          "cognitivePositive": {
+            "count": 1414,
+            "total": 7171,
+            "mean": 5.071428571428571,
+            "median": 2,
+            "p75": {
+              "rank": 1061,
+              "value": 5
+            },
+            "p90": {
+              "rank": 1273,
+              "value": 12
+            },
+            "p95": {
+              "rank": 1344,
+              "value": 22
+            },
+            "p99": {
+              "rank": 1400,
+              "value": 46
+            },
+            "max": 105,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 104,
+              "percentage": 7.355021216407355
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 650
+              },
+              {
+                "band": "2-5",
+                "count": 438
+              },
+              {
+                "band": "6-10",
+                "count": 161
+              },
+              {
+                "band": "11-15",
+                "count": 61
+              },
+              {
+                "band": "16-20",
+                "count": 27
+              },
+              {
+                "band": "21-30",
+                "count": 39
+              },
+              {
+                "band": "31-50",
+                "count": 27
+              },
+              {
+                "band": "51-100",
+                "count": 10
+              },
+              {
+                "band": "101+",
+                "count": 1
+              }
+            ]
+          },
+          "cognitiveAllFunctionMean": null,
+          "cognitiveAllFunctionPercentiles": null
+        },
+        "application": {
+          "filesWithFunctions": 9,
+          "cyclomatic": {
+            "count": 88,
+            "total": 283,
+            "mean": 3.215909090909091,
+            "median": 1,
+            "p75": {
+              "rank": 66,
+              "value": 3
+            },
+            "p90": {
+              "rank": 80,
+              "value": 7
+            },
+            "p95": {
+              "rank": 84,
+              "value": 12
+            },
+            "p99": {
+              "rank": 88,
+              "value": 24
+            },
+            "max": 24,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 3,
+              "percentage": 3.409090909090909
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 46
+              },
+              {
+                "band": "2-5",
+                "count": 30
+              },
+              {
+                "band": "6-10",
+                "count": 7
+              },
+              {
+                "band": "11-15",
+                "count": 2
+              },
+              {
+                "band": "16-20",
+                "count": 1
+              },
+              {
+                "band": "21-30",
+                "count": 2
+              },
+              {
+                "band": "31-50",
+                "count": 0
+              },
+              {
+                "band": "51-100",
+                "count": 0
+              },
+              {
+                "band": "101+",
+                "count": 0
+              }
+            ],
+            "adjustedTotal": 195
+          },
+          "cognitivePositive": {
+            "count": 37,
+            "total": 191,
+            "mean": 5.162162162162162,
+            "median": 1,
+            "p75": {
+              "rank": 28,
+              "value": 6
+            },
+            "p90": {
+              "rank": 34,
+              "value": 16
+            },
+            "p95": {
+              "rank": 36,
+              "value": 26
+            },
+            "p99": {
+              "rank": 37,
+              "value": 31
+            },
+            "max": 31,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 4,
+              "percentage": 10.81081081081081
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 19
+              },
+              {
+                "band": "2-5",
+                "count": 7
+              },
+              {
+                "band": "6-10",
+                "count": 5
+              },
+              {
+                "band": "11-15",
+                "count": 2
+              },
+              {
+                "band": "16-20",
+                "count": 1
+              },
+              {
+                "band": "21-30",
+                "count": 2
+              },
+              {
+                "band": "31-50",
+                "count": 1
+              },
+              {
+                "band": "51-100",
+                "count": 0
+              },
+              {
+                "band": "101+",
+                "count": 0
+              }
+            ]
+          },
+          "cognitiveAllFunctionMean": null,
+          "cognitiveAllFunctionPercentiles": null
+        },
+        "repository": {
+          "filesWithFunctions": 12,
+          "cyclomatic": {
+            "count": 83,
+            "total": 221,
+            "mean": 2.6626506024096384,
+            "median": 2,
+            "p75": {
+              "rank": 63,
+              "value": 3
+            },
+            "p90": {
+              "rank": 75,
+              "value": 6
+            },
+            "p95": {
+              "rank": 79,
+              "value": 7
+            },
+            "p99": {
+              "rank": 83,
+              "value": 21
+            },
+            "max": 21,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 1,
+              "percentage": 1.2048192771084338
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 36
+              },
+              {
+                "band": "2-5",
+                "count": 38
+              },
+              {
+                "band": "6-10",
+                "count": 7
+              },
+              {
+                "band": "11-15",
+                "count": 1
+              },
+              {
+                "band": "16-20",
+                "count": 0
+              },
+              {
+                "band": "21-30",
+                "count": 1
+              },
+              {
+                "band": "31-50",
+                "count": 0
+              },
+              {
+                "band": "51-100",
+                "count": 0
+              },
+              {
+                "band": "101+",
+                "count": 0
+              }
+            ],
+            "adjustedTotal": 138
+          },
+          "cognitivePositive": {
+            "count": 33,
+            "total": 93,
+            "mean": 2.8181818181818183,
+            "median": 1,
+            "p75": {
+              "rank": 25,
+              "value": 3
+            },
+            "p90": {
+              "rank": 30,
+              "value": 9
+            },
+            "p95": {
+              "rank": 32,
+              "value": 9
+            },
+            "p99": {
+              "rank": 33,
+              "value": 10
+            },
+            "max": 10,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 0,
+              "percentage": 0
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 21
+              },
+              {
+                "band": "2-5",
+                "count": 6
+              },
+              {
+                "band": "6-10",
+                "count": 6
+              },
+              {
+                "band": "11-15",
+                "count": 0
+              },
+              {
+                "band": "16-20",
+                "count": 0
+              },
+              {
+                "band": "21-30",
+                "count": 0
+              },
+              {
+                "band": "31-50",
+                "count": 0
+              },
+              {
+                "band": "51-100",
+                "count": 0
+              },
+              {
+                "band": "101+",
+                "count": 0
+              }
+            ]
+          },
+          "cognitiveAllFunctionMean": null,
+          "cognitiveAllFunctionPercentiles": null
+        },
+        "generator": {
+          "filesWithFunctions": 94,
+          "cyclomatic": {
+            "count": 1315,
+            "total": 4192,
+            "mean": 3.1878326996197717,
+            "median": 1,
+            "p75": {
+              "rank": 987,
+              "value": 2
+            },
+            "p90": {
+              "rank": 1184,
+              "value": 7
+            },
+            "p95": {
+              "rank": 1250,
+              "value": 13
+            },
+            "p99": {
+              "rank": 1302,
+              "value": 31
+            },
+            "max": 88,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 58,
+              "percentage": 4.4106463878327
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 847
+              },
+              {
+                "band": "2-5",
+                "count": 298
+              },
+              {
+                "band": "6-10",
+                "count": 90
+              },
+              {
+                "band": "11-15",
+                "count": 22
+              },
+              {
+                "band": "16-20",
+                "count": 19
+              },
+              {
+                "band": "21-30",
+                "count": 25
+              },
+              {
+                "band": "31-50",
+                "count": 11
+              },
+              {
+                "band": "51-100",
+                "count": 3
+              },
+              {
+                "band": "101+",
+                "count": 0
+              }
+            ],
+            "adjustedTotal": 2877
+          },
+          "cognitivePositive": {
+            "count": 381,
+            "total": 3321,
+            "mean": 8.716535433070867,
+            "median": 3,
+            "p75": {
+              "rank": 286,
+              "value": 10
+            },
+            "p90": {
+              "rank": 343,
+              "value": 26
+            },
+            "p95": {
+              "rank": 362,
+              "value": 35
+            },
+            "p99": {
+              "rank": 378,
+              "value": 69
+            },
+            "max": 105,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 62,
+              "percentage": 16.27296587926509
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 146
+              },
+              {
+                "band": "2-5",
+                "count": 97
+              },
+              {
+                "band": "6-10",
+                "count": 54
+              },
+              {
+                "band": "11-15",
+                "count": 22
+              },
+              {
+                "band": "16-20",
+                "count": 12
+              },
+              {
+                "band": "21-30",
+                "count": 23
+              },
+              {
+                "band": "31-50",
+                "count": 16
+              },
+              {
+                "band": "51-100",
+                "count": 10
+              },
+              {
+                "band": "101+",
+                "count": 1
+              }
+            ]
+          },
+          "cognitiveAllFunctionMean": null,
+          "cognitiveAllFunctionPercentiles": null
+        },
+        "tests": {
+          "filesWithFunctions": 128,
+          "cyclomatic": {
+            "count": 3909,
+            "total": 5737,
+            "mean": 1.4676387822972627,
+            "median": 1,
+            "p75": {
+              "rank": 2932,
+              "value": 1
+            },
+            "p90": {
+              "rank": 3519,
+              "value": 2
+            },
+            "p95": {
+              "rank": 3714,
+              "value": 4
+            },
+            "p99": {
+              "rank": 3870,
+              "value": 7
+            },
+            "max": 20,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 4,
+              "percentage": 0.10232796111537477
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 3059
+              },
+              {
+                "band": "2-5",
+                "count": 776
+              },
+              {
+                "band": "6-10",
+                "count": 57
+              },
+              {
+                "band": "11-15",
+                "count": 13
+              },
+              {
+                "band": "16-20",
+                "count": 4
+              },
+              {
+                "band": "21-30",
+                "count": 0
+              },
+              {
+                "band": "31-50",
+                "count": 0
+              },
+              {
+                "band": "51-100",
+                "count": 0
+              },
+              {
+                "band": "101+",
+                "count": 0
+              }
+            ],
+            "adjustedTotal": 1828
+          },
+          "cognitivePositive": {
+            "count": 660,
+            "total": 1763,
+            "mean": 2.6712121212121214,
+            "median": 1,
+            "p75": {
+              "rank": 495,
+              "value": 3
+            },
+            "p90": {
+              "rank": 594,
+              "value": 6
+            },
+            "p95": {
+              "rank": 627,
+              "value": 8
+            },
+            "p99": {
+              "rank": 654,
+              "value": 25
+            },
+            "max": 42,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 15,
+              "percentage": 2.272727272727273
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 403
+              },
+              {
+                "band": "2-5",
+                "count": 187
+              },
+              {
+                "band": "6-10",
+                "count": 46
+              },
+              {
+                "band": "11-15",
+                "count": 9
+              },
+              {
+                "band": "16-20",
+                "count": 6
+              },
+              {
+                "band": "21-30",
+                "count": 5
+              },
+              {
+                "band": "31-50",
+                "count": 4
+              },
+              {
+                "band": "51-100",
+                "count": 0
+              },
+              {
+                "band": "101+",
+                "count": 0
+              }
+            ]
+          },
+          "cognitiveAllFunctionMean": null,
+          "cognitiveAllFunctionPercentiles": null
+        },
+        "tooling": {
+          "filesWithFunctions": 46,
+          "cyclomatic": {
+            "count": 728,
+            "total": 1791,
+            "mean": 2.4601648351648353,
+            "median": 1,
+            "p75": {
+              "rank": 546,
+              "value": 2
+            },
+            "p90": {
+              "rank": 656,
+              "value": 4
+            },
+            "p95": {
+              "rank": 692,
+              "value": 8
+            },
+            "p99": {
+              "rank": 721,
+              "value": 21
+            },
+            "max": 75,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 11,
+              "percentage": 1.510989010989011
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 482
+              },
+              {
+                "band": "2-5",
+                "count": 191
+              },
+              {
+                "band": "6-10",
+                "count": 33
+              },
+              {
+                "band": "11-15",
+                "count": 11
+              },
+              {
+                "band": "16-20",
+                "count": 3
+              },
+              {
+                "band": "21-30",
+                "count": 4
+              },
+              {
+                "band": "31-50",
+                "count": 1
+              },
+              {
+                "band": "51-100",
+                "count": 3
+              },
+              {
+                "band": "101+",
+                "count": 0
+              }
+            ],
+            "adjustedTotal": 1063
+          },
+          "cognitivePositive": {
+            "count": 183,
+            "total": 1065,
+            "mean": 5.819672131147541,
+            "median": 1,
+            "p75": {
+              "rank": 138,
+              "value": 4
+            },
+            "p90": {
+              "rank": 165,
+              "value": 11
+            },
+            "p95": {
+              "rank": 174,
+              "value": 18
+            },
+            "p99": {
+              "rank": 182,
+              "value": 106
+            },
+            "max": 143,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 11,
+              "percentage": 6.0109289617486334
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 104
+              },
+              {
+                "band": "2-5",
+                "count": 42
+              },
+              {
+                "band": "6-10",
+                "count": 18
+              },
+              {
+                "band": "11-15",
+                "count": 8
+              },
+              {
+                "band": "16-20",
+                "count": 4
+              },
+              {
+                "band": "21-30",
+                "count": 1
+              },
+              {
+                "band": "31-50",
+                "count": 2
+              },
+              {
+                "band": "51-100",
+                "count": 1
+              },
+              {
+                "band": "101+",
+                "count": 3
+              }
+            ]
+          },
+          "cognitiveAllFunctionMean": null,
+          "cognitiveAllFunctionPercentiles": null
+        }
+      }
+    },
+    "after": {
+      "schemaVersion": 1,
+      "definitions": {
+        "source": "Existing ESLint classic CC and SonarJS own-function positive scores",
+        "percentiles": "nearest rank; even median averages middle values",
+        "adjusted": "sum(CC - 1); not total execution paths or essential complexity",
+        "threshold": "strictly >15; observational, not a gate",
+        "cognitive": "positive-only population; all-function statistics unavailable",
+        "scopes": "production includes application/repository/generator; views overlap"
+      },
+      "scopes": {
+        "production": {
+          "filesWithFunctions": 317,
+          "cyclomatic": {
+            "count": 4350,
+            "total": 12112,
+            "mean": 2.784367816091954,
+            "median": 1,
+            "p75": {
+              "rank": 3263,
+              "value": 2
+            },
+            "p90": {
+              "rank": 3915,
+              "value": 6
+            },
+            "p95": {
+              "rank": 4133,
+              "value": 10
+            },
+            "p99": {
+              "rank": 4307,
+              "value": 24
+            },
+            "max": 88,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 117,
+              "percentage": 2.689655172413793
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 2662
+              },
+              {
+                "band": "2-5",
+                "count": 1229
+              },
+              {
+                "band": "6-10",
+                "count": 267
+              },
+              {
+                "band": "11-15",
+                "count": 75
+              },
+              {
+                "band": "16-20",
+                "count": 43
+              },
+              {
+                "band": "21-30",
+                "count": 47
+              },
+              {
+                "band": "31-50",
+                "count": 21
+              },
+              {
+                "band": "51-100",
+                "count": 6
+              },
+              {
+                "band": "101+",
+                "count": 0
+              }
+            ],
+            "adjustedTotal": 7762
+          },
+          "cognitivePositive": {
+            "count": 1415,
+            "total": 7171,
+            "mean": 5.067844522968198,
+            "median": 2,
+            "p75": {
+              "rank": 1062,
+              "value": 5
+            },
+            "p90": {
+              "rank": 1274,
+              "value": 12
+            },
+            "p95": {
+              "rank": 1345,
+              "value": 22
+            },
+            "p99": {
+              "rank": 1401,
+              "value": 46
+            },
+            "max": 105,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 104,
+              "percentage": 7.34982332155477
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 650
+              },
+              {
+                "band": "2-5",
+                "count": 438
+              },
+              {
+                "band": "6-10",
+                "count": 162
+              },
+              {
+                "band": "11-15",
+                "count": 61
+              },
+              {
+                "band": "16-20",
+                "count": 28
+              },
+              {
+                "band": "21-30",
+                "count": 38
+              },
+              {
+                "band": "31-50",
+                "count": 27
+              },
+              {
+                "band": "51-100",
+                "count": 10
+              },
+              {
+                "band": "101+",
+                "count": 1
+              }
+            ]
+          },
+          "cognitiveAllFunctionMean": null,
+          "cognitiveAllFunctionPercentiles": null
+        },
+        "application": {
+          "filesWithFunctions": 10,
+          "cyclomatic": {
+            "count": 89,
+            "total": 284,
+            "mean": 3.191011235955056,
+            "median": 1,
+            "p75": {
+              "rank": 67,
+              "value": 3
+            },
+            "p90": {
+              "rank": 81,
+              "value": 8
+            },
+            "p95": {
+              "rank": 85,
+              "value": 12
+            },
+            "p99": {
+              "rank": 89,
+              "value": 24
+            },
+            "max": 24,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 2,
+              "percentage": 2.247191011235955
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 46
+              },
+              {
+                "band": "2-5",
+                "count": 30
+              },
+              {
+                "band": "6-10",
+                "count": 8
+              },
+              {
+                "band": "11-15",
+                "count": 3
+              },
+              {
+                "band": "16-20",
+                "count": 1
+              },
+              {
+                "band": "21-30",
+                "count": 1
+              },
+              {
+                "band": "31-50",
+                "count": 0
+              },
+              {
+                "band": "51-100",
+                "count": 0
+              },
+              {
+                "band": "101+",
+                "count": 0
+              }
+            ],
+            "adjustedTotal": 195
+          },
+          "cognitivePositive": {
+            "count": 38,
+            "total": 191,
+            "mean": 5.026315789473684,
+            "median": 1.5,
+            "p75": {
+              "rank": 29,
+              "value": 6
+            },
+            "p90": {
+              "rank": 35,
+              "value": 16
+            },
+            "p95": {
+              "rank": 37,
+              "value": 26
+            },
+            "p99": {
+              "rank": 38,
+              "value": 31
+            },
+            "max": 31,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 4,
+              "percentage": 10.526315789473685
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 19
+              },
+              {
+                "band": "2-5",
+                "count": 7
+              },
+              {
+                "band": "6-10",
+                "count": 6
+              },
+              {
+                "band": "11-15",
+                "count": 2
+              },
+              {
+                "band": "16-20",
+                "count": 2
+              },
+              {
+                "band": "21-30",
+                "count": 1
+              },
+              {
+                "band": "31-50",
+                "count": 1
+              },
+              {
+                "band": "51-100",
+                "count": 0
+              },
+              {
+                "band": "101+",
+                "count": 0
+              }
+            ]
+          },
+          "cognitiveAllFunctionMean": null,
+          "cognitiveAllFunctionPercentiles": null
+        },
+        "repository": {
+          "filesWithFunctions": 13,
+          "cyclomatic": {
+            "count": 83,
+            "total": 221,
+            "mean": 2.6626506024096384,
+            "median": 2,
+            "p75": {
+              "rank": 63,
+              "value": 3
+            },
+            "p90": {
+              "rank": 75,
+              "value": 6
+            },
+            "p95": {
+              "rank": 79,
+              "value": 7
+            },
+            "p99": {
+              "rank": 83,
+              "value": 21
+            },
+            "max": 21,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 1,
+              "percentage": 1.2048192771084338
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 36
+              },
+              {
+                "band": "2-5",
+                "count": 38
+              },
+              {
+                "band": "6-10",
+                "count": 7
+              },
+              {
+                "band": "11-15",
+                "count": 1
+              },
+              {
+                "band": "16-20",
+                "count": 0
+              },
+              {
+                "band": "21-30",
+                "count": 1
+              },
+              {
+                "band": "31-50",
+                "count": 0
+              },
+              {
+                "band": "51-100",
+                "count": 0
+              },
+              {
+                "band": "101+",
+                "count": 0
+              }
+            ],
+            "adjustedTotal": 138
+          },
+          "cognitivePositive": {
+            "count": 33,
+            "total": 93,
+            "mean": 2.8181818181818183,
+            "median": 1,
+            "p75": {
+              "rank": 25,
+              "value": 3
+            },
+            "p90": {
+              "rank": 30,
+              "value": 9
+            },
+            "p95": {
+              "rank": 32,
+              "value": 9
+            },
+            "p99": {
+              "rank": 33,
+              "value": 10
+            },
+            "max": 10,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 0,
+              "percentage": 0
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 21
+              },
+              {
+                "band": "2-5",
+                "count": 6
+              },
+              {
+                "band": "6-10",
+                "count": 6
+              },
+              {
+                "band": "11-15",
+                "count": 0
+              },
+              {
+                "band": "16-20",
+                "count": 0
+              },
+              {
+                "band": "21-30",
+                "count": 0
+              },
+              {
+                "band": "31-50",
+                "count": 0
+              },
+              {
+                "band": "51-100",
+                "count": 0
+              },
+              {
+                "band": "101+",
+                "count": 0
+              }
+            ]
+          },
+          "cognitiveAllFunctionMean": null,
+          "cognitiveAllFunctionPercentiles": null
+        },
+        "generator": {
+          "filesWithFunctions": 94,
+          "cyclomatic": {
+            "count": 1315,
+            "total": 4192,
+            "mean": 3.1878326996197717,
+            "median": 1,
+            "p75": {
+              "rank": 987,
+              "value": 2
+            },
+            "p90": {
+              "rank": 1184,
+              "value": 7
+            },
+            "p95": {
+              "rank": 1250,
+              "value": 13
+            },
+            "p99": {
+              "rank": 1302,
+              "value": 31
+            },
+            "max": 88,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 58,
+              "percentage": 4.4106463878327
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 847
+              },
+              {
+                "band": "2-5",
+                "count": 298
+              },
+              {
+                "band": "6-10",
+                "count": 90
+              },
+              {
+                "band": "11-15",
+                "count": 22
+              },
+              {
+                "band": "16-20",
+                "count": 19
+              },
+              {
+                "band": "21-30",
+                "count": 25
+              },
+              {
+                "band": "31-50",
+                "count": 11
+              },
+              {
+                "band": "51-100",
+                "count": 3
+              },
+              {
+                "band": "101+",
+                "count": 0
+              }
+            ],
+            "adjustedTotal": 2877
+          },
+          "cognitivePositive": {
+            "count": 381,
+            "total": 3321,
+            "mean": 8.716535433070867,
+            "median": 3,
+            "p75": {
+              "rank": 286,
+              "value": 10
+            },
+            "p90": {
+              "rank": 343,
+              "value": 26
+            },
+            "p95": {
+              "rank": 362,
+              "value": 35
+            },
+            "p99": {
+              "rank": 378,
+              "value": 69
+            },
+            "max": 105,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 62,
+              "percentage": 16.27296587926509
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 146
+              },
+              {
+                "band": "2-5",
+                "count": 97
+              },
+              {
+                "band": "6-10",
+                "count": 54
+              },
+              {
+                "band": "11-15",
+                "count": 22
+              },
+              {
+                "band": "16-20",
+                "count": 12
+              },
+              {
+                "band": "21-30",
+                "count": 23
+              },
+              {
+                "band": "31-50",
+                "count": 16
+              },
+              {
+                "band": "51-100",
+                "count": 10
+              },
+              {
+                "band": "101+",
+                "count": 1
+              }
+            ]
+          },
+          "cognitiveAllFunctionMean": null,
+          "cognitiveAllFunctionPercentiles": null
+        },
+        "tests": {
+          "filesWithFunctions": 131,
+          "cyclomatic": {
+            "count": 3937,
+            "total": 5792,
+            "mean": 1.4711709423418846,
+            "median": 1,
+            "p75": {
+              "rank": 2953,
+              "value": 1
+            },
+            "p90": {
+              "rank": 3544,
+              "value": 3
+            },
+            "p95": {
+              "rank": 3741,
+              "value": 4
+            },
+            "p99": {
+              "rank": 3898,
+              "value": 7
+            },
+            "max": 20,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 4,
+              "percentage": 0.1016002032004064
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 3076
+              },
+              {
+                "band": "2-5",
+                "count": 785
+              },
+              {
+                "band": "6-10",
+                "count": 59
+              },
+              {
+                "band": "11-15",
+                "count": 13
+              },
+              {
+                "band": "16-20",
+                "count": 4
+              },
+              {
+                "band": "21-30",
+                "count": 0
+              },
+              {
+                "band": "31-50",
+                "count": 0
+              },
+              {
+                "band": "51-100",
+                "count": 0
+              },
+              {
+                "band": "101+",
+                "count": 0
+              }
+            ],
+            "adjustedTotal": 1855
+          },
+          "cognitivePositive": {
+            "count": 670,
+            "total": 1792,
+            "mean": 2.674626865671642,
+            "median": 1,
+            "p75": {
+              "rank": 503,
+              "value": 3
+            },
+            "p90": {
+              "rank": 603,
+              "value": 6
+            },
+            "p95": {
+              "rank": 637,
+              "value": 8
+            },
+            "p99": {
+              "rank": 664,
+              "value": 25
+            },
+            "max": 42,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 15,
+              "percentage": 2.2388059701492535
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 409
+              },
+              {
+                "band": "2-5",
+                "count": 189
+              },
+              {
+                "band": "6-10",
+                "count": 48
+              },
+              {
+                "band": "11-15",
+                "count": 9
+              },
+              {
+                "band": "16-20",
+                "count": 6
+              },
+              {
+                "band": "21-30",
+                "count": 5
+              },
+              {
+                "band": "31-50",
+                "count": 4
+              },
+              {
+                "band": "51-100",
+                "count": 0
+              },
+              {
+                "band": "101+",
+                "count": 0
+              }
+            ]
+          },
+          "cognitiveAllFunctionMean": null,
+          "cognitiveAllFunctionPercentiles": null
+        },
+        "tooling": {
+          "filesWithFunctions": 48,
+          "cyclomatic": {
+            "count": 777,
+            "total": 1907,
+            "mean": 2.4543114543114544,
+            "median": 1,
+            "p75": {
+              "rank": 583,
+              "value": 2
+            },
+            "p90": {
+              "rank": 700,
+              "value": 4
+            },
+            "p95": {
+              "rank": 739,
+              "value": 8
+            },
+            "p99": {
+              "rank": 770,
+              "value": 21
+            },
+            "max": 75,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 12,
+              "percentage": 1.5444015444015444
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 515
+              },
+              {
+                "band": "2-5",
+                "count": 203
+              },
+              {
+                "band": "6-10",
+                "count": 35
+              },
+              {
+                "band": "11-15",
+                "count": 12
+              },
+              {
+                "band": "16-20",
+                "count": 4
+              },
+              {
+                "band": "21-30",
+                "count": 4
+              },
+              {
+                "band": "31-50",
+                "count": 1
+              },
+              {
+                "band": "51-100",
+                "count": 3
+              },
+              {
+                "band": "101+",
+                "count": 0
+              }
+            ],
+            "adjustedTotal": 1130
+          },
+          "cognitivePositive": {
+            "count": 200,
+            "total": 1113,
+            "mean": 5.565,
+            "median": 1,
+            "p75": {
+              "rank": 150,
+              "value": 4
+            },
+            "p90": {
+              "rank": 180,
+              "value": 10
+            },
+            "p95": {
+              "rank": 190,
+              "value": 18
+            },
+            "p99": {
+              "rank": 198,
+              "value": 101
+            },
+            "max": 143,
+            "aboveThreshold": {
+              "threshold": 15,
+              "count": 12,
+              "percentage": 6
+            },
+            "distribution": [
+              {
+                "band": "1",
+                "count": 113
+              },
+              {
+                "band": "2-5",
+                "count": 49
+              },
+              {
+                "band": "6-10",
+                "count": 18
+              },
+              {
+                "band": "11-15",
+                "count": 8
+              },
+              {
+                "band": "16-20",
+                "count": 5
+              },
+              {
+                "band": "21-30",
+                "count": 1
+              },
+              {
+                "band": "31-50",
+                "count": 2
+              },
+              {
+                "band": "51-100",
+                "count": 1
+              },
+              {
+                "band": "101+",
+                "count": 3
+              }
+            ]
+          },
+          "cognitiveAllFunctionMean": null,
+          "cognitiveAllFunctionPercentiles": null
+        }
+      }
+    },
+    "comparison": {
+      "schemaVersion": 1,
+      "scopes": {
+        "production": {
+          "functionDelta": 1,
+          "totalDelta": 1,
+          "baseValueDelta": 1,
+          "adjustedDelta": 0,
+          "p95Delta": 0,
+          "p99Delta": 0,
+          "maxDelta": 0,
+          "thresholdDelta": -1,
+          "cognitivePositiveTotalDelta": 0,
+          "p95Boundary": {
+            "beforeRank": 4132,
+            "afterRank": 4133,
+            "beforeValue": 10,
+            "afterValue": 10,
+            "afterAtMostBeforeValue": 4158
+          },
+          "investigationTriggers": {
+            "adjustedIncreased": false,
+            "p95Increased": false,
+            "p99Increased": false,
+            "maxIncreased": false,
+            "thresholdCountIncreased": false,
+            "cognitivePositiveTotalIncreased": false
+          }
+        },
+        "application": {
+          "functionDelta": 1,
+          "totalDelta": 1,
+          "baseValueDelta": 1,
+          "adjustedDelta": 0,
+          "p95Delta": 0,
+          "p99Delta": 0,
+          "maxDelta": 0,
+          "thresholdDelta": -1,
+          "cognitivePositiveTotalDelta": 0,
+          "p95Boundary": {
+            "beforeRank": 84,
+            "afterRank": 85,
+            "beforeValue": 12,
+            "afterValue": 12,
+            "afterAtMostBeforeValue": 85
+          },
+          "investigationTriggers": {
+            "adjustedIncreased": false,
+            "p95Increased": false,
+            "p99Increased": false,
+            "maxIncreased": false,
+            "thresholdCountIncreased": false,
+            "cognitivePositiveTotalIncreased": false
+          }
+        },
+        "repository": {
+          "functionDelta": 0,
+          "totalDelta": 0,
+          "baseValueDelta": 0,
+          "adjustedDelta": 0,
+          "p95Delta": 0,
+          "p99Delta": 0,
+          "maxDelta": 0,
+          "thresholdDelta": 0,
+          "cognitivePositiveTotalDelta": 0,
+          "p95Boundary": {
+            "beforeRank": 79,
+            "afterRank": 79,
+            "beforeValue": 7,
+            "afterValue": 7,
+            "afterAtMostBeforeValue": 79
+          },
+          "investigationTriggers": {
+            "adjustedIncreased": false,
+            "p95Increased": false,
+            "p99Increased": false,
+            "maxIncreased": false,
+            "thresholdCountIncreased": false,
+            "cognitivePositiveTotalIncreased": false
+          }
+        },
+        "generator": {
+          "functionDelta": 0,
+          "totalDelta": 0,
+          "baseValueDelta": 0,
+          "adjustedDelta": 0,
+          "p95Delta": 0,
+          "p99Delta": 0,
+          "maxDelta": 0,
+          "thresholdDelta": 0,
+          "cognitivePositiveTotalDelta": 0,
+          "p95Boundary": {
+            "beforeRank": 1250,
+            "afterRank": 1250,
+            "beforeValue": 13,
+            "afterValue": 13,
+            "afterAtMostBeforeValue": 1250
+          },
+          "investigationTriggers": {
+            "adjustedIncreased": false,
+            "p95Increased": false,
+            "p99Increased": false,
+            "maxIncreased": false,
+            "thresholdCountIncreased": false,
+            "cognitivePositiveTotalIncreased": false
+          }
+        },
+        "tests": {
+          "functionDelta": 28,
+          "totalDelta": 55,
+          "baseValueDelta": 28,
+          "adjustedDelta": 27,
+          "p95Delta": 0,
+          "p99Delta": 0,
+          "maxDelta": 0,
+          "thresholdDelta": 0,
+          "cognitivePositiveTotalDelta": 29,
+          "p95Boundary": {
+            "beforeRank": 3714,
+            "afterRank": 3741,
+            "beforeValue": 4,
+            "afterValue": 4,
+            "afterAtMostBeforeValue": 3819
+          },
+          "investigationTriggers": {
+            "adjustedIncreased": true,
+            "p95Increased": false,
+            "p99Increased": false,
+            "maxIncreased": false,
+            "thresholdCountIncreased": false,
+            "cognitivePositiveTotalIncreased": true
+          }
+        },
+        "tooling": {
+          "functionDelta": 49,
+          "totalDelta": 116,
+          "baseValueDelta": 49,
+          "adjustedDelta": 67,
+          "p95Delta": 0,
+          "p99Delta": 0,
+          "maxDelta": 0,
+          "thresholdDelta": 1,
+          "cognitivePositiveTotalDelta": 48,
+          "p95Boundary": {
+            "beforeRank": 692,
+            "afterRank": 739,
+            "beforeValue": 8,
+            "afterValue": 8,
+            "afterAtMostBeforeValue": 741
+          },
+          "investigationTriggers": {
+            "adjustedIncreased": true,
+            "p95Increased": false,
+            "p99Increased": false,
+            "maxIncreased": false,
+            "thresholdCountIncreased": true,
+            "cognitivePositiveTotalIncreased": true
+          }
+        }
+      },
+      "lineage": {
+        "status": "not-evaluated",
+        "reason": "Use path/line/column, Git and AST evidence; summaries do not establish function identity."
+      }
+    }
+  },
+  "limitations": [
+    "Cognitive all-function statistics unavailable",
+    "No automatic semantic lineage",
+    "Dependency reachability is not complete runtime call graph",
+    "No measured cognition/token/elapsed-development-time benefit"
+  ]
+}

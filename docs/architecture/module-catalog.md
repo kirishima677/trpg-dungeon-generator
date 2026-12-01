@@ -486,3 +486,14 @@ Phase 3.5-02で追加した`scripts/quality`はTool実行・正規化・比較�
 | validation内部module | 索引、Encounter、Entity、Origin、抽選、Entry網羅性。検索側へ新しい共通判定を提供しない | 30ケースの最初のError・全Work・予算/中断/サイズ |
 
 まず[検証の読解順序](generation/ordered-validation.md)を読み、対象の責務だけへ進んでください。巨大な全Domain Contextや汎用Base Classは追加していません。
+
+## Phase 3.5-05のApplication・Repository境界
+
+| Module | 現行責務・owner | 検証 |
+|---|---|---|
+| Application generationService / assemblyReport | Serviceが実行・能力・失敗診断を所有、helperはcloneしたReportの工程と会計を作る。Budgetの消費/DB操作なし | applicationRefactorCharacterization / integratedAssembly / 105 Golden |
+| Repository dungeonRepository / mainEditorSnapshot | CASの原子性と通知はRepository、最新行を使う純粋な旧Editor入力補完はadapter。呼出位置は同じtransaction内 | Characterization10 / dungeonConcurrency / migration / 実IndexedDB |
+| Application editingSession / Validator state views | session metadataと完了phaseをreadonlyで渡す。Origin ownerのMap/Setは書込可能 | applicationOwnershipの正負fixture / editingSession / 既存50 Characterization |
+| Quality complexityMetrics / Skill | 既存Tool結果のscope集計、Adjustedと境界比較。意味的Lineageは自動化しない | quality:test / 初期Skillの適用・再現 |
+
+[Use Caseと状態所有権](application-persistence.md#phase-35-05のuse-caseと境界)、[ADR-0021](../adr/0021-readonly-state-ownership.md)を入口とし、上の旧監査数量を現行値へ上書きしない。

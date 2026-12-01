@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 1,
+  "previousReview": {
+    "schemaVersion": 1,
+    "before": {
+      "filesWithFunctions": 302,
+      "cyclomatic": {
+        "count": 4330,
+        "total": 12091,
+        "mean": 2.7923787528868362,
+        "median": 1,
+        "p75": {
+          "rank": 3248,
+          "value": 2
+        },
+        "p90": {
+          "rank": 3897,
+          "value": 6
+        },
+        "p95": {
+          "rank": 4114,
+          "value": 9
+        },
+        "p99": {
+          "rank": 4287,
+          "value": 24
+        },
+        "max": 186,
+        "aboveThreshold": {
+          "threshold": 15,
+          "count": 109,
+          "percentage": 2.5173210161662816
+        },
+        "distribution": [
+          {
+            "band": "1",
+            "count": 2658
+          },
+          {
+            "band": "2-5",
+            "count": 1227
+          },
+          {
+            "band": "6-10",
+            "count": 264
+          },
+          {
+            "band": "11-15",
+            "count": 72
+          },
+          {
+            "band": "16-20",
+            "count": 39
+          },
+          {
+            "band": "21-30",
+            "count": 42
+          },
+          {
+            "band": "31-50",
+            "count": 20
+          },
+          {
+            "band": "51-100",
+            "count": 7
+          },
+          {
+            "band": "101+",
+            "count": 1
+          }
+        ],
+        "adjustedTotal": 7761
+      },
+      "cognitivePositive": {
+        "count": 1399,
+        "total": 7191,
+        "mean": 5.140100071479628,
+        "median": 2,
+        "p75": {
+          "rank": 1050,
+          "value": 5
+        },
+        "p90": {
+          "rank": 1260,
+          "value": 12
+        },
+        "p95": {
+          "rank": 1330,
+          "value": 22
+        },
+        "p99": {
+          "rank": 1386,
+          "value": 50
+        },
+        "max": 125,
+        "aboveThreshold": {
+          "threshold": 15,
+          "count": 101,
+          "percentage": 7.219442458899214
+        },
+        "distribution": [
+          {
+            "band": "1",
+            "count": 648
+          },
+          {
+            "band": "2-5",
+            "count": 435
+          },
+          {
+            "band": "6-10",
+            "count": 159
+          },
+          {
+            "band": "11-15",
+            "count": 56
+          },
+          {
+            "band": "16-20",
+            "count": 26
+          },
+          {
+            "band": "21-30",
+            "count": 36
+          },
+          {
+            "band": "31-50",
+            "count": 26
+          },
+          {
+            "band": "51-100",
+            "count": 10
+          },
+          {
+            "band": "101+",
+            "count": 3
+          }
+        ]
+      },
+      "cognitiveAllFunctionMean": null,
+      "cognitiveAllFunctionPercentiles": null
+    },
+    "after": {
+      "filesWithFunctions": 315,
+      "cyclomatic": {
+        "count": 4349,
+        "total": 12111,
+        "mean": 2.784778109910324,
+        "median": 1,
+        "p75": {
+          "rank": 3262,
+          "value": 2
+        },
+        "p90": {
+          "rank": 3915,
+          "value": 6
+        },
+        "p95": {
+          "rank": 4132,
+          "value": 10
+        },
+        "p99": {
+          "rank": 4306,
+          "value": 24
+        },
+        "max": 88,
+        "aboveThreshold": {
+          "threshold": 15,
+          "count": 118,
+          "percentage": 2.7132674177971947
+        },
+        "distribution": [
+          {
+            "band": "1",
+            "count": 2662
+          },
+          {
+            "band": "2-5",
+            "count": 1229
+          },
+          {
+            "band": "6-10",
+            "count": 266
+          },
+          {
+            "band": "11-15",
+            "count": 74
+          },
+          {
+            "band": "16-20",
+            "count": 43
+          },
+          {
+            "band": "21-30",
+            "count": 48
+          },
+          {
+            "band": "31-50",
+            "count": 21
+          },
+          {
+            "band": "51-100",
+            "count": 6
+          },
+          {
+            "band": "101+",
+            "count": 0
+          }
+        ],
+        "adjustedTotal": 7762
+      },
+      "cognitivePositive": {
+        "count": 1414,
+        "total": 7171,
+        "mean": 5.071428571428571,
+        "median": 2,
+        "p75": {
+          "rank": 1061,
+          "value": 5
+        },
+        "p90": {
+          "rank": 1273,
+          "value": 12
+        },
+        "p95": {
+          "rank": 1344,
+          "value": 22
+        },
+        "p99": {
+          "rank": 1400,
+          "value": 46
+        },
+        "max": 105,
+        "aboveThreshold": {
+          "threshold": 15,
+          "count": 104,
+          "percentage": 7.355021216407355
+        },
+        "distribution": [
+          {
+            "band": "1",
+            "count": 650
+          },
+          {
+            "band": "2-5",
+            "count": 438
+          },
+          {
+            "band": "6-10",
+            "count": 161
+          },
+          {
+            "band": "11-15",
+            "count": 61
+          },
+          {
+            "band": "16-20",
+            "count": 27
+          },
+          {
+            "band": "21-30",
+            "count": 39
+          },
+          {
+            "band": "31-50",
+            "count": 27
+          },
+          {
+            "band": "51-100",
+            "count": 10
+          },
+          {
+            "band": "101+",
+            "count": 1
+          }
+        ]
+      },
+      "cognitiveAllFunctionMean": null,
+      "cognitiveAllFunctionPercentiles": null
+    },
+    "comparison": {
+      "functionDelta": 19,
+      "totalDelta": 20,
+      "baseValueDelta": 19,
+      "adjustedDelta": 1,
+      "p95Delta": 1,
+      "p99Delta": 0,
+      "maxDelta": -98,
+      "thresholdDelta": 9,
+      "cognitivePositiveTotalDelta": -20,
+      "p95Boundary": {
+        "beforeRank": 4114,
+        "afterRank": 4132,
+        "beforeValue": 9,
+        "afterValue": 10,
+        "afterAtMostBeforeValue": 4124
+      },
+      "investigationTriggers": {
+        "adjustedIncreased": true,
+        "p95Increased": true,
+        "p99Increased": false,
+        "maxIncreased": false,
+        "thresholdCountIncreased": true,
+        "cognitivePositiveTotalIncreased": false
+      }
+    }
+  },
+  "currentUse": {
+    "depth": "Level 2 plus requested hypothetical-change and independent-assessment sections",
+    "reason": "Module extraction, shared-state type boundaries and new tooling hotspot require causal analysis; broad source reruns are required explicitly by Phase3.5-05",
+    "evidenceReuse": "Reuse exact baseline snapshots, current full analysis and immutable Git metrics; do not repeat identical tools for each documentation edit",
+    "findings": [
+      "Previous p95 boundary 4114 -> 4132; after<=9 count4124 reproduces why p95 becomes10",
+      "Current Source adjusted CC unchanged, extraction adds one base value",
+      "Readonly phase readers differ from owner-writable origin bundles",
+      "Tooling threshold requires validation explanation, not gate relaxation"
+    ]
+  },
+  "validation": {
+    "frontmatter": "bundled quick_validate.py passed using temporary PyYAML; no project dependency added",
+    "automatedCollectorTests": 8,
+    "empiricalEfficiencyBenefit": null
+  },
+  "followUp": "3.5-07: evaluate AST/closure ambiguity support and function-level high-CC/unreached-branch joining only with concrete need; initial skill needs more use cases"
+}

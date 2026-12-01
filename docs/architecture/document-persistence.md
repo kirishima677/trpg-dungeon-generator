@@ -133,3 +133,7 @@ sequenceDiagram
 - [本番E2E](../../e2e/persistence.spec.ts)：実IndexedDB、通知なし複数タブ、Markdown popup、自動保存、確認操作、ブラウザ旧DB移行。
 
 将来の保存経路も必ず期待Revisionを編集開始時に保持する。新規エディタ・Import置換・HTTP実装・Field Mergeの変更時は、この契約と回帰テスト、[変更ガイド](change-guide.md)を確認する。
+
+## Phase 3.5-05の内部責務
+
+保存の公開契約、Revision、DB v8、比較と更新の原子性は不変。旧Editor入力の補完を[mainEditorSnapshot](../../src/repository/mainEditorSnapshot.ts)へ移したが、最新行のCAS確認後、同じtransactionで呼ぶ。構造保存の入力Markdownも既存どおり保持前に検証する。読取Session metadataのreadonlyは型の権限制約で、generic draftのRuntime freezeは追加していない。[所有権と判断](../adr/0021-readonly-state-ownership.md)を参照。

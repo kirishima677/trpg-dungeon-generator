@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "threshold": "strict >15",
+  "candidates": [
+    {
+      "path": "scripts/quality/complexityMetrics.ts",
+      "symbol": "complexityValues",
+      "line": 138,
+      "column": 8,
+      "value": 19
+    },
+    {
+      "path": "src/repository/mainEditorSnapshot.ts",
+      "symbol": "normalizeMainEditorSnapshot",
+      "line": 7,
+      "column": 8,
+      "value": 21
+    }
+  ],
+  "review": [
+    {
+      "symbol": "normalizeMainEditorSnapshot",
+      "classification": "Existing extraction",
+      "decision": "Explained and Accepted",
+      "reason": "CC21/Cognitive10 body token-identical move; not a new predicate"
+    },
+    {
+      "symbol": "complexityValues",
+      "classification": "New tooling input validation",
+      "decision": "Explained and Accepted",
+      "reason": "Unknown tool output: array/object/rule/path/message/value checks and optional coordinate/symbol fields. CC19 remains cohesive; 8 collector/summary tests; no product conditions or gate change"
+    }
+  ],
+  "note": "Symbol/score comparison yields review candidates only; manual lineage resolves moved existing functions. buildAssemblyReport CC15 is not strictly above15."
+}
