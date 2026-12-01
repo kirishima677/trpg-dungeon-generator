@@ -64,3 +64,7 @@ Phase 3.5-01の`audit:codebase`/`audit:baseline`/`audit:generation`/`audit:compa
 既存の古いmetricsにも同じ補助計算を適用できる。新規設備は[scripts/quality/complexityMetrics.ts](../../../scripts/quality/complexityMetrics.ts)、[正負・境界fixture](../../../scripts/quality/complexity.test.mjs)。Nodeは既存指定の26系を使い、ToolingのTypeScriptはNodeの型除去で読み込む。製品のruntime依存・build工程は増やさない。
 
 Functionの意味的Lineage、完全なcall graph、Cognitiveの0関数、関数別Coverageの按分、状態/順序の意味保証は自動化していない。必要な場合は[分析Skill](../../../.agents/skills/complexity-change-analysis/SKILL.md)の段階的手順でGit/AST/契約/Testを確認する。
+
+## 証拠の欠損と比較の扱い
+
+各gate groupは予定された必須結果が各1件あることを確認する。生成比較は現在のcommitと基準fingerprintを検査し、前回ファイルを再利用しない。quality:compareは版・構成・scope・結果の状態を検査する。壊れた入力は評価不能のReportに置き換え、終了コード2となる。比較条件不一致はcomparable=false、changedMetrics=null。調査用比較を正式ゲートへ追加していない。[設備評価](../../audits/phase-3.5/tooling-refactor/equipment.md)

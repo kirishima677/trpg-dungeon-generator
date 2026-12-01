@@ -10,7 +10,7 @@ Phase 3.5-02で品質基盤を先行する利用者の仕様に合わせた計�
 | 3.5-04 | Domain・Generator整理 | 旧02 | [実装・前後比較](../../audits/phase-3.5/domain-refactor-results.md)。AUDIT-002を責務分離、008は個別評価を継続。診断順・Work・乱数・独立Validatorを維持 |
 | 3.5-05 | Application・Repository整理 | 旧03の責務整理部分 | [実装・比較と判定B](../../audits/phase-3.5/application-refactor/results.md)。保存補完/会計/readonly権限、保存/互換性/rollback維持、F2部分対応 |
 | 3.5-06 | React・Store・Worker整理 | 旧04 | [結果と判定B](../../audits/phase-3.5/react-worker/results.md)。003/014を改善、004/013は評価・追跡、公開分離を回帰 |
-| 3.5-07 | Test・Fixture・Tooling整理 | 旧05の残り | 既存型/Lint負債の解消、不要候補の個別確認、Oracleの検出力維持 |
+| 3.5-07 | Test・Fixture・Tooling整理 | 旧05の残り | [検証結果](../../audits/phase-3.5/tooling-refactor/results.md)。F1・Report/CI証拠・解析Goldenを検証、既存型を6件解消。F2の順序保証等は追跡 |
 | 3.5-08 | 全体回帰・定量比較 | 旧06 | 全Golden/互換性/公開/Worker、同条件品質・性能比較、未達開示 |
 | Phase 4 | 実用評価・UX・Library | 後続 | 実測と利用者の優先順位に基づく |
 

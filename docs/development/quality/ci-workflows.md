@@ -32,3 +32,5 @@ Artifactはcommit/group別、14日保存です。RawとHTMLはignored cacheへ�
 集約Jobは各groupの失敗・skip・取消を成功扱いしません。意図的な失敗PRの提出やマージ操作は行っておらず、実際の失敗PRでのUI確認は未実施です。リモート実行結果・Artifact・規則の機械可読記録は[remote manifest](../../../reports/quality/manifests/remote-ci.json)、実装全体は[実行記録](../../audits/phase-3.5/quality-02/README.md)を参照してください。
 
 Phase 3.5-05の`codex/refactor-application-and-repository`もpush対象へ追加し、PR作成前に同じ6群とQuality Gateを実行する。Required Check・実行権限・ToolのFail基準は変更しない。
+
+Phase 3.5-07はgroupごとの必須結果と非空Reportを要求し、アップロードするファイルがない場合も失敗にする。既存の集約条件と名称を維持する。[ADR-0023](../../adr/0023-quality-evidence-contract.md)

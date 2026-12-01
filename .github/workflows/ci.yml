@@ -2,7 +2,7 @@ name: CI
 on:
   pull_request:
   push:
-    branches: [master, codex/quality-tooling-and-architecture-governance, codex/fix-document-lost-update, codex/domain-generator-refactoring, codex/refactor-application-and-repository, codex/refactor-react-store-worker-lifecycle]
+    branches: [master, codex/quality-tooling-and-architecture-governance, codex/fix-document-lost-update, codex/domain-generator-refactoring, codex/refactor-application-and-repository, codex/refactor-react-store-worker-lifecycle, codex/refactor-test-fixture-tooling]
   merge_group:
   workflow_dispatch:
 permissions:
@@ -32,6 +32,8 @@ jobs:
       - if: matrix.group == 'browser'
         run: npx playwright install --with-deps chromium
       - run: npm run quality:gate -- --group "$QUALITY_GROUP"
+      - name: Require gate report
+        run: test -s "$QUALITY_OUT/quality-report.json"
       - if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
@@ -41,6 +43,7 @@ jobs:
             test-results/
           retention-days: 14
           include-hidden-files: true
+          if-no-files-found: error
   gate:
     name: Quality Gate
     if: always()

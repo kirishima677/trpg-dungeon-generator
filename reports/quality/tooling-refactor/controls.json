@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "isolation": "temporary Git-tree copy, live product and baselines unmodified",
+  "f1": [
+    {
+      "casePattern": "encounter-record",
+      "file": "decisions.ts",
+      "removed": "Encounter抽選記録・希望数・実現数が不正です。",
+      "testExitCode": 1,
+      "assertionFailure": true,
+      "incorrectlyAccepted": false,
+      "messageDiff": [
+        "+     message: '識別情報・属性・部屋Summary・統計の独立再計算結果と一致しません。',",
+        "-     message: 'Encounter抽選記録・希望数・実現数が不正です。',"
+      ]
+    },
+    {
+      "casePattern": "encounter-chance",
+      "file": "decisions.ts",
+      "removed": "Encounter発生確率・有効設定・希望数に矛盾があります。",
+      "testExitCode": 1,
+      "assertionFailure": true,
+      "incorrectlyAccepted": false,
+      "messageDiff": [
+        "+     message: '識別情報・属性・部屋Summary・統計の独立再計算結果と一致しません。',",
+        "-     message: 'Encounter発生確率・有効設定・希望数に矛盾があります。',"
+      ]
+    },
+    {
+      "casePattern": "optional-record",
+      "file": "decisions.ts",
+      "removed": "Optional抽選記録が不正です。",
+      "testExitCode": 1,
+      "assertionFailure": true,
+      "incorrectlyAccepted": true,
+      "messageDiff": []
+    },
+    {
+      "casePattern": "optional-chance",
+      "file": "decisions.ts",
+      "removed": "Optionalの発生確率・設定・希望数に矛盾があります。",
+      "testExitCode": 1,
+      "assertionFailure": true,
+      "incorrectlyAccepted": true,
+      "messageDiff": []
+    },
+    {
+      "casePattern": "missing-.*",
+      "file": "coverage.ts",
+      "removed": "Encounter Entryが欠落しています。",
+      "testExitCode": 1,
+      "assertionFailure": true,
+      "incorrectlyAccepted": false,
+      "messageDiff": [
+        "+     message: '識別情報・属性・部屋Summary・統計の独立再計算結果と一致しません。',",
+        "-     message: 'Encounter Entryが欠落しています。',"
+      ]
+    },
+    {
+      "casePattern": "invalid-skip-.*",
+      "file": "coverage.ts",
+      "removed": "任意Entryのスキップ理由が不正です。",
+      "testExitCode": 1,
+      "assertionFailure": true,
+      "incorrectlyAccepted": false,
+      "messageDiff": [
+        "+     message: '識別情報・属性・部屋Summary・統計の独立再計算結果と一致しません。',",
+        "-     message: '任意Entryのスキップ理由が不正です。',"
+      ]
+    }
+  ],
+  "mutants": [
+    {
+      "id": "snapshot-shape",
+      "control": "baseline shape is required",
+      "exit": 1,
+      "detectedBy": "AssertionError"
+    },
+    {
+      "id": "partial-analysis",
+      "control": "comparison separates measured zero",
+      "exit": 1,
+      "detectedBy": "AssertionError"
+    },
+    {
+      "id": "stale-golden",
+      "control": "golden evidence rejects stale",
+      "exit": 1,
+      "detectedBy": "AssertionError"
+    },
+    {
+      "id": "missing-mandatory",
+      "control": "a required result must appear",
+      "exit": 1,
+      "detectedBy": "AssertionError"
+    }
+  ],
+  "aggregateShell": [
+    {
+      "result": "success",
+      "status": 0
+    },
+    {
+      "result": "failure",
+      "status": 1
+    },
+    {
+      "result": "cancelled",
+      "status": 1
+    },
+    {
+      "result": "skipped",
+      "status": 1
+    }
+  ],
+  "artifactShell": [
+    {
+      "case": "missing",
+      "status": 1
+    },
+    {
+      "case": "empty",
+      "status": 1
+    },
+    {
+      "case": "present",
+      "status": 0
+    }
+  ]
+}
