@@ -203,8 +203,7 @@ test("a real Worker domain failure remains a domain report instead of a Worker t
     factory: realGenerationWorkerPort,
   }).promise;
   assert.equal(result.status, "budget-exceeded");
-  if (result.status !== "success")
-    assert.equal(result.report.status, "budget-exceeded");
+  assert.equal(result.report.status, "budget-exceeded");
 });
 test("a valid candidate for a different Recipe cannot be accepted as the active job result", async () => {
   const { candidate } = await fixture;
