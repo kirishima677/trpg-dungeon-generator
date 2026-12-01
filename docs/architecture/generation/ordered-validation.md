@@ -73,6 +73,8 @@ Composition、Graph、Placement、Routing、Faction、Encounter選択、Entity�
 
 ## 検証入口
 
+分割後の指標、順序と共有状態の費用、拒否経路の限界は[Phase 3.5-04-Aの評価](../../audits/phase-3.5/domain-refactor-review/complexity-review.md)を参照。内部helperのphase順は型やLayer Ruleだけで保証されない。
+
 [Characterization](../../../tests/domainRefactorCharacterization.test.ts)は20 preflight入力と30 Validator入力を、製品変更前に取得した期待値へ比較する。50ケースを2テストで実行し、候補の全出力hash、診断順、参照/入力不変、最初のError、全Work tick、サイズ・中断・予算を確認する。期待値の更新機能はない。
 
 [generationPreflight](../../../tests/generationPreflight.test.ts)、[改変Plan](../../../tests/encounterGenerationValidation.test.ts)、[独立Oracle](../../../tests/encounterGenerationOracle.test.ts)、全105 Golden、互換性・公開分離、AUDIT-001の保存競合と実ブラウザも回帰対象とする。

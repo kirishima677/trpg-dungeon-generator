@@ -25,3 +25,14 @@
 - 残存制約: 必要条件の数そのものは減らさず、Room候補等には複雑度が残る。全Domainの一括整理や入力意味の変更はしない。
 
 AUDIT-008の未使用候補は評価したが、削除効果・旧案内/APIの確認・対象境界を考慮して本工程では削除しない。runtime依存、独立Validator/Oracle/Projectionの意図的な重複も維持する。
+
+### Phase 3.5-04-Aの追加評価と後続
+
+[独立評価](domain-refactor-review/complexity-review.md)はB: Merge with Follow-up。AUDIT-002の重点2関数は分離済みだが、条件総量の削減とは扱わない。PreflightのCognitive合計157→161、Validator群137→113。以下は分析による追跡項目で、今回は実装していない。
+
+| ID / 状態 | 根拠・影響 | 後続 |
+|---|---|---|
+| AUDIT-002-F1 / Open / Medium / Confirmed | drawの4つの拒否ifやEntry欠落/Skip理由の一部が未到達。旧実装にもある検証gap。矛盾Characterizationが前段で拒否されるため、後段検査の検証になっていない | 3.5-07。対象の拒否へ到達する改変Planとfirst-error/tickを検討 |
+| AUDIT-002-F2 / Open / Low / Confirmed contract limitation | 抽出helperのphase順とmutable Map/Setの前提を型/内部import Ruleでは強制しない。元のlocal順序依存がfileを跨ぐ費用 | 3.5-05/07。readonly入力/限定bundle/内部境界の必要性を評価。新たなRuntime拒否やgeneric化を先行しない |
+
+新規の確認済み製品不具合やマージ前の製品修正必須事項は確認されなかった。実装には別途承認が必要。[判定根拠と残存リスク](domain-refactor-review/merge-assessment.md)を参照。

@@ -17,3 +17,5 @@ Phase 3.5-02で品質基盤を先行する利用者の仕様に合わせた計�
 AUDIT-001は新Phase 3.5-03でDocument CAS、原子的transaction、別Window、Markdown部分保存、競合通知、再試行、未保存編集の保護を実装しました。[対応状態](../../audits/phase-3.5/finding-status.md)と回帰結果を確認してから3.5-04へ進みます。
 
 後続工程では`quality:gate`、必要な個別解析、Before/After、関連ADR、Documentation Policyを使います。Generatorの意味が変わった差をrefactorとして隠さず、Coverageの率だけを上げるための無意味なテストや期待値の自動更新を行いません。
+
+Phase 3.5-04-Aは[複雑度・構造の独立評価](../../audits/phase-3.5/domain-refactor-review/complexity-review.md)と[判定Bの根拠](../../audits/phase-3.5/domain-refactor-review/merge-assessment.md)を追加しました。AUDIT-002-F1（未到達拒否経路）は3.5-07、F2（分散したphase契約）は3.5-05/07へ追跡します。追加リファクタリングはこの分析に含めません。

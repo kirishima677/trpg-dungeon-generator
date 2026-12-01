@@ -1,0 +1,243 @@
+status,before_id,before_symbol,before_cc,before_cognitive_positive,after_id,after_symbol,after_cc,after_cognitive_positive,reason
+"Unchanged","src/model/generation/encounters/validation.ts:24:8","normalizeEncounterEntityOrder","2","1","src/model/generation/encounters/validation.ts:17:8","normalizeEncounterEntityOrder","2","1","same public function identity; AST own-body compared"
+"Changed","src/model/generation/encounters/validation.ts:45:8","validateEncounterEntitiesUsingModel","186","125","src/model/generation/encounters/validation.ts:39:8","validateEncounterEntitiesUsingModel","9","12","same public function identity; AST own-body compared"
+"Unchanged","src/model/generation/encounters/validation.ts:535:8","validateEncounterEntityPlan","7","10","src/model/generation/encounters/validation.ts:95:8","validateEncounterEntityPlan","7","10","same public function identity; AST own-body compared"
+"Changed","src/model/generation/preflight.ts:72:8","preflightGeneration","92","125","src/model/generation/preflight.ts:15:8","preflightGeneration","2","1","same public function identity; AST own-body compared"
+"Moved","src/model/generation/encounters/validation.ts:22:39","same","1","","src/model/generation/encounters/validation/state.ts:13:46","same","1","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/encounters/validation.ts:32:32","normalizeEncounterEntityOrder/callback:e.roleBindings.sort","1","","src/model/generation/encounters/validation.ts:25:32","normalizeEncounterEntityOrder/callback:e.roleBindings.sort","1","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/encounters/validation.ts:34:36","normalizeEncounterEntityOrder/callback:p.encounterDecisions.sort","1","","src/model/generation/encounters/validation.ts:27:36","normalizeEncounterEntityOrder/callback:p.encounterDecisions.sort","1","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/encounters/validation.ts:36:12","normalizeEncounterEntityOrder/callback:p.optionalDecisions.sort","2","","src/model/generation/encounters/validation.ts:29:12","normalizeEncounterEntityOrder/callback:p.optionalDecisions.sort","2","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/encounters/validation.ts:39:12","normalizeEncounterEntityOrder/callback:p.skippedEntries.sort","2","","src/model/generation/encounters/validation.ts:32:12","normalizeEncounterEntityOrder/callback:p.skippedEntries.sort","2","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/encounters/validation.ts:54:12","validateEncounterEntitiesUsingModel/invalid","2","","src/model/generation/encounters/validation/state.ts:7:8","invalid","2","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/encounters/validation.ts:113:60","validateEncounterEntitiesUsingModel/callback:p.encounterDecisions.map","1","","src/model/generation/encounters/validation/envelope.ts:48:58","checkPlanEnvelope/callback:p.encounterDecisions.map","1","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/encounters/validation.ts:115:37","validateEncounterEntitiesUsingModel/callback:p.optionalDecisions.map","1","","src/model/generation/encounters/validation/envelope.ts:50:35","checkPlanEnvelope/callback:p.optionalDecisions.map","1","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/encounters/validation.ts:144:15","validateEncounterEntitiesUsingModel/callback:model.context.preflight.candidates.encounters.some","1","","src/model/generation/encounters/validation/encounters.ts:33:13","checkEncounters/callback:model.context.preflight.candidates.encounters.some","1","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/encounters/validation.ts:208:45","validateEncounterEntitiesUsingModel/callback:model.factions.factions.some","1","","src/model/generation/encounters/validation/entities.ts:42:43","checkEntities/callback:model.factions.factions.some","1","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/encounters/validation.ts:222:47","validateEncounterEntitiesUsingModel/callback:room!.required.find","1","","src/model/generation/encounters/validation/origins.ts:16:40","checkRequiredOrigin/callback:room.required.find","1","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/encounters/validation.ts:251:39","validateEncounterEntitiesUsingModel/callback:r?.entries.find","1","","src/model/generation/encounters/validation/origins.ts:54:33","checkEncounterOrigin/callback:r?.entries.find","1","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/encounters/validation.ts:255:21","validateEncounterEntitiesUsingModel/callback:encounter?.roleBindings.find","1","","src/model/generation/encounters/validation/origins.ts:58:13","checkEncounterOrigin/callback:encounter?.roleBindings.find","1","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/encounters/validation.ts:283:17","validateEncounterEntitiesUsingModel/callback:weightedEntryCandidates(model, entry!, row!.candidates, run).some","1","","src/model/generation/encounters/validation/origins.ts:86:11","checkEncounterOrigin/callback:weightedEntryCandidates(model, entry, row.candidates, run).some","1","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/encounters/validation.ts:317:17","validateEncounterEntitiesUsingModel/callback:room!.optional[e.kind].some","2","1","src/model/generation/encounters/validation/origins.ts:129:11","checkOptionalOrigin/callback:room.optional[e.kind].some","2","1","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/encounters/validation.ts:452:30","validateEncounterEntitiesUsingModel/callback:resolutions
+          .get(s.encounterKey)
+          ?.entries.find","1","","src/model/generation/encounters/validation/coverage.ts:25:28","checkEntryCoverage/callback:resolutions
+        .get(s.encounterKey)
+        ?.entries.find","1","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/encounters/validation.ts:464:35","validateEncounterEntitiesUsingModel/callback:e!.roleBindings.some","1","","src/model/generation/encounters/validation/coverage.ts:37:32","checkEntryCoverage/callback:e.roleBindings.some","1","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/preflight.ts:69:3","weightFor","3","","src/model/generation/preflight/selection.ts:9:3","weightFor","3","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/preflight.ts:69:25","weightFor/callback:overrides.find","1","","src/model/generation/preflight/selection.ts:9:25","weightFor/callback:overrides.find","1","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/preflight.ts:84:5","preflightGeneration/report","6","4","src/model/generation/preflight/diagnostics.ts:13:5","createPreflightReporter/report","6","4","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/preflight.ts:104:5","preflightGeneration/impossible","1","","src/model/generation/preflight/diagnostics.ts:33:5","createPreflightReporter/impossible","1","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/preflight.ts:108:5","preflightGeneration/totalWeight","2","1","src/model/generation/preflight/diagnostics.ts:37:5","createPreflightReporter/totalWeight","2","1","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/preflight.ts:109:40","preflightGeneration/totalWeight/callback:values.reduce","1","","src/model/generation/preflight/diagnostics.ts:38:40","createPreflightReporter/totalWeight/callback:values.reduce","1","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/preflight.ts:122:5","preflightGeneration/unresolved","3","3","src/model/generation/preflight/selection.ts:21:5","checkWeightReferences/unresolved","3","3","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/preflight.ts:124:29","preflightGeneration/unresolved/callback:library.some","1","","src/model/generation/preflight/selection.ts:23:29","checkWeightReferences/unresolved/callback:library.some","1","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/preflight.ts:149:45","preflightGeneration/callback:rules.reduce","1","","src/model/generation/preflight/rooms.ts:26:45","buildRoomCandidates/callback:rules.reduce","1","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/preflight.ts:186:16","preflightGeneration/materials/callback:result.pieceCandidates
+      .map","1","","src/model/generation/preflight/materials.ts:25:14","resolveRoomMaterials/callback:result.pieceCandidates
+    .map","1","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/preflight.ts:194:15","preflightGeneration/materials/callback:result.pieceCandidates
+      .map/callback:v.rotations.filter","3","1","src/model/generation/preflight/materials.ts:33:13","resolveRoomMaterials/callback:result.pieceCandidates
+    .map/callback:v.rotations.filter","3","1","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/preflight.ts:200:19","preflightGeneration/materials/callback:result.pieceCandidates
+      .map((v) => ({
+        definition: v.piece,
+        weight: weightFor(
+          v.piece.id,
+          s.placement.pieceWeights,
+          s.placement.defaultPieceWeight,
+        ),
+        rotations: v.rotations.filter(
+          (r) =>
+            s.placement.allowedRotations.includes(r) &&
+            pieceBounds(v.piece, r).w <= s.scale.maxMapWidthCells &&
+            pieceBounds(v.piece, r).h <= s.scale.maxMapHeightCells,
+        ),
+      }))
+      .filter","2","1","src/model/generation/preflight/materials.ts:39:17","resolveRoomMaterials/callback:result.pieceCandidates
+    .map((v) => ({
+      definition: v.piece,
+      weight: weightFor(
+        v.piece.id,
+        s.placement.pieceWeights,
+        s.placement.defaultPieceWeight,
+      ),
+      rotations: v.rotations.filter(
+        (r) =>
+          s.placement.allowedRotations.includes(r) &&
+          pieceBounds(v.piece, r).w <= s.scale.maxMapWidthCells &&
+          pieceBounds(v.piece, r).h <= s.scale.maxMapHeightCells,
+      ),
+    }))
+    .filter","2","1","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/preflight.ts:204:72","preflightGeneration/materials/callback:CONTENT_KINDS.map/callback:result.contentCandidates[kind].map","1","","src/model/generation/preflight/materials.ts:46:68","resolveRoomMaterials/callback:result.contentCandidates[kind].map","1","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/preflight.ts:246:19","preflightGeneration/callback:s.roomComposition.adjacencyRules
+      .filter","1","","src/model/generation/preflight/rooms.ts:60:19","buildRoomCandidates/callback:s.roomComposition.adjacencyRules
+      .filter","1","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/preflight.ts:250:33","preflightGeneration/callback:rules.find","1","","src/model/generation/preflight/rooms.ts:64:33","buildRoomCandidates/callback:rules.find","1","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/preflight.ts:261:13","preflightGeneration/callback:m.requiredContents.filter","2","","src/model/generation/preflight/rooms.ts:75:13","buildRoomCandidates/callback:m.requiredContents.filter","2","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/preflight.ts:305:12","preflightGeneration/callback:rooms.reduce","4","2","src/model/generation/preflight/rooms.ts:119:12","buildRoomCandidates/callback:rooms.reduce","4","2","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/preflight.ts:328:29","preflightGeneration/findRoom","1","","src/model/generation/preflight/constraints.ts:14:29","checkAdjacency/findRoom","1","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/preflight.ts:329:22","preflightGeneration/findRoom/callback:rooms.find","2","1","src/model/generation/preflight/constraints.ts:15:22","checkAdjacency/findRoom/callback:rooms.find","2","1","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/preflight.ts:334:25","preflightGeneration/callback:rules.find","1","","src/model/generation/preflight/constraints.ts:20:25","checkAdjacency/callback:rules.find","1","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/preflight.ts:337:41","preflightGeneration/callback:snapshot.roomThemes.some","1","","src/model/generation/preflight/constraints.ts:23:41","checkAdjacency/callback:snapshot.roomThemes.some","1","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/preflight.ts:351:13","preflightGeneration/callback:adjacency.some","2","1","src/model/generation/preflight/constraints.ts:37:13","checkAdjacency/callback:adjacency.some","2","1","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/preflight.ts:377:39","preflightGeneration/callback:rules.filter","1","","src/model/generation/preflight/constraints.ts:63:39","checkAdjacency/callback:rules.filter","1","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/preflight.ts:381:15","preflightGeneration/callback:adjacency
+        .filter","2","1","src/model/generation/preflight/constraints.ts:67:15","checkAdjacency/callback:adjacency
+        .filter","2","1","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/preflight.ts:397:36","preflightGeneration/callback:Object.values(tw).map","1","","src/model/generation/preflight/constraints.ts:91:36","checkTopology/callback:Object.values(tw).map","1","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/preflight.ts:434:11","preflightGeneration/callback:possibleCounts.some","1","","src/model/generation/preflight/constraints.ts:128:11","checkTopology/callback:possibleCounts.some","1","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/preflight.ts:459:26","preflightGeneration/callback:rooms.map","1","","src/model/generation/preflight/constraints.ts:161:24","checkRoomArea/callback:rooms.map","1","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/preflight.ts:460:40","preflightGeneration/callback:rooms.map/callback:r.pieces.map","1","","src/model/generation/preflight/constraints.ts:162:38","checkRoomArea/callback:rooms.map/callback:r.pieces.map","1","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/preflight.ts:480:36","preflightGeneration/callback:selection.warnings.forEach","1","","src/model/generation/preflight/population.ts:21:36","buildFactionCandidates/callback:selection.warnings.forEach","1","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/preflight.ts:484:25","preflightGeneration/callback:selection.candidates
+      .map","3","2","src/model/generation/preflight/population.ts:25:25","buildFactionCandidates/callback:selection.candidates
+      .map","3","2","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/preflight.ts:500:43","preflightGeneration/callback:selection.candidates
+      .map/callback:resolution.roomThemes.some","1","","src/model/generation/preflight/population.ts:41:43","buildFactionCandidates/callback:selection.candidates
+      .map/callback:resolution.roomThemes.some","1","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/preflight.ts:501:28","preflightGeneration/callback:selection.candidates
+      .map/callback:resolution.roomThemes.some/callback:rooms.some","2","1","src/model/generation/preflight/population.ts:42:28","buildFactionCandidates/callback:selection.candidates
+      .map/callback:resolution.roomThemes.some/callback:rooms.some","2","1","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/preflight.ts:539:36","preflightGeneration/callback:selection.warnings.forEach","1","","src/model/generation/preflight/population.ts:88:36","buildEncounterCandidates/callback:selection.warnings.forEach","1","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/preflight.ts:558:13","preflightGeneration/callback:staticResolution.entries.some","2","1","src/model/generation/preflight/population.ts:107:13","buildEncounterCandidates/callback:staticResolution.entries.some","2","1","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/preflight.ts:599:29","preflightGeneration/callback:diagnostics.some","1","","src/model/generation/preflight.ts:29:29","preflightGeneration/callback:diagnostics.some","1","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"Moved","src/model/generation/preflight.ts:607:27","preflightGeneration/callback:diagnostics.sort","3","","src/model/generation/preflight.ts:37:27","preflightGeneration/callback:diagnostics.sort","3","","unique normalized parameter/body AST match; assertion/formatting/type-only differences ignored"
+"SplitOrReplaced","src/model/generation/encounters/validation.ts:28:28","normalizeEncounterEntityOrder/callback:p.encounters.sort","1","","","","","","source body partitioned or normalized mapping ambiguous; see responsibility lineage"
+"SplitOrReplaced","src/model/generation/encounters/validation.ts:29:26","normalizeEncounterEntityOrder/callback:p.entities.sort","1","","","","","","source body partitioned or normalized mapping ambiguous; see responsibility lineage"
+"SplitOrReplaced","src/model/generation/encounters/validation.ts:106:53","validateEncounterEntitiesUsingModel/callback:p.encounters.map","1","","","","","","source body partitioned or normalized mapping ambiguous; see responsibility lineage"
+"SplitOrReplaced","src/model/generation/encounters/validation.ts:107:45","validateEncounterEntitiesUsingModel/callback:p.entities.map","1","","","","","","source body partitioned or normalized mapping ambiguous; see responsibility lineage"
+"SplitOrReplaced","src/model/generation/preflight.ts:167:49","preflightGeneration/callback:snapshot.roomThemes.some","1","","","","","","source body partitioned or normalized mapping ambiguous; see responsibility lineage"
+"SplitOrReplaced","src/model/generation/preflight.ts:168:48","preflightGeneration/callback:selection.candidates.some","1","","","","","","source body partitioned or normalized mapping ambiguous; see responsibility lineage"
+"SplitOrReplaced","src/model/generation/preflight.ts:178:65","preflightGeneration/materials","8","6","","","","","source body partitioned or normalized mapping ambiguous; see responsibility lineage"
+"SplitOrReplaced","src/model/generation/preflight.ts:203:32","preflightGeneration/materials/callback:CONTENT_KINDS.map","10","7","","","","","source body partitioned or normalized mapping ambiguous; see responsibility lineage"
+"SplitOrReplaced","src/model/generation/preflight.ts:227:41","preflightGeneration/materials/callback:CONTENT_KINDS.map/callback:values.filter","1","","","","","","source body partitioned or normalized mapping ambiguous; see responsibility lineage"
+"SplitOrReplaced","src/model/generation/preflight.ts:247:16","preflightGeneration/callback:s.roomComposition.adjacencyRules
+      .filter((r) => r.relation === ""required"")
+      .map","1","","","","","","source body partitioned or normalized mapping ambiguous; see responsibility lineage"
+"SplitOrReplaced","src/model/generation/preflight.ts:385:18","preflightGeneration/callback:adjacency
+        .filter(
+          (r) =>
+            r.relation === ""required"" &&
+            r.sourceRoomThemeId === rule.roomThemeId,
+        )
+        .map","1","","","","","","source body partitioned or normalized mapping ambiguous; see responsibility lineage"
+"SplitOrReplaced","src/model/generation/preflight.ts:521:19","preflightGeneration/callback:selection.candidates
+      .map((definition) => {
+        const resolution = resolveFaction(
+          definition,
+          snapshot.contents,
+          snapshot.roomThemes,
+          theme,
+        );
+        for (const message of resolution.warnings)
+          report(
+            ""FACTION_MATERIAL_WARNING"",
+            `${definition.name}: ${message}`,
+            ""warning"",
+            ""INVALID"",
+            { factionId: definition.id },
+          );
+        if (
+          !resolution.roomThemes.some((t) =>
+            rooms.some((r) => r.kind === ""themed"" && r.theme.id === t.id),
+          )
+        )
+          report(
+            ""FACTION_ROOM_THEME_UNAVAILABLE"",
+            `${definition.name}: 利用可能な推奨Room Themeがありません。`,
+            ""warning"",
+            ""NOT_EVALUATED"",
+            { factionId: definition.id },
+          );
+        return {
+          definition,
+          weight: weightFor(
+            definition.id,
+            s.factions.factionWeights,
+            s.factions.defaultFactionWeight,
+          ),
+          resolution,
+        };
+      })
+      .filter","1","","","","","","source body partitioned or normalized mapping ambiguous; see responsibility lineage"
+"SplitOrReplaced","src/model/generation/preflight.ts:580:40","preflightGeneration/callback:encounters.filter","1","","","","","","source body partitioned or normalized mapping ambiguous; see responsibility lineage"
+"Extracted","","","","","src/model/generation/encounters/validation.ts:21:28","normalizeEncounterEntityOrder/callback:p.encounters.sort","1","","existing responsibility extracted from original family; no new acceptance rule established by syntax change"
+"Extracted","","","","","src/model/generation/encounters/validation.ts:22:26","normalizeEncounterEntityOrder/callback:p.entities.sort","1","","existing responsibility extracted from original family; no new acceptance rule established by syntax change"
+"Extracted","","","","","src/model/generation/encounters/validation/coverage.ts:9:8","checkEntryCoverage","26","26","existing responsibility extracted from original family; no new acceptance rule established by syntax change"
+"Extracted","","","","","src/model/generation/encounters/validation/decisions.ts:12:1","checkEncounterDraw","24","7","existing responsibility extracted from original family; no new acceptance rule established by syntax change"
+"Extracted","","","","","src/model/generation/encounters/validation/decisions.ts:51:1","checkOptionalDraw","24","7","existing responsibility extracted from original family; no new acceptance rule established by syntax change"
+"Extracted","","","","","src/model/generation/encounters/validation/decisions.ts:95:8","checkRoomDecisions","6","9","existing responsibility extracted from original family; no new acceptance rule established by syntax change"
+"Extracted","","","","","src/model/generation/encounters/validation/encounters.ts:9:8","checkEncounters","23","12","existing responsibility extracted from original family; no new acceptance rule established by syntax change"
+"Extracted","","","","","src/model/generation/encounters/validation/entities.ts:10:8","checkEntities","17","13","existing responsibility extracted from original family; no new acceptance rule established by syntax change"
+"Extracted","","","","","src/model/generation/encounters/validation/envelope.ts:9:8","checkPlanEnvelope","15","7","existing responsibility extracted from original family; no new acceptance rule established by syntax change"
+"Extracted","","","","","src/model/generation/encounters/validation/envelope.ts:41:51","checkPlanEnvelope/callback:p.encounters.map","1","","existing responsibility extracted from original family; no new acceptance rule established by syntax change"
+"Extracted","","","","","src/model/generation/encounters/validation/envelope.ts:42:43","checkPlanEnvelope/callback:p.entities.map","1","","existing responsibility extracted from original family; no new acceptance rule established by syntax change"
+"Extracted","","","","","src/model/generation/encounters/validation/origins.ts:9:8","checkRequiredOrigin","8","1","existing responsibility extracted from original family; no new acceptance rule established by syntax change"
+"Extracted","","","","","src/model/generation/encounters/validation/origins.ts:43:8","checkEncounterOrigin","22","5","existing responsibility extracted from original family; no new acceptance rule established by syntax change"
+"Extracted","","","","","src/model/generation/encounters/validation/origins.ts:96:8","checkOptionalOrigin","22","2","existing responsibility extracted from original family; no new acceptance rule established by syntax change"
+"Extracted","","","","","src/model/generation/preflight/constraints.ts:6:1","checkAdjacency","19","29","existing responsibility extracted from original family; no new acceptance rule established by syntax change"
+"Extracted","","","","","src/model/generation/preflight/constraints.ts:71:18","checkAdjacency/callback:adjacency
+        .filter(
+          (r) =>
+            r.relation === ""required"" &&
+            r.sourceRoomThemeId === rule.roomThemeId,
+        )
+        .map","1","","existing responsibility extracted from original family; no new acceptance rule established by syntax change"
+"Extracted","","","","","src/model/generation/preflight/constraints.ts:81:1","checkTopology","16","12","existing responsibility extracted from original family; no new acceptance rule established by syntax change"
+"Extracted","","","","","src/model/generation/preflight/constraints.ts:152:1","checkRoomArea","4","2","existing responsibility extracted from original family; no new acceptance rule established by syntax change"
+"Extracted","","","","","src/model/generation/preflight/constraints.ts:179:8","checkPreflightConstraints","1","","existing responsibility extracted from original family; no new acceptance rule established by syntax change"
+"Extracted","","","","","src/model/generation/preflight/diagnostics.ts:5:8","createPreflightReporter","1","","existing responsibility extracted from original family; no new acceptance rule established by syntax change"
+"Extracted","","","","","src/model/generation/preflight/materials.ts:10:8","resolveRoomMaterials","18","17","existing responsibility extracted from original family; no new acceptance rule established by syntax change"
+"Extracted","","","","","src/model/generation/preflight/materials.ts:69:38","resolveRoomMaterials/callback:values.filter","1","","existing responsibility extracted from original family; no new acceptance rule established by syntax change"
+"Extracted","","","","","src/model/generation/preflight/population.ts:9:8","buildFactionCandidates","7","11","existing responsibility extracted from original family; no new acceptance rule established by syntax change"
+"Extracted","","","","","src/model/generation/preflight/population.ts:62:19","buildFactionCandidates/callback:selection.candidates
+      .map((definition) => {
+        const resolution = resolveFaction(
+          definition,
+          snapshot.contents,
+          snapshot.roomThemes,
+          theme,
+        );
+        for (const message of resolution.warnings)
+          report(
+            ""FACTION_MATERIAL_WARNING"",
+            `${definition.name}: ${message}`,
+            ""warning"",
+            ""INVALID"",
+            { factionId: definition.id },
+          );
+        if (
+          !resolution.roomThemes.some((t) =>
+            rooms.some((r) => r.kind === ""themed"" && r.theme.id === t.id),
+          )
+        )
+          report(
+            ""FACTION_ROOM_THEME_UNAVAILABLE"",
+            `${definition.name}: 利用可能な推奨Room Themeがありません。`,
+            ""warning"",
+            ""NOT_EVALUATED"",
+            { factionId: definition.id },
+          );
+        return {
+          definition,
+          weight: weightFor(
+            definition.id,
+            s.factions.factionWeights,
+            s.factions.defaultFactionWeight,
+          ),
+          resolution,
+        };
+      })
+      .filter","1","","existing responsibility extracted from original family; no new acceptance rule established by syntax change"
+"Extracted","","","","","src/model/generation/preflight/population.ts:77:8","buildEncounterCandidates","13","21","existing responsibility extracted from original family; no new acceptance rule established by syntax change"
+"Extracted","","","","","src/model/generation/preflight/population.ts:129:40","buildEncounterCandidates/callback:encounters.filter","1","","existing responsibility extracted from original family; no new acceptance rule established by syntax change"
+"Extracted","","","","","src/model/generation/preflight/rooms.ts:8:8","buildRoomCandidates","37","49","existing responsibility extracted from original family; no new acceptance rule established by syntax change"
+"Extracted","","","","","src/model/generation/preflight/rooms.ts:44:49","buildRoomCandidates/callback:snapshot.roomThemes.some","1","","existing responsibility extracted from original family; no new acceptance rule established by syntax change"
+"Extracted","","","","","src/model/generation/preflight/rooms.ts:45:48","buildRoomCandidates/callback:selection.candidates.some","1","","existing responsibility extracted from original family; no new acceptance rule established by syntax change"
+"Extracted","","","","","src/model/generation/preflight/rooms.ts:55:40","buildRoomCandidates/materials","1","","existing responsibility extracted from original family; no new acceptance rule established by syntax change"
+"Extracted","","","","","src/model/generation/preflight/rooms.ts:61:16","buildRoomCandidates/callback:s.roomComposition.adjacencyRules
+      .filter((r) => r.relation === ""required"")
+      .map","1","","existing responsibility extracted from original family; no new acceptance rule established by syntax change"
+"Extracted","","","","","src/model/generation/preflight/selection.ts:12:8","checkWeightReferences","1","","existing responsibility extracted from original family; no new acceptance rule established by syntax change"
