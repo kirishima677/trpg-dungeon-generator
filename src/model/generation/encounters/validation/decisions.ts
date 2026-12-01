@@ -12,7 +12,7 @@ type OptionalSettings = EncounterModel['context']['settings']['contents']['optio
 function checkEncounterDraw(
   d: EncounterRoomDecision | undefined,
   roomKey: string,
-  roomCounts: Map<string, number>,
+  roomCounts: ReadonlyMap<string, number>,
   config: EncounterSettings,
 ): void {
   if (
@@ -52,7 +52,7 @@ function checkOptionalDraw(
   od: OptionalContentDecision | undefined,
   roomKey: string,
   kind: ContentKind,
-  optionalCounts: Map<string, number>,
+  optionalCounts: ReadonlyMap<string, number>,
   rule: OptionalSettings,
   enabled: boolean,
 ): void {

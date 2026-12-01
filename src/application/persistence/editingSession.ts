@@ -3,13 +3,13 @@ import { DungeonPersistenceError } from '../../repository/dungeonPersistence';
 export type SaveStatus = 'clean' | 'dirty' | 'saving' | 'failed' | 'conflict' | 'deleted';
 export interface SavedDraft<T> { draft: T; revision: string }
 export interface EditingSnapshot<T> {
-  draft: T;
-  revision: string | null;
-  status: SaveStatus;
-  dirty: boolean;
-  externalChange: boolean;
-  error: Error | null;
-  epoch: number;
+  readonly draft: T;
+  readonly revision: string | null;
+  readonly status: SaveStatus;
+  readonly dirty: boolean;
+  readonly externalChange: boolean;
+  readonly error: Error | null;
+  readonly epoch: number;
 }
 
 /** Single-flight saves. An edit or a new session can invalidate an async completion. */
