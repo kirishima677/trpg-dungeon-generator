@@ -1,0 +1,547 @@
+{
+  "buildRef": "273b1c3d90f4dcf4483e9d6ccf2484ffefdd6125",
+  "browser": "159.0.8154.6",
+  "node": "v26.13.1",
+  "platform": "darwin 25.6.0 arm64",
+  "cpu": "Apple M4 Max",
+  "ramBytes": 68719476736,
+  "conditions": {
+    "viewport": [
+      1500,
+      1000
+    ],
+    "headless": true,
+    "seed": "generation-ui-0",
+    "warmupGenerationRuns": 2,
+    "iterations": 10,
+    "gc": "Chromium CDP collectGarbage after each idle UI operation"
+  },
+  "initial": {
+    "beforeGC": 5516188,
+    "afterGC": 4246336,
+    "worker": {
+      "created": 0,
+      "terminated": 0,
+      "live": 0,
+      "progress": 0,
+      "listeners": 0,
+      "longTasks": []
+    }
+  },
+  "warm": {
+    "beforeGC": 35130100,
+    "afterGC": 7998920,
+    "worker": {
+      "created": 2,
+      "terminated": 2,
+      "live": 0,
+      "progress": 40,
+      "listeners": 0,
+      "longTasks": [
+        61
+      ]
+    }
+  },
+  "generations": [
+    {
+      "elapsed": 210.351042,
+      "timings": "起動\n15.5 ms\nRecipe検証\n2.0 ms\nContext構築\n2.2 ms\n統合生成\n116.3 ms\nDocument組み立て検証\n6.2 ms\n受信後の再検証\n32.0 ms\n転送と応答待ち\n6.1 ms\n全体\n180.5 ms",
+      "beforeGC": 18902248,
+      "afterGC": 9297892,
+      "worker": {
+        "created": 3,
+        "terminated": 3,
+        "live": 0,
+        "progress": 60,
+        "listeners": 0,
+        "longTasks": [
+          61
+        ]
+      }
+    },
+    {
+      "elapsed": 221.6528330000001,
+      "timings": "起動\n16.3 ms\nRecipe検証\n1.9 ms\nContext構築\n2.0 ms\n統合生成\n123.0 ms\nDocument組み立て検証\n5.4 ms\n受信後の再検証\n32.3 ms\n転送と応答待ち\n6.5 ms\n全体\n187.6 ms",
+      "beforeGC": 18675048,
+      "afterGC": 9545112,
+      "worker": {
+        "created": 4,
+        "terminated": 4,
+        "live": 0,
+        "progress": 80,
+        "listeners": 0,
+        "longTasks": [
+          61
+        ]
+      }
+    },
+    {
+      "elapsed": 200.22404199999983,
+      "timings": "起動\n17.0 ms\nRecipe検証\n2.0 ms\nContext構築\n2.2 ms\n統合生成\n116.8 ms\nDocument組み立て検証\n6.0 ms\n受信後の再検証\n32.9 ms\n転送と応答待ち\n6.0 ms\n全体\n183.0 ms",
+      "beforeGC": 18731828,
+      "afterGC": 9648376,
+      "worker": {
+        "created": 5,
+        "terminated": 5,
+        "live": 0,
+        "progress": 100,
+        "listeners": 0,
+        "longTasks": [
+          61
+        ]
+      }
+    },
+    {
+      "elapsed": 201.92275000000018,
+      "timings": "起動\n16.7 ms\nRecipe検証\n2.0 ms\nContext構築\n2.0 ms\n統合生成\n116.9 ms\nDocument組み立て検証\n5.9 ms\n受信後の再検証\n31.3 ms\n転送と応答待ち\n6.1 ms\n全体\n181.2 ms",
+      "beforeGC": 18798516,
+      "afterGC": 9713420,
+      "worker": {
+        "created": 6,
+        "terminated": 6,
+        "live": 0,
+        "progress": 120,
+        "listeners": 0,
+        "longTasks": [
+          61
+        ]
+      }
+    },
+    {
+      "elapsed": 204.16079200000013,
+      "timings": "起動\n16.1 ms\nRecipe検証\n2.0 ms\nContext構築\n2.3 ms\n統合生成\n116.3 ms\nDocument組み立て検証\n5.6 ms\n受信後の再検証\n31.3 ms\n転送と応答待ち\n5.7 ms\n全体\n179.4 ms",
+      "beforeGC": 18856940,
+      "afterGC": 9794652,
+      "worker": {
+        "created": 7,
+        "terminated": 7,
+        "live": 0,
+        "progress": 140,
+        "listeners": 0,
+        "longTasks": [
+          61
+        ]
+      }
+    },
+    {
+      "elapsed": 206.23358299999973,
+      "timings": "起動\n16.3 ms\nRecipe検証\n1.9 ms\nContext構築\n2.1 ms\n統合生成\n116.5 ms\nDocument組み立て検証\n6.2 ms\n受信後の再検証\n31.3 ms\n転送と応答待ち\n5.9 ms\n全体\n180.5 ms",
+      "beforeGC": 19032576,
+      "afterGC": 9857612,
+      "worker": {
+        "created": 8,
+        "terminated": 8,
+        "live": 0,
+        "progress": 160,
+        "listeners": 0,
+        "longTasks": [
+          61
+        ]
+      }
+    },
+    {
+      "elapsed": 204.67608299999984,
+      "timings": "起動\n16.3 ms\nRecipe検証\n2.0 ms\nContext構築\n2.3 ms\n統合生成\n116.0 ms\nDocument組み立て検証\n5.6 ms\n受信後の再検証\n31.5 ms\n転送と応答待ち\n5.8 ms\n全体\n179.6 ms",
+      "beforeGC": 19382804,
+      "afterGC": 10092244,
+      "worker": {
+        "created": 9,
+        "terminated": 9,
+        "live": 0,
+        "progress": 180,
+        "listeners": 0,
+        "longTasks": [
+          61
+        ]
+      }
+    },
+    {
+      "elapsed": 208.49533400000018,
+      "timings": "起動\n16.7 ms\nRecipe検証\n2.0 ms\nContext構築\n2.2 ms\n統合生成\n118.0 ms\nDocument組み立て検証\n6.0 ms\n受信後の再検証\n32.1 ms\n転送と応答待ち\n6.1 ms\n全体\n183.3 ms",
+      "beforeGC": 19234800,
+      "afterGC": 10141824,
+      "worker": {
+        "created": 10,
+        "terminated": 10,
+        "live": 0,
+        "progress": 200,
+        "listeners": 0,
+        "longTasks": [
+          61
+        ]
+      }
+    },
+    {
+      "elapsed": 202.41079100000024,
+      "timings": "起動\n16.3 ms\nRecipe検証\n2.0 ms\nContext構築\n2.2 ms\n統合生成\n116.8 ms\nDocument組み立て検証\n5.7 ms\n受信後の再検証\n31.4 ms\n転送と応答待ち\n5.8 ms\n全体\n180.4 ms",
+      "beforeGC": 20047048,
+      "afterGC": 10190108,
+      "worker": {
+        "created": 11,
+        "terminated": 11,
+        "live": 0,
+        "progress": 220,
+        "listeners": 0,
+        "longTasks": [
+          61
+        ]
+      }
+    },
+    {
+      "elapsed": 204.36495800000012,
+      "timings": "起動\n16.6 ms\nRecipe検証\n2.0 ms\nContext構築\n2.2 ms\n統合生成\n115.4 ms\nDocument組み立て検証\n5.8 ms\n受信後の再検証\n31.0 ms\n転送と応答待ち\n6.0 ms\n全体\n179.1 ms",
+      "beforeGC": 19919684,
+      "afterGC": 10227500,
+      "worker": {
+        "created": 12,
+        "terminated": 12,
+        "live": 0,
+        "progress": 240,
+        "listeners": 0,
+        "longTasks": [
+          61
+        ]
+      }
+    }
+  ],
+  "cancellation": [
+    {
+      "elapsed": 28.100416999999652,
+      "beforeGC": 12381612,
+      "afterGC": 9916828,
+      "worker": {
+        "created": 13,
+        "terminated": 13,
+        "live": 0,
+        "progress": 241,
+        "listeners": 0,
+        "longTasks": [
+          61
+        ]
+      }
+    },
+    {
+      "elapsed": 25.182374999999865,
+      "beforeGC": 11556676,
+      "afterGC": 9928476,
+      "worker": {
+        "created": 14,
+        "terminated": 14,
+        "live": 0,
+        "progress": 242,
+        "listeners": 0,
+        "longTasks": [
+          61
+        ]
+      }
+    },
+    {
+      "elapsed": 27.196458000000348,
+      "beforeGC": 11739744,
+      "afterGC": 9952676,
+      "worker": {
+        "created": 15,
+        "terminated": 15,
+        "live": 0,
+        "progress": 243,
+        "listeners": 0,
+        "longTasks": [
+          61
+        ]
+      }
+    },
+    {
+      "elapsed": 25.708166000000347,
+      "beforeGC": 11789692,
+      "afterGC": 9962392,
+      "worker": {
+        "created": 16,
+        "terminated": 16,
+        "live": 0,
+        "progress": 244,
+        "listeners": 0,
+        "longTasks": [
+          61
+        ]
+      }
+    },
+    {
+      "elapsed": 26.98566699999992,
+      "beforeGC": 11796968,
+      "afterGC": 9993872,
+      "worker": {
+        "created": 17,
+        "terminated": 17,
+        "live": 0,
+        "progress": 245,
+        "listeners": 0,
+        "longTasks": [
+          61
+        ]
+      }
+    },
+    {
+      "elapsed": 27.587500000000546,
+      "beforeGC": 11608368,
+      "afterGC": 10010976,
+      "worker": {
+        "created": 18,
+        "terminated": 18,
+        "live": 0,
+        "progress": 246,
+        "listeners": 0,
+        "longTasks": [
+          61
+        ]
+      }
+    },
+    {
+      "elapsed": 26.674833999999464,
+      "beforeGC": 11602208,
+      "afterGC": 10032860,
+      "worker": {
+        "created": 19,
+        "terminated": 19,
+        "live": 0,
+        "progress": 247,
+        "listeners": 0,
+        "longTasks": [
+          61
+        ]
+      }
+    },
+    {
+      "elapsed": 27.634541000000354,
+      "beforeGC": 11653472,
+      "afterGC": 10047184,
+      "worker": {
+        "created": 20,
+        "terminated": 20,
+        "live": 0,
+        "progress": 248,
+        "listeners": 0,
+        "longTasks": [
+          61
+        ]
+      }
+    },
+    {
+      "elapsed": 47.477083000000675,
+      "beforeGC": 12191304,
+      "afterGC": 10069004,
+      "worker": {
+        "created": 21,
+        "terminated": 21,
+        "live": 0,
+        "progress": 251,
+        "listeners": 0,
+        "longTasks": [
+          61
+        ]
+      }
+    },
+    {
+      "elapsed": 44.830541999999696,
+      "beforeGC": 12231164,
+      "afterGC": 10072412,
+      "worker": {
+        "created": 22,
+        "terminated": 22,
+        "live": 0,
+        "progress": 254,
+        "listeners": 0,
+        "longTasks": [
+          61
+        ]
+      }
+    }
+  ],
+  "editors": [
+    {
+      "saveMs": 66.85616699999991,
+      "editHeap": 13916228,
+      "beforeGC": 21513324,
+      "afterGC": 16251756,
+      "worker": {
+        "created": 23,
+        "terminated": 23,
+        "live": 0,
+        "progress": 274,
+        "listeners": 0,
+        "longTasks": [
+          61
+        ]
+      }
+    },
+    {
+      "saveMs": 53.02624999999898,
+      "editHeap": 23726364,
+      "beforeGC": 31463132,
+      "afterGC": 16295532,
+      "worker": {
+        "created": 24,
+        "terminated": 24,
+        "live": 0,
+        "progress": 294,
+        "listeners": 0,
+        "longTasks": [
+          61
+        ]
+      }
+    },
+    {
+      "saveMs": 64.6497500000005,
+      "editHeap": 23799196,
+      "beforeGC": 31554536,
+      "afterGC": 16392604,
+      "worker": {
+        "created": 25,
+        "terminated": 25,
+        "live": 0,
+        "progress": 314,
+        "listeners": 0,
+        "longTasks": [
+          61
+        ]
+      }
+    },
+    {
+      "saveMs": 60.42262499999924,
+      "editHeap": 23858640,
+      "beforeGC": 31573984,
+      "afterGC": 16437568,
+      "worker": {
+        "created": 26,
+        "terminated": 26,
+        "live": 0,
+        "progress": 334,
+        "listeners": 0,
+        "longTasks": [
+          61
+        ]
+      }
+    },
+    {
+      "saveMs": 66.31979200000205,
+      "editHeap": 23954800,
+      "beforeGC": 31713972,
+      "afterGC": 16488556,
+      "worker": {
+        "created": 27,
+        "terminated": 27,
+        "live": 0,
+        "progress": 354,
+        "listeners": 0,
+        "longTasks": [
+          61
+        ]
+      }
+    },
+    {
+      "saveMs": 67.60304200000246,
+      "editHeap": 23976100,
+      "beforeGC": 31699632,
+      "afterGC": 16561236,
+      "worker": {
+        "created": 28,
+        "terminated": 28,
+        "live": 0,
+        "progress": 374,
+        "listeners": 0,
+        "longTasks": [
+          61
+        ]
+      }
+    },
+    {
+      "saveMs": 64.79099999999744,
+      "editHeap": 23979336,
+      "beforeGC": 31681792,
+      "afterGC": 16600736,
+      "worker": {
+        "created": 29,
+        "terminated": 29,
+        "live": 0,
+        "progress": 394,
+        "listeners": 0,
+        "longTasks": [
+          61
+        ]
+      }
+    },
+    {
+      "saveMs": 53.248083999998926,
+      "editHeap": 24048608,
+      "beforeGC": 31796624,
+      "afterGC": 16620116,
+      "worker": {
+        "created": 30,
+        "terminated": 30,
+        "live": 0,
+        "progress": 414,
+        "listeners": 0,
+        "longTasks": [
+          61
+        ]
+      }
+    },
+    {
+      "saveMs": 60.903416000001016,
+      "editHeap": 24042808,
+      "beforeGC": 31829320,
+      "afterGC": 16652824,
+      "worker": {
+        "created": 31,
+        "terminated": 31,
+        "live": 0,
+        "progress": 434,
+        "listeners": 0,
+        "longTasks": [
+          61
+        ]
+      }
+    },
+    {
+      "saveMs": 52.674583999996685,
+      "editHeap": 24064552,
+      "beforeGC": 31785340,
+      "afterGC": 16664640,
+      "worker": {
+        "created": 32,
+        "terminated": 32,
+        "live": 0,
+        "progress": 454,
+        "listeners": 0,
+        "longTasks": [
+          61
+        ]
+      }
+    }
+  ],
+  "cleanup": {
+    "beforeGC": 16681100,
+    "afterGC": 16664640,
+    "worker": {
+      "created": 32,
+      "terminated": 32,
+      "live": 0,
+      "progress": 454,
+      "listeners": 0,
+      "longTasks": [
+        61
+      ]
+    }
+  },
+  "navigation": {
+    "beforeGC": 20153736,
+    "afterGC": 3372248,
+    "worker": {
+      "created": 0,
+      "terminated": 0,
+      "live": 0,
+      "progress": 0,
+      "listeners": 0,
+      "longTasks": []
+    }
+  }
+}

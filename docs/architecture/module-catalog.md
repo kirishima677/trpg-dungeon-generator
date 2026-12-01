@@ -497,3 +497,5 @@ Phase 3.5-02で追加した`scripts/quality`はTool実行・正規化・比較�
 | Quality complexityMetrics / Skill | 既存Tool結果のscope集計、Adjustedと境界比較。意味的Lineageは自動化しない | quality:test / 初期Skillの適用・再現 |
 
 [Use Caseと状態所有権](application-persistence.md#phase-35-05のuse-caseと境界)、[ADR-0021](../adr/0021-readonly-state-ownership.md)を入口とし、上の旧監査数量を現行値へ上書きしない。
+
+Phase 3.5-06の生成画面は、[GenerationJobControls](../../src/components/generation/workspace/GenerationJobControls.tsx)がRecipeと生成操作、内部GenerationProgressがWork表示、GenerationWorkspaceが候補と保存を担当します。同名popupの再利用とclosed掃除は[editorWindows](../../src/editor/editorWindows.ts)です。[購読・状態・リソース台帳](react-state-worker.md)を参照してください。

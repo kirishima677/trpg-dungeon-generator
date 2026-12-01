@@ -1,0 +1,142 @@
+{
+  "preview-performance.json": {
+    "before": [
+      {
+        "roomCount": 1,
+        "renderMs": 6.199999809265137,
+        "rooms": 1,
+        "zoomMs": 32,
+        "selectionMs": 6,
+        "layerMs": 26,
+        "panMs": 30,
+        "fixture": "validated fixed line layout; upstream search excluded"
+      },
+      {
+        "roomCount": 10,
+        "renderMs": 5,
+        "rooms": 10,
+        "zoomMs": 35,
+        "selectionMs": 3,
+        "layerMs": 31,
+        "panMs": 31,
+        "fixture": "validated fixed line layout; upstream search excluded"
+      },
+      {
+        "roomCount": 40,
+        "renderMs": 9.59999942779541,
+        "rooms": 40,
+        "zoomMs": 31,
+        "selectionMs": 5,
+        "layerMs": 29,
+        "panMs": 30,
+        "fixture": "validated fixed line layout; upstream search excluded"
+      },
+      {
+        "roomCount": 100,
+        "renderMs": 19.800000190734863,
+        "rooms": 100,
+        "zoomMs": 38,
+        "selectionMs": 7,
+        "layerMs": 28,
+        "panMs": 29,
+        "fixture": "validated fixed line layout; upstream search excluded"
+      },
+      {
+        "roomCount": 200,
+        "renderMs": 44.60000038146973,
+        "rooms": 200,
+        "zoomMs": 25,
+        "selectionMs": 9,
+        "layerMs": 47,
+        "panMs": 40,
+        "fixture": "validated fixed line layout; upstream search excluded"
+      }
+    ],
+    "after": [
+      {
+        "roomCount": 1,
+        "renderMs": 20.59999942779541,
+        "rooms": 1,
+        "zoomMs": 30,
+        "selectionMs": 7,
+        "layerMs": 29,
+        "panMs": 26,
+        "fixture": "validated fixed line layout; upstream search excluded"
+      },
+      {
+        "roomCount": 10,
+        "renderMs": 5.40000057220459,
+        "rooms": 10,
+        "zoomMs": 32,
+        "selectionMs": 4,
+        "layerMs": 28,
+        "panMs": 30,
+        "fixture": "validated fixed line layout; upstream search excluded"
+      },
+      {
+        "roomCount": 40,
+        "renderMs": 10.40000057220459,
+        "rooms": 40,
+        "zoomMs": 27,
+        "selectionMs": 5,
+        "layerMs": 28,
+        "panMs": 30,
+        "fixture": "validated fixed line layout; upstream search excluded"
+      },
+      {
+        "roomCount": 100,
+        "renderMs": 19.800000190734863,
+        "rooms": 100,
+        "zoomMs": 27,
+        "selectionMs": 7,
+        "layerMs": 45,
+        "panMs": 29,
+        "fixture": "validated fixed line layout; upstream search excluded"
+      },
+      {
+        "roomCount": 200,
+        "renderMs": 43.59999942779541,
+        "rooms": 200,
+        "zoomMs": 35,
+        "selectionMs": 11,
+        "layerMs": 46,
+        "panMs": 40,
+        "fixture": "validated fixed line layout; upstream search excluded"
+      }
+    ]
+  },
+  "cancel-and-lifecycle.json": {
+    "before": {
+      "cancelMs": 39,
+      "audit": {
+        "created": 5,
+        "terminated": 5,
+        "live": 0,
+        "messages": 90,
+        "progress": 81
+      }
+    },
+    "after": {
+      "cancelMs": 41,
+      "audit": {
+        "created": 5,
+        "terminated": 5,
+        "live": 0,
+        "messages": 90,
+        "progress": 81
+      }
+    }
+  },
+  "worker-and-save-performance.json": {
+    "before": {
+      "workerTimes": "起動\n15.1 ms\nRecipe検証\n1.9 ms\nContext構築\n2.0 ms\n統合生成\n120.2 ms\nDocument組み立て検証\n6.2 ms\n受信後の再検証\n32.1 ms\n転送と応答待ち\n5.0 ms\n全体\n182.8 ms",
+      "saveMs": 61,
+      "navigationAndReloadMs": 1683
+    },
+    "after": {
+      "workerTimes": "起動\n13.6 ms\nRecipe検証\n1.9 ms\nContext構築\n2.0 ms\n統合生成\n119.7 ms\nDocument組み立て検証\n5.9 ms\n受信後の再検証\n32.5 ms\n転送と応答待ち\n5.2 ms\n全体\n181.1 ms",
+      "saveMs": 60,
+      "navigationAndReloadMs": 1685
+    }
+  }
+}

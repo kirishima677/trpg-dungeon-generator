@@ -42,3 +42,15 @@ AUDIT-008の未使用候補は評価したが、削除効果・旧案内/APIの�
 [実装・前後比較](application-refactor/results.md)と[ADR-0021](../../adr/0021-readonly-state-ownership.md)でF2の読取権限を局所改善した。完了Map/SetはReadonlyMap/ReadonlySet、producerのWriter bundleだけmutable、Session metadataはreadonly。正例と6つの負操作のコンパイルを検証した。phase順、Map値/generic draftの深い不変性、内部import統制は完全強制しておらず、F2はPartially Addressedで3.5-07へ残す。F1の拒否経路は今回変更せずOpenを維持する。
 
 AUDIT-001のCAS/DB v8/旧writer隔離/未保存編集保護は回帰対象として保持した。新たな確認済み製品不具合は今回見つかっていない。Library通知callbackがcommit後例外を伝える既存契約差は調査事項として記録し、一括仕様変更しない。Source Adjusted/Cognitiveは不変で、責務分離を条件数削減と呼ばない。新Tooling高CCと依存増加の説明を含め[判定B](application-refactor/merge-assessment.md)。品質/Golden Baseline変更なし。AUDIT-003/004/013/014は06、既存型59やF1/残るF2/設備候補は07で評価する。
+
+## Phase 3.5-06のReact・Zustand・Worker評価
+
+| Finding | 対応状態 | 証拠と追跡先 |
+|---|---|---|
+| AUDIT-003 | Addressed | 進捗の購読範囲と設定のcommitを改善。Runtime/静的比較を[結果](react-worker/results.md)へ記録 |
+| AUDIT-014 | Addressed for repeated opens | 同名focusを維持し、次回openでclosed登録を掃除。最後のclosed参照と他ブラウザの回収は未測定 |
+| AUDIT-004 | Evaluated / Open | 実7部屋候補のMain再検証・保存を反復。大規模候補復元・保持調査を3.5-08へ |
+| AUDIT-013 | Evaluated / Open | 転送容量の制約と拒否の境界を確認。実上限近傍の負荷計測を残し、拡張はPhase 4の契約判断 |
+| AUDIT-001、AUDIT-002-F1/F2 | Regression / Carry-forward | 保存、公開、Worker、Golden回帰。未到達拒否とphase型の残課題は3.5-07 |
+
+[ADR-0022](../../adr/0022-generation-ui-and-popup-lifecycle.md)と[リソース台帳](../../architecture/react-state-worker.md)を参照。過去の観測条件は原報告に残す。
