@@ -24,7 +24,7 @@
     "quality:baseline": "node scripts/quality/run.mjs baseline",
     "quality:compare": "node scripts/quality/run.mjs compare",
     "quality:verify-tools": "node scripts/quality/verify-tools.mjs",
-    "quality:test": "node --test scripts/quality/core.test.mjs",
+    "quality:test": "node --test scripts/quality/core.test.mjs scripts/quality/complexity.test.mjs",
     "analyze:all": "node scripts/quality/run.mjs all",
     "audit:full": "node scripts/quality/run.mjs full",
     "analyze:dependencies": "node scripts/quality/run.mjs dependencies",
