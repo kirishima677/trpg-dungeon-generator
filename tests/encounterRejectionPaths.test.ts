@@ -4,11 +4,17 @@ import { encounterLineFixture, generationEntry, generationRole } from "./fixture
 import { generateEncountersAndEntities, validateEncounterEntityPlan } from "../src/model/generation/encounters";
 import type { EncounterEntityPlan } from "../src/model/generation/encounters";
 
+function first<T>(rows: readonly T[]): T {
+  const value = rows[0];
+  assert.ok(value, "valid prefix fixture must have the required first row");
+  return value;
+}
+
 async function validPrefix(disabled: boolean, expectedSkip?: "unbound-role" | "no-candidate" | "capacity") {
   const x = await encounterLineFixture(1, input => {
     input.profileSnapshot.encounters.enabled = !disabled;
     input.profileSnapshot.contents.generateOptionalContents = false;
-    const template = input.encounters[0];
+    const template = first(input.encounters);
     const extra = generationEntry("extra", "npc", false);
     if (expectedSkip === "capacity") input.profileSnapshot.limits.maxTotalEntities = 1;
     if (expectedSkip === "no-candidate") {
@@ -55,25 +61,25 @@ type Rejection = {
 const drawCases: readonly Rejection[] = [
   {
     name: "encounter-record",
-    change: plan => { plan.encounterDecisions[0].generated = 1; },
+    change: plan => { first(plan.encounterDecisions).generated = 1; },
     message: "Encounter抽選記録・希望数・実現数が不正です。",
     work: 185,
   },
   {
     name: "encounter-chance",
-    change: plan => { plan.encounterDecisions[0].chanceSelected = true; },
+    change: plan => { first(plan.encounterDecisions).chanceSelected = true; },
     message: "Encounter発生確率・有効設定・希望数に矛盾があります。",
     work: 185,
   },
   {
     name: "optional-record",
-    change: plan => { plan.optionalDecisions[0].generated = 1; },
+    change: plan => { first(plan.optionalDecisions).generated = 1; },
     message: "Optional抽選記録が不正です。",
     work: 191,
   },
   {
     name: "optional-chance",
-    change: plan => { plan.optionalDecisions[0].chanceSelected = true; },
+    change: plan => { first(plan.optionalDecisions).chanceSelected = true; },
     message: "Optionalの発生確率・設定・希望数に矛盾があります。",
     work: 191,
   },
