@@ -67,19 +67,17 @@ function check(p: EncounterEntityPlan) {
   for (const e of p.entities) {
     assert.ok(Number.isSafeInteger(e.quantity) && e.quantity > 0);
     total += e.quantity;
-    if (e.origin.kind === "encounter-entry") {
-      const encounter = p.encounters.find(
-        (c) => c.key === e.origin.encounterKey,
-      )!;
+    const origin = e.origin;
+    if (origin.kind === "encounter-entry") {
+      const encounter = p.encounters.find(row => row.key === origin.encounterKey);
       assert.ok(encounter);
       assert.ok(encounter.entityKeys.includes(e.key));
       assert.equal(e.roomKey, encounter.roomKey);
-      if (e.origin.roleId)
-        assert.equal(
-          e.factionKey,
-          encounter.roleBindings.find((b) => b.roleId === e.origin.roleId)!
-            .factionKey,
-        );
+      if (origin.roleId) {
+        const binding = encounter.roleBindings.find(row => row.roleId === origin.roleId);
+        assert.ok(binding);
+        assert.equal(e.factionKey, binding.factionKey);
+      }
     }
   }
   assert.equal(p.statistics.totalQuantity, total);

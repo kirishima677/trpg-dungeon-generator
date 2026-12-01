@@ -33,7 +33,6 @@ const horizontal: ConnectionGeometry = {
 function generate(points: ConnectionRoute['points'], geometry = horizontal): CorridorCell[] {
   const result = generateCorridorCells({ points }, geometry, emptyGrid);
   assert.equal(result.status, 'success');
-  if (result.status !== 'success') throw new Error(result.status);
   return result.cells;
 }
 

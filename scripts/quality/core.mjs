@@ -4,6 +4,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve, relative, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import ts from 'typescript';
+import { checkedBaseline, requiredResultFailures } from './artifactContracts.ts';
 
 export const root = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 export const cache = resolve(
@@ -157,14 +158,18 @@ export function execute(id, command, args = [], options = {}) {
     raw: [`raw/${id}.stdout`, `raw/${id}.stderr`],
   };
 }
+/** @param {{error?: string|null, signal?: string|null, exitCode: number|null}} r */
 export function statusOf(r, accepted = [0]) {
   if (r.error?.includes('ENOENT')) return 'unavailable';
-  if (r.error?.includes('ETIMEDOUT') || r.signal === 'SIGTERM')
+  if (r.error?.includes('ETIMEDOUT'))
     return 'timeout';
   if (r.error || r.signal || !accepted.includes(r.exitCode))
     return 'execution-error';
   return 'success';
 }
+/** @param {ReturnType<typeof execute>} r
+ * @param {{findings?: import('./artifactContracts.ts').FindingIdentity[], metrics?: Record<string, unknown>,
+ *   status?: string, mode?: string, version?: string|null, limitations?: string[]}} options */
 export function result(
   r,
   {
@@ -319,7 +324,10 @@ export function finding({
     ...extra,
   };
 }
+/** @param {readonly import('./artifactContracts.ts').FindingIdentity[]} current
+ * @param {readonly import('./artifactContracts.ts').FindingIdentity[]} before */
 export function compareFindings(current, before) {
+  /** @type {Map<string, import('./artifactContracts.ts').FindingIdentity[]>} */
   const buckets = new Map();
   for (const f of before)
     buckets.set(f.fingerprint, [...(buckets.get(f.fingerprint) ?? []), f]);
@@ -339,21 +347,25 @@ export function compareFindings(current, before) {
     .map((f) => ({ ...f, baselineStatus: 'resolved' }));
   return { findings, resolved, changedSeverity };
 }
+/** @param {readonly Pick<import('./artifactContracts.ts').ToolEvidence, 'id'|'mode'|'status'|'findings'>[]} tools
+ * @param {unknown} baseline
+ * @param {string} configFingerprint */
 export function evaluateGate(tools, baseline, configFingerprint) {
   const mandatory = tools.filter((t) => t.mode === 'mandatory');
   const errors = mandatory
     .filter((t) => !['success', 'findings-detected'].includes(t.status))
     .map((t) => `${t.id}: ${t.status}`);
-  const comparable =
-    !!baseline && baseline.configurationFingerprint === configFingerprint;
+  const checked = checkedBaseline(baseline);
+  const comparable = checked?.configurationFingerprint === configFingerprint;
   if (!baseline) errors.push('mandatory baseline missing');
+  else if (!checked) errors.push('mandatory baseline malformed');
   else if (!comparable)
     errors.push(
       'configuration/tool versions differ: baseline is not comparable; explicit review required',
     );
   const diff = compareFindings(
     tools.flatMap((t) => t.findings),
-    baseline?.findings ?? [],
+    checked?.findings ?? [],
   );
   const violations = diff.findings.filter(
     (f) =>
@@ -365,24 +377,26 @@ export function evaluateGate(tools, baseline, configFingerprint) {
     errors.push(`${violations.length} new/changed mandatory findings`);
   return { passed: !errors.length, comparable, errors, ...diff };
 }
+/** @param {readonly import('./artifactContracts.ts').ToolEvidence[]} tools
+ * @param {unknown} baseline
+ * @param {{scope?: string, requiredTools?: readonly string[], complete?: boolean}} options */
 export function report(
   tools,
   baseline = null,
-  { scope = 'analysis subset', requiredTools = [] } = {},
+  { scope = 'analysis subset', requiredTools = [], complete = false } = {},
 ) {
   const config = configuration();
   const gate = evaluateGate(tools, baseline, config.fingerprint);
-  for (const id of requiredTools)
-    if (!tools.some((t) => t.id === id && t.mode === 'mandatory')) {
-      gate.errors.push('missing mandatory result: ' + id);
-      gate.passed = false;
-    }
+  const integrity = requiredResultFailures(tools, requiredTools);
+  gate.errors.push(...integrity);
+  if (integrity.length) gate.passed = false;
   const mandatoryIds = tools
     .filter((t) => t.mode === 'mandatory')
     .map((t) => t.id);
+  const ranGate = mandatoryIds.length > 0 || requiredTools.length > 0;
   const decision = {
-    passed: mandatoryIds.length ? gate.passed : null,
-    status: mandatoryIds.length
+    passed: ranGate ? gate.passed : null,
+    status: ranGate
       ? gate.passed
         ? 'passed'
         : 'failed'
@@ -390,7 +404,7 @@ export function report(
     comparable: gate.comparable,
     errors: gate.errors,
     scope,
-    complete: requiredTools.length > 0,
+    complete,
     evaluatedMandatory: mandatoryIds,
     changedSeverity: gate.changedSeverity,
   };
@@ -525,6 +539,7 @@ export function strongComponents(edges) {
 export const csvCell = (value) =>
   '"' + String(value ?? '').replaceAll('"', '""') + '"';
 
+/** @returns {{path: string, before: unknown, after: unknown, delta: number|null}[]} */
 export function metricChanges(a, b, path = '') {
   const rows = [];
   if (typeof a === 'number' || typeof b === 'number') {

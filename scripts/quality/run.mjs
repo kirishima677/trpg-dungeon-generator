@@ -1,6 +1,7 @@
 import { compareReportComplexity } from './complexityMetrics.ts';
-import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, rmSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
+import { checkedComparisonReport, checkedToolResults, compatibleMeasurements, matchingGolden } from './artifactContracts.ts';
 import {
   compiler,
   eslint,
@@ -38,16 +39,18 @@ import {
 const mode = process.argv[2] ?? 'fast';
 const start = performance.now();
 const baselinePath = 'reports/quality/baseline/quality-baseline.json';
+/** @type {import('./artifactContracts.ts').ToolEvidence[]} */
 const tools = [];
 let mandatoryPhase = ['gate', 'fast', 'baseline', 'full'].includes(mode);
 const command = (id, args, mode = 'mandatory', timeout = 300000, env = {}) =>
   result(execute(id, args[0], args.slice(1), { timeout, env }), { mode });
+/** @param {() => unknown} fn */
 async function add(fn) {
   let outputs;
   try {
-    outputs = await fn();
+    outputs = checkedToolResults(await fn());
   } catch (error) {
-    outputs = {
+    outputs = [{
       id: fn.name || 'adapter',
       status: 'execution-error',
       mode: mandatoryPhase ? 'mandatory' : 'advisory',
@@ -56,9 +59,9 @@ async function add(fn) {
       error: String(error),
       findings: [],
       metrics: {},
-    };
+    }];
   }
-  for (const output of Array.isArray(outputs) ? outputs : [outputs]) {
+  for (const output of outputs) {
     tools.push(output);
     save(`tools/${output.id}.json`, output);
     console.log(
@@ -68,7 +71,25 @@ async function add(fn) {
 }
 /** @returns {unknown} Raw command output is recorded by the runner. */
 function qualityUnitTests() {
-  return command('quality-unit-tests', ['node', '--test', 'scripts/quality/core.test.mjs', 'scripts/quality/complexity.test.mjs']);
+  return command('quality-unit-tests', ['node', '--test', 'scripts/quality/core.test.mjs', 'scripts/quality/complexity.test.mjs', 'scripts/quality/artifactContracts.test.mjs']);
+}
+
+const mandatoryGroups = {
+  code: ['source-typecheck', 'typescript', 'oxlint', 'eslint', 'architecture',
+    'runtime-dependencies', 'quality-unit-tests', 'quality-fixtures'],
+  tests: ['tests'],
+  regression: ['compatibility', 'determinism'],
+  build: ['build'],
+  browser: ['e2e'],
+  docs: ['markdownlint', 'documents'],
+};
+const group = process.argv.includes('--group')
+  ? process.argv[process.argv.indexOf('--group') + 1]
+  : null;
+
+/** @param {string} groupName */
+function expectedGroupResults(groupName) {
+  return Object.entries(mandatoryGroups).find(([name]) => name === groupName)?.[1] ?? [];
 }
 
 const stages = {
@@ -123,6 +144,9 @@ const stages = {
         { TSX_TSCONFIG_PATH: 'tsconfig.app.json' },
       ),
     );
+    const comparisonPath = resolve(cache, 'generation/generation-comparison.json');
+    const goldenPath = 'reports/audit/generation-baseline.json';
+    rmSync(comparisonPath, { force: true });
     await add(() =>
       command(
         'determinism',
@@ -132,7 +156,7 @@ const stages = {
           'audit:generation',
           '--',
           '--check',
-          'reports/audit/generation-baseline.json',
+          goldenPath,
           '--out',
           resolve(cache, 'generation'),
         ],
@@ -140,11 +164,9 @@ const stages = {
         300000,
       ),
     );
-    const comparison = readFileSafe(
-      resolve(cache, 'generation/generation-comparison.json'),
-    );
-    if (!comparison?.equal) {
+    if (!matchingGolden(readFileSafe(comparisonPath), readFileSafe(goldenPath), git('rev-parse', 'HEAD'))) {
       const last = tools.at(-1);
+      if (!last) throw new Error('Golden command returned no result');
       last.status = 'execution-error';
       last.error = 'Golden comparison missing or unequal';
       save(`tools/${last.id}.json`, last);
@@ -158,6 +180,7 @@ const stages = {
     await add(() => documents());
   },
 };
+/** @param {string} path @returns {unknown} */
 function readFileSafe(path) {
   try {
     return read(path);
@@ -261,10 +284,7 @@ if (mode === 'baseline') {
   await stages.code();
   await stages.tests();
 } else if (mode === 'gate') {
-  const group = process.argv.includes('--group')
-    ? process.argv[process.argv.indexOf('--group') + 1]
-    : null;
-  if (group && !stages[group]) throw Error('Unknown mandatory group: ' + group);
+  if (group !== null && (!group || !Object.hasOwn(stages, group))) throw Error('Unknown mandatory group: ' + group);
   for (const step of group ? [group] : Object.keys(stages))
     await stages[step]();
 } else if (mode === 'all' || mode === 'full') {
@@ -277,30 +297,34 @@ if (mode === 'baseline') {
     throw Error(
       'Use --before <quality-report.json> --after <quality-report.json>',
     );
-  const a = read(before),
-    b = read(after);
-  const comparable =
-    !!a.analysisScopeFingerprint &&
-    a.analysisScopeFingerprint === b.analysisScopeFingerprint;
-  save('comparison.json', {
-    comparable,
-    changedMetrics: metricChanges(
-      Object.fromEntries(a.tools.map((t) => [t.id, t.metrics])),
-      Object.fromEntries(b.tools.map((t) => [t.id, t.metrics])),
-    ),
-    reason: comparable
-      ? null
-      : 'tool/config/scope differs: no improvement/regression verdict',
-    ...compareFindings(b.findings, a.findings),
-    metrics: {
-      before: a.tools.map((t) => ({ id: t.id, metrics: t.metrics })),
-      after: b.tools.map((t) => ({ id: t.id, metrics: t.metrics })),
-    },
-    timingEnvironmentEqual:
-      JSON.stringify(a.environment) === JSON.stringify(b.environment),
-  });
-  save('complexity-comparison.json', compareReportComplexity(a, b, comparable));
-  console.log(JSON.stringify({ comparable }));
+  try {
+    const a = checkedComparisonReport(read(before));
+    const b = checkedComparisonReport(read(after));
+    const comparable = compatibleMeasurements(a, b);
+    const diff = comparable ? compareFindings(b.findings, a.findings) : null;
+    save('comparison.json', {
+      comparable,
+      changedMetrics: comparable ? metricChanges(
+        Object.fromEntries(a.tools.map(t => [t.id, t.metrics])),
+        Object.fromEntries(b.tools.map(t => [t.id, t.metrics])),
+      ) : null,
+      reason: comparable ? null : 'tool/config/scope differs or measurement incomplete',
+      ...diff,
+      metrics: {
+        before: a.tools.map(t => ({ id: t.id, status: t.status, metrics: t.metrics })),
+        after: b.tools.map(t => ({ id: t.id, status: t.status, metrics: t.metrics })),
+      },
+      timingEnvironmentEqual: JSON.stringify(a.environment) === JSON.stringify(b.environment),
+    });
+    save('complexity-comparison.json', compareReportComplexity(a, b, comparable));
+    console.log(JSON.stringify({ comparable }));
+  } catch (error) {
+    const reason = error instanceof Error ? error.message : String(error);
+    save('comparison.json', { comparable: false, reason, changedMetrics: null });
+    save('complexity-comparison.json', { status: 'not-evaluated', reason });
+    console.error(reason);
+    process.exitCode = 2;
+  }
 } else {
   const one = {
     dependencies: () => dependencies(),
@@ -324,31 +348,13 @@ if (mode === 'baseline') {
 if (mode !== 'compare') {
   const complete =
     ['gate', 'full'].includes(mode) && !process.argv.includes('--group');
+  const requiredTools = complete ? Object.values(mandatoryGroups).flat()
+    : mode === 'fast' ? [...mandatoryGroups.code, ...mandatoryGroups.tests]
+    : mode === 'gate' && group ? expectedGroupResults(group) : [];
   const output = report(tools, baseline, {
-    scope:
-      mode +
-      (process.argv.includes('--group')
-        ? ':' + process.argv[process.argv.indexOf('--group') + 1]
-        : ''),
-    requiredTools: complete
-      ? [
-          'source-typecheck',
-          'typescript',
-          'oxlint',
-          'eslint',
-          'architecture',
-          'runtime-dependencies',
-          'quality-unit-tests',
-          'quality-fixtures',
-          'tests',
-          'compatibility',
-          'determinism',
-          'build',
-          'e2e',
-          'markdownlint',
-          'documents',
-        ]
-      : [],
+    scope: group ? mode + ':' + group : mode,
+    requiredTools,
+    complete,
   });
   const elapsedMs = performance.now() - start;
   save(`execution-${mode}.json`, {

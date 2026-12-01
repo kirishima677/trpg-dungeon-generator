@@ -1,0 +1,546 @@
+{
+  "schemaVersion": 1,
+  "method": "TypeScript AST positions and own body text; labels assigned manually, no semantic equivalence claims",
+  "evidence": [
+    {
+      "id": "same-function",
+      "manualAssessment": "Unchanged",
+      "before": {
+        "code": "function f(){return 1}",
+        "syntax": [
+          {
+            "path": "a.ts",
+            "line": 1,
+            "column": 1,
+            "symbol": "f",
+            "parent": null,
+            "body": "{return 1}"
+          }
+        ]
+      },
+      "after": {
+        "code": "function f(){return 1}",
+        "syntax": [
+          {
+            "path": "a.ts",
+            "line": 1,
+            "column": 1,
+            "symbol": "f",
+            "parent": null,
+            "body": "{return 1}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "line-move",
+      "manualAssessment": "Unchanged",
+      "before": {
+        "code": "function f(){return 1}",
+        "syntax": [
+          {
+            "path": "a.ts",
+            "line": 1,
+            "column": 1,
+            "symbol": "f",
+            "parent": null,
+            "body": "{return 1}"
+          }
+        ]
+      },
+      "after": {
+        "code": "\nfunction f(){return 1}",
+        "syntax": [
+          {
+            "path": "a.ts",
+            "line": 2,
+            "column": 1,
+            "symbol": "f",
+            "parent": null,
+            "body": "{return 1}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "file-move",
+      "manualAssessment": "Moved",
+      "before": {
+        "code": "function f(){return 1}",
+        "syntax": [
+          {
+            "path": "a.ts",
+            "line": 1,
+            "column": 1,
+            "symbol": "f",
+            "parent": null,
+            "body": "{return 1}"
+          }
+        ]
+      },
+      "after": {
+        "code": "function f(){return 1}",
+        "syntax": [
+          {
+            "path": "b.ts",
+            "line": 1,
+            "column": 1,
+            "symbol": "f",
+            "parent": null,
+            "body": "{return 1}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rename",
+      "manualAssessment": "Renamed",
+      "before": {
+        "code": "function f(){return 1}",
+        "syntax": [
+          {
+            "path": "a.ts",
+            "line": 1,
+            "column": 1,
+            "symbol": "f",
+            "parent": null,
+            "body": "{return 1}"
+          }
+        ]
+      },
+      "after": {
+        "code": "function g(){return 1}",
+        "syntax": [
+          {
+            "path": "a.ts",
+            "line": 1,
+            "column": 1,
+            "symbol": "g",
+            "parent": null,
+            "body": "{return 1}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "duplicate-name",
+      "manualAssessment": "Unchanged by parent, name and body",
+      "before": {
+        "code": "function a(){function f(){return 1}} function b(){function f(){return 2}}",
+        "syntax": [
+          {
+            "path": "a.ts",
+            "line": 1,
+            "column": 1,
+            "symbol": "a",
+            "parent": null,
+            "body": "{function f(){return 1}}"
+          },
+          {
+            "path": "a.ts",
+            "line": 1,
+            "column": 14,
+            "symbol": "f",
+            "parent": "a",
+            "body": "{return 1}"
+          },
+          {
+            "path": "a.ts",
+            "line": 1,
+            "column": 38,
+            "symbol": "b",
+            "parent": null,
+            "body": "{function f(){return 2}}"
+          },
+          {
+            "path": "a.ts",
+            "line": 1,
+            "column": 51,
+            "symbol": "f",
+            "parent": "b",
+            "body": "{return 2}"
+          }
+        ]
+      },
+      "after": {
+        "code": "function b(){function f(){return 2}} function a(){function f(){return 1}}",
+        "syntax": [
+          {
+            "path": "a.ts",
+            "line": 1,
+            "column": 1,
+            "symbol": "b",
+            "parent": null,
+            "body": "{function f(){return 2}}"
+          },
+          {
+            "path": "a.ts",
+            "line": 1,
+            "column": 14,
+            "symbol": "f",
+            "parent": "b",
+            "body": "{return 2}"
+          },
+          {
+            "path": "a.ts",
+            "line": 1,
+            "column": 38,
+            "symbol": "a",
+            "parent": null,
+            "body": "{function f(){return 1}}"
+          },
+          {
+            "path": "a.ts",
+            "line": 1,
+            "column": 51,
+            "symbol": "f",
+            "parent": "a",
+            "body": "{return 1}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "anonymous",
+      "manualAssessment": "Unchanged by position and call context",
+      "before": {
+        "code": "xs.map(x=>x+1)",
+        "syntax": [
+          {
+            "path": "a.ts",
+            "line": 1,
+            "column": 8,
+            "symbol": null,
+            "parent": null,
+            "body": "x+1"
+          }
+        ]
+      },
+      "after": {
+        "code": "xs.map(x=>x+1)",
+        "syntax": [
+          {
+            "path": "a.ts",
+            "line": 1,
+            "column": 8,
+            "symbol": null,
+            "parent": null,
+            "body": "x+1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "same-line",
+      "manualAssessment": "Unchanged with distinct columns",
+      "before": {
+        "code": "xs.map(x=>x+1); ys.map(y=>y-1)",
+        "syntax": [
+          {
+            "path": "a.ts",
+            "line": 1,
+            "column": 8,
+            "symbol": null,
+            "parent": null,
+            "body": "x+1"
+          },
+          {
+            "path": "a.ts",
+            "line": 1,
+            "column": 24,
+            "symbol": null,
+            "parent": null,
+            "body": "y-1"
+          }
+        ]
+      },
+      "after": {
+        "code": "xs.map(x=>x+1); ys.map(y=>y-1)",
+        "syntax": [
+          {
+            "path": "a.ts",
+            "line": 1,
+            "column": 8,
+            "symbol": null,
+            "parent": null,
+            "body": "x+1"
+          },
+          {
+            "path": "a.ts",
+            "line": 1,
+            "column": 24,
+            "symbol": null,
+            "parent": null,
+            "body": "y-1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nested",
+      "manualAssessment": "Modified child and enclosing behavior",
+      "before": {
+        "code": "function f(){return x=>x+1}",
+        "syntax": [
+          {
+            "path": "a.ts",
+            "line": 1,
+            "column": 1,
+            "symbol": "f",
+            "parent": null,
+            "body": "{return x=>x+1}"
+          },
+          {
+            "path": "a.ts",
+            "line": 1,
+            "column": 21,
+            "symbol": null,
+            "parent": "f",
+            "body": "x+1"
+          }
+        ]
+      },
+      "after": {
+        "code": "function f(){return x=>x-1}",
+        "syntax": [
+          {
+            "path": "a.ts",
+            "line": 1,
+            "column": 1,
+            "symbol": "f",
+            "parent": null,
+            "body": "{return x=>x-1}"
+          },
+          {
+            "path": "a.ts",
+            "line": 1,
+            "column": 21,
+            "symbol": null,
+            "parent": "f",
+            "body": "x-1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "extract",
+      "manualAssessment": "Extracted",
+      "before": {
+        "code": "function f(x){return x>0?1:0}",
+        "syntax": [
+          {
+            "path": "a.ts",
+            "line": 1,
+            "column": 1,
+            "symbol": "f",
+            "parent": null,
+            "body": "{return x>0?1:0}"
+          }
+        ]
+      },
+      "after": {
+        "code": "function f(x){return h(x)} function h(x){return x>0?1:0}",
+        "syntax": [
+          {
+            "path": "a.ts",
+            "line": 1,
+            "column": 1,
+            "symbol": "f",
+            "parent": null,
+            "body": "{return h(x)}"
+          },
+          {
+            "path": "a.ts",
+            "line": 1,
+            "column": 28,
+            "symbol": "h",
+            "parent": null,
+            "body": "{return x>0?1:0}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "split",
+      "manualAssessment": "Split",
+      "before": {
+        "code": "function f(x){return x.length+x[0]}",
+        "syntax": [
+          {
+            "path": "a.ts",
+            "line": 1,
+            "column": 1,
+            "symbol": "f",
+            "parent": null,
+            "body": "{return x.length+x[0]}"
+          }
+        ]
+      },
+      "after": {
+        "code": "function len(x){return x.length} function head(x){return x[0]}",
+        "syntax": [
+          {
+            "path": "a.ts",
+            "line": 1,
+            "column": 1,
+            "symbol": "len",
+            "parent": null,
+            "body": "{return x.length}"
+          },
+          {
+            "path": "a.ts",
+            "line": 1,
+            "column": 34,
+            "symbol": "head",
+            "parent": null,
+            "body": "{return x[0]}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "merge",
+      "manualAssessment": "Merged",
+      "before": {
+        "code": "function len(x){return x.length} function head(x){return x[0]}",
+        "syntax": [
+          {
+            "path": "a.ts",
+            "line": 1,
+            "column": 1,
+            "symbol": "len",
+            "parent": null,
+            "body": "{return x.length}"
+          },
+          {
+            "path": "a.ts",
+            "line": 1,
+            "column": 34,
+            "symbol": "head",
+            "parent": null,
+            "body": "{return x[0]}"
+          }
+        ]
+      },
+      "after": {
+        "code": "function f(x){return x.length+x[0]}",
+        "syntax": [
+          {
+            "path": "a.ts",
+            "line": 1,
+            "column": 1,
+            "symbol": "f",
+            "parent": null,
+            "body": "{return x.length+x[0]}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "similar",
+      "manualAssessment": "Modified, literal preserved",
+      "before": {
+        "code": "function f(){return 1}",
+        "syntax": [
+          {
+            "path": "a.ts",
+            "line": 1,
+            "column": 1,
+            "symbol": "f",
+            "parent": null,
+            "body": "{return 1}"
+          }
+        ]
+      },
+      "after": {
+        "code": "function f(){return 2}",
+        "syntax": [
+          {
+            "path": "a.ts",
+            "line": 1,
+            "column": 1,
+            "symbol": "f",
+            "parent": null,
+            "body": "{return 2}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "delete-add",
+      "manualAssessment": "Removed + Added",
+      "before": {
+        "code": "function old(){return 1}",
+        "syntax": [
+          {
+            "path": "a.ts",
+            "line": 1,
+            "column": 1,
+            "symbol": "old",
+            "parent": null,
+            "body": "{return 1}"
+          }
+        ]
+      },
+      "after": {
+        "code": "function unrelated(){throw Error()}",
+        "syntax": [
+          {
+            "path": "b.ts",
+            "line": 1,
+            "column": 1,
+            "symbol": "unrelated",
+            "parent": null,
+            "body": "{throw Error()}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ambiguous",
+      "manualAssessment": "Ambiguous under body-only matching",
+      "before": {
+        "code": "xs.map(x=>x); ys.map(x=>x)",
+        "syntax": [
+          {
+            "path": "a.ts",
+            "line": 1,
+            "column": 8,
+            "symbol": null,
+            "parent": null,
+            "body": "x"
+          },
+          {
+            "path": "a.ts",
+            "line": 1,
+            "column": 22,
+            "symbol": null,
+            "parent": null,
+            "body": "x"
+          }
+        ]
+      },
+      "after": {
+        "code": "zs.map(x=>x); ws.map(x=>x)",
+        "syntax": [
+          {
+            "path": "b.ts",
+            "line": 1,
+            "column": 8,
+            "symbol": null,
+            "parent": null,
+            "body": "x"
+          },
+          {
+            "path": "b.ts",
+            "line": 1,
+            "column": 22,
+            "symbol": null,
+            "parent": null,
+            "body": "x"
+          }
+        ]
+      }
+    }
+  ]
+}

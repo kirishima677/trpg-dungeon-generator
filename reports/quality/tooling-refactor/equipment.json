@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "equipmentVersion": "phase-3.5-07",
+  "codeRef": "7f321773fe26e47a6ae34ae9562ed542ec8c8398",
+  "environment": {
+    "node": "v26.13.1",
+    "platform": "darwin",
+    "arch": "arm64"
+  },
+  "npm": "11.20.0",
+  "versions": {
+    "typescript": "6.0.3",
+    "eslint": "10.16.0",
+    "eslint-plugin-sonarjs": "4.2.3",
+    "@typescript-eslint/parser": "8.74.0",
+    "dependency-cruiser": "18.9.0",
+    "@playwright/test": "1.65.1",
+    "knip": "6.49.0",
+    "jscpd": "5.4.3",
+    "istanbul-lib-instrument": "6.0.3"
+  },
+  "lockSha256": "f0d356e42661ebc7e75e0569f01a7936625d32b7d0ffbe16ae67f070fbcd69c0",
+  "configuration": {
+    "fingerprint": "2c0a42fb54e18a8babfa1f4a20cac1a696b061406af2a26d1306923414e7a3c1",
+    "inputs": {
+      "eslint.config.mjs": "cd42544f88b9269b3d50e316334ba2cdef75b1cd7f0cc87c7ec3a2dd1c1df433",
+      ".oxlintrc.json": "ce3f46abc4677b867d44de9a36dd257d532fa907a171147544415f7af1a5dd8d",
+      "tsconfig.app.json": "9fe7c02ee4d0e9a661467072f948a603dc8cf2274986e7c75256c4fddfcdfb01",
+      "tsconfig.node.json": "7a7f75a5e220df554d0611ef457028500097811cfe5330f1d63cd2118971ad20",
+      "tsconfig.quality.json": "3d4336ca454cb736bc1cd760b14b36b526ab7cadc8328630778d0a6fbef9d32e",
+      "tools/quality/configs/runtime-dependencies.mjs": "9764798069f47229e0575ab10383470d2d9d6c602311594423ad42c02fbb7bab",
+      "tools/quality/configs/layers.mjs": "65557552af5a647be971f91c2518651c8d24bc70265bbd1e9c9f6edd207ee9f7",
+      "tools/quality/configs/dependencies.mjs": "61748aebe9718de5927a6c4c99da1a9da74eb9042a4739a1448af17774fdb459",
+      "tools/quality/configs/knip.json": "9c3e918ee0ca3821f0a9123895d61628a922fe950fd173605e7d4669e71289d6",
+      "tools/quality/configs/markdownlint.mjs": "3072399c552341f75e8b0f2adb38dc0bf1ba1d414477f8860f5cadaba6d79837",
+      ".c8rc.json": "b24d61c0c4bbb625c328e371c237a67fd37abc7c909247bf210fb5162d4429c3"
+    }
+  },
+  "scopeFingerprint": "37586439c9d8c34173b65d51be57b9f48081197de9dc7d7974c308aa00f830b0",
+  "fixtures": [
+    [
+      "typescript-positive",
+      "passed"
+    ],
+    [
+      "typescript-negative",
+      "passed"
+    ],
+    [
+      "eslint-positive",
+      "passed"
+    ],
+    [
+      "eslint-negative",
+      "passed"
+    ],
+    [
+      "dependency-negative",
+      "passed"
+    ],
+    [
+      "dependency-type-dynamic-worker",
+      "passed"
+    ],
+    [
+      "dependency-positive",
+      "passed"
+    ],
+    [
+      "documents-positive",
+      "passed"
+    ],
+    [
+      "documents-negative",
+      "passed"
+    ],
+    [
+      "worker-supplement",
+      "passed"
+    ],
+    [
+      "document-symbols",
+      "passed"
+    ],
+    [
+      "adr-positive-negative",
+      "passed"
+    ],
+    [
+      "madge-dependencies",
+      "passed"
+    ],
+    [
+      "complexity",
+      "passed"
+    ],
+    [
+      "unused",
+      "passed"
+    ],
+    [
+      "duplicates",
+      "passed"
+    ],
+    [
+      "coverage",
+      "passed"
+    ],
+    [
+      "security",
+      "passed"
+    ],
+    [
+      "codeql-security",
+      "passed"
+    ]
+  ],
+  "historicalCase": {
+    "caseId": "phase-3.5-04-A-production",
+    "definition": "classic CC including base 1, nearest-rank, strict >15, positive-only Cognitive",
+    "scope": "src/, positive own-function Cognitive, fixed cohort recorded separately",
+    "verification": "Replay compressed score populations with existing summary and compare. Histograms preserve ranks and counts, not source coordinates or semantic lineage.",
+    "limits": "Different full advisory run selections compared only for identically configured production complexity population."
+  },
+  "sourceContract": "Current evidence shapes and exact identities; same required threshold/config/fingerprint.",
+  "controls": "controls.json",
+  "followUp": [
+    "Complete check formats",
+    "Manual lineage ambiguity",
+    "Worker Heap and more Browsers",
+    "Remaining optional typed and unused diagnostics"
+  ]
+}

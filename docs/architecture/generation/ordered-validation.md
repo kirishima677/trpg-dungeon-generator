@@ -82,3 +82,7 @@ Composition、Graph、Placement、Routing、Faction、Encounter選択、Entity�
 ## Phase 3.5-05の読取境界
 
 完了したPlanIndexes / EncounterChecks / EntityChecksはreadonly propertyとReadonlyMap/ReadonlySetで後段へ渡す。OriginのWriter bundleにはcheckEntitiesが所有する書込先だけを残す。Runtimeのfreeze/guard、tick/first-error、phase順は変更していない。[ADR-0021](../../adr/0021-readonly-state-ownership.md)と[型の正負検証](../../../tests/applicationOwnership.test.ts)を参照。Map値の深い不変性やphase順の完全な型保証は未達である。
+
+## Phase 3.5-07の到達性
+
+[Valid Prefixの検証](../../../tests/encounterRejectionPaths.test.ts)で未到達だった4 draw拒否、Entry欠落、Skip条件を直接確認する。公開入口で先頭診断とWorkを固定し、保護条件を隔離環境で外したときの失敗で補強した。[F1・F2評価](../../audits/phase-3.5/tooling-refactor/results.md)

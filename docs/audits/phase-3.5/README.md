@@ -53,3 +53,5 @@ Phase 3.5-04のAUDIT-002は、[対象選定とCharacterization](domain-refactor-
 Phase 3.5-05は[計画](application-refactor/plan.md)、[実装と定量比較](application-refactor/results.md)、[仮想変更](application-refactor/change-impact.md)、[マージ評価B](application-refactor/merge-assessment.md)、[再現手順](application-refactor/reproduction.md)、[機械可読資料](../../../reports/quality/application-refactor/README.md)へ記録した。保存/会計境界とreadonly権限を改善し、AUDIT-002-F2は部分対応、F1は07で継続する。
 
 Phase 3.5-06は[改善結果・マージ評価](react-worker/results.md)、[実行時・静的計測](react-worker/measurements.md)、[再現手順](react-worker/reproduction.md)へ記録した。購読範囲と閉じた窓の参照を改善し、大規模候補・Worker heap・ブラウザ差は継続評価。
+
+Phase 3.5-07の[結果](tooling-refactor/results.md)、[検出能力と計測](tooling-refactor/equipment.md)、[再現手順](tooling-refactor/reproduction.md)を追加。F1の拒否経路、品質証拠と解析Goldenを確認した。F2の残存範囲は後続で再評価する。

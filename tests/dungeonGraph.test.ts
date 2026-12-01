@@ -38,7 +38,6 @@ async function setup(change?: CompositionFixtureChange, seed = "graph-test") {
   }, seed);
   const comp = await generateRoomComposition(context);
   assert.equal(comp.status, "success", JSON.stringify(comp));
-  if (comp.status !== "success") throw new Error(comp.status);
   return { context, composition: comp.plan };
 }
 async function generated(change?: CompositionFixtureChange, seed?: string) {
@@ -48,7 +47,6 @@ async function generated(change?: CompositionFixtureChange, seed?: string) {
     fixture.composition,
   );
   assert.equal(result.status, "success", JSON.stringify(result));
-  if (result.status !== "success") throw new Error(result.status);
   return { ...fixture, result, plan: result.plan };
 }
 const e = (a: string, b: string, type = "corridor") => ({

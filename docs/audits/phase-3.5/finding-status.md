@@ -54,3 +54,9 @@ AUDIT-001のCAS/DB v8/旧writer隔離/未保存編集保護は回帰対象とし
 | AUDIT-001、AUDIT-002-F1/F2 | Regression / Carry-forward | 保存、公開、Worker、Golden回帰。未到達拒否とphase型の残課題は3.5-07 |
 
 [ADR-0022](../../adr/0022-generation-ui-and-popup-lifecycle.md)と[リソース台帳](../../architecture/react-state-worker.md)を参照。過去の観測条件は原報告に残す。
+
+## Phase 3.5-07の検査設備
+
+AUDIT-002-F1は指摘された経路についてResolved。Encounter/Optional draw 4件、Entry欠落2件、Skip理由3件の最初の診断とWorkを固定し、6つの独立変異で検出を確認した。F2はPartial。readonlyとownerの書込の型検査を維持。順序の完全保証は後続へ残す。[検証結果](tooling-refactor/results.md)
+
+AUDIT-005はauthored Coverageの採用済み範囲と分母を確認。AUDIT-006はCIの集約条件、必須groupとReportの証拠を補強。AUDIT-007は全体型検査の既存59件中6件を修正。AUDIT-008は公開型とCLI等の候補分類、AUDIT-009は案内と歴史記録の差を評価した。[設備と前後比較](tooling-refactor/equipment.md)
