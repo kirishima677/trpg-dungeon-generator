@@ -1,0 +1,2183 @@
+{
+  "schemaVersion": 1,
+  "refs": {
+    "initial": "211d2218f24e4244bb0134c2b7437443150abf3f",
+    "analysis": "c76d149c2e229f00dd60e1b721ebc8b74acb16e9",
+    "previousAssessment": "2938d3cd59a9acf6b305ba87606c62d9324607a9",
+    "baseMaster": "cd22468f5b0976e66c6f49e2ed95e128113d2ca7",
+    "previousPullRequest": 46,
+    "priorAssessmentProtectedInputsUnchanged": true
+  },
+  "configuration": {
+    "fingerprint": "2c0a42fb54e18a8babfa1f4a20cac1a696b061406af2a26d1306923414e7a3c1",
+    "inputs": {
+      "eslint.config.mjs": "cd42544f88b9269b3d50e316334ba2cdef75b1cd7f0cc87c7ec3a2dd1c1df433",
+      ".oxlintrc.json": "ce3f46abc4677b867d44de9a36dd257d532fa907a171147544415f7af1a5dd8d",
+      "tsconfig.app.json": "9fe7c02ee4d0e9a661467072f948a603dc8cf2274986e7c75256c4fddfcdfb01",
+      "tsconfig.node.json": "7a7f75a5e220df554d0611ef457028500097811cfe5330f1d63cd2118971ad20",
+      "tsconfig.quality.json": "3d4336ca454cb736bc1cd760b14b36b526ab7cadc8328630778d0a6fbef9d32e",
+      "tools/quality/configs/runtime-dependencies.mjs": "9764798069f47229e0575ab10383470d2d9d6c602311594423ad42c02fbb7bab",
+      "tools/quality/configs/layers.mjs": "65557552af5a647be971f91c2518651c8d24bc70265bbd1e9c9f6edd207ee9f7",
+      "tools/quality/configs/dependencies.mjs": "61748aebe9718de5927a6c4c99da1a9da74eb9042a4739a1448af17774fdb459",
+      "tools/quality/configs/knip.json": "9c3e918ee0ca3821f0a9123895d61628a922fe950fd173605e7d4669e71289d6",
+      "tools/quality/configs/markdownlint.mjs": "3072399c552341f75e8b0f2adb38dc0bf1ba1d414477f8860f5cadaba6d79837",
+      ".c8rc.json": "b24d61c0c4bbb625c328e371c237a67fd37abc7c909247bf210fb5162d4429c3"
+    }
+  },
+  "versions": {
+    "node": "26.13.1",
+    "npm": "11.20.0",
+    "eslint": "10.16.0",
+    "sonarjs": "4.2.3",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.74.0",
+    "dependency-cruiser": "18.9.0"
+  },
+  "lockSha256": "f0d356e42661ebc7e75e0569f01a7936625d32b7d0ffbe16ae67f070fbcd69c0",
+  "scope": "Standard Tooling complexity excludes src, tests and e2e; ESLint input mirrors current tracked JS/TS exclusion. Quality equipment tests under scripts/quality remain in scope.",
+  "scopeLoc": {
+    "initial": {
+      "toolingMeasuredInputs": 4480,
+      "toolingMatchedLegacyLOCScope": 4442,
+      "nonToolingFilesInLegacyLOCScope": [],
+      "configFilesInTooling": [
+        "playwright.config.ts",
+        "vite.config.ts"
+      ],
+      "partition": {
+        "Advisory collectors, coverage and security": 0,
+        "Benchmarks and smoke": 4442,
+        "Complexity aggregation and comparison": 0,
+        "Document and workflow checks": 0,
+        "Equipment unit tests": 0,
+        "Executable JavaScript/TypeScript config": 38,
+        "Fixture qualification": 0,
+        "Repository audit and historical/Golden tools": 0,
+        "Runner, report, evidence and gate": 0,
+        "Standard adapters and Worker edges": 0
+      }
+    },
+    "final": {
+      "toolingMeasuredInputs": 11276,
+      "toolingMatchedLegacyLOCScope": 11026,
+      "nonToolingFilesInLegacyLOCScope": [
+        "scripts/audit/README.md",
+        "scripts/audit/tsconfig.json",
+        "scripts/quality/README.md",
+        "scripts/quality/install-external.py"
+      ],
+      "configFilesInTooling": [
+        "eslint.config.mjs",
+        "playwright.config.ts",
+        "tools/quality/configs/complexity.mjs",
+        "tools/quality/configs/dependencies.mjs",
+        "tools/quality/configs/layers.mjs",
+        "tools/quality/configs/markdownlint-json.mjs",
+        "tools/quality/configs/markdownlint.mjs",
+        "tools/quality/configs/runtime-dependencies.mjs",
+        "vite.config.ts"
+      ],
+      "partition": {
+        "Advisory collectors, coverage and security": 647,
+        "Benchmarks and smoke": 4442,
+        "Complexity aggregation and comparison": 153,
+        "Document and workflow checks": 611,
+        "Equipment unit tests": 453,
+        "Executable JavaScript/TypeScript config": 250,
+        "Fixture qualification": 620,
+        "Repository audit and historical/Golden tools": 2462,
+        "Runner, report, evidence and gate": 1067,
+        "Standard adapters and Worker edges": 571
+      }
+    }
+  },
+  "historicalMeasurements": [
+    {
+      "ref": "211d2218f24e4244bb0134c2b7437443150abf3f",
+      "shortRef": "211d221",
+      "metric": {
+        "files": 21,
+        "ccCount": 176,
+        "ccTotal": 281,
+        "adjustedCC": 105,
+        "cognitivePositiveCount": 33,
+        "cognitivePositiveTotal": 123
+      },
+      "adjustedDelta": null,
+      "filesWithAdjustedDelta": {}
+    },
+    {
+      "ref": "7403d0cdf12e7fe976101d6bb586f8c5561be986",
+      "shortRef": "7403d0c",
+      "metric": {
+        "files": 36,
+        "ccCount": 399,
+        "ccTotal": 861,
+        "adjustedCC": 462,
+        "cognitivePositiveCount": 93,
+        "cognitivePositiveTotal": 506
+      },
+      "adjustedDelta": 357,
+      "filesWithAdjustedDelta": {
+        "scripts/audit/analyze.ts": 190,
+        "scripts/audit/baseline.ts": 6,
+        "scripts/audit/bundle.ts": 1,
+        "scripts/audit/common.ts": 42,
+        "scripts/audit/compare.ts": 7,
+        "scripts/audit/coverage.ts": 6,
+        "scripts/audit/duplicates.ts": 16,
+        "scripts/audit/functionMetrics.ts": 32,
+        "scripts/audit/generation.ts": 13,
+        "scripts/audit/history.ts": 10,
+        "scripts/audit/lexical.ts": 15,
+        "scripts/audit/test-reporter.mjs": 15,
+        "scripts/audit/validate.ts": 4
+      }
+    },
+    {
+      "ref": "0894a98415f66ff93074fb9611a5116d2a693e2a",
+      "shortRef": "0894a98",
+      "metric": {
+        "files": 57,
+        "ccCount": 728,
+        "ccTotal": 1791,
+        "adjustedCC": 1063,
+        "cognitivePositiveCount": 183,
+        "cognitivePositiveTotal": 1065
+      },
+      "adjustedDelta": 601,
+      "filesWithAdjustedDelta": {
+        "eslint.config.mjs": 6,
+        "scripts/quality/adapters.mjs": 126,
+        "scripts/quality/analyses.mjs": 68,
+        "scripts/quality/core.mjs": 150,
+        "scripts/quality/core.test.mjs": 7,
+        "scripts/quality/coverage-register.mjs": 8,
+        "scripts/quality/coverage.mjs": 23,
+        "scripts/quality/documents.mjs": 98,
+        "scripts/quality/run.mjs": 15,
+        "scripts/quality/verify-tools.mjs": 29,
+        "scripts/quality/worker-edges.mjs": 15,
+        "scripts/quality/workflows.mjs": 49,
+        "tools/quality/configs/dependencies.mjs": 4,
+        "tools/quality/configs/layers.mjs": 3
+      }
+    },
+    {
+      "ref": "e1622cd7cf601ed3c7c941ad4ee30a86fdf403b5",
+      "shortRef": "e1622cd",
+      "metric": {
+        "files": 57,
+        "ccCount": 728,
+        "ccTotal": 1791,
+        "adjustedCC": 1063,
+        "cognitivePositiveCount": 183,
+        "cognitivePositiveTotal": 1065
+      },
+      "adjustedDelta": 0,
+      "filesWithAdjustedDelta": {}
+    },
+    {
+      "ref": "c3bf78078dca129234d25b0af7388d58b335d734",
+      "shortRef": "c3bf780",
+      "metric": {
+        "files": 57,
+        "ccCount": 728,
+        "ccTotal": 1791,
+        "adjustedCC": 1063,
+        "cognitivePositiveCount": 183,
+        "cognitivePositiveTotal": 1065
+      },
+      "adjustedDelta": 0,
+      "filesWithAdjustedDelta": {}
+    },
+    {
+      "ref": "055c639924f515aa01bef93b766cbfc451b02dc6",
+      "shortRef": "055c639",
+      "metric": {
+        "files": 59,
+        "ccCount": 777,
+        "ccTotal": 1907,
+        "adjustedCC": 1130,
+        "cognitivePositiveCount": 200,
+        "cognitivePositiveTotal": 1113
+      },
+      "adjustedDelta": 67,
+      "filesWithAdjustedDelta": {
+        "scripts/quality/adapters.mjs": -2,
+        "scripts/quality/complexity.test.mjs": 1,
+        "scripts/quality/complexityMetrics.ts": 68
+      }
+    },
+    {
+      "ref": "b0d3217b6e6e3fdc2c2a533c031d51515cbf6003",
+      "shortRef": "b0d3217",
+      "metric": {
+        "files": 59,
+        "ccCount": 777,
+        "ccTotal": 1907,
+        "adjustedCC": 1130,
+        "cognitivePositiveCount": 200,
+        "cognitivePositiveTotal": 1113
+      },
+      "adjustedDelta": 0,
+      "filesWithAdjustedDelta": {}
+    },
+    {
+      "ref": "c76d149c2e229f00dd60e1b721ebc8b74acb16e9",
+      "shortRef": "c76d149",
+      "metric": {
+        "files": 61,
+        "ccCount": 817,
+        "ccTotal": 2013,
+        "adjustedCC": 1196,
+        "cognitivePositiveCount": 217,
+        "cognitivePositiveTotal": 1135
+      },
+      "adjustedDelta": 66,
+      "filesWithAdjustedDelta": {
+        "scripts/quality/artifactContracts.test.mjs": 4,
+        "scripts/quality/artifactContracts.ts": 56,
+        "scripts/quality/complexity.test.mjs": 2,
+        "scripts/quality/complexityMetrics.ts": 2,
+        "scripts/quality/core.test.mjs": 1,
+        "scripts/quality/run.mjs": 1
+      }
+    }
+  ],
+  "endpoints": {
+    "initial": {
+      "filesWithFunctions": 17,
+      "cyclomatic": {
+        "count": 176,
+        "total": 281,
+        "mean": 1.5965909090909092,
+        "median": 1,
+        "p75": {
+          "rank": 132,
+          "value": 1
+        },
+        "p90": {
+          "rank": 159,
+          "value": 2
+        },
+        "p95": {
+          "rank": 168,
+          "value": 5
+        },
+        "p99": {
+          "rank": 175,
+          "value": 11
+        },
+        "max": 25,
+        "aboveThreshold": {
+          "threshold": 15,
+          "count": 1,
+          "percentage": 0.5681818181818182
+        },
+        "distribution": [
+          {
+            "band": "1",
+            "count": 140
+          },
+          {
+            "band": "2-5",
+            "count": 30
+          },
+          {
+            "band": "6-10",
+            "count": 4
+          },
+          {
+            "band": "11-15",
+            "count": 1
+          },
+          {
+            "band": "16-20",
+            "count": 0
+          },
+          {
+            "band": "21-30",
+            "count": 1
+          },
+          {
+            "band": "31-50",
+            "count": 0
+          },
+          {
+            "band": "51-100",
+            "count": 0
+          },
+          {
+            "band": "101+",
+            "count": 0
+          }
+        ],
+        "adjustedTotal": 105
+      },
+      "cognitivePositive": {
+        "count": 33,
+        "total": 123,
+        "mean": 3.727272727272727,
+        "median": 1,
+        "p75": {
+          "rank": 25,
+          "value": 4
+        },
+        "p90": {
+          "rank": 30,
+          "value": 6
+        },
+        "p95": {
+          "rank": 32,
+          "value": 11
+        },
+        "p99": {
+          "rank": 33,
+          "value": 43
+        },
+        "max": 43,
+        "aboveThreshold": {
+          "threshold": 15,
+          "count": 1,
+          "percentage": 3.0303030303030303
+        },
+        "distribution": [
+          {
+            "band": "1",
+            "count": 20
+          },
+          {
+            "band": "2-5",
+            "count": 8
+          },
+          {
+            "band": "6-10",
+            "count": 3
+          },
+          {
+            "band": "11-15",
+            "count": 1
+          },
+          {
+            "band": "16-20",
+            "count": 0
+          },
+          {
+            "band": "21-30",
+            "count": 0
+          },
+          {
+            "band": "31-50",
+            "count": 1
+          },
+          {
+            "band": "51-100",
+            "count": 0
+          },
+          {
+            "band": "101+",
+            "count": 0
+          }
+        ]
+      },
+      "cognitiveAllFunctionMean": null,
+      "cognitiveAllFunctionPercentiles": null
+    },
+    "final": {
+      "filesWithFunctions": 50,
+      "cyclomatic": {
+        "count": 817,
+        "total": 2013,
+        "mean": 2.463892288861689,
+        "median": 1,
+        "p75": {
+          "rank": 613,
+          "value": 2
+        },
+        "p90": {
+          "rank": 736,
+          "value": 4
+        },
+        "p95": {
+          "rank": 777,
+          "value": 8
+        },
+        "p99": {
+          "rank": 809,
+          "value": 19
+        },
+        "max": 75,
+        "aboveThreshold": {
+          "threshold": 15,
+          "count": 12,
+          "percentage": 1.4687882496940023
+        },
+        "distribution": [
+          {
+            "band": "1",
+            "count": 535
+          },
+          {
+            "band": "2-5",
+            "count": 220
+          },
+          {
+            "band": "6-10",
+            "count": 36
+          },
+          {
+            "band": "11-15",
+            "count": 14
+          },
+          {
+            "band": "16-20",
+            "count": 4
+          },
+          {
+            "band": "21-30",
+            "count": 4
+          },
+          {
+            "band": "31-50",
+            "count": 1
+          },
+          {
+            "band": "51-100",
+            "count": 3
+          },
+          {
+            "band": "101+",
+            "count": 0
+          }
+        ],
+        "adjustedTotal": 1196
+      },
+      "cognitivePositive": {
+        "count": 217,
+        "total": 1135,
+        "mean": 5.2304147465437785,
+        "median": 1,
+        "p75": {
+          "rank": 163,
+          "value": 4
+        },
+        "p90": {
+          "rank": 196,
+          "value": 10
+        },
+        "p95": {
+          "rank": 207,
+          "value": 18
+        },
+        "p99": {
+          "rank": 215,
+          "value": 101
+        },
+        "max": 143,
+        "aboveThreshold": {
+          "threshold": 15,
+          "count": 12,
+          "percentage": 5.529953917050691
+        },
+        "distribution": [
+          {
+            "band": "1",
+            "count": 124
+          },
+          {
+            "band": "2-5",
+            "count": 56
+          },
+          {
+            "band": "6-10",
+            "count": 17
+          },
+          {
+            "band": "11-15",
+            "count": 8
+          },
+          {
+            "band": "16-20",
+            "count": 5
+          },
+          {
+            "band": "21-30",
+            "count": 1
+          },
+          {
+            "band": "31-50",
+            "count": 2
+          },
+          {
+            "band": "51-100",
+            "count": 1
+          },
+          {
+            "band": "101+",
+            "count": 3
+          }
+        ]
+      },
+      "cognitiveAllFunctionMean": null,
+      "cognitiveAllFunctionPercentiles": null
+    }
+  },
+  "population": {
+    "unchangedFiles": [
+      "playwright.config.ts",
+      "scripts/corridor-generation-benchmark.ts",
+      "scripts/corridor-generation-smoke.ts",
+      "scripts/dungeon-graph-benchmark.ts",
+      "scripts/dungeon-graph-smoke.ts",
+      "scripts/encounter-generation-benchmark.ts",
+      "scripts/encounter-generation-smoke.ts",
+      "scripts/faction-generation-benchmark.ts",
+      "scripts/faction-generation-smoke.ts",
+      "scripts/generation-benchmark.ts",
+      "scripts/integrated-generation-benchmark.ts",
+      "scripts/integrated-generation-smoke.ts",
+      "scripts/phase25-benchmark.ts",
+      "scripts/random-benchmark.ts",
+      "scripts/room-composition-benchmark.ts",
+      "scripts/room-composition-smoke.ts",
+      "scripts/room-placement-benchmark.ts",
+      "scripts/room-placement-smoke.ts",
+      "scripts/scenario-composer-benchmark.ts",
+      "scripts/scenario-composer-smoke.ts",
+      "vite.config.ts"
+    ],
+    "fixed": {
+      "files": 21,
+      "ccCount": 176,
+      "ccTotal": 281,
+      "adjustedCC": 105,
+      "cognitivePositiveCount": 33,
+      "cognitivePositiveTotal": 123
+    },
+    "addedFiles": [
+      "eslint.config.mjs",
+      "scripts/audit/analyze.ts",
+      "scripts/audit/baseline.ts",
+      "scripts/audit/bundle.ts",
+      "scripts/audit/common.ts",
+      "scripts/audit/compare.ts",
+      "scripts/audit/coverage.ts",
+      "scripts/audit/duplicates.ts",
+      "scripts/audit/functionMetrics.ts",
+      "scripts/audit/generation.ts",
+      "scripts/audit/history.ts",
+      "scripts/audit/jsdom.d.ts",
+      "scripts/audit/lexical.ts",
+      "scripts/audit/probes.ts",
+      "scripts/audit/test-reporter.mjs",
+      "scripts/audit/validate.ts",
+      "scripts/quality/adapters.mjs",
+      "scripts/quality/analyses.mjs",
+      "scripts/quality/artifactContracts.test.mjs",
+      "scripts/quality/artifactContracts.ts",
+      "scripts/quality/check-docs.mjs",
+      "scripts/quality/complexity.test.mjs",
+      "scripts/quality/complexityMetrics.ts",
+      "scripts/quality/core.mjs",
+      "scripts/quality/core.test.mjs",
+      "scripts/quality/coverage-register.mjs",
+      "scripts/quality/coverage.mjs",
+      "scripts/quality/documents.mjs",
+      "scripts/quality/markdown-formatter.mjs",
+      "scripts/quality/run.mjs",
+      "scripts/quality/security.mjs",
+      "scripts/quality/verify-tools.mjs",
+      "scripts/quality/worker-edges.mjs",
+      "scripts/quality/workflows.mjs",
+      "tools/quality/configs/complexity.mjs",
+      "tools/quality/configs/dependencies.mjs",
+      "tools/quality/configs/layers.mjs",
+      "tools/quality/configs/markdownlint-json.mjs",
+      "tools/quality/configs/markdownlint.mjs",
+      "tools/quality/configs/runtime-dependencies.mjs"
+    ],
+    "added": {
+      "files": 40,
+      "ccCount": 641,
+      "ccTotal": 1732,
+      "adjustedCC": 1091,
+      "cognitivePositiveCount": 184,
+      "cognitivePositiveTotal": 1012
+    },
+    "removedFiles": [],
+    "modifiedFiles": []
+  },
+  "responsibilityFamilies": {
+    "Advisory collectors, coverage and security": {
+      "files": [
+        "scripts/quality/analyses.mjs",
+        "scripts/quality/coverage-register.mjs",
+        "scripts/quality/coverage.mjs",
+        "scripts/quality/security.mjs"
+      ],
+      "initial": {
+        "files": 0,
+        "ccCount": 0,
+        "ccTotal": 0,
+        "adjustedCC": 0,
+        "cognitivePositiveCount": 0,
+        "cognitivePositiveTotal": 0
+      },
+      "final": {
+        "files": 4,
+        "ccCount": 33,
+        "ccTotal": 132,
+        "adjustedCC": 99,
+        "cognitivePositiveCount": 14,
+        "cognitivePositiveTotal": 132
+      }
+    },
+    "Benchmarks and smoke": {
+      "files": [
+        "scripts/corridor-generation-benchmark.ts",
+        "scripts/corridor-generation-smoke.ts",
+        "scripts/dungeon-graph-benchmark.ts",
+        "scripts/dungeon-graph-smoke.ts",
+        "scripts/encounter-generation-benchmark.ts",
+        "scripts/encounter-generation-smoke.ts",
+        "scripts/faction-generation-benchmark.ts",
+        "scripts/faction-generation-smoke.ts",
+        "scripts/generation-benchmark.ts",
+        "scripts/integrated-generation-benchmark.ts",
+        "scripts/integrated-generation-smoke.ts",
+        "scripts/phase25-benchmark.ts",
+        "scripts/random-benchmark.ts",
+        "scripts/room-composition-benchmark.ts",
+        "scripts/room-composition-smoke.ts",
+        "scripts/room-placement-benchmark.ts",
+        "scripts/room-placement-smoke.ts",
+        "scripts/scenario-composer-benchmark.ts",
+        "scripts/scenario-composer-smoke.ts"
+      ],
+      "initial": {
+        "files": 19,
+        "ccCount": 176,
+        "ccTotal": 281,
+        "adjustedCC": 105,
+        "cognitivePositiveCount": 33,
+        "cognitivePositiveTotal": 123
+      },
+      "final": {
+        "files": 19,
+        "ccCount": 176,
+        "ccTotal": 281,
+        "adjustedCC": 105,
+        "cognitivePositiveCount": 33,
+        "cognitivePositiveTotal": 123
+      }
+    },
+    "Complexity aggregation and comparison": {
+      "files": [
+        "scripts/quality/complexityMetrics.ts"
+      ],
+      "initial": {
+        "files": 0,
+        "ccCount": 0,
+        "ccTotal": 0,
+        "adjustedCC": 0,
+        "cognitivePositiveCount": 0,
+        "cognitivePositiveTotal": 0
+      },
+      "final": {
+        "files": 1,
+        "ccCount": 32,
+        "ccTotal": 102,
+        "adjustedCC": 70,
+        "cognitivePositiveCount": 16,
+        "cognitivePositiveTotal": 47
+      }
+    },
+    "Document and workflow checks": {
+      "files": [
+        "scripts/quality/check-docs.mjs",
+        "scripts/quality/documents.mjs",
+        "scripts/quality/markdown-formatter.mjs",
+        "scripts/quality/workflows.mjs"
+      ],
+      "initial": {
+        "files": 0,
+        "ccCount": 0,
+        "ccTotal": 0,
+        "adjustedCC": 0,
+        "cognitivePositiveCount": 0,
+        "cognitivePositiveTotal": 0
+      },
+      "final": {
+        "files": 4,
+        "ccCount": 36,
+        "ccTotal": 183,
+        "adjustedCC": 147,
+        "cognitivePositiveCount": 11,
+        "cognitivePositiveTotal": 204
+      }
+    },
+    "Equipment unit tests": {
+      "files": [
+        "scripts/quality/artifactContracts.test.mjs",
+        "scripts/quality/complexity.test.mjs",
+        "scripts/quality/core.test.mjs"
+      ],
+      "initial": {
+        "files": 0,
+        "ccCount": 0,
+        "ccTotal": 0,
+        "adjustedCC": 0,
+        "cognitivePositiveCount": 0,
+        "cognitivePositiveTotal": 0
+      },
+      "final": {
+        "files": 3,
+        "ccCount": 53,
+        "ccTotal": 68,
+        "adjustedCC": 15,
+        "cognitivePositiveCount": 9,
+        "cognitivePositiveTotal": 11
+      }
+    },
+    "Executable JavaScript/TypeScript config": {
+      "files": [
+        "eslint.config.mjs",
+        "playwright.config.ts",
+        "tools/quality/configs/complexity.mjs",
+        "tools/quality/configs/dependencies.mjs",
+        "tools/quality/configs/layers.mjs",
+        "tools/quality/configs/markdownlint-json.mjs",
+        "tools/quality/configs/markdownlint.mjs",
+        "tools/quality/configs/runtime-dependencies.mjs",
+        "vite.config.ts"
+      ],
+      "initial": {
+        "files": 2,
+        "ccCount": 0,
+        "ccTotal": 0,
+        "adjustedCC": 0,
+        "cognitivePositiveCount": 0,
+        "cognitivePositiveTotal": 0
+      },
+      "final": {
+        "files": 9,
+        "ccCount": 3,
+        "ccTotal": 16,
+        "adjustedCC": 13,
+        "cognitivePositiveCount": 3,
+        "cognitivePositiveTotal": 8
+      }
+    },
+    "Fixture qualification": {
+      "files": [
+        "scripts/quality/verify-tools.mjs"
+      ],
+      "initial": {
+        "files": 0,
+        "ccCount": 0,
+        "ccTotal": 0,
+        "adjustedCC": 0,
+        "cognitivePositiveCount": 0,
+        "cognitivePositiveTotal": 0
+      },
+      "final": {
+        "files": 1,
+        "ccCount": 79,
+        "ccTotal": 108,
+        "adjustedCC": 29,
+        "cognitivePositiveCount": 10,
+        "cognitivePositiveTotal": 12
+      }
+    },
+    "Repository audit and historical/Golden tools": {
+      "files": [
+        "scripts/audit/analyze.ts",
+        "scripts/audit/baseline.ts",
+        "scripts/audit/bundle.ts",
+        "scripts/audit/common.ts",
+        "scripts/audit/compare.ts",
+        "scripts/audit/coverage.ts",
+        "scripts/audit/duplicates.ts",
+        "scripts/audit/functionMetrics.ts",
+        "scripts/audit/generation.ts",
+        "scripts/audit/history.ts",
+        "scripts/audit/jsdom.d.ts",
+        "scripts/audit/lexical.ts",
+        "scripts/audit/probes.ts",
+        "scripts/audit/test-reporter.mjs",
+        "scripts/audit/validate.ts"
+      ],
+      "initial": {
+        "files": 0,
+        "ccCount": 0,
+        "ccTotal": 0,
+        "adjustedCC": 0,
+        "cognitivePositiveCount": 0,
+        "cognitivePositiveTotal": 0
+      },
+      "final": {
+        "files": 15,
+        "ccCount": 223,
+        "ccTotal": 580,
+        "adjustedCC": 357,
+        "cognitivePositiveCount": 60,
+        "cognitivePositiveTotal": 383
+      }
+    },
+    "Runner, report, evidence and gate": {
+      "files": [
+        "scripts/quality/artifactContracts.ts",
+        "scripts/quality/core.mjs",
+        "scripts/quality/run.mjs"
+      ],
+      "initial": {
+        "files": 0,
+        "ccCount": 0,
+        "ccTotal": 0,
+        "adjustedCC": 0,
+        "cognitivePositiveCount": 0,
+        "cognitivePositiveTotal": 0
+      },
+      "final": {
+        "files": 3,
+        "ccCount": 142,
+        "ccTotal": 364,
+        "adjustedCC": 222,
+        "cognitivePositiveCount": 44,
+        "cognitivePositiveTotal": 120
+      }
+    },
+    "Standard adapters and Worker edges": {
+      "files": [
+        "scripts/quality/adapters.mjs",
+        "scripts/quality/worker-edges.mjs"
+      ],
+      "initial": {
+        "files": 0,
+        "ccCount": 0,
+        "ccTotal": 0,
+        "adjustedCC": 0,
+        "cognitivePositiveCount": 0,
+        "cognitivePositiveTotal": 0
+      },
+      "final": {
+        "files": 2,
+        "ccCount": 40,
+        "ccTotal": 179,
+        "adjustedCC": 139,
+        "cognitivePositiveCount": 17,
+        "cognitivePositiveTotal": 95
+      }
+    }
+  },
+  "finalConcentration": {
+    "ccTotal": [
+      {
+        "topN": 1,
+        "score": 75,
+        "ratio": 0.037257824143070044
+      },
+      {
+        "topN": 5,
+        "score": 274,
+        "ratio": 0.13611525086934922
+      },
+      {
+        "topN": 10,
+        "score": 381,
+        "ratio": 0.18926974664679583
+      },
+      {
+        "topN": 20,
+        "score": 527,
+        "ratio": 0.26179831097863887
+      },
+      {
+        "topN": 82,
+        "score": 979,
+        "ratio": 0.48633879781420764
+      }
+    ],
+    "adjustedCC": [
+      {
+        "topN": 1,
+        "score": 74,
+        "ratio": 0.061872909698996656
+      },
+      {
+        "topN": 5,
+        "score": 269,
+        "ratio": 0.2249163879598662
+      },
+      {
+        "topN": 10,
+        "score": 371,
+        "ratio": 0.3102006688963211
+      },
+      {
+        "topN": 20,
+        "score": 507,
+        "ratio": 0.42391304347826086
+      },
+      {
+        "topN": 82,
+        "score": 897,
+        "ratio": 0.75
+      }
+    ],
+    "cognitivePositive": [
+      {
+        "topN": 1,
+        "score": 143,
+        "ratio": 0.12599118942731277
+      },
+      {
+        "topN": 5,
+        "score": 454,
+        "ratio": 0.4
+      },
+      {
+        "topN": 10,
+        "score": 575,
+        "ratio": 0.5066079295154186
+      },
+      {
+        "topN": 20,
+        "score": 712,
+        "ratio": 0.6273127753303964
+      },
+      {
+        "topN": 22,
+        "score": 732,
+        "ratio": 0.6449339207048458
+      }
+    ]
+  },
+  "top": {
+    "cyclomatic": [
+      {
+        "path": "scripts/quality/documents.mjs",
+        "symbol": "checkDocuments",
+        "line": 91,
+        "column": 8,
+        "value": 75,
+        "startLine": 91,
+        "endLine": 386,
+        "sloc": 296,
+        "pairedScore": 143,
+        "pairing": "same AST node and diagnostic start line"
+      },
+      {
+        "path": "scripts/audit/analyze.ts",
+        "symbol": "collectAnalysis/visit",
+        "line": 143,
+        "column": 32,
+        "value": 69,
+        "startLine": 143,
+        "endLine": 295,
+        "sloc": 153,
+        "pairedScore": 106,
+        "pairing": "same AST node and diagnostic start line"
+      },
+      {
+        "path": "scripts/audit/analyze.ts",
+        "symbol": "collectAnalysis",
+        "line": 21,
+        "column": 8,
+        "value": 53,
+        "startLine": 21,
+        "endLine": 769,
+        "sloc": 747,
+        "pairedScore": 101,
+        "pairing": "same AST node and diagnostic start line"
+      },
+      {
+        "path": "scripts/quality/workflows.mjs",
+        "symbol": "checkWorkflows",
+        "line": 6,
+        "column": 8,
+        "value": 48,
+        "startLine": 6,
+        "endLine": 112,
+        "sloc": 107,
+        "pairedScore": 47,
+        "pairing": "same AST node and diagnostic start line"
+      },
+      {
+        "path": "scripts/quality/adapters.mjs",
+        "symbol": "dependencies",
+        "line": 119,
+        "column": 8,
+        "value": 29,
+        "startLine": 119,
+        "endLine": 293,
+        "sloc": 175,
+        "pairedScore": 21,
+        "pairing": "same AST node and diagnostic start line"
+      },
+      {
+        "path": "scripts/integrated-generation-benchmark.ts",
+        "symbol": "measure",
+        "line": 46,
+        "column": 1,
+        "value": 25,
+        "startLine": 46,
+        "endLine": 229,
+        "sloc": 184,
+        "pairedScore": 43,
+        "pairing": "same AST node and diagnostic start line"
+      },
+      {
+        "path": "scripts/quality/coverage.mjs",
+        "symbol": "coverage",
+        "line": 21,
+        "column": 8,
+        "value": 24,
+        "startLine": 21,
+        "endLine": 131,
+        "sloc": 110,
+        "pairedScore": 57,
+        "pairing": "same AST node and diagnostic start line"
+      },
+      {
+        "path": "scripts/quality/core.mjs",
+        "symbol": "metricChanges",
+        "line": 543,
+        "column": 8,
+        "value": 21,
+        "startLine": 543,
+        "endLine": 565,
+        "sloc": 23,
+        "pairedScore": 15,
+        "pairing": "same AST node and diagnostic start line"
+      },
+      {
+        "path": "scripts/quality/complexityMetrics.ts",
+        "symbol": "complexityValues",
+        "line": 141,
+        "column": 8,
+        "value": 19,
+        "startLine": 141,
+        "endLine": 160,
+        "sloc": 20,
+        "pairedScore": 19,
+        "pairing": "same AST node and diagnostic start line"
+      },
+      {
+        "path": "scripts/audit/common.ts",
+        "symbol": "category",
+        "line": 67,
+        "column": 8,
+        "value": 18,
+        "startLine": 67,
+        "endLine": 105,
+        "sloc": 39,
+        "pairedScore": 12,
+        "pairing": "same AST node and diagnostic start line"
+      },
+      {
+        "path": "scripts/audit/functionMetrics.ts",
+        "symbol": "analyzeFunction/walk",
+        "line": 32,
+        "column": 43,
+        "value": 18,
+        "startLine": 32,
+        "endLine": 70,
+        "sloc": 39,
+        "pairedScore": 12,
+        "pairing": "same AST node and diagnostic start line"
+      },
+      {
+        "path": "scripts/quality/adapters.mjs",
+        "symbol": "unused",
+        "line": 348,
+        "column": 8,
+        "value": 18,
+        "startLine": 348,
+        "endLine": 404,
+        "sloc": 57,
+        "pairedScore": 18,
+        "pairing": "same AST node and diagnostic start line"
+      },
+      {
+        "path": "scripts/quality/adapters.mjs",
+        "symbol": "eslint",
+        "line": 57,
+        "column": 8,
+        "value": 15,
+        "startLine": 57,
+        "endLine": 118,
+        "sloc": 62,
+        "pairedScore": 14,
+        "pairing": "same AST node and diagnostic start line"
+      },
+      {
+        "path": "scripts/quality/analyses.mjs",
+        "symbol": "externalLinks",
+        "line": 294,
+        "column": 8,
+        "value": 15,
+        "startLine": 294,
+        "endLine": 365,
+        "sloc": 72,
+        "pairedScore": 19,
+        "pairing": "same AST node and diagnostic start line"
+      },
+      {
+        "path": "scripts/audit/test-reporter.mjs",
+        "symbol": "report",
+        "line": 2,
+        "column": 16,
+        "value": 14,
+        "startLine": 2,
+        "endLine": 30,
+        "sloc": 29,
+        "pairedScore": 10,
+        "pairing": "same AST node and diagnostic start line"
+      },
+      {
+        "path": "scripts/quality/adapters.mjs",
+        "symbol": "semgrep",
+        "line": 461,
+        "column": 8,
+        "value": 14,
+        "startLine": 461,
+        "endLine": 523,
+        "sloc": 63,
+        "pairedScore": 7,
+        "pairing": "same AST node and diagnostic start line"
+      },
+      {
+        "path": "scripts/audit/analyze.ts",
+        "symbol": "collectAnalysis/addEdge",
+        "line": 36,
+        "column": 3,
+        "value": 13,
+        "startLine": 36,
+        "endLine": 98,
+        "sloc": 63,
+        "pairedScore": 14,
+        "pairing": "same AST node and diagnostic start line"
+      },
+      {
+        "path": "scripts/audit/duplicates.ts",
+        "symbol": "measureDuplicates",
+        "line": 3,
+        "column": 8,
+        "value": 13,
+        "startLine": 3,
+        "endLine": 105,
+        "sloc": 103,
+        "pairedScore": 19,
+        "pairing": "same AST node and diagnostic start line"
+      },
+      {
+        "path": "scripts/quality/complexityMetrics.ts",
+        "symbol": "reportMetrics",
+        "line": 123,
+        "column": 1,
+        "value": 13,
+        "startLine": 123,
+        "endLine": 130,
+        "sloc": 8,
+        "pairedScore": 5,
+        "pairing": "same AST node and diagnostic start line"
+      },
+      {
+        "path": "scripts/quality/worker-edges.mjs",
+        "symbol": "workerEdges/visit",
+        "line": 17,
+        "column": 5,
+        "value": 13,
+        "startLine": 17,
+        "endLine": 49,
+        "sloc": 33,
+        "pairedScore": 8,
+        "pairing": "same AST node and diagnostic start line"
+      }
+    ],
+    "cognitiveAboveZero": [
+      {
+        "path": "scripts/quality/documents.mjs",
+        "symbol": "checkDocuments",
+        "line": 91,
+        "column": 23,
+        "value": 143,
+        "startLine": 91,
+        "endLine": 386,
+        "sloc": 296,
+        "pairedScore": 75,
+        "pairing": "same AST node and diagnostic start line"
+      },
+      {
+        "path": "scripts/audit/analyze.ts",
+        "symbol": "collectAnalysis/visit",
+        "line": 143,
+        "column": 32,
+        "value": 106,
+        "startLine": 143,
+        "endLine": 295,
+        "sloc": 153,
+        "pairedScore": 69,
+        "pairing": "same AST node and diagnostic start line"
+      },
+      {
+        "path": "scripts/audit/analyze.ts",
+        "symbol": "collectAnalysis",
+        "line": 21,
+        "column": 17,
+        "value": 101,
+        "startLine": 21,
+        "endLine": 769,
+        "sloc": 747,
+        "pairedScore": 53,
+        "pairing": "same AST node and diagnostic start line"
+      },
+      {
+        "path": "scripts/quality/coverage.mjs",
+        "symbol": "coverage",
+        "line": 21,
+        "column": 17,
+        "value": 57,
+        "startLine": 21,
+        "endLine": 131,
+        "sloc": 110,
+        "pairedScore": 24,
+        "pairing": "same AST node and diagnostic start line"
+      },
+      {
+        "path": "scripts/quality/workflows.mjs",
+        "symbol": "checkWorkflows",
+        "line": 6,
+        "column": 17,
+        "value": 47,
+        "startLine": 6,
+        "endLine": 112,
+        "sloc": 107,
+        "pairedScore": 48,
+        "pairing": "same AST node and diagnostic start line"
+      },
+      {
+        "path": "scripts/integrated-generation-benchmark.ts",
+        "symbol": "measure",
+        "line": 46,
+        "column": 16,
+        "value": 43,
+        "startLine": 46,
+        "endLine": 229,
+        "sloc": 184,
+        "pairedScore": 25,
+        "pairing": "same AST node and diagnostic start line"
+      },
+      {
+        "path": "scripts/quality/adapters.mjs",
+        "symbol": "dependencies",
+        "line": 119,
+        "column": 17,
+        "value": 21,
+        "startLine": 119,
+        "endLine": 293,
+        "sloc": 175,
+        "pairedScore": 29,
+        "pairing": "same AST node and diagnostic start line"
+      },
+      {
+        "path": "scripts/audit/duplicates.ts",
+        "symbol": "measureDuplicates",
+        "line": 3,
+        "column": 17,
+        "value": 19,
+        "startLine": 3,
+        "endLine": 105,
+        "sloc": 103,
+        "pairedScore": 13,
+        "pairing": "same AST node and diagnostic start line"
+      },
+      {
+        "path": "scripts/quality/analyses.mjs",
+        "symbol": "externalLinks",
+        "line": 294,
+        "column": 17,
+        "value": 19,
+        "startLine": 294,
+        "endLine": 365,
+        "sloc": 72,
+        "pairedScore": 15,
+        "pairing": "same AST node and diagnostic start line"
+      },
+      {
+        "path": "scripts/quality/complexityMetrics.ts",
+        "symbol": "complexityValues",
+        "line": 141,
+        "column": 17,
+        "value": 19,
+        "startLine": 141,
+        "endLine": 160,
+        "sloc": 20,
+        "pairedScore": 19,
+        "pairing": "same AST node and diagnostic start line"
+      },
+      {
+        "path": "scripts/quality/adapters.mjs",
+        "symbol": "unused",
+        "line": 348,
+        "column": 17,
+        "value": 18,
+        "startLine": 348,
+        "endLine": 404,
+        "sloc": 57,
+        "pairedScore": 18,
+        "pairing": "same AST node and diagnostic start line"
+      },
+      {
+        "path": "scripts/quality/analyses.mjs",
+        "symbol": "loc",
+        "line": 33,
+        "column": 17,
+        "value": 18,
+        "startLine": 33,
+        "endLine": 75,
+        "sloc": 43,
+        "pairedScore": 10,
+        "pairing": "same AST node and diagnostic start line"
+      },
+      {
+        "path": "scripts/quality/core.mjs",
+        "symbol": "metricChanges",
+        "line": 543,
+        "column": 17,
+        "value": 15,
+        "startLine": 543,
+        "endLine": 565,
+        "sloc": 23,
+        "pairedScore": 21,
+        "pairing": "same AST node and diagnostic start line"
+      },
+      {
+        "path": "scripts/audit/analyze.ts",
+        "symbol": "collectAnalysis/addEdge",
+        "line": 36,
+        "column": 12,
+        "value": 14,
+        "startLine": 36,
+        "endLine": 98,
+        "sloc": 63,
+        "pairedScore": 13,
+        "pairing": "same AST node and diagnostic start line"
+      },
+      {
+        "path": "scripts/quality/adapters.mjs",
+        "symbol": "eslint",
+        "line": 57,
+        "column": 17,
+        "value": 14,
+        "startLine": 57,
+        "endLine": 118,
+        "sloc": 62,
+        "pairedScore": 15,
+        "pairing": "same AST node and diagnostic start line"
+      },
+      {
+        "path": "scripts/audit/common.ts",
+        "symbol": "category",
+        "line": 67,
+        "column": 17,
+        "value": 12,
+        "startLine": 67,
+        "endLine": 105,
+        "sloc": 39,
+        "pairedScore": 18,
+        "pairing": "same AST node and diagnostic start line"
+      },
+      {
+        "path": "scripts/audit/functionMetrics.ts",
+        "symbol": "analyzeFunction/walk",
+        "line": 32,
+        "column": 43,
+        "value": 12,
+        "startLine": 32,
+        "endLine": 70,
+        "sloc": 39,
+        "pairedScore": 18,
+        "pairing": "same AST node and diagnostic start line"
+      },
+      {
+        "path": "scripts/quality/core.mjs",
+        "symbol": "documentContext",
+        "line": 567,
+        "column": 17,
+        "value": 12,
+        "startLine": 567,
+        "endLine": 597,
+        "sloc": 31,
+        "pairedScore": 11,
+        "pairing": "same AST node and diagnostic start line"
+      },
+      {
+        "path": "scripts/audit/lexical.ts",
+        "symbol": "lines",
+        "line": 34,
+        "column": 17,
+        "value": 11,
+        "startLine": 34,
+        "endLine": 76,
+        "sloc": 43,
+        "pairedScore": 10,
+        "pairing": "same AST node and diagnostic start line"
+      },
+      {
+        "path": "scripts/encounter-generation-benchmark.ts",
+        "symbol": "callback:encounterLineFixture",
+        "line": 293,
+        "column": 47,
+        "value": 11,
+        "startLine": 293,
+        "endLine": 324,
+        "sloc": 32,
+        "pairedScore": 11,
+        "pairing": "same AST node and diagnostic start line"
+      }
+    ]
+  },
+  "toolingDependencies": {
+    "tool": "dependency-cruiser isolated config; internal endpoints restricted to tracked Tooling JS/TS",
+    "inputFileCount": 61,
+    "internalPairs": 54,
+    "runtimePairs": 53,
+    "typeOnlyRows": 4,
+    "internalDynamicRows": 1,
+    "dynamicExternal": [
+      {
+        "from": "scripts/encounter-generation-benchmark.ts",
+        "to": "src/model/generation/factions/model.ts",
+        "internal": false,
+        "typeOnly": false,
+        "dynamic": true,
+        "unresolved": false,
+        "dependencyTypes": [
+          "local",
+          "dynamic-import"
+        ]
+      },
+      {
+        "from": "scripts/encounter-generation-benchmark.ts",
+        "to": "src/model/generation/factions/plan.ts",
+        "internal": false,
+        "typeOnly": false,
+        "dynamic": true,
+        "unresolved": false,
+        "dependencyTypes": [
+          "local",
+          "dynamic-import"
+        ]
+      },
+      {
+        "from": "scripts/encounter-generation-benchmark.ts",
+        "to": "src/model/generation/factions/runtime.ts",
+        "internal": false,
+        "typeOnly": false,
+        "dynamic": true,
+        "unresolved": false,
+        "dependencyTypes": [
+          "local",
+          "dynamic-import"
+        ]
+      },
+      {
+        "from": "scripts/phase25-benchmark.ts",
+        "to": "src/publishing/package/buildPackage.ts",
+        "internal": false,
+        "typeOnly": false,
+        "dynamic": true,
+        "unresolved": false,
+        "dependencyTypes": [
+          "local",
+          "dynamic-import"
+        ]
+      },
+      {
+        "from": "scripts/phase25-benchmark.ts",
+        "to": "src/publishing/publicationSession.ts",
+        "internal": false,
+        "typeOnly": false,
+        "dynamic": true,
+        "unresolved": false,
+        "dependencyTypes": [
+          "local",
+          "dynamic-import"
+        ]
+      },
+      {
+        "from": "scripts/phase25-benchmark.ts",
+        "to": "src/store/dungeonStore.ts",
+        "internal": false,
+        "typeOnly": false,
+        "dynamic": true,
+        "unresolved": false,
+        "dependencyTypes": [
+          "local",
+          "dynamic-import"
+        ]
+      },
+      {
+        "from": "scripts/quality/adapters.mjs",
+        "to": "node_modules/madge/lib/api.js",
+        "internal": false,
+        "typeOnly": false,
+        "dynamic": true,
+        "unresolved": false,
+        "dependencyTypes": [
+          "npm-dev",
+          "dynamic-import"
+        ]
+      },
+      {
+        "from": "scripts/quality/documents.mjs",
+        "to": "node_modules/jsdom/lib/api.js",
+        "internal": false,
+        "typeOnly": false,
+        "dynamic": true,
+        "unresolved": false,
+        "dependencyTypes": [
+          "npm-dev",
+          "dynamic-import"
+        ]
+      },
+      {
+        "from": "scripts/quality/documents.mjs",
+        "to": "mermaid",
+        "internal": false,
+        "typeOnly": false,
+        "dynamic": true,
+        "unresolved": true,
+        "dependencyTypes": [
+          "unknown"
+        ]
+      },
+      {
+        "from": "scripts/quality/core.test.mjs",
+        "to": "fs",
+        "internal": false,
+        "typeOnly": false,
+        "dynamic": true,
+        "unresolved": false,
+        "dependencyTypes": [
+          "core",
+          "dynamic-import"
+        ]
+      },
+      {
+        "from": "scripts/quality/core.test.mjs",
+        "to": "path",
+        "internal": false,
+        "typeOnly": false,
+        "dynamic": true,
+        "unresolved": false,
+        "dependencyTypes": [
+          "core",
+          "dynamic-import"
+        ]
+      },
+      {
+        "from": "scripts/quality/verify-tools.mjs",
+        "to": "node_modules/madge/lib/api.js",
+        "internal": false,
+        "typeOnly": false,
+        "dynamic": true,
+        "unresolved": false,
+        "dependencyTypes": [
+          "npm-dev",
+          "dynamic-import"
+        ]
+      },
+      {
+        "from": "scripts/scenario-composer-benchmark.ts",
+        "to": "src/model/generation/factions/model.ts",
+        "internal": false,
+        "typeOnly": false,
+        "dynamic": true,
+        "unresolved": false,
+        "dependencyTypes": [
+          "local",
+          "dynamic-import"
+        ]
+      },
+      {
+        "from": "scripts/scenario-composer-benchmark.ts",
+        "to": "src/model/generation/factions/plan.ts",
+        "internal": false,
+        "typeOnly": false,
+        "dynamic": true,
+        "unresolved": false,
+        "dependencyTypes": [
+          "local",
+          "dynamic-import"
+        ]
+      },
+      {
+        "from": "scripts/scenario-composer-benchmark.ts",
+        "to": "src/model/generation/factions/runtime.ts",
+        "internal": false,
+        "typeOnly": false,
+        "dynamic": true,
+        "unresolved": false,
+        "dependencyTypes": [
+          "local",
+          "dynamic-import"
+        ]
+      }
+    ],
+    "unresolved": [
+      {
+        "from": "eslint.config.mjs",
+        "to": "typescript-eslint",
+        "internal": false,
+        "typeOnly": false,
+        "dynamic": false,
+        "unresolved": true,
+        "dependencyTypes": [
+          "unknown"
+        ]
+      },
+      {
+        "from": "scripts/audit/bundle.ts",
+        "to": "vite",
+        "internal": false,
+        "typeOnly": false,
+        "dynamic": false,
+        "unresolved": true,
+        "dependencyTypes": [
+          "unknown"
+        ]
+      },
+      {
+        "from": "scripts/quality/analyses.mjs",
+        "to": "vite",
+        "internal": false,
+        "typeOnly": false,
+        "dynamic": false,
+        "unresolved": true,
+        "dependencyTypes": [
+          "unknown"
+        ]
+      },
+      {
+        "from": "scripts/quality/documents.mjs",
+        "to": "mermaid",
+        "internal": false,
+        "typeOnly": false,
+        "dynamic": true,
+        "unresolved": true,
+        "dependencyTypes": [
+          "unknown"
+        ]
+      },
+      {
+        "from": "vite.config.ts",
+        "to": "@vitejs/plugin-react",
+        "internal": false,
+        "typeOnly": false,
+        "dynamic": false,
+        "unresolved": true,
+        "dependencyTypes": [
+          "unknown"
+        ]
+      },
+      {
+        "from": "vite.config.ts",
+        "to": "vite",
+        "internal": false,
+        "typeOnly": false,
+        "dynamic": false,
+        "unresolved": true,
+        "dependencyTypes": [
+          "unknown"
+        ]
+      }
+    ],
+    "runtimeScc": [],
+    "combinedScc": [],
+    "files": [
+      {
+        "path": "eslint.config.mjs",
+        "runtimeIn": 1,
+        "runtimeOut": 0,
+        "transitiveRuntime": 0,
+        "transitiveCombined": 0
+      },
+      {
+        "path": "playwright.config.ts",
+        "runtimeIn": 0,
+        "runtimeOut": 0,
+        "transitiveRuntime": 0,
+        "transitiveCombined": 0
+      },
+      {
+        "path": "scripts/audit/analyze.ts",
+        "runtimeIn": 0,
+        "runtimeOut": 5,
+        "transitiveRuntime": 5,
+        "transitiveCombined": 5
+      },
+      {
+        "path": "scripts/audit/baseline.ts",
+        "runtimeIn": 0,
+        "runtimeOut": 2,
+        "transitiveRuntime": 2,
+        "transitiveCombined": 2
+      },
+      {
+        "path": "scripts/audit/bundle.ts",
+        "runtimeIn": 0,
+        "runtimeOut": 1,
+        "transitiveRuntime": 1,
+        "transitiveCombined": 1
+      },
+      {
+        "path": "scripts/audit/common.ts",
+        "runtimeIn": 11,
+        "runtimeOut": 0,
+        "transitiveRuntime": 0,
+        "transitiveCombined": 0
+      },
+      {
+        "path": "scripts/audit/compare.ts",
+        "runtimeIn": 0,
+        "runtimeOut": 1,
+        "transitiveRuntime": 1,
+        "transitiveCombined": 1
+      },
+      {
+        "path": "scripts/audit/coverage.ts",
+        "runtimeIn": 1,
+        "runtimeOut": 1,
+        "transitiveRuntime": 1,
+        "transitiveCombined": 1
+      },
+      {
+        "path": "scripts/audit/duplicates.ts",
+        "runtimeIn": 1,
+        "runtimeOut": 1,
+        "transitiveRuntime": 2,
+        "transitiveCombined": 2
+      },
+      {
+        "path": "scripts/audit/functionMetrics.ts",
+        "runtimeIn": 1,
+        "runtimeOut": 1,
+        "transitiveRuntime": 1,
+        "transitiveCombined": 1
+      },
+      {
+        "path": "scripts/audit/generation.ts",
+        "runtimeIn": 0,
+        "runtimeOut": 1,
+        "transitiveRuntime": 1,
+        "transitiveCombined": 1
+      },
+      {
+        "path": "scripts/audit/history.ts",
+        "runtimeIn": 1,
+        "runtimeOut": 1,
+        "transitiveRuntime": 1,
+        "transitiveCombined": 1
+      },
+      {
+        "path": "scripts/audit/jsdom.d.ts",
+        "runtimeIn": 0,
+        "runtimeOut": 0,
+        "transitiveRuntime": 0,
+        "transitiveCombined": 0
+      },
+      {
+        "path": "scripts/audit/lexical.ts",
+        "runtimeIn": 2,
+        "runtimeOut": 1,
+        "transitiveRuntime": 1,
+        "transitiveCombined": 1
+      },
+      {
+        "path": "scripts/audit/probes.ts",
+        "runtimeIn": 0,
+        "runtimeOut": 1,
+        "transitiveRuntime": 1,
+        "transitiveCombined": 1
+      },
+      {
+        "path": "scripts/audit/test-reporter.mjs",
+        "runtimeIn": 0,
+        "runtimeOut": 0,
+        "transitiveRuntime": 0,
+        "transitiveCombined": 0
+      },
+      {
+        "path": "scripts/audit/validate.ts",
+        "runtimeIn": 0,
+        "runtimeOut": 1,
+        "transitiveRuntime": 1,
+        "transitiveCombined": 1
+      },
+      {
+        "path": "scripts/corridor-generation-benchmark.ts",
+        "runtimeIn": 0,
+        "runtimeOut": 0,
+        "transitiveRuntime": 0,
+        "transitiveCombined": 0
+      },
+      {
+        "path": "scripts/corridor-generation-smoke.ts",
+        "runtimeIn": 0,
+        "runtimeOut": 0,
+        "transitiveRuntime": 0,
+        "transitiveCombined": 0
+      },
+      {
+        "path": "scripts/dungeon-graph-benchmark.ts",
+        "runtimeIn": 0,
+        "runtimeOut": 0,
+        "transitiveRuntime": 0,
+        "transitiveCombined": 0
+      },
+      {
+        "path": "scripts/dungeon-graph-smoke.ts",
+        "runtimeIn": 0,
+        "runtimeOut": 0,
+        "transitiveRuntime": 0,
+        "transitiveCombined": 0
+      },
+      {
+        "path": "scripts/encounter-generation-benchmark.ts",
+        "runtimeIn": 0,
+        "runtimeOut": 0,
+        "transitiveRuntime": 0,
+        "transitiveCombined": 0
+      },
+      {
+        "path": "scripts/encounter-generation-smoke.ts",
+        "runtimeIn": 0,
+        "runtimeOut": 0,
+        "transitiveRuntime": 0,
+        "transitiveCombined": 0
+      },
+      {
+        "path": "scripts/faction-generation-benchmark.ts",
+        "runtimeIn": 0,
+        "runtimeOut": 0,
+        "transitiveRuntime": 0,
+        "transitiveCombined": 0
+      },
+      {
+        "path": "scripts/faction-generation-smoke.ts",
+        "runtimeIn": 0,
+        "runtimeOut": 0,
+        "transitiveRuntime": 0,
+        "transitiveCombined": 0
+      },
+      {
+        "path": "scripts/generation-benchmark.ts",
+        "runtimeIn": 0,
+        "runtimeOut": 0,
+        "transitiveRuntime": 0,
+        "transitiveCombined": 0
+      },
+      {
+        "path": "scripts/integrated-generation-benchmark.ts",
+        "runtimeIn": 0,
+        "runtimeOut": 0,
+        "transitiveRuntime": 0,
+        "transitiveCombined": 0
+      },
+      {
+        "path": "scripts/integrated-generation-smoke.ts",
+        "runtimeIn": 0,
+        "runtimeOut": 0,
+        "transitiveRuntime": 0,
+        "transitiveCombined": 0
+      },
+      {
+        "path": "scripts/phase25-benchmark.ts",
+        "runtimeIn": 0,
+        "runtimeOut": 0,
+        "transitiveRuntime": 0,
+        "transitiveCombined": 0
+      },
+      {
+        "path": "scripts/quality/adapters.mjs",
+        "runtimeIn": 2,
+        "runtimeOut": 5,
+        "transitiveRuntime": 6,
+        "transitiveCombined": 6
+      },
+      {
+        "path": "scripts/quality/analyses.mjs",
+        "runtimeIn": 3,
+        "runtimeOut": 1,
+        "transitiveRuntime": 2,
+        "transitiveCombined": 2
+      },
+      {
+        "path": "scripts/quality/artifactContracts.test.mjs",
+        "runtimeIn": 0,
+        "runtimeOut": 1,
+        "transitiveRuntime": 1,
+        "transitiveCombined": 1
+      },
+      {
+        "path": "scripts/quality/artifactContracts.ts",
+        "runtimeIn": 4,
+        "runtimeOut": 0,
+        "transitiveRuntime": 0,
+        "transitiveCombined": 0
+      },
+      {
+        "path": "scripts/quality/check-docs.mjs",
+        "runtimeIn": 0,
+        "runtimeOut": 2,
+        "transitiveRuntime": 4,
+        "transitiveCombined": 4
+      },
+      {
+        "path": "scripts/quality/complexity.test.mjs",
+        "runtimeIn": 0,
+        "runtimeOut": 1,
+        "transitiveRuntime": 2,
+        "transitiveCombined": 2
+      },
+      {
+        "path": "scripts/quality/complexityMetrics.ts",
+        "runtimeIn": 3,
+        "runtimeOut": 1,
+        "transitiveRuntime": 1,
+        "transitiveCombined": 1
+      },
+      {
+        "path": "scripts/quality/core.mjs",
+        "runtimeIn": 10,
+        "runtimeOut": 1,
+        "transitiveRuntime": 1,
+        "transitiveCombined": 1
+      },
+      {
+        "path": "scripts/quality/core.test.mjs",
+        "runtimeIn": 0,
+        "runtimeOut": 2,
+        "transitiveRuntime": 3,
+        "transitiveCombined": 3
+      },
+      {
+        "path": "scripts/quality/coverage-register.mjs",
+        "runtimeIn": 0,
+        "runtimeOut": 0,
+        "transitiveRuntime": 0,
+        "transitiveCombined": 0
+      },
+      {
+        "path": "scripts/quality/coverage.mjs",
+        "runtimeIn": 2,
+        "runtimeOut": 1,
+        "transitiveRuntime": 2,
+        "transitiveCombined": 2
+      },
+      {
+        "path": "scripts/quality/documents.mjs",
+        "runtimeIn": 3,
+        "runtimeOut": 2,
+        "transitiveRuntime": 3,
+        "transitiveCombined": 3
+      },
+      {
+        "path": "scripts/quality/markdown-formatter.mjs",
+        "runtimeIn": 0,
+        "runtimeOut": 0,
+        "transitiveRuntime": 0,
+        "transitiveCombined": 0
+      },
+      {
+        "path": "scripts/quality/run.mjs",
+        "runtimeIn": 0,
+        "runtimeOut": 7,
+        "transitiveRuntime": 11,
+        "transitiveCombined": 11
+      },
+      {
+        "path": "scripts/quality/security.mjs",
+        "runtimeIn": 0,
+        "runtimeOut": 3,
+        "transitiveRuntime": 8,
+        "transitiveCombined": 8
+      },
+      {
+        "path": "scripts/quality/verify-tools.mjs",
+        "runtimeIn": 0,
+        "runtimeOut": 5,
+        "transitiveRuntime": 7,
+        "transitiveCombined": 7
+      },
+      {
+        "path": "scripts/quality/worker-edges.mjs",
+        "runtimeIn": 2,
+        "runtimeOut": 0,
+        "transitiveRuntime": 0,
+        "transitiveCombined": 0
+      },
+      {
+        "path": "scripts/quality/workflows.mjs",
+        "runtimeIn": 1,
+        "runtimeOut": 1,
+        "transitiveRuntime": 2,
+        "transitiveCombined": 2
+      },
+      {
+        "path": "scripts/random-benchmark.ts",
+        "runtimeIn": 0,
+        "runtimeOut": 0,
+        "transitiveRuntime": 0,
+        "transitiveCombined": 0
+      },
+      {
+        "path": "scripts/room-composition-benchmark.ts",
+        "runtimeIn": 0,
+        "runtimeOut": 0,
+        "transitiveRuntime": 0,
+        "transitiveCombined": 0
+      },
+      {
+        "path": "scripts/room-composition-smoke.ts",
+        "runtimeIn": 0,
+        "runtimeOut": 0,
+        "transitiveRuntime": 0,
+        "transitiveCombined": 0
+      },
+      {
+        "path": "scripts/room-placement-benchmark.ts",
+        "runtimeIn": 0,
+        "runtimeOut": 0,
+        "transitiveRuntime": 0,
+        "transitiveCombined": 0
+      },
+      {
+        "path": "scripts/room-placement-smoke.ts",
+        "runtimeIn": 0,
+        "runtimeOut": 0,
+        "transitiveRuntime": 0,
+        "transitiveCombined": 0
+      },
+      {
+        "path": "scripts/scenario-composer-benchmark.ts",
+        "runtimeIn": 0,
+        "runtimeOut": 0,
+        "transitiveRuntime": 0,
+        "transitiveCombined": 0
+      },
+      {
+        "path": "scripts/scenario-composer-smoke.ts",
+        "runtimeIn": 0,
+        "runtimeOut": 0,
+        "transitiveRuntime": 0,
+        "transitiveCombined": 0
+      },
+      {
+        "path": "tools/quality/configs/complexity.mjs",
+        "runtimeIn": 0,
+        "runtimeOut": 1,
+        "transitiveRuntime": 1,
+        "transitiveCombined": 1
+      },
+      {
+        "path": "tools/quality/configs/dependencies.mjs",
+        "runtimeIn": 3,
+        "runtimeOut": 0,
+        "transitiveRuntime": 0,
+        "transitiveCombined": 0
+      },
+      {
+        "path": "tools/quality/configs/layers.mjs",
+        "runtimeIn": 1,
+        "runtimeOut": 0,
+        "transitiveRuntime": 0,
+        "transitiveCombined": 0
+      },
+      {
+        "path": "tools/quality/configs/markdownlint-json.mjs",
+        "runtimeIn": 0,
+        "runtimeOut": 1,
+        "transitiveRuntime": 1,
+        "transitiveCombined": 1
+      },
+      {
+        "path": "tools/quality/configs/markdownlint.mjs",
+        "runtimeIn": 1,
+        "runtimeOut": 0,
+        "transitiveRuntime": 0,
+        "transitiveCombined": 0
+      },
+      {
+        "path": "tools/quality/configs/runtime-dependencies.mjs",
+        "runtimeIn": 0,
+        "runtimeOut": 1,
+        "transitiveRuntime": 1,
+        "transitiveCombined": 1
+      },
+      {
+        "path": "vite.config.ts",
+        "runtimeIn": 0,
+        "runtimeOut": 0,
+        "transitiveRuntime": 0,
+        "transitiveCombined": 0
+      }
+    ]
+  },
+  "controls": {
+    "sameRefMetricsEqualIncludingSymbols": true,
+    "previousFinalCanonicalMetricsEqual": true,
+    "historicalEndpointCoordinatesEqual": true,
+    "fastReportsResolvedForUnevaluatedTools": {
+      "markdownlint": 102
+    },
+    "anchorParseOpportunity": {
+      "analysedRef": "c76d149c2e229f00dd60e1b721ebc8b74acb16e9",
+      "inputMarkdownFiles": 159,
+      "localMarkdownFragmentLookups": 6,
+      "distinctTargetFiles": 4,
+      "method": "Static replay of marked link traversal over tracked docs with the current files filter; no timing instrumentation."
+    }
+  },
+  "assessment": {
+    "mergeAssessment": "B - Merge with Follow-up",
+    "equipmentRecommendation": "B - Limited improvement recommended",
+    "phase4Readiness": "B - Ready with Follow-up",
+    "findings": [
+      {
+        "id": "AUDIT-15",
+        "severity": "medium",
+        "priority": 1,
+        "status": "open",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "AUDIT-16",
+        "severity": "medium",
+        "priority": 1,
+        "status": "open",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "AUDIT-17",
+        "severity": "low",
+        "priority": 2,
+        "status": "open",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "AUDIT-18",
+        "severity": "low",
+        "priority": 2,
+        "status": "open",
+        "confidence": "confirmed"
+      }
+    ],
+    "implementationScope": "analysis only",
+    "suggestedFollowUp": "Phase 3.5-08-B prioritizes scope of resolved findings and independent group verification; may run in parallel with Phase 4."
+  }
+}

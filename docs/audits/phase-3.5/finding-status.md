@@ -64,3 +64,14 @@ AUDIT-005はauthored Coverageの採用済み範囲と分母を確認。AUDIT-006
 ## Phase 3.5-08の最終評価
 
 [全Findingの最終状態](final-assessment/assurance-and-phase-4.md#findingの最終評価)と[残存リスク](final-assessment/assurance-and-phase-4.md#残存リスク)を参照。AUDIT-001はFixedを維持。F1は指摘対象でResolved、F2はPartially Addressed。大規模候補と転送は、有効な40室・約19 MBの候補を実Worker経由で確認し、100・200室の有効結果、32 MiB近傍の実容量、長期資源を追跡する。
+
+## Phase 3.5-08-Aの品質設備
+
+| ID | 状態 | 対応範囲 |
+|---|---|---|
+| AUDIT-015 | Open / Medium / Confirmed | 部分実行で未測定の既存FindingをResolvedと表示。08-Bで観測範囲をそろえる |
+| AUDIT-016 | Open / Medium / Confirmed | 必須groupのRunner・static checker・Workflowにまたがる保守結合。実行時の誤成功は未観測 |
+| AUDIT-017 | Open / Low / Confirmed | 複雑度比較・Worker補助解析の同じ入力への再処理。費用を測って優先を判断 |
+| AUDIT-018 | Open / Low / Confirmed | 文書検査の責務集中。文書契約の変更時に局所化を評価 |
+
+[Findingの証拠、発生条件と08-B案](tooling-complexity-review/improvement.md)を参照。検査契約はADR-0023、Phase 4移行はReady with Follow-upを継続する。
