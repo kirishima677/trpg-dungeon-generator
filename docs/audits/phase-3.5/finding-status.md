@@ -79,3 +79,14 @@ AUDIT-005はauthored Coverageの採用済み範囲と分母を確認。AUDIT-006
 ## Phase 3.5-08-Bの対応結果
 
 AUDIT-015はFixed。成功・比較可能で対象パスを確認できた検査の解消だけを報告する。AUDIT-016はAddressed。選択と期待結果の契約を局所化し、静的CI検査、実行結果、集約を独立に確認する。AUDIT-017はPartial。複雑度比較のAfterを1度検証し、Worker依存の重複走査は追跡する。AUDIT-018はOpen。文書検査契約の変更時に見直す。外部Report消費側の利用状況は未確定。[変更と検証](tooling-simplification/README.md)
+
+## Phase 3.5-08-C1の再評価
+
+| ID | 状態 | C1の証拠と後続 |
+|---|---|---|
+| AUDIT-015 | Fixed | Gate実測のCSVとJSONで7列・多重度が一致。未評価と解消範囲の契約を出力候補の条件として維持 |
+| AUDIT-016 | Addressed | 最新masterで6 groupと集約が成功。C2/C3でもローカル期待値とリモート集約を独立に検証 |
+| AUDIT-017 | Partial | 2つの現行依存出力でWorker補助辺が一致。走査共有をD1で候補化。native runtime固有の負対照も再確認 |
+| AUDIT-018 | Open | 文書検査の参照・図・ADR・CIの役割を確認。旧入口の隔離と現行の文書契約を分けて追跡 |
+
+08-Bの300秒timeoutは今回の同一入力の直列実行では未再現。端末負荷等の時系列がなく原因は未確定。C1の候補と外部利用未確認を新たな欠陥や解消として登録しない。[評価と後続判断](tooling-rationalization/README.md)

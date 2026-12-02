@@ -1,0 +1,526 @@
+{
+  "schemaVersion": 1,
+  "analysisRef": "e8f2db278a5b9ec2fa16240169f0d253805a3514",
+  "sourceRefs": {
+    "previousReviewCode": "26e667a801fe3204e29ad16f30acf1ed72ebde47",
+    "previousReviewHead": "e82ab7c0adb5f85356a677e88889ce7f96c475f0",
+    "historicEquipment": "7403d0cdf12e7fe976101d6bb586f8c5561be986",
+    "historicProduct": "211d2218f24e4244bb0134c2b7437443150abf3f"
+  },
+  "platform": {
+    "os": "macOS 26.6.2",
+    "arch": "arm64",
+    "cpu": "Apple M4 Max",
+    "logicalCpu": 16,
+    "memoryGiB": 64,
+    "node": "26.13.1",
+    "npm": "11.20.0",
+    "measurementDateJst": "2026-12-03"
+  },
+  "configurationFingerprint": "2c0a42fb54e18a8babfa1f4a20cac1a696b061406af2a26d1306923414e7a3c1",
+  "analysisScopeFingerprint": "81acd45d49b9065196b27e768252d54390fc6f22e29ac95700a9d0a9dc40d0e0",
+  "lockSha256": "f0d356e42661ebc7e75e0569f01a7936625d32b7d0ffbe16ae67f070fbcd69c0",
+  "pinnedPackageMetadata": {
+    "typescript": {
+      "version": "6.0.3",
+      "license": "Apache-2.0"
+    },
+    "eslint": {
+      "version": "10.16.0",
+      "license": "MIT"
+    },
+    "eslint-plugin-sonarjs": {
+      "version": "4.2.3",
+      "license": "LGPL-3.0-only"
+    },
+    "oxlint": {
+      "version": "1.74.0",
+      "license": "MIT"
+    },
+    "dependency-cruiser": {
+      "version": "18.9.0",
+      "license": "MIT"
+    },
+    "madge": {
+      "version": "8.0.0",
+      "license": "MIT"
+    },
+    "knip": {
+      "version": "6.49.0",
+      "license": "ISC"
+    },
+    "jscpd": {
+      "version": "5.4.3",
+      "license": "MIT"
+    },
+    "markdownlint-cli2": {
+      "version": "0.24.2",
+      "license": "MIT"
+    },
+    "textlint": {
+      "version": "16.1.4",
+      "license": "MIT"
+    },
+    "istanbul-lib-instrument": {
+      "version": "6.0.3",
+      "license": "BSD-3-Clause"
+    },
+    "c8": {
+      "version": "12.0.0",
+      "license": "ISC"
+    }
+  },
+  "serialLocalExecutions": {
+    "npm test": {
+      "exitCode": 0,
+      "wallSeconds": 16.85,
+      "userSeconds": 132.27,
+      "sysSeconds": 11.29,
+      "maximumRssBytes": 728121344
+    },
+    "npm run quality:gate": {
+      "exitCode": 0,
+      "wallSeconds": 97.22,
+      "userSeconds": 233.37,
+      "sysSeconds": 19.1,
+      "maximumRssBytes": 1971650560
+    },
+    "npm run quality:fast": {
+      "exitCode": 0,
+      "wallSeconds": 45.12,
+      "userSeconds": 175.74,
+      "sysSeconds": 14.09,
+      "maximumRssBytes": 1875329024
+    },
+    "npm run quality:verify-tools": {
+      "exitCode": 0,
+      "wallSeconds": 18.99,
+      "userSeconds": 44.6,
+      "sysSeconds": 6.16,
+      "maximumRssBytes": 2491924480
+    }
+  },
+  "gateResults": {
+    "nodePassed": 1339,
+    "compatibilityPassed": 129,
+    "goldenCases": 105,
+    "chromiumPassed": 7,
+    "equipmentUnitsPassed": 32,
+    "mandatoryFixturePassed": 12,
+    "allFixturePassed": 19,
+    "mandatoryTools": [
+      {
+        "id": "source-typecheck",
+        "elapsedMs": 2689.414209,
+        "exitCode": 0,
+        "signal": null,
+        "status": "success"
+      },
+      {
+        "id": "typescript",
+        "elapsedMs": 3803.5438750000003,
+        "exitCode": 2,
+        "signal": null,
+        "status": "findings-detected"
+      },
+      {
+        "id": "oxlint",
+        "elapsedMs": 178.78370799999993,
+        "exitCode": 0,
+        "signal": null,
+        "status": "success"
+      },
+      {
+        "id": "eslint",
+        "elapsedMs": 9069.306541,
+        "exitCode": 1,
+        "signal": null,
+        "status": "findings-detected"
+      },
+      {
+        "id": "architecture",
+        "elapsedMs": 1257.1838749999988,
+        "exitCode": 0,
+        "signal": null,
+        "status": "success"
+      },
+      {
+        "id": "runtime-dependencies",
+        "elapsedMs": 1053.142499999998,
+        "exitCode": 0,
+        "signal": null,
+        "status": "success"
+      },
+      {
+        "id": "quality-unit-tests",
+        "elapsedMs": 3888.174041000002,
+        "exitCode": 0,
+        "signal": null,
+        "status": "success"
+      },
+      {
+        "id": "quality-fixtures",
+        "elapsedMs": 3051.1296250000014,
+        "exitCode": 0,
+        "signal": null,
+        "status": "success"
+      },
+      {
+        "id": "tests",
+        "elapsedMs": 16625.512833,
+        "exitCode": 0,
+        "signal": null,
+        "status": "success"
+      },
+      {
+        "id": "compatibility",
+        "elapsedMs": 1377.4654169999994,
+        "exitCode": 0,
+        "signal": null,
+        "status": "success"
+      },
+      {
+        "id": "determinism",
+        "elapsedMs": 20182.107291,
+        "exitCode": 0,
+        "signal": null,
+        "status": "success"
+      },
+      {
+        "id": "build",
+        "elapsedMs": 2935.9061669999937,
+        "exitCode": 0,
+        "signal": null,
+        "status": "success"
+      },
+      {
+        "id": "e2e",
+        "elapsedMs": 26216.04225,
+        "exitCode": 0,
+        "signal": null,
+        "status": "success"
+      },
+      {
+        "id": "markdownlint",
+        "elapsedMs": 654.5973749999976,
+        "exitCode": 1,
+        "signal": null,
+        "status": "findings-detected"
+      },
+      {
+        "id": "documents",
+        "elapsedMs": 1745.6654169999965,
+        "exitCode": 0,
+        "status": "success"
+      }
+    ],
+    "goldenFingerprint": "9f33e72f5db513db41499e2ee15f64f25fdc3dad337f74a2d9d8449522fcf871"
+  },
+  "timeoutInvestigation": {
+    "historicalTimeout": {
+      "id": "tests",
+      "elapsedMs": 300293.107416,
+      "exitCode": 1,
+      "signal": null,
+      "status": "timeout"
+    },
+    "historicalFastTests": {
+      "id": "tests",
+      "elapsedMs": 268411.723083,
+      "exitCode": 0,
+      "signal": null,
+      "status": "success"
+    },
+    "historicalFastEslint": {
+      "id": "eslint",
+      "elapsedMs": 99864.54975,
+      "exitCode": 1,
+      "signal": null,
+      "status": "findings-detected"
+    },
+    "historicalTimedPassLines": 248,
+    "historicalLongestTimedPassMs": 244273.468708,
+    "currentGateTests": {
+      "id": "tests",
+      "elapsedMs": 16625.512833,
+      "exitCode": 0,
+      "signal": null,
+      "status": "success"
+    },
+    "currentFastTests": {
+      "id": "tests",
+      "elapsedMs": 17092.748417,
+      "exitCode": 0,
+      "signal": null,
+      "status": "success"
+    },
+    "reproducedInCurrentSerialRuns": false,
+    "originalRootCause": null
+  },
+  "complexityRepetition": {
+    "repeats": [
+      {
+        "wallSeconds": 10.73,
+        "userSeconds": 14.0,
+        "sysSeconds": 0.88,
+        "maximumRssBytes": 1893711872
+      },
+      {
+        "wallSeconds": 10.75,
+        "userSeconds": 14.14,
+        "sysSeconds": 0.86,
+        "maximumRssBytes": 1836285952
+      }
+    ],
+    "equalFullMetrics": true,
+    "equalToSaved08BMetrics": true,
+    "cyclomaticRows": 9176,
+    "cognitivePositiveRows": 2319,
+    "comparisonStatus": "evaluated",
+    "toolingPopulationFromSameInputsIn08B": {
+      "files": 61,
+      "sloc": 11407,
+      "units": 837,
+      "cyclomaticTotal": 2056,
+      "adjustedTotal": 1219,
+      "cognitivePositiveTotal": 1156,
+      "runtimePairs": 56,
+      "typeInclusivePairs": 57,
+      "runtimeScc": 0
+    }
+  },
+  "historicalReplay": {
+    "toolingLockSha256": "a55f961e67d68ab1c20cf967a43d4c5b3e6e4c6f31d8718efb8624378299a473",
+    "equalExceptTopLevelMeasuredAt": [
+      "metrics.json",
+      "symbols.json",
+      "complexity.json",
+      "dependencies.json",
+      "duplicates.json",
+      "packages.json",
+      "history.json"
+    ],
+    "dependencyInstall": {
+      "wallSeconds": 4.44,
+      "userSeconds": 1.69,
+      "sysSeconds": 1.16,
+      "maximumRssBytes": 186941440
+    },
+    "staticReportReplay": {
+      "wallSeconds": 4.45,
+      "userSeconds": 4.18,
+      "sysSeconds": 0.94,
+      "maximumRssBytes": 535592960
+    },
+    "historicalRuntimeReplayEvaluated": false
+  },
+  "sameInputPoCs": {
+    "typeAwareLint": {
+      "eslint": {
+        "positive": {
+          "exitCode": 0
+        },
+        "negative": {
+          "exitCode": 1,
+          "rules": [
+            "@typescript-eslint/no-floating-promises",
+            "@typescript-eslint/no-misused-promises",
+            "@typescript-eslint/switch-exhaustiveness-check",
+            "@typescript-eslint/no-explicit-any",
+            "@typescript-eslint/no-unsafe-assignment",
+            "@typescript-eslint/no-unsafe-return",
+            "react-hooks/rules-of-hooks"
+          ]
+        }
+      },
+      "oxlintExistingConfiguration": {
+        "valid": {
+          "exitCode": 0,
+          "files": 2,
+          "diagnostics": 0
+        },
+        "invalid-lint": {
+          "exitCode": 0,
+          "files": 1,
+          "diagnostics": 0
+        }
+      }
+    },
+    "dependencyGraph": {
+      "method": "Same depcruise fixtures and product native JSON. Apply only preCompilationOnly and type-only filters to combined internal pairs, no reimplementation of rule decisions.",
+      "production": {
+        "combinedFiltered": 1348,
+        "runtimeNative": 1348,
+        "onlyCombined": [],
+        "onlyNative": [],
+        "nativeRuntimeRules": {},
+        "combinedRules": {}
+      },
+      "fixture": {
+        "combinedFiltered": 8,
+        "runtimeNative": 8,
+        "onlyCombined": [],
+        "onlyNative": [],
+        "nativeRuntimeRules": {
+          "domain-no-infrastructure": 2,
+          "no-runtime-cycle": 2,
+          "no-unresolved": 1
+        },
+        "combinedRules": {
+          "domain-no-infrastructure": 2,
+          "no-unresolved": 1
+        }
+      },
+      "workerSupplement": {
+        "equal": true,
+        "rows": [
+          {
+            "from": "src/generation/worker/client.ts",
+            "to": "src/generation/worker/generation.worker.ts",
+            "specifier": "./generation.worker.ts",
+            "typeOnly": false,
+            "dynamic": true,
+            "types": [
+              "worker-url"
+            ],
+            "line": 22,
+            "unresolved": false
+          }
+        ]
+      },
+      "nativeFixtureScope": {
+        "combinedEdges": 12,
+        "runtimeEdges": 9,
+        "typeEdges": 3,
+        "workerDetected": false,
+        "limitation": "new URL is not guaranteed to be understood by both graph tools; Worker entry and custom AST audit provide independent coverage"
+      },
+      "madgeFixture": {
+        "combinedCycles": [
+          [
+            "barrel-a.ts",
+            "barrel-b.ts"
+          ],
+          [
+            "model/a.ts",
+            "model/b.ts"
+          ],
+          [
+            "model/types-b.ts",
+            "model/types-a.ts"
+          ]
+        ],
+        "runtimeCycles": [
+          [
+            "barrel-a.ts",
+            "barrel-b.ts"
+          ],
+          [
+            "model/a.ts",
+            "model/b.ts"
+          ]
+        ],
+        "warnings": {
+          "skipped": [
+            "./does-not-exist"
+          ]
+        }
+      }
+    }
+  },
+  "reports": {
+    "gateLocalUncompressedBytes": {
+      "all": 12971327,
+      "consolidated": 1973084,
+      "tools": 1710219,
+      "raw": 5044742,
+      "summaryMd": 3181,
+      "aiSummary": 41144,
+      "csv": 634347,
+      "nativeGraphs": 2291245,
+      "dotAndMatrices": 440735
+    },
+    "csvRows": 2963,
+    "csvFieldsAndMultiplicityMatchAggregate": true,
+    "findingStateCounts": {
+      "new": 13,
+      "existing": 2534,
+      "resolved": 416
+    },
+    "remoteBaseCi": {
+      "runId": 46810176267,
+      "conclusion": "success",
+      "successfulJobs": 7,
+      "artifactRetentionDays": 14,
+      "artifactCompressedBytes": 1895354,
+      "npmCiSecondsByGroup": [
+        5,
+        8,
+        7,
+        7,
+        8,
+        8
+      ]
+    }
+  },
+  "grossCandidateFilesFromSame08BInputs": {
+    "H1": [
+      {
+        "path": "scripts/audit/baseline.ts",
+        "sloc": 238,
+        "adjustedCc": 6,
+        "cognitivePositiveTotal": 1
+      },
+      {
+        "path": "scripts/audit/test-reporter.mjs",
+        "sloc": 29,
+        "adjustedCc": 15,
+        "cognitivePositiveTotal": 10
+      },
+      {
+        "path": "scripts/audit/validate.ts",
+        "sloc": 185,
+        "adjustedCc": 4,
+        "cognitivePositiveTotal": 5
+      },
+      {
+        "path": "scripts/audit/probes.ts",
+        "sloc": 77,
+        "adjustedCc": 0,
+        "cognitivePositiveTotal": 0
+      }
+    ],
+    "H2": [
+      {
+        "path": "scripts/audit/analyze.ts",
+        "sloc": 780,
+        "adjustedCc": 190,
+        "cognitivePositiveTotal": 255
+      },
+      {
+        "path": "scripts/audit/lexical.ts",
+        "sloc": 76,
+        "adjustedCc": 15,
+        "cognitivePositiveTotal": 16
+      },
+      {
+        "path": "scripts/audit/duplicates.ts",
+        "sloc": 105,
+        "adjustedCc": 16,
+        "cognitivePositiveTotal": 23
+      },
+      {
+        "path": "scripts/audit/functionMetrics.ts",
+        "sloc": 96,
+        "adjustedCc": 32,
+        "cognitivePositiveTotal": 18
+      },
+      {
+        "path": "scripts/audit/history.ts",
+        "sloc": 122,
+        "adjustedCc": 10,
+        "cognitivePositiveTotal": 3
+      }
+    ]
+  }
+}

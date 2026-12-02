@@ -61,3 +61,5 @@ Phase 3.5-08の[最終評価](final-assessment/README.md)で、初期と最終�
 Phase 3.5-08-Aの[品質設備の構造監査](tooling-complexity-review/README.md)は、設備の工程別計測、証拠と判断の状態、限定簡素化案とPhase 4への影響を記録しています。
 
 Phase 3.5-08-Bの[設備の限定的簡素化と再適格性](tooling-simplification/README.md)に、比較の観測範囲、必須groupの契約、回帰と独立した負対照を記録しています。
+
+Phase 3.5-08-C1の[設備の必要性と縮退候補](tooling-rationalization/README.md)は、品質要求、実行費用、歴史再生、置換の限界を照合した監査です。履歴用入口を最初の候補とし、C2の個別承認とC3の再適格性条件を記録しています。
