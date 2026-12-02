@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "beforeFast": {
+    "ref": "c76d149c2e229f00dd60e1b721ebc8b74acb16e9",
+    "markdownlintExecuted": false,
+    "markdownlintIncorrectlyResolved": 102
+  },
+  "beforeCompleteGate": {
+    "ref": "5bcb0bf1a4b5ab6cbcab52cff87aa21ab8439428",
+    "passed": true,
+    "complete": true
+  },
+  "afterFast": {
+    "ref": "26e667a801fe3204e29ad16f30acf1ed72ebde47",
+    "gatePassed": true,
+    "complete": false,
+    "markdownlintExecuted": false,
+    "markdownlintIncorrectlyResolved": 0,
+    "resolvedByTool": {
+      "typescript": 6,
+      "eslint": 410
+    },
+    "counts": {
+      "new": 13,
+      "existing": 2432,
+      "resolved": 416
+    },
+    "matchingOutputs": [
+      "JSON",
+      "Markdown",
+      "CSV",
+      "AI JSON"
+    ],
+    "tools": [
+      {
+        "id": "source-typecheck",
+        "status": "success",
+        "findingCount": 0,
+        "elapsedMs": 25794.559083
+      },
+      {
+        "id": "typescript",
+        "status": "findings-detected",
+        "findingCount": 53,
+        "elapsedMs": 32895.842542
+      },
+      {
+        "id": "oxlint",
+        "status": "success",
+        "findingCount": 0,
+        "elapsedMs": 1155.5579590000052
+      },
+      {
+        "id": "eslint",
+        "status": "findings-detected",
+        "findingCount": 2392,
+        "elapsedMs": 99864.54975
+      },
+      {
+        "id": "architecture",
+        "status": "success",
+        "findingCount": 0,
+        "elapsedMs": 8670.805208000005
+      },
+      {
+        "id": "runtime-dependencies",
+        "status": "success",
+        "findingCount": 0,
+        "elapsedMs": 9526.177874999994
+      },
+      {
+        "id": "quality-unit-tests",
+        "status": "success",
+        "findingCount": 0,
+        "elapsedMs": 20868.295249999996
+      },
+      {
+        "id": "quality-fixtures",
+        "status": "success",
+        "findingCount": 0,
+        "elapsedMs": 20125.152167000022
+      },
+      {
+        "id": "tests",
+        "status": "success",
+        "findingCount": 0,
+        "elapsedMs": 268411.723083
+      }
+    ]
+  },
+  "afterDocsGroupAtWp2": {
+    "codeComparedWith": "a835051fbebfbde64aae496a6c3ea4ba77c2b047",
+    "recordedRunBase": "375df110cb9a79b455d36ace795f9b6c26d55611",
+    "gatePassed": true,
+    "markdownlintFindings": 102,
+    "markdownlintEvaluatedPaths": 170
+  },
+  "sameRefComplexity": {
+    "ref": "26e667a801fe3204e29ad16f30acf1ed72ebde47",
+    "equal": true,
+    "cyclomaticRows": 9176,
+    "cognitiveRows": 2319,
+    "historicalVersion1ComparisonAccepted": true
+  }
+}

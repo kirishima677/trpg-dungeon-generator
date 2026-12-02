@@ -1,0 +1,159 @@
+{
+  "ref": "26e667a801fe3204e29ad16f30acf1ed72ebde47",
+  "isolatedToolingMutants": [
+    {
+      "id": "snapshot-shape",
+      "file": "scripts/quality/artifactContracts.ts",
+      "exit": 1,
+      "detectedBy": "AssertionError"
+    },
+    {
+      "id": "partial-analysis",
+      "file": "scripts/quality/artifactContracts.ts",
+      "exit": 1,
+      "detectedBy": "AssertionError"
+    },
+    {
+      "id": "stale-golden",
+      "file": "scripts/quality/artifactContracts.ts",
+      "exit": 1,
+      "detectedBy": "AssertionError"
+    },
+    {
+      "id": "missing-mandatory",
+      "file": "scripts/quality/artifactContracts.ts",
+      "exit": 1,
+      "detectedBy": "AssertionError"
+    },
+    {
+      "id": "duplicate-mandatory",
+      "file": "scripts/quality/artifactContracts.ts",
+      "exit": 1,
+      "detectedBy": "AssertionError"
+    },
+    {
+      "id": "unobserved-resolution",
+      "file": "scripts/quality/core.mjs",
+      "exit": 1,
+      "detectedBy": "AssertionError"
+    },
+    {
+      "id": "failed-resolution",
+      "file": "scripts/quality/core.mjs",
+      "exit": 1,
+      "detectedBy": "AssertionError"
+    },
+    {
+      "id": "incomparable-resolution",
+      "file": "scripts/quality/core.mjs",
+      "exit": 1,
+      "detectedBy": "AssertionError"
+    },
+    {
+      "id": "shared-registry-omission",
+      "file": "scripts/quality/run.mjs",
+      "exit": 1,
+      "detectedBy": "Incomplete mandatory stage registry"
+    }
+  ],
+  "validatorMutants": [
+    {
+      "casePattern": "encounter-record",
+      "file": "decisions.ts",
+      "removed": "Encounter抽選記録・希望数・実現数が不正です。",
+      "testExitCode": 1,
+      "assertionFailure": true,
+      "incorrectlyAccepted": false,
+      "messageDiff": [
+        "+     message: '識別情報・属性・部屋Summary・統計の独立再計算結果と一致しません。',",
+        "-     message: 'Encounter抽選記録・希望数・実現数が不正です。',"
+      ]
+    },
+    {
+      "casePattern": "encounter-chance",
+      "file": "decisions.ts",
+      "removed": "Encounter発生確率・有効設定・希望数に矛盾があります。",
+      "testExitCode": 1,
+      "assertionFailure": true,
+      "incorrectlyAccepted": false,
+      "messageDiff": [
+        "+     message: '識別情報・属性・部屋Summary・統計の独立再計算結果と一致しません。',",
+        "-     message: 'Encounter発生確率・有効設定・希望数に矛盾があります。',"
+      ]
+    },
+    {
+      "casePattern": "optional-record",
+      "file": "decisions.ts",
+      "removed": "Optional抽選記録が不正です。",
+      "testExitCode": 1,
+      "assertionFailure": true,
+      "incorrectlyAccepted": true,
+      "messageDiff": []
+    },
+    {
+      "casePattern": "optional-chance",
+      "file": "decisions.ts",
+      "removed": "Optionalの発生確率・設定・希望数に矛盾があります。",
+      "testExitCode": 1,
+      "assertionFailure": true,
+      "incorrectlyAccepted": true,
+      "messageDiff": []
+    },
+    {
+      "casePattern": "missing-.*",
+      "file": "coverage.ts",
+      "removed": "Encounter Entryが欠落しています。",
+      "testExitCode": 1,
+      "assertionFailure": true,
+      "incorrectlyAccepted": false,
+      "messageDiff": [
+        "+     message: '識別情報・属性・部屋Summary・統計の独立再計算結果と一致しません。',",
+        "-     message: 'Encounter Entryが欠落しています。',"
+      ]
+    },
+    {
+      "casePattern": "invalid-skip-.*",
+      "file": "coverage.ts",
+      "removed": "任意Entryのスキップ理由が不正です。",
+      "testExitCode": 1,
+      "assertionFailure": true,
+      "incorrectlyAccepted": false,
+      "messageDiff": [
+        "+     message: '識別情報・属性・部屋Summary・統計の独立再計算結果と一致しません。',",
+        "-     message: '任意Entryのスキップ理由が不正です。',"
+      ]
+    }
+  ],
+  "aggregateShell": [
+    {
+      "state": "success",
+      "exit": 0
+    },
+    {
+      "state": "failure",
+      "exit": 1
+    },
+    {
+      "state": "cancelled",
+      "exit": 1
+    },
+    {
+      "state": "skipped",
+      "exit": 1
+    }
+  ],
+  "artifactShell": [
+    {
+      "state": "missing",
+      "exit": 1
+    },
+    {
+      "state": "empty",
+      "exit": 1
+    },
+    {
+      "state": "present",
+      "exit": 0
+    }
+  ]
+}

@@ -5,6 +5,7 @@ import { marked } from 'marked';
 import GithubSlugger from 'github-slugger';
 import ts from 'typescript';
 import { checkWorkflows } from './workflows.mjs';
+import markdownConfig from '../../tools/quality/configs/markdownlint.mjs';
 import {
   root,
   filesFor,
@@ -451,6 +452,7 @@ export function markdown() {
     mode: 'mandatory',
     version: version('markdownlint-cli2'),
     status: statusOf(r, [0, 1]),
+    evaluatedPaths: paths.filter(path => !markdownConfig.ignores.some(dir => path.startsWith(dir + '/'))),
   });
 }
 if (

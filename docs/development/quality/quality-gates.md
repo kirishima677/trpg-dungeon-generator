@@ -23,3 +23,5 @@ Coverage下限、重複率、Cognitive上限、未使用候補、外部リンク
 
 <!-- code-ref: scripts/quality/run.mjs -->
 <!-- code-ref: scripts/quality/worker-edges.mjs#workerEdges -->
+
+RunnerのStage登録には実行操作と期待する結果IDを併記します。実行済み結果は欠落・重複を検査します。Stage登録とCI matrixのgroupは、それぞれWorkflow検査側の独立した期待値に照合します。 `--group` は `quality:gate` の単一グループ実行に使います。[設備の再適格性](../../audits/phase-3.5/tooling-simplification/requalification.md)

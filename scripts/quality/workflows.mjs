@@ -3,6 +3,15 @@ import { resolve } from 'node:path';
 import YAML from 'yaml';
 import { root, finding } from './core.mjs';
 
+// Independent contract shared by the runner's registry check and the CI matrix check.
+const requiredGroupNames = ['code', 'tests', 'regression', 'build', 'browser', 'docs'];
+
+export function hasRequiredQualityGroups(groups) {
+  if (!Array.isArray(groups)) return false;
+  const actual = new Set(groups);
+  return groups.length === requiredGroupNames.length && requiredGroupNames.every(name => actual.has(name));
+}
+
 export function checkWorkflows(base = root) {
   const directory = resolve(base, '.github/workflows');
   const findings = [];
@@ -65,19 +74,8 @@ export function checkWorkflows(base = root) {
           'required-path-filter',
           'Required checks must always be emitted',
         );
-      const expected = [
-        'code',
-        'tests',
-        'regression',
-        'build',
-        'browser',
-        'docs',
-      ];
       const groups = data.jobs?.checks?.strategy?.matrix?.group;
-      if (
-        !Array.isArray(groups) ||
-        JSON.stringify([...groups].sort()) !== JSON.stringify(expected.sort())
-      )
+      if (!hasRequiredQualityGroups(groups))
         add(
           path,
           'missing-required-group',

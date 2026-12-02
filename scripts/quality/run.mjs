@@ -12,6 +12,7 @@ import {
   semgrep,
 } from './adapters.mjs';
 import { documents, markdown } from './documents.mjs';
+import { hasRequiredQualityGroups } from './workflows.mjs';
 import { coverage } from './coverage.mjs';
 import {
   loc,
@@ -33,6 +34,7 @@ import {
   report,
   configuration,
   compareFindings,
+  findingResolutionScope,
   metricChanges,
 } from './core.mjs';
 
@@ -74,112 +76,126 @@ function qualityUnitTests() {
   return command('quality-unit-tests', ['node', '--test', 'scripts/quality/core.test.mjs', 'scripts/quality/complexity.test.mjs', 'scripts/quality/artifactContracts.test.mjs']);
 }
 
-const mandatoryGroups = {
-  code: ['source-typecheck', 'typescript', 'oxlint', 'eslint', 'architecture',
-    'runtime-dependencies', 'quality-unit-tests', 'quality-fixtures'],
-  tests: ['tests'],
-  regression: ['compatibility', 'determinism'],
-  build: ['build'],
-  browser: ['e2e'],
-  docs: ['markdownlint', 'documents'],
-};
-const group = process.argv.includes('--group')
-  ? process.argv[process.argv.indexOf('--group') + 1]
-  : null;
-
-/** @param {string} groupName */
-function expectedGroupResults(groupName) {
-  return Object.entries(mandatoryGroups).find(([name]) => name === groupName)?.[1] ?? [];
-}
-
+// Expected results are declared with each group, independently of what its runner emits.
 const stages = {
-  code: async () => {
-    await add(() =>
-      command('source-typecheck', ['node_modules/.bin/tsc', '-b', '--force']),
-    );
-    await add(() => compiler());
-    await add(() => command('oxlint', ['npm', 'run', 'lint']));
-    await add(() => eslint());
-    await add(() => dependencies());
-    await add(() => dependencies(true));
-    await add(qualityUnitTests);
-    await add(() =>
-      command('quality-fixtures', [
-        'node',
-        'scripts/quality/verify-tools.mjs',
-        '--mandatory',
-      ]),
-    );
-  },
-  tests: async () => add(() => command('tests', ['npm', 'test'])),
-  regression: async () => {
-    const selected = [
-      'contentMigration',
-      'themeMigration',
-      'roomThemeMigration',
-      'roomInformation',
-      'dungeonValidation',
-      'dungeonCommands',
-      'integratedAssembly',
-      'integratedPersistence',
-      'integratedRouting',
-      'integratedPrivacy',
-      'integratedScenario',
-      'scenarioPrivacy',
-      'package',
-      'publishing',
-    ];
-    await add(() =>
-      command(
-        'compatibility',
-        [
+  code: {
+    required: ['source-typecheck', 'typescript', 'oxlint', 'eslint', 'architecture',
+      'runtime-dependencies', 'quality-unit-tests', 'quality-fixtures'],
+    run: async () => {
+      await add(() =>
+        command('source-typecheck', ['node_modules/.bin/tsc', '-b', '--force']),
+      );
+      await add(() => compiler());
+      await add(() => command('oxlint', ['npm', 'run', 'lint']));
+      await add(() => eslint());
+      await add(() => dependencies());
+      await add(() => dependencies(true));
+      await add(qualityUnitTests);
+      await add(() =>
+        command('quality-fixtures', [
           'node',
-          '--import',
-          'tsx',
-          '--test',
-          ...selected.map((n) => `tests/${n}.test.ts`),
-        ],
-        'mandatory',
-        300000,
-        { TSX_TSCONFIG_PATH: 'tsconfig.app.json' },
-      ),
-    );
-    const comparisonPath = resolve(cache, 'generation/generation-comparison.json');
-    const goldenPath = 'reports/audit/generation-baseline.json';
-    rmSync(comparisonPath, { force: true });
-    await add(() =>
-      command(
-        'determinism',
-        [
-          'npm',
-          'run',
-          'audit:generation',
-          '--',
-          '--check',
-          goldenPath,
-          '--out',
-          resolve(cache, 'generation'),
-        ],
-        'mandatory',
-        300000,
-      ),
-    );
-    if (!matchingGolden(readFileSafe(comparisonPath), readFileSafe(goldenPath), git('rev-parse', 'HEAD'))) {
-      const last = tools.at(-1);
-      if (!last) throw new Error('Golden command returned no result');
-      last.status = 'execution-error';
-      last.error = 'Golden comparison missing or unequal';
-      save(`tools/${last.id}.json`, last);
-    }
+          'scripts/quality/verify-tools.mjs',
+          '--mandatory',
+        ]),
+      );
+    },
   },
-  build: async () => add(() => command('build', ['npm', 'run', 'build'])),
-  browser: async () =>
-    add(() => command('e2e', ['npm', 'run', 'test:e2e'], 'mandatory', 300000)),
-  docs: async () => {
-    await add(() => markdown());
-    await add(() => documents());
+  tests: {
+    required: ['tests'],
+    run: async () => add(() => command('tests', ['npm', 'test'])),
+  },
+  regression: {
+    required: ['compatibility', 'determinism'],
+    run: async () => {
+      const selected = [
+        'contentMigration',
+        'themeMigration',
+        'roomThemeMigration',
+        'roomInformation',
+        'dungeonValidation',
+        'dungeonCommands',
+        'integratedAssembly',
+        'integratedPersistence',
+        'integratedRouting',
+        'integratedPrivacy',
+        'integratedScenario',
+        'scenarioPrivacy',
+        'package',
+        'publishing',
+      ];
+      await add(() =>
+        command(
+          'compatibility',
+          [
+            'node',
+            '--import',
+            'tsx',
+            '--test',
+            ...selected.map((n) => `tests/${n}.test.ts`),
+          ],
+          'mandatory',
+          300000,
+          { TSX_TSCONFIG_PATH: 'tsconfig.app.json' },
+        ),
+      );
+      const comparisonPath = resolve(cache, 'generation/generation-comparison.json');
+      const goldenPath = 'reports/audit/generation-baseline.json';
+      rmSync(comparisonPath, { force: true });
+      await add(() =>
+        command(
+          'determinism',
+          [
+            'npm',
+            'run',
+            'audit:generation',
+            '--',
+            '--check',
+            goldenPath,
+            '--out',
+            resolve(cache, 'generation'),
+          ],
+          'mandatory',
+          300000,
+        ),
+      );
+      if (!matchingGolden(readFileSafe(comparisonPath), readFileSafe(goldenPath), git('rev-parse', 'HEAD'))) {
+        const last = tools.at(-1);
+        if (!last) throw new Error('Golden command returned no result');
+        last.status = 'execution-error';
+        last.error = 'Golden comparison missing or unequal';
+        save(`tools/${last.id}.json`, last);
+      }
+    },
+  },
+  build: {
+    required: ['build'],
+    run: async () => add(() => command('build', ['npm', 'run', 'build'])),
+  },
+  browser: {
+    required: ['e2e'],
+    run: async () => add(() => command('e2e', ['npm', 'run', 'test:e2e'], 'mandatory', 300000)),
+  },
+  docs: {
+    required: ['markdownlint', 'documents'],
+    run: async () => {
+      await add(() => markdown());
+      await add(() => documents());
+    },
   },
 };
+
+if (!hasRequiredQualityGroups(Object.keys(stages))) throw Error('Incomplete mandatory stage registry');
+const groupFlag = process.argv.indexOf('--group');
+const group = groupFlag < 0 ? null : process.argv[groupFlag + 1];
+if (groupFlag >= 0 && (mode !== 'gate' || !group || !Object.hasOwn(stages, group)))
+  throw Error('Unknown or unsupported mandatory group: ' + group);
+
+const complete = mode === 'full' || (mode === 'gate' && group === null);
+const selectedStages = complete ? Object.values(stages)
+  : mode === 'fast' ? [stages.code, stages.tests]
+  : mode === 'gate' ? [stages[group]]
+  : [];
+
 /** @param {string} path @returns {unknown} */
 function readFileSafe(path) {
   try {
@@ -280,15 +296,10 @@ if (mode === 'baseline') {
     resolve(root, baselinePath),
     JSON.stringify(baseline, null, 2) + '\n',
   );
-} else if (mode === 'fast') {
-  await stages.code();
-  await stages.tests();
-} else if (mode === 'gate') {
-  if (group !== null && (!group || !Object.hasOwn(stages, group))) throw Error('Unknown mandatory group: ' + group);
-  for (const step of group ? [group] : Object.keys(stages))
-    await stages[step]();
-} else if (mode === 'all' || mode === 'full') {
-  if (mode === 'full') for (const step of Object.values(stages)) await step();
+} else if (selectedStages.length) {
+  for (const stage of selectedStages) await stage.run();
+  if (mode === 'full') await analyses();
+} else if (mode === 'all') {
   await analyses();
 } else if (mode === 'compare') {
   const before = process.argv[process.argv.indexOf('--before') + 1],
@@ -301,7 +312,7 @@ if (mode === 'baseline') {
     const a = checkedComparisonReport(read(before));
     const b = checkedComparisonReport(read(after));
     const comparable = compatibleMeasurements(a, b);
-    const diff = comparable ? compareFindings(b.findings, a.findings) : null;
+    const diff = comparable ? compareFindings(b.findings, a.findings, findingResolutionScope(b.tools, true)) : null;
     save('comparison.json', {
       comparable,
       changedMetrics: comparable ? metricChanges(
@@ -346,11 +357,7 @@ if (mode === 'baseline') {
   await add(one);
 }
 if (mode !== 'compare') {
-  const complete =
-    ['gate', 'full'].includes(mode) && !process.argv.includes('--group');
-  const requiredTools = complete ? Object.values(mandatoryGroups).flat()
-    : mode === 'fast' ? [...mandatoryGroups.code, ...mandatoryGroups.tests]
-    : mode === 'gate' && group ? expectedGroupResults(group) : [];
+  const requiredTools = selectedStages.flatMap(stage => stage.required);
   const output = report(tools, baseline, {
     scope: group ? mode + ':' + group : mode,
     requiredTools,

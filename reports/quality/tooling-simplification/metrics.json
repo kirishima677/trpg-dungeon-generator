@@ -1,0 +1,1820 @@
+{
+  "schemaVersion": 1,
+  "beforeRef": "375df110cb9a79b455d36ace795f9b6c26d55611",
+  "beforeMeasurementRef": "c76d149c2e229f00dd60e1b721ebc8b74acb16e9",
+  "codeRef": "26e667a801fe3204e29ad16f30acf1ed72ebde47",
+  "tools": {
+    "node": "26.13.1",
+    "tsc": "6.0.3",
+    "eslint": "10.16.0",
+    "sonarjs": "4.2.3",
+    "depcruise": "18.9.0"
+  },
+  "configurationFingerprint": "2c0a42fb54e18a8babfa1f4a20cac1a696b061406af2a26d1306923414e7a3c1",
+  "lockSha256": "f0d356e42661ebc7e75e0569f01a7936625d32b7d0ffbe16ae67f070fbcd69c0",
+  "tooling": {
+    "before": {
+      "files": 61,
+      "sloc": 11276,
+      "cyclomatic": {
+        "count": 817,
+        "total": 2013,
+        "mean": 2.463892288861689,
+        "median": 1,
+        "p75": {
+          "rank": 613,
+          "value": 2
+        },
+        "p90": {
+          "rank": 736,
+          "value": 4
+        },
+        "p95": {
+          "rank": 777,
+          "value": 8
+        },
+        "p99": {
+          "rank": 809,
+          "value": 19
+        },
+        "max": 75,
+        "aboveThreshold": {
+          "threshold": 15,
+          "count": 12,
+          "percentage": 1.4687882496940023
+        },
+        "distribution": [
+          {
+            "band": "1",
+            "count": 535
+          },
+          {
+            "band": "2-5",
+            "count": 220
+          },
+          {
+            "band": "6-10",
+            "count": 36
+          },
+          {
+            "band": "11-15",
+            "count": 14
+          },
+          {
+            "band": "16-20",
+            "count": 4
+          },
+          {
+            "band": "21-30",
+            "count": 4
+          },
+          {
+            "band": "31-50",
+            "count": 1
+          },
+          {
+            "band": "51-100",
+            "count": 3
+          },
+          {
+            "band": "101+",
+            "count": 0
+          }
+        ],
+        "adjustedTotal": 1196
+      },
+      "cognitivePositive": {
+        "count": 217,
+        "total": 1135,
+        "mean": 5.2304147465437785,
+        "median": 1,
+        "p75": {
+          "rank": 163,
+          "value": 4
+        },
+        "p90": {
+          "rank": 196,
+          "value": 10
+        },
+        "p95": {
+          "rank": 207,
+          "value": 18
+        },
+        "p99": {
+          "rank": 215,
+          "value": 101
+        },
+        "max": 143,
+        "aboveThreshold": {
+          "threshold": 15,
+          "count": 12,
+          "percentage": 5.529953917050691
+        },
+        "distribution": [
+          {
+            "band": "1",
+            "count": 124
+          },
+          {
+            "band": "2-5",
+            "count": 56
+          },
+          {
+            "band": "6-10",
+            "count": 17
+          },
+          {
+            "band": "11-15",
+            "count": 8
+          },
+          {
+            "band": "16-20",
+            "count": 5
+          },
+          {
+            "band": "21-30",
+            "count": 1
+          },
+          {
+            "band": "31-50",
+            "count": 2
+          },
+          {
+            "band": "51-100",
+            "count": 1
+          },
+          {
+            "band": "101+",
+            "count": 3
+          }
+        ]
+      },
+      "ccAtOrBelowBeforeP95": 779
+    },
+    "after": {
+      "files": 61,
+      "sloc": 11407,
+      "cyclomatic": {
+        "count": 837,
+        "total": 2056,
+        "mean": 2.4563918757467142,
+        "median": 1,
+        "p75": {
+          "rank": 628,
+          "value": 2
+        },
+        "p90": {
+          "rank": 754,
+          "value": 4
+        },
+        "p95": {
+          "rank": 796,
+          "value": 8
+        },
+        "p99": {
+          "rank": 829,
+          "value": 19
+        },
+        "max": 75,
+        "aboveThreshold": {
+          "threshold": 15,
+          "count": 13,
+          "percentage": 1.5531660692951015
+        },
+        "distribution": [
+          {
+            "band": "1",
+            "count": 549
+          },
+          {
+            "band": "2-5",
+            "count": 224
+          },
+          {
+            "band": "6-10",
+            "count": 36
+          },
+          {
+            "band": "11-15",
+            "count": 15
+          },
+          {
+            "band": "16-20",
+            "count": 5
+          },
+          {
+            "band": "21-30",
+            "count": 4
+          },
+          {
+            "band": "31-50",
+            "count": 1
+          },
+          {
+            "band": "51-100",
+            "count": 3
+          },
+          {
+            "band": "101+",
+            "count": 0
+          }
+        ],
+        "adjustedTotal": 1219
+      },
+      "cognitivePositive": {
+        "count": 224,
+        "total": 1156,
+        "mean": 5.160714285714286,
+        "median": 1,
+        "p75": {
+          "rank": 168,
+          "value": 4
+        },
+        "p90": {
+          "rank": 202,
+          "value": 10
+        },
+        "p95": {
+          "rank": 213,
+          "value": 18
+        },
+        "p99": {
+          "rank": 222,
+          "value": 101
+        },
+        "max": 143,
+        "aboveThreshold": {
+          "threshold": 15,
+          "count": 12,
+          "percentage": 5.357142857142857
+        },
+        "distribution": [
+          {
+            "band": "1",
+            "count": 127
+          },
+          {
+            "band": "2-5",
+            "count": 58
+          },
+          {
+            "band": "6-10",
+            "count": 19
+          },
+          {
+            "band": "11-15",
+            "count": 8
+          },
+          {
+            "band": "16-20",
+            "count": 5
+          },
+          {
+            "band": "21-30",
+            "count": 1
+          },
+          {
+            "band": "31-50",
+            "count": 2
+          },
+          {
+            "band": "51-100",
+            "count": 1
+          },
+          {
+            "band": "101+",
+            "count": 3
+          }
+        ]
+      },
+      "ccAtOrBelowBeforeP95": 797
+    }
+  },
+  "changedFiles": {
+    "scripts/quality/adapters.mjs": {
+      "before": {
+        "ccCount": 38,
+        "adjusted": 124,
+        "cognitivePositive": 82
+      },
+      "after": {
+        "ccCount": 40,
+        "adjusted": 124,
+        "cognitivePositive": 82
+      }
+    },
+    "scripts/quality/artifactContracts.test.mjs": {
+      "before": {
+        "ccCount": 8,
+        "adjusted": 4,
+        "cognitivePositive": 4
+      },
+      "after": {
+        "ccCount": 12,
+        "adjusted": 6,
+        "cognitivePositive": 6
+      }
+    },
+    "scripts/quality/artifactContracts.ts": {
+      "before": {
+        "ccCount": 20,
+        "adjusted": 56,
+        "cognitivePositive": 17
+      },
+      "after": {
+        "ccCount": 20,
+        "adjusted": 59,
+        "cognitivePositive": 18
+      }
+    },
+    "scripts/quality/complexityMetrics.ts": {
+      "before": {
+        "ccCount": 32,
+        "adjusted": 70,
+        "cognitivePositive": 47
+      },
+      "after": {
+        "ccCount": 33,
+        "adjusted": 70,
+        "cognitivePositive": 47
+      }
+    },
+    "scripts/quality/core.mjs": {
+      "before": {
+        "ccCount": 64,
+        "adjusted": 150,
+        "cognitivePositive": 92
+      },
+      "after": {
+        "ccCount": 69,
+        "adjusted": 167,
+        "cognitivePositive": 106
+      }
+    },
+    "scripts/quality/core.test.mjs": {
+      "before": {
+        "ccCount": 16,
+        "adjusted": 8,
+        "cognitivePositive": 4
+      },
+      "after": {
+        "ccCount": 21,
+        "adjusted": 10,
+        "cognitivePositive": 6
+      }
+    },
+    "scripts/quality/documents.mjs": {
+      "before": {
+        "ccCount": 31,
+        "adjusted": 98,
+        "cognitivePositive": 156
+      },
+      "after": {
+        "ccCount": 33,
+        "adjusted": 98,
+        "cognitivePositive": 156
+      }
+    },
+    "scripts/quality/run.mjs": {
+      "before": {
+        "ccCount": 58,
+        "adjusted": 16,
+        "cognitivePositive": 11
+      },
+      "after": {
+        "ccCount": 57,
+        "adjusted": 14,
+        "cognitivePositive": 11
+      }
+    },
+    "scripts/quality/workflows.mjs": {
+      "before": {
+        "ccCount": 4,
+        "adjusted": 49,
+        "cognitivePositive": 48
+      },
+      "after": {
+        "ccCount": 6,
+        "adjusted": 50,
+        "cognitivePositive": 50
+      }
+    }
+  },
+  "selectedCoordinates": {
+    "before": {
+      "cyclomatic": [
+        {
+          "path": "scripts/quality/adapters.mjs",
+          "symbol": "compiler",
+          "line": 23,
+          "column": 8,
+          "value": 7
+        },
+        {
+          "path": "scripts/quality/adapters.mjs",
+          "symbol": "eslint",
+          "line": 57,
+          "column": 8,
+          "value": 15
+        },
+        {
+          "path": "scripts/quality/adapters.mjs",
+          "symbol": "dependencies",
+          "line": 119,
+          "column": 8,
+          "value": 29
+        },
+        {
+          "path": "scripts/quality/artifactContracts.ts",
+          "symbol": "tool",
+          "line": 41,
+          "column": 1,
+          "value": 8
+        },
+        {
+          "path": "scripts/quality/artifactContracts.ts",
+          "symbol": "checkedToolResults",
+          "line": 53,
+          "column": 8,
+          "value": 4
+        },
+        {
+          "path": "scripts/quality/artifactContracts.ts",
+          "symbol": "compatibleMeasurements",
+          "line": 100,
+          "column": 8,
+          "value": 4
+        },
+        {
+          "path": "scripts/quality/complexityMetrics.ts",
+          "symbol": "summarizeComplexity",
+          "line": 61,
+          "column": 8,
+          "value": 2
+        },
+        {
+          "path": "scripts/quality/complexityMetrics.ts",
+          "symbol": "compareComplexity",
+          "line": 112,
+          "column": 8,
+          "value": 4
+        },
+        {
+          "path": "scripts/quality/core.mjs",
+          "symbol": "result",
+          "line": 173,
+          "column": 8,
+          "value": 10
+        },
+        {
+          "path": "scripts/quality/core.mjs",
+          "symbol": "compareFindings",
+          "line": 329,
+          "column": 8,
+          "value": 3
+        },
+        {
+          "path": "scripts/quality/core.mjs",
+          "symbol": "evaluateGate",
+          "line": 353,
+          "column": 8,
+          "value": 8
+        },
+        {
+          "path": "scripts/quality/core.mjs",
+          "symbol": "report",
+          "line": 383,
+          "column": 8,
+          "value": 11
+        },
+        {
+          "path": "scripts/quality/documents.mjs",
+          "symbol": "checkDocuments",
+          "line": 91,
+          "column": 8,
+          "value": 75
+        },
+        {
+          "path": "scripts/quality/documents.mjs",
+          "symbol": "markdown",
+          "line": 413,
+          "column": 8,
+          "value": 2
+        },
+        {
+          "path": "scripts/quality/workflows.mjs",
+          "symbol": "checkWorkflows",
+          "line": 6,
+          "column": 8,
+          "value": 48
+        }
+      ],
+      "cognitiveAboveZero": [
+        {
+          "path": "scripts/quality/adapters.mjs",
+          "symbol": "compiler",
+          "line": 23,
+          "column": 17,
+          "value": 5
+        },
+        {
+          "path": "scripts/quality/adapters.mjs",
+          "symbol": "eslint",
+          "line": 57,
+          "column": 17,
+          "value": 14
+        },
+        {
+          "path": "scripts/quality/adapters.mjs",
+          "symbol": "dependencies",
+          "line": 119,
+          "column": 17,
+          "value": 21
+        },
+        {
+          "path": "scripts/quality/artifactContracts.ts",
+          "symbol": "checkedToolResults",
+          "line": 53,
+          "column": 17,
+          "value": 2
+        },
+        {
+          "path": "scripts/quality/complexityMetrics.ts",
+          "symbol": "compareComplexity",
+          "line": 112,
+          "column": 17,
+          "value": 3
+        },
+        {
+          "path": "scripts/quality/core.mjs",
+          "symbol": "result",
+          "line": 173,
+          "column": 17,
+          "value": 2
+        },
+        {
+          "path": "scripts/quality/core.mjs",
+          "symbol": "evaluateGate",
+          "line": 353,
+          "column": 17,
+          "value": 4
+        },
+        {
+          "path": "scripts/quality/core.mjs",
+          "symbol": "report",
+          "line": 383,
+          "column": 17,
+          "value": 5
+        },
+        {
+          "path": "scripts/quality/documents.mjs",
+          "symbol": "checkDocuments",
+          "line": 91,
+          "column": 23,
+          "value": 143
+        },
+        {
+          "path": "scripts/quality/workflows.mjs",
+          "symbol": "checkWorkflows",
+          "line": 6,
+          "column": 17,
+          "value": 47
+        }
+      ]
+    },
+    "after": {
+      "cyclomatic": [
+        {
+          "path": "scripts/quality/adapters.mjs",
+          "symbol": "compiler",
+          "line": 23,
+          "column": 8,
+          "value": 6
+        },
+        {
+          "path": "scripts/quality/adapters.mjs",
+          "symbol": "eslint",
+          "line": 61,
+          "column": 8,
+          "value": 16
+        },
+        {
+          "path": "scripts/quality/adapters.mjs",
+          "symbol": "dependencies",
+          "line": 124,
+          "column": 8,
+          "value": 29
+        },
+        {
+          "path": "scripts/quality/artifactContracts.ts",
+          "symbol": "tool",
+          "line": 42,
+          "column": 1,
+          "value": 11
+        },
+        {
+          "path": "scripts/quality/artifactContracts.ts",
+          "symbol": "checkedToolResults",
+          "line": 55,
+          "column": 8,
+          "value": 4
+        },
+        {
+          "path": "scripts/quality/artifactContracts.ts",
+          "symbol": "compatibleMeasurements",
+          "line": 102,
+          "column": 8,
+          "value": 4
+        },
+        {
+          "path": "scripts/quality/complexityMetrics.ts",
+          "symbol": "summarizePopulations",
+          "line": 61,
+          "column": 1,
+          "value": 2
+        },
+        {
+          "path": "scripts/quality/complexityMetrics.ts",
+          "symbol": "compareComplexity",
+          "line": 115,
+          "column": 8,
+          "value": 4
+        },
+        {
+          "path": "scripts/quality/core.mjs",
+          "symbol": "result",
+          "line": 173,
+          "column": 8,
+          "value": 12
+        },
+        {
+          "path": "scripts/quality/core.mjs",
+          "symbol": "compareFindings",
+          "line": 332,
+          "column": 8,
+          "value": 4
+        },
+        {
+          "path": "scripts/quality/core.mjs",
+          "symbol": "findingResolutionScope",
+          "line": 358,
+          "column": 8,
+          "value": 6
+        },
+        {
+          "path": "scripts/quality/core.mjs",
+          "symbol": "evaluateGate",
+          "line": 376,
+          "column": 8,
+          "value": 10
+        },
+        {
+          "path": "scripts/quality/core.mjs",
+          "symbol": "report",
+          "line": 413,
+          "column": 8,
+          "value": 11
+        },
+        {
+          "path": "scripts/quality/documents.mjs",
+          "symbol": "checkDocuments",
+          "line": 92,
+          "column": 8,
+          "value": 75
+        },
+        {
+          "path": "scripts/quality/documents.mjs",
+          "symbol": "markdown",
+          "line": 414,
+          "column": 8,
+          "value": 2
+        },
+        {
+          "path": "scripts/quality/workflows.mjs",
+          "symbol": "hasRequiredQualityGroups",
+          "line": 9,
+          "column": 8,
+          "value": 3
+        },
+        {
+          "path": "scripts/quality/workflows.mjs",
+          "symbol": "checkWorkflows",
+          "line": 15,
+          "column": 8,
+          "value": 47
+        }
+      ],
+      "cognitiveAboveZero": [
+        {
+          "path": "scripts/quality/adapters.mjs",
+          "symbol": "compiler",
+          "line": 23,
+          "column": 17,
+          "value": 4
+        },
+        {
+          "path": "scripts/quality/adapters.mjs",
+          "symbol": "eslint",
+          "line": 61,
+          "column": 17,
+          "value": 15
+        },
+        {
+          "path": "scripts/quality/adapters.mjs",
+          "symbol": "dependencies",
+          "line": 124,
+          "column": 17,
+          "value": 21
+        },
+        {
+          "path": "scripts/quality/artifactContracts.ts",
+          "symbol": "tool",
+          "line": 42,
+          "column": 10,
+          "value": 2
+        },
+        {
+          "path": "scripts/quality/artifactContracts.ts",
+          "symbol": "checkedToolResults",
+          "line": 55,
+          "column": 17,
+          "value": 2
+        },
+        {
+          "path": "scripts/quality/complexityMetrics.ts",
+          "symbol": "compareComplexity",
+          "line": 115,
+          "column": 17,
+          "value": 3
+        },
+        {
+          "path": "scripts/quality/core.mjs",
+          "symbol": "result",
+          "line": 173,
+          "column": 17,
+          "value": 4
+        },
+        {
+          "path": "scripts/quality/core.mjs",
+          "symbol": "findingResolutionScope",
+          "line": 358,
+          "column": 17,
+          "value": 4
+        },
+        {
+          "path": "scripts/quality/core.mjs",
+          "symbol": "evaluateGate",
+          "line": 376,
+          "column": 17,
+          "value": 6
+        },
+        {
+          "path": "scripts/quality/core.mjs",
+          "symbol": "report",
+          "line": 413,
+          "column": 17,
+          "value": 5
+        },
+        {
+          "path": "scripts/quality/documents.mjs",
+          "symbol": "checkDocuments",
+          "line": 92,
+          "column": 23,
+          "value": 143
+        },
+        {
+          "path": "scripts/quality/workflows.mjs",
+          "symbol": "hasRequiredQualityGroups",
+          "line": 9,
+          "column": 17,
+          "value": 2
+        },
+        {
+          "path": "scripts/quality/workflows.mjs",
+          "symbol": "checkWorkflows",
+          "line": 15,
+          "column": 17,
+          "value": 47
+        }
+      ]
+    }
+  },
+  "dependencies": {
+    "before": {
+      "runtimeEdges": [
+        [
+          "scripts/audit/analyze.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/analyze.ts",
+          "scripts/audit/duplicates.ts"
+        ],
+        [
+          "scripts/audit/analyze.ts",
+          "scripts/audit/functionMetrics.ts"
+        ],
+        [
+          "scripts/audit/analyze.ts",
+          "scripts/audit/history.ts"
+        ],
+        [
+          "scripts/audit/analyze.ts",
+          "scripts/audit/lexical.ts"
+        ],
+        [
+          "scripts/audit/baseline.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/baseline.ts",
+          "scripts/audit/coverage.ts"
+        ],
+        [
+          "scripts/audit/bundle.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/compare.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/coverage.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/duplicates.ts",
+          "scripts/audit/lexical.ts"
+        ],
+        [
+          "scripts/audit/functionMetrics.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/generation.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/history.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/lexical.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/probes.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/validate.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/quality/adapters.mjs",
+          "scripts/quality/complexityMetrics.ts"
+        ],
+        [
+          "scripts/quality/adapters.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "scripts/quality/adapters.mjs",
+          "scripts/quality/worker-edges.mjs"
+        ],
+        [
+          "scripts/quality/adapters.mjs",
+          "tools/quality/configs/dependencies.mjs"
+        ],
+        [
+          "scripts/quality/adapters.mjs",
+          "tools/quality/configs/layers.mjs"
+        ],
+        [
+          "scripts/quality/analyses.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "scripts/quality/artifactContracts.test.mjs",
+          "scripts/quality/artifactContracts.ts"
+        ],
+        [
+          "scripts/quality/check-docs.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "scripts/quality/check-docs.mjs",
+          "scripts/quality/documents.mjs"
+        ],
+        [
+          "scripts/quality/complexity.test.mjs",
+          "scripts/quality/complexityMetrics.ts"
+        ],
+        [
+          "scripts/quality/complexityMetrics.ts",
+          "scripts/quality/artifactContracts.ts"
+        ],
+        [
+          "scripts/quality/core.mjs",
+          "scripts/quality/artifactContracts.ts"
+        ],
+        [
+          "scripts/quality/core.test.mjs",
+          "scripts/quality/analyses.mjs"
+        ],
+        [
+          "scripts/quality/core.test.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "scripts/quality/coverage.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "scripts/quality/documents.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "scripts/quality/documents.mjs",
+          "scripts/quality/workflows.mjs"
+        ],
+        [
+          "scripts/quality/run.mjs",
+          "scripts/quality/adapters.mjs"
+        ],
+        [
+          "scripts/quality/run.mjs",
+          "scripts/quality/analyses.mjs"
+        ],
+        [
+          "scripts/quality/run.mjs",
+          "scripts/quality/artifactContracts.ts"
+        ],
+        [
+          "scripts/quality/run.mjs",
+          "scripts/quality/complexityMetrics.ts"
+        ],
+        [
+          "scripts/quality/run.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "scripts/quality/run.mjs",
+          "scripts/quality/coverage.mjs"
+        ],
+        [
+          "scripts/quality/run.mjs",
+          "scripts/quality/documents.mjs"
+        ],
+        [
+          "scripts/quality/security.mjs",
+          "scripts/quality/adapters.mjs"
+        ],
+        [
+          "scripts/quality/security.mjs",
+          "scripts/quality/analyses.mjs"
+        ],
+        [
+          "scripts/quality/security.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "scripts/quality/verify-tools.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "scripts/quality/verify-tools.mjs",
+          "scripts/quality/coverage.mjs"
+        ],
+        [
+          "scripts/quality/verify-tools.mjs",
+          "scripts/quality/documents.mjs"
+        ],
+        [
+          "scripts/quality/verify-tools.mjs",
+          "scripts/quality/worker-edges.mjs"
+        ],
+        [
+          "scripts/quality/verify-tools.mjs",
+          "tools/quality/configs/dependencies.mjs"
+        ],
+        [
+          "scripts/quality/workflows.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "tools/quality/configs/complexity.mjs",
+          "eslint.config.mjs"
+        ],
+        [
+          "tools/quality/configs/markdownlint-json.mjs",
+          "tools/quality/configs/markdownlint.mjs"
+        ],
+        [
+          "tools/quality/configs/runtime-dependencies.mjs",
+          "tools/quality/configs/dependencies.mjs"
+        ]
+      ],
+      "combinedEdges": [
+        [
+          "scripts/audit/analyze.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/analyze.ts",
+          "scripts/audit/duplicates.ts"
+        ],
+        [
+          "scripts/audit/analyze.ts",
+          "scripts/audit/functionMetrics.ts"
+        ],
+        [
+          "scripts/audit/analyze.ts",
+          "scripts/audit/history.ts"
+        ],
+        [
+          "scripts/audit/analyze.ts",
+          "scripts/audit/lexical.ts"
+        ],
+        [
+          "scripts/audit/baseline.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/baseline.ts",
+          "scripts/audit/coverage.ts"
+        ],
+        [
+          "scripts/audit/bundle.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/compare.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/coverage.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/duplicates.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/duplicates.ts",
+          "scripts/audit/lexical.ts"
+        ],
+        [
+          "scripts/audit/functionMetrics.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/generation.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/history.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/lexical.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/probes.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/validate.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/quality/adapters.mjs",
+          "scripts/quality/complexityMetrics.ts"
+        ],
+        [
+          "scripts/quality/adapters.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "scripts/quality/adapters.mjs",
+          "scripts/quality/worker-edges.mjs"
+        ],
+        [
+          "scripts/quality/adapters.mjs",
+          "tools/quality/configs/dependencies.mjs"
+        ],
+        [
+          "scripts/quality/adapters.mjs",
+          "tools/quality/configs/layers.mjs"
+        ],
+        [
+          "scripts/quality/analyses.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "scripts/quality/artifactContracts.test.mjs",
+          "scripts/quality/artifactContracts.ts"
+        ],
+        [
+          "scripts/quality/check-docs.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "scripts/quality/check-docs.mjs",
+          "scripts/quality/documents.mjs"
+        ],
+        [
+          "scripts/quality/complexity.test.mjs",
+          "scripts/quality/complexityMetrics.ts"
+        ],
+        [
+          "scripts/quality/complexityMetrics.ts",
+          "scripts/quality/artifactContracts.ts"
+        ],
+        [
+          "scripts/quality/core.mjs",
+          "scripts/quality/artifactContracts.ts"
+        ],
+        [
+          "scripts/quality/core.test.mjs",
+          "scripts/quality/analyses.mjs"
+        ],
+        [
+          "scripts/quality/core.test.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "scripts/quality/coverage.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "scripts/quality/documents.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "scripts/quality/documents.mjs",
+          "scripts/quality/workflows.mjs"
+        ],
+        [
+          "scripts/quality/run.mjs",
+          "scripts/quality/adapters.mjs"
+        ],
+        [
+          "scripts/quality/run.mjs",
+          "scripts/quality/analyses.mjs"
+        ],
+        [
+          "scripts/quality/run.mjs",
+          "scripts/quality/artifactContracts.ts"
+        ],
+        [
+          "scripts/quality/run.mjs",
+          "scripts/quality/complexityMetrics.ts"
+        ],
+        [
+          "scripts/quality/run.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "scripts/quality/run.mjs",
+          "scripts/quality/coverage.mjs"
+        ],
+        [
+          "scripts/quality/run.mjs",
+          "scripts/quality/documents.mjs"
+        ],
+        [
+          "scripts/quality/security.mjs",
+          "scripts/quality/adapters.mjs"
+        ],
+        [
+          "scripts/quality/security.mjs",
+          "scripts/quality/analyses.mjs"
+        ],
+        [
+          "scripts/quality/security.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "scripts/quality/verify-tools.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "scripts/quality/verify-tools.mjs",
+          "scripts/quality/coverage.mjs"
+        ],
+        [
+          "scripts/quality/verify-tools.mjs",
+          "scripts/quality/documents.mjs"
+        ],
+        [
+          "scripts/quality/verify-tools.mjs",
+          "scripts/quality/worker-edges.mjs"
+        ],
+        [
+          "scripts/quality/verify-tools.mjs",
+          "tools/quality/configs/dependencies.mjs"
+        ],
+        [
+          "scripts/quality/workflows.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "tools/quality/configs/complexity.mjs",
+          "eslint.config.mjs"
+        ],
+        [
+          "tools/quality/configs/markdownlint-json.mjs",
+          "tools/quality/configs/markdownlint.mjs"
+        ],
+        [
+          "tools/quality/configs/runtime-dependencies.mjs",
+          "tools/quality/configs/dependencies.mjs"
+        ]
+      ],
+      "typeOnlyEntries": 4,
+      "runtimeSCC": [],
+      "combinedSCC": [],
+      "dynamicEdges": [
+        [
+          "scripts/quality/core.test.mjs",
+          "scripts/quality/analyses.mjs"
+        ]
+      ],
+      "changedModuleFan": {
+        "scripts/quality/adapters.mjs": {
+          "runtimeIn": 2,
+          "runtimeOut": 5,
+          "reach": 6
+        },
+        "scripts/quality/artifactContracts.test.mjs": {
+          "runtimeIn": 0,
+          "runtimeOut": 1,
+          "reach": 1
+        },
+        "scripts/quality/artifactContracts.ts": {
+          "runtimeIn": 4,
+          "runtimeOut": 0,
+          "reach": 0
+        },
+        "scripts/quality/complexityMetrics.ts": {
+          "runtimeIn": 3,
+          "runtimeOut": 1,
+          "reach": 1
+        },
+        "scripts/quality/core.mjs": {
+          "runtimeIn": 10,
+          "runtimeOut": 1,
+          "reach": 1
+        },
+        "scripts/quality/core.test.mjs": {
+          "runtimeIn": 0,
+          "runtimeOut": 2,
+          "reach": 3
+        },
+        "scripts/quality/documents.mjs": {
+          "runtimeIn": 3,
+          "runtimeOut": 2,
+          "reach": 3
+        },
+        "scripts/quality/run.mjs": {
+          "runtimeIn": 0,
+          "runtimeOut": 7,
+          "reach": 11
+        },
+        "scripts/quality/workflows.mjs": {
+          "runtimeIn": 1,
+          "runtimeOut": 1,
+          "reach": 2
+        }
+      }
+    },
+    "after": {
+      "runtimeEdges": [
+        [
+          "scripts/audit/analyze.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/analyze.ts",
+          "scripts/audit/duplicates.ts"
+        ],
+        [
+          "scripts/audit/analyze.ts",
+          "scripts/audit/functionMetrics.ts"
+        ],
+        [
+          "scripts/audit/analyze.ts",
+          "scripts/audit/history.ts"
+        ],
+        [
+          "scripts/audit/analyze.ts",
+          "scripts/audit/lexical.ts"
+        ],
+        [
+          "scripts/audit/baseline.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/baseline.ts",
+          "scripts/audit/coverage.ts"
+        ],
+        [
+          "scripts/audit/bundle.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/compare.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/coverage.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/duplicates.ts",
+          "scripts/audit/lexical.ts"
+        ],
+        [
+          "scripts/audit/functionMetrics.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/generation.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/history.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/lexical.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/probes.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/validate.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/quality/adapters.mjs",
+          "scripts/quality/complexityMetrics.ts"
+        ],
+        [
+          "scripts/quality/adapters.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "scripts/quality/adapters.mjs",
+          "scripts/quality/worker-edges.mjs"
+        ],
+        [
+          "scripts/quality/adapters.mjs",
+          "tools/quality/configs/dependencies.mjs"
+        ],
+        [
+          "scripts/quality/adapters.mjs",
+          "tools/quality/configs/layers.mjs"
+        ],
+        [
+          "scripts/quality/analyses.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "scripts/quality/artifactContracts.test.mjs",
+          "scripts/quality/artifactContracts.ts"
+        ],
+        [
+          "scripts/quality/artifactContracts.test.mjs",
+          "scripts/quality/workflows.mjs"
+        ],
+        [
+          "scripts/quality/check-docs.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "scripts/quality/check-docs.mjs",
+          "scripts/quality/documents.mjs"
+        ],
+        [
+          "scripts/quality/complexity.test.mjs",
+          "scripts/quality/complexityMetrics.ts"
+        ],
+        [
+          "scripts/quality/complexityMetrics.ts",
+          "scripts/quality/artifactContracts.ts"
+        ],
+        [
+          "scripts/quality/core.mjs",
+          "scripts/quality/artifactContracts.ts"
+        ],
+        [
+          "scripts/quality/core.test.mjs",
+          "scripts/quality/analyses.mjs"
+        ],
+        [
+          "scripts/quality/core.test.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "scripts/quality/coverage.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "scripts/quality/documents.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "scripts/quality/documents.mjs",
+          "scripts/quality/workflows.mjs"
+        ],
+        [
+          "scripts/quality/documents.mjs",
+          "tools/quality/configs/markdownlint.mjs"
+        ],
+        [
+          "scripts/quality/run.mjs",
+          "scripts/quality/adapters.mjs"
+        ],
+        [
+          "scripts/quality/run.mjs",
+          "scripts/quality/analyses.mjs"
+        ],
+        [
+          "scripts/quality/run.mjs",
+          "scripts/quality/artifactContracts.ts"
+        ],
+        [
+          "scripts/quality/run.mjs",
+          "scripts/quality/complexityMetrics.ts"
+        ],
+        [
+          "scripts/quality/run.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "scripts/quality/run.mjs",
+          "scripts/quality/coverage.mjs"
+        ],
+        [
+          "scripts/quality/run.mjs",
+          "scripts/quality/documents.mjs"
+        ],
+        [
+          "scripts/quality/run.mjs",
+          "scripts/quality/workflows.mjs"
+        ],
+        [
+          "scripts/quality/security.mjs",
+          "scripts/quality/adapters.mjs"
+        ],
+        [
+          "scripts/quality/security.mjs",
+          "scripts/quality/analyses.mjs"
+        ],
+        [
+          "scripts/quality/security.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "scripts/quality/verify-tools.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "scripts/quality/verify-tools.mjs",
+          "scripts/quality/coverage.mjs"
+        ],
+        [
+          "scripts/quality/verify-tools.mjs",
+          "scripts/quality/documents.mjs"
+        ],
+        [
+          "scripts/quality/verify-tools.mjs",
+          "scripts/quality/worker-edges.mjs"
+        ],
+        [
+          "scripts/quality/verify-tools.mjs",
+          "tools/quality/configs/dependencies.mjs"
+        ],
+        [
+          "scripts/quality/workflows.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "tools/quality/configs/complexity.mjs",
+          "eslint.config.mjs"
+        ],
+        [
+          "tools/quality/configs/markdownlint-json.mjs",
+          "tools/quality/configs/markdownlint.mjs"
+        ],
+        [
+          "tools/quality/configs/runtime-dependencies.mjs",
+          "tools/quality/configs/dependencies.mjs"
+        ]
+      ],
+      "combinedEdges": [
+        [
+          "scripts/audit/analyze.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/analyze.ts",
+          "scripts/audit/duplicates.ts"
+        ],
+        [
+          "scripts/audit/analyze.ts",
+          "scripts/audit/functionMetrics.ts"
+        ],
+        [
+          "scripts/audit/analyze.ts",
+          "scripts/audit/history.ts"
+        ],
+        [
+          "scripts/audit/analyze.ts",
+          "scripts/audit/lexical.ts"
+        ],
+        [
+          "scripts/audit/baseline.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/baseline.ts",
+          "scripts/audit/coverage.ts"
+        ],
+        [
+          "scripts/audit/bundle.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/compare.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/coverage.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/duplicates.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/duplicates.ts",
+          "scripts/audit/lexical.ts"
+        ],
+        [
+          "scripts/audit/functionMetrics.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/generation.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/history.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/lexical.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/probes.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/audit/validate.ts",
+          "scripts/audit/common.ts"
+        ],
+        [
+          "scripts/quality/adapters.mjs",
+          "scripts/quality/complexityMetrics.ts"
+        ],
+        [
+          "scripts/quality/adapters.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "scripts/quality/adapters.mjs",
+          "scripts/quality/worker-edges.mjs"
+        ],
+        [
+          "scripts/quality/adapters.mjs",
+          "tools/quality/configs/dependencies.mjs"
+        ],
+        [
+          "scripts/quality/adapters.mjs",
+          "tools/quality/configs/layers.mjs"
+        ],
+        [
+          "scripts/quality/analyses.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "scripts/quality/artifactContracts.test.mjs",
+          "scripts/quality/artifactContracts.ts"
+        ],
+        [
+          "scripts/quality/artifactContracts.test.mjs",
+          "scripts/quality/workflows.mjs"
+        ],
+        [
+          "scripts/quality/check-docs.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "scripts/quality/check-docs.mjs",
+          "scripts/quality/documents.mjs"
+        ],
+        [
+          "scripts/quality/complexity.test.mjs",
+          "scripts/quality/complexityMetrics.ts"
+        ],
+        [
+          "scripts/quality/complexityMetrics.ts",
+          "scripts/quality/artifactContracts.ts"
+        ],
+        [
+          "scripts/quality/core.mjs",
+          "scripts/quality/artifactContracts.ts"
+        ],
+        [
+          "scripts/quality/core.test.mjs",
+          "scripts/quality/analyses.mjs"
+        ],
+        [
+          "scripts/quality/core.test.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "scripts/quality/coverage.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "scripts/quality/documents.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "scripts/quality/documents.mjs",
+          "scripts/quality/workflows.mjs"
+        ],
+        [
+          "scripts/quality/documents.mjs",
+          "tools/quality/configs/markdownlint.mjs"
+        ],
+        [
+          "scripts/quality/run.mjs",
+          "scripts/quality/adapters.mjs"
+        ],
+        [
+          "scripts/quality/run.mjs",
+          "scripts/quality/analyses.mjs"
+        ],
+        [
+          "scripts/quality/run.mjs",
+          "scripts/quality/artifactContracts.ts"
+        ],
+        [
+          "scripts/quality/run.mjs",
+          "scripts/quality/complexityMetrics.ts"
+        ],
+        [
+          "scripts/quality/run.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "scripts/quality/run.mjs",
+          "scripts/quality/coverage.mjs"
+        ],
+        [
+          "scripts/quality/run.mjs",
+          "scripts/quality/documents.mjs"
+        ],
+        [
+          "scripts/quality/run.mjs",
+          "scripts/quality/workflows.mjs"
+        ],
+        [
+          "scripts/quality/security.mjs",
+          "scripts/quality/adapters.mjs"
+        ],
+        [
+          "scripts/quality/security.mjs",
+          "scripts/quality/analyses.mjs"
+        ],
+        [
+          "scripts/quality/security.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "scripts/quality/verify-tools.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "scripts/quality/verify-tools.mjs",
+          "scripts/quality/coverage.mjs"
+        ],
+        [
+          "scripts/quality/verify-tools.mjs",
+          "scripts/quality/documents.mjs"
+        ],
+        [
+          "scripts/quality/verify-tools.mjs",
+          "scripts/quality/worker-edges.mjs"
+        ],
+        [
+          "scripts/quality/verify-tools.mjs",
+          "tools/quality/configs/dependencies.mjs"
+        ],
+        [
+          "scripts/quality/workflows.mjs",
+          "scripts/quality/core.mjs"
+        ],
+        [
+          "tools/quality/configs/complexity.mjs",
+          "eslint.config.mjs"
+        ],
+        [
+          "tools/quality/configs/markdownlint-json.mjs",
+          "tools/quality/configs/markdownlint.mjs"
+        ],
+        [
+          "tools/quality/configs/runtime-dependencies.mjs",
+          "tools/quality/configs/dependencies.mjs"
+        ]
+      ],
+      "typeOnlyEntries": 4,
+      "runtimeSCC": [],
+      "combinedSCC": [],
+      "dynamicEdges": [
+        [
+          "scripts/quality/core.test.mjs",
+          "scripts/quality/analyses.mjs"
+        ]
+      ],
+      "changedModuleFan": {
+        "scripts/quality/adapters.mjs": {
+          "runtimeIn": 2,
+          "runtimeOut": 5,
+          "reach": 6
+        },
+        "scripts/quality/artifactContracts.test.mjs": {
+          "runtimeIn": 0,
+          "runtimeOut": 2,
+          "reach": 3
+        },
+        "scripts/quality/artifactContracts.ts": {
+          "runtimeIn": 4,
+          "runtimeOut": 0,
+          "reach": 0
+        },
+        "scripts/quality/complexityMetrics.ts": {
+          "runtimeIn": 3,
+          "runtimeOut": 1,
+          "reach": 1
+        },
+        "scripts/quality/core.mjs": {
+          "runtimeIn": 10,
+          "runtimeOut": 1,
+          "reach": 1
+        },
+        "scripts/quality/core.test.mjs": {
+          "runtimeIn": 0,
+          "runtimeOut": 2,
+          "reach": 3
+        },
+        "scripts/quality/documents.mjs": {
+          "runtimeIn": 3,
+          "runtimeOut": 3,
+          "reach": 4
+        },
+        "scripts/quality/run.mjs": {
+          "runtimeIn": 0,
+          "runtimeOut": 8,
+          "reach": 12
+        },
+        "scripts/quality/workflows.mjs": {
+          "runtimeIn": 3,
+          "runtimeOut": 1,
+          "reach": 2
+        }
+      }
+    }
+  },
+  "normalization": {
+    "before": {
+      "cyclomatic": 2,
+      "cognitiveAboveZero": 2
+    },
+    "after": {
+      "cyclomatic": 1,
+      "cognitiveAboveZero": 1
+    },
+    "equal": true
+  },
+  "unchangedProductionAndProductTestComplexity": true
+}

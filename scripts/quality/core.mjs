@@ -4,7 +4,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve, relative, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import ts from 'typescript';
-import { checkedBaseline, requiredResultFailures } from './artifactContracts.ts';
+import { checkedBaseline, measured, requiredResultFailures } from './artifactContracts.ts';
 
 export const root = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 export const cache = resolve(
@@ -169,7 +169,7 @@ export function statusOf(r, accepted = [0]) {
 }
 /** @param {ReturnType<typeof execute>} r
  * @param {{findings?: import('./artifactContracts.ts').FindingIdentity[], metrics?: Record<string, unknown>,
- *   status?: string, mode?: string, version?: string|null, limitations?: string[]}} options */
+ *   status?: string, mode?: string, version?: string|null, limitations?: string[], evaluatedPaths?: string[]}} options */
 export function result(
   r,
   {
@@ -179,6 +179,7 @@ export function result(
     mode = 'advisory',
     version: toolVersion = null,
     limitations = [],
+    evaluatedPaths,
   } = {},
 ) {
   // Raw streams are persisted separately, not duplicated in the normalized manifest.
@@ -193,6 +194,7 @@ export function result(
     findings,
     metrics,
     limitations,
+    ...(measured(state) && evaluatedPaths !== undefined ? { evaluatedPaths } : {}),
   };
 }
 function syntaxContext(path, line = 1, column = 1) {
@@ -325,8 +327,9 @@ export function finding({
   };
 }
 /** @param {readonly import('./artifactContracts.ts').FindingIdentity[]} current
- * @param {readonly import('./artifactContracts.ts').FindingIdentity[]} before */
-export function compareFindings(current, before) {
+ * @param {readonly import('./artifactContracts.ts').FindingIdentity[]} before
+ * @param {(finding: import('./artifactContracts.ts').FindingIdentity) => boolean} [canResolve] */
+export function compareFindings(current, before, canResolve = () => true) {
   /** @type {Map<string, import('./artifactContracts.ts').FindingIdentity[]>} */
   const buckets = new Map();
   for (const f of before)
@@ -344,16 +347,36 @@ export function compareFindings(current, before) {
   });
   const resolved = [...buckets.values()]
     .flat()
+    .filter(canResolve)
     .map((f) => ({ ...f, baselineStatus: 'resolved' }));
   return { findings, resolved, changedSeverity };
 }
-/** @param {readonly Pick<import('./artifactContracts.ts').ToolEvidence, 'id'|'mode'|'status'|'findings'>[]} tools
+// These producers can inspect different files with the same tool version and config.
+const fileScopedTools = new Set(['eslint', 'markdownlint', 'typescript', 'strict-options-probe']);
+
+/** @param {readonly Pick<import('./artifactContracts.ts').ToolEvidence, 'id'|'status'|'evaluatedPaths'>[]} tools */
+export function findingResolutionScope(tools, matchingReportScopes = false) {
+  /** @type {Map<string, Set<string> | null>} */
+  const paths = new Map();
+  for (const tool of tools) {
+    const usable = !paths.has(tool.id) && measured(tool.status) && tool.evaluatedPaths !== undefined;
+    paths.set(tool.id, usable ? new Set(tool.evaluatedPaths) : null);
+  }
+  return (/** @type {import('./artifactContracts.ts').FindingIdentity} */ finding) => {
+    const id = finding.tool === 'typescript' && finding.gate === 'advisory' ? 'strict-options-probe' : finding.tool;
+    if (!id) return false;
+    if (matchingReportScopes && !fileScopedTools.has(id)) return true;
+    return !!finding.path && paths.get(id)?.has(finding.path) === true;
+  };
+}
+
+/** @param {readonly Pick<import('./artifactContracts.ts').ToolEvidence, 'id'|'mode'|'status'|'findings'|'evaluatedPaths'>[]} tools
  * @param {unknown} baseline
  * @param {string} configFingerprint */
 export function evaluateGate(tools, baseline, configFingerprint) {
   const mandatory = tools.filter((t) => t.mode === 'mandatory');
   const errors = mandatory
-    .filter((t) => !['success', 'findings-detected'].includes(t.status))
+    .filter((t) => !measured(t.status))
     .map((t) => `${t.id}: ${t.status}`);
   const checked = checkedBaseline(baseline);
   const comparable = checked?.configurationFingerprint === configFingerprint;
@@ -366,6 +389,7 @@ export function evaluateGate(tools, baseline, configFingerprint) {
   const diff = compareFindings(
     tools.flatMap((t) => t.findings),
     checked?.findings ?? [],
+    comparable ? findingResolutionScope(tools) : () => false,
   );
   const violations = diff.findings.filter(
     (f) =>
@@ -375,7 +399,13 @@ export function evaluateGate(tools, baseline, configFingerprint) {
   );
   if (violations.length)
     errors.push(`${violations.length} new/changed mandatory findings`);
-  return { passed: !errors.length, comparable, errors, ...diff };
+  return {
+    passed: !errors.length,
+    comparable,
+    errors,
+    ...diff,
+    findings: comparable ? diff.findings : diff.findings.map(f => ({ ...f, baselineStatus: 'unknown' })),
+  };
 }
 /** @param {readonly import('./artifactContracts.ts').ToolEvidence[]} tools
  * @param {unknown} baseline
@@ -479,7 +509,7 @@ export function report(
     'findings.csv',
     [
       'tool,rule,severity,path,symbol,status,fingerprint',
-      ...gate.findings.map((f) =>
+      ...[...gate.findings, ...gate.resolved].map((f) =>
         [
           f.tool,
           f.ruleId,

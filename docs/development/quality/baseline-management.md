@@ -21,3 +21,5 @@ New/Existing/Resolved/Changed Severityを分けます。Tool版、設定、対�
 Generator仕様が意図的に変わる場合は、Generator/Recipeの版、互換性、旧新105結果とWorkを別に評価します。純粋refactorでは既存Golden一致が原則です。
 
 <!-- code-ref: scripts/quality/core.mjs#compareFindings -->
+
+ToolingのResolvedには、成功した検査・互換な構成・対象パスの証拠が必要です。 `quality:fast` で実行されないMarkdownlintは解消件数に含まれません。 `quality-report.json` のTool状態と任意フィールド `evaluatedPaths`、Gateの `scope` / `complete` / `comparable` を参照してください。旧Reportはv1のまま読めます。保存済み比較でファイル範囲の証拠を持たない旧Afterは、該当するLint/型診断のResolvedを保留します。Markdown・AI要約・CSVも同じ比較から生成します。CSVは確認済みResolvedの行を含みます。[変更の適用範囲](../../audits/phase-3.5/tooling-simplification/comparison.md)
