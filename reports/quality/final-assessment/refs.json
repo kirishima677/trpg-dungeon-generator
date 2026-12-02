@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "initial": "211d2218f24e4244bb0134c2b7437443150abf3f",
+  "final": "c76d149c2e229f00dd60e1b721ebc8b74acb16e9",
+  "equipment": "c76d149c2e229f00dd60e1b721ebc8b74acb16e9",
+  "assessment": "Evidence-only branch derived from final. Verify the exact pushed commit in the linked run.",
+  "chronology": [
+    {
+      "phase": "3.5-01",
+      "mergeRef": "7403d0cdf12e7fe976101d6bb586f8c5561be986",
+      "pr": 39
+    },
+    {
+      "phase": "3.5-02",
+      "mergeRef": "0894a98415f66ff93074fb9611a5116d2a693e2a",
+      "pr": 40
+    },
+    {
+      "phase": "3.5-03",
+      "mergeRef": "e1622cd7cf601ed3c7c941ad4ee30a86fdf403b5",
+      "pr": 41
+    },
+    {
+      "phase": "3.5-04",
+      "mergeRef": "c3bf78078dca129234d25b0af7388d58b335d734",
+      "pr": 42
+    },
+    {
+      "phase": "3.5-05",
+      "mergeRef": "055c639924f515aa01bef93b766cbfc451b02dc6",
+      "pr": 43
+    },
+    {
+      "phase": "3.5-06",
+      "mergeRef": "b0d3217b6e6e3fdc2c2a533c031d51515cbf6003",
+      "pr": 44
+    },
+    {
+      "phase": "3.5-07",
+      "mergeRef": "c76d149c2e229f00dd60e1b721ebc8b74acb16e9",
+      "pr": 45
+    }
+  ],
+  "historicalSourceRefs": {
+    "3.5-03": "c48a327259ede0e8378d62543ffd82fd34323c4c",
+    "3.5-04A": "315a4f4079270cb17547b67096c4c696f5e094f2",
+    "3.5-05": "98cf737b7433fd7db30992efff2d173c4829c156",
+    "3.5-06": "273b1c3d90f4dcf4483e9d6ccf2484ffefdd6125",
+    "3.5-07": "7f321773fe26e47a6ae34ae9562ed542ec8c8398"
+  },
+  "lockSha256": {
+    "initial": "a55f961e67d68ab1c20cf967a43d4c5b3e6e4c6f31d8718efb8624378299a473",
+    "final": "f0d356e42661ebc7e75e0569f01a7936625d32b7d0ffbe16ae67f070fbcd69c0"
+  },
+  "environment": {
+    "node": "v26.13.1",
+    "platform": "darwin",
+    "arch": "arm64",
+    "npm": "11.20.0",
+    "os": "macOS 26.6.2 (25G83)",
+    "cpu": "Apple M4 Max",
+    "ramBytes": 68719476736,
+    "playwright": "1.65.1",
+    "typescript": "6.0.3",
+    "eslint": "10.16.0",
+    "sonarjs": "4.2.3",
+    "typescript-eslint/parser": "8.74.0",
+    "vite": "8.3.8"
+  },
+  "configuration": {
+    "fingerprint": "2c0a42fb54e18a8babfa1f4a20cac1a696b061406af2a26d1306923414e7a3c1",
+    "inputs": {
+      "eslint.config.mjs": "cd42544f88b9269b3d50e316334ba2cdef75b1cd7f0cc87c7ec3a2dd1c1df433",
+      ".oxlintrc.json": "ce3f46abc4677b867d44de9a36dd257d532fa907a171147544415f7af1a5dd8d",
+      "tsconfig.app.json": "9fe7c02ee4d0e9a661467072f948a603dc8cf2274986e7c75256c4fddfcdfb01",
+      "tsconfig.node.json": "7a7f75a5e220df554d0611ef457028500097811cfe5330f1d63cd2118971ad20",
+      "tsconfig.quality.json": "3d4336ca454cb736bc1cd760b14b36b526ab7cadc8328630778d0a6fbef9d32e",
+      "tools/quality/configs/runtime-dependencies.mjs": "9764798069f47229e0575ab10383470d2d9d6c602311594423ad42c02fbb7bab",
+      "tools/quality/configs/layers.mjs": "65557552af5a647be971f91c2518651c8d24bc70265bbd1e9c9f6edd207ee9f7",
+      "tools/quality/configs/dependencies.mjs": "61748aebe9718de5927a6c4c99da1a9da74eb9042a4739a1448af17774fdb459",
+      "tools/quality/configs/knip.json": "9c3e918ee0ca3821f0a9123895d61628a922fe950fd173605e7d4669e71289d6",
+      "tools/quality/configs/markdownlint.mjs": "3072399c552341f75e8b0f2adb38dc0bf1ba1d414477f8860f5cadaba6d79837",
+      ".c8rc.json": "b24d61c0c4bbb625c328e371c237a67fd37abc7c909247bf210fb5162d4429c3"
+    }
+  },
+  "analysisScopeFingerprint": "37586439c9d8c34173b65d51be57b9f48081197de9dc7d7974c308aa00f830b0",
+  "protectedComparisons": {
+    "phase07ProtectedPathsUnchanged": true,
+    "runtimeManifestsEqual": true,
+    "runtimeLockVersionsEqual": true,
+    "runtimeVersionChanges": {}
+  }
+}

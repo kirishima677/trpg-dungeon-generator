@@ -1,0 +1,1065 @@
+{
+  "schemaVersion": 1,
+  "final": "c76d149c2e229f00dd60e1b721ebc8b74acb16e9",
+  "browserMatrix": {
+    "chromium": {
+      "version": "159.0.8154.6",
+      "expected": 7,
+      "failed": 0,
+      "skipped": 0
+    },
+    "firefox": {
+      "version": "159.0",
+      "stats": {
+        "startTime": "2026-12-01T21:18:04.755Z",
+        "duration": 30923.888,
+        "expected": 7,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "scenarios": [
+        {
+          "title": "production: default empty libraries, real Worker, exports, regeneration, Player privacy and new-document navigation",
+          "status": "expected",
+          "file": "generation.spec.ts"
+        },
+        {
+          "title": "production: rich Recipe Worker matches direct pipeline and Player DOM/export have no GM data",
+          "status": "expected",
+          "file": "generation.spec.ts"
+        },
+        {
+          "title": "production: terminate a running large job, retain success, and regenerate without live Worker leaks",
+          "status": "expected",
+          "file": "generation.spec.ts"
+        },
+        {
+          "title": "production preview capacity: validated 1,10,40,100,200 room fixtures",
+          "status": "expected",
+          "file": "generation.spec.ts"
+        },
+        {
+          "title": "real IndexedDB: stale tab conflicts even without notifications; local edits, preview, confirmed reload and copy survive",
+          "status": "expected",
+          "file": "persistence.spec.ts"
+        },
+        {
+          "title": "actual Markdown popup: autosave conflicts retain text, stop retry, reload explicitly, and protect subsequent Markdown against main saves",
+          "status": "expected",
+          "file": "persistence.spec.ts"
+        },
+        {
+          "title": "browser v7 migration preserves Markdown/rooms, retires the old store and initializes revision on read",
+          "status": "expected",
+          "file": "persistence.spec.ts"
+        }
+      ]
+    },
+    "webkit": {
+      "version": "27.2",
+      "stats": {
+        "startTime": "2026-12-01T21:18:36.009Z",
+        "duration": 31140.767,
+        "expected": 7,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "scenarios": [
+        {
+          "title": "production: default empty libraries, real Worker, exports, regeneration, Player privacy and new-document navigation",
+          "status": "expected",
+          "file": "generation.spec.ts"
+        },
+        {
+          "title": "production: rich Recipe Worker matches direct pipeline and Player DOM/export have no GM data",
+          "status": "expected",
+          "file": "generation.spec.ts"
+        },
+        {
+          "title": "production: terminate a running large job, retain success, and regenerate without live Worker leaks",
+          "status": "expected",
+          "file": "generation.spec.ts"
+        },
+        {
+          "title": "production preview capacity: validated 1,10,40,100,200 room fixtures",
+          "status": "expected",
+          "file": "generation.spec.ts"
+        },
+        {
+          "title": "real IndexedDB: stale tab conflicts even without notifications; local edits, preview, confirmed reload and copy survive",
+          "status": "expected",
+          "file": "persistence.spec.ts"
+        },
+        {
+          "title": "actual Markdown popup: autosave conflicts retain text, stop retry, reload explicitly, and protect subsequent Markdown against main saves",
+          "status": "expected",
+          "file": "persistence.spec.ts"
+        },
+        {
+          "title": "browser v7 migration preserves Markdown/rooms, retires the old store and initializes revision on read",
+          "status": "expected",
+          "file": "persistence.spec.ts"
+        }
+      ]
+    }
+  },
+  "replay": {
+    "browser": "159.0.8154.6",
+    "node": "v26.13.1",
+    "platform": "darwin 25.6.0 arm64",
+    "cpu": "Apple M4 Max",
+    "ramBytes": 68719476736,
+    "conditions": {
+      "viewport": [
+        1500,
+        1000
+      ],
+      "headless": true,
+      "seed": "generation-ui-0",
+      "warmupGenerationRuns": 2,
+      "iterations": 10,
+      "gc": "Chromium CDP collectGarbage after each idle UI operation"
+    },
+    "initial": {
+      "beforeGC": 5406968,
+      "afterGC": 4246416,
+      "worker": {
+        "created": 0,
+        "terminated": 0,
+        "live": 0,
+        "progress": 0,
+        "listeners": 0,
+        "longTasks": []
+      }
+    },
+    "warm": {
+      "beforeGC": 30918084,
+      "afterGC": 7997276,
+      "worker": {
+        "created": 2,
+        "terminated": 2,
+        "live": 0,
+        "progress": 40,
+        "listeners": 0,
+        "longTasks": [
+          63
+        ]
+      }
+    },
+    "generations": [
+      {
+        "elapsed": 209.721,
+        "timings": "起動\n17.0 ms\nRecipe検証\n1.9 ms\nContext構築\n2.2 ms\n統合生成\n118.6 ms\nDocument組み立て検証\n5.9 ms\n受信後の再検証\n33.0 ms\n転送と応答待ち\n6.4 ms\n全体\n185.3 ms",
+        "beforeGC": 18065288,
+        "afterGC": 9296504,
+        "worker": {
+          "created": 3,
+          "terminated": 3,
+          "live": 0,
+          "progress": 60,
+          "listeners": 0,
+          "longTasks": [
+            63
+          ]
+        }
+      },
+      {
+        "elapsed": 213.81670800000006,
+        "timings": "起動\n16.7 ms\nRecipe検証\n1.9 ms\nContext構築\n2.2 ms\n統合生成\n119.0 ms\nDocument組み立て検証\n5.6 ms\n受信後の再検証\n33.1 ms\n転送と応答待ち\n6.8 ms\n全体\n185.6 ms",
+        "beforeGC": 19235208,
+        "afterGC": 9543552,
+        "worker": {
+          "created": 4,
+          "terminated": 4,
+          "live": 0,
+          "progress": 80,
+          "listeners": 0,
+          "longTasks": [
+            63
+          ]
+        }
+      },
+      {
+        "elapsed": 204.46737499999995,
+        "timings": "起動\n16.5 ms\nRecipe検証\n2.1 ms\nContext構築\n2.1 ms\n統合生成\n118.9 ms\nDocument組み立て検証\n5.6 ms\n受信後の再検証\n32.4 ms\n転送と応答待ち\n6.2 ms\n全体\n184.1 ms",
+        "beforeGC": 18730868,
+        "afterGC": 9647172,
+        "worker": {
+          "created": 5,
+          "terminated": 5,
+          "live": 0,
+          "progress": 100,
+          "listeners": 0,
+          "longTasks": [
+            63
+          ]
+        }
+      },
+      {
+        "elapsed": 208.351042,
+        "timings": "起動\n16.6 ms\nRecipe検証\n2.0 ms\nContext構築\n2.2 ms\n統合生成\n121.9 ms\nDocument組み立て検証\n5.9 ms\n受信後の再検証\n33.2 ms\n転送と応答待ち\n6.6 ms\n全体\n188.6 ms",
+        "beforeGC": 18886656,
+        "afterGC": 9711744,
+        "worker": {
+          "created": 6,
+          "terminated": 6,
+          "live": 0,
+          "progress": 120,
+          "listeners": 0,
+          "longTasks": [
+            63
+          ]
+        }
+      },
+      {
+        "elapsed": 204.6885000000002,
+        "timings": "起動\n16.5 ms\nRecipe検証\n2.0 ms\nContext構築\n2.2 ms\n統合生成\n122.7 ms\nDocument組み立て検証\n5.8 ms\n受信後の再検証\n32.6 ms\n転送と応答待ち\n6.2 ms\n全体\n188.2 ms",
+        "beforeGC": 18946156,
+        "afterGC": 9793768,
+        "worker": {
+          "created": 7,
+          "terminated": 7,
+          "live": 0,
+          "progress": 140,
+          "listeners": 0,
+          "longTasks": [
+            63
+          ]
+        }
+      },
+      {
+        "elapsed": 202.3095830000002,
+        "timings": "起動\n16.6 ms\nRecipe検証\n2.0 ms\nContext構築\n2.1 ms\n統合生成\n120.0 ms\nDocument組み立て検証\n5.7 ms\n受信後の再検証\n32.7 ms\n転送と応答待ち\n6.2 ms\n全体\n185.6 ms",
+        "beforeGC": 18981824,
+        "afterGC": 9856228,
+        "worker": {
+          "created": 8,
+          "terminated": 8,
+          "live": 0,
+          "progress": 160,
+          "listeners": 0,
+          "longTasks": [
+            63
+          ]
+        }
+      },
+      {
+        "elapsed": 206.24175000000014,
+        "timings": "起動\n16.7 ms\nRecipe検証\n2.0 ms\nContext構築\n2.3 ms\n統合生成\n119.4 ms\nDocument組み立て検証\n5.7 ms\n受信後の再検証\n34.0 ms\n転送と応答待ち\n6.5 ms\n全体\n186.9 ms",
+        "beforeGC": 19216820,
+        "afterGC": 10091148,
+        "worker": {
+          "created": 9,
+          "terminated": 9,
+          "live": 0,
+          "progress": 180,
+          "listeners": 0,
+          "longTasks": [
+            63
+          ]
+        }
+      },
+      {
+        "elapsed": 205.96062500000016,
+        "timings": "起動\n16.6 ms\nRecipe検証\n2.2 ms\nContext構築\n2.3 ms\n統合生成\n123.3 ms\nDocument組み立て検証\n5.9 ms\n受信後の再検証\n32.3 ms\n転送と応答待ち\n6.4 ms\n全体\n189.3 ms",
+        "beforeGC": 19832176,
+        "afterGC": 10137608,
+        "worker": {
+          "created": 10,
+          "terminated": 10,
+          "live": 0,
+          "progress": 200,
+          "listeners": 0,
+          "longTasks": [
+            63
+          ]
+        }
+      },
+      {
+        "elapsed": 200.39408300000014,
+        "timings": "起動\n16.6 ms\nRecipe検証\n2.1 ms\nContext構築\n2.1 ms\n統合生成\n119.8 ms\nDocument組み立て検証\n5.8 ms\n受信後の再検証\n31.9 ms\n転送と応答待ち\n6.2 ms\n全体\n184.7 ms",
+        "beforeGC": 20098380,
+        "afterGC": 10184420,
+        "worker": {
+          "created": 11,
+          "terminated": 11,
+          "live": 0,
+          "progress": 220,
+          "listeners": 0,
+          "longTasks": [
+            63
+          ]
+        }
+      },
+      {
+        "elapsed": 205.36804100000018,
+        "timings": "起動\n16.7 ms\nRecipe検証\n1.9 ms\nContext構築\n2.1 ms\n統合生成\n120.2 ms\nDocument組み立て検証\n5.6 ms\n受信後の再検証\n32.2 ms\n転送と応答待ち\n6.4 ms\n全体\n185.3 ms",
+        "beforeGC": 19351092,
+        "afterGC": 10221480,
+        "worker": {
+          "created": 12,
+          "terminated": 12,
+          "live": 0,
+          "progress": 240,
+          "listeners": 0,
+          "longTasks": [
+            63
+          ]
+        }
+      }
+    ],
+    "cancellation": [
+      {
+        "elapsed": 28.169792000000143,
+        "beforeGC": 12373968,
+        "afterGC": 9915544,
+        "worker": {
+          "created": 13,
+          "terminated": 13,
+          "live": 0,
+          "progress": 241,
+          "listeners": 0,
+          "longTasks": [
+            63
+          ]
+        }
+      },
+      {
+        "elapsed": 25.545208000000002,
+        "beforeGC": 12037336,
+        "afterGC": 9927168,
+        "worker": {
+          "created": 14,
+          "terminated": 14,
+          "live": 0,
+          "progress": 242,
+          "listeners": 0,
+          "longTasks": [
+            63
+          ]
+        }
+      },
+      {
+        "elapsed": 25.768499999999676,
+        "beforeGC": 11805316,
+        "afterGC": 9951380,
+        "worker": {
+          "created": 15,
+          "terminated": 15,
+          "live": 0,
+          "progress": 243,
+          "listeners": 0,
+          "longTasks": [
+            63
+          ]
+        }
+      },
+      {
+        "elapsed": 25.953667000000223,
+        "beforeGC": 11825472,
+        "afterGC": 9961000,
+        "worker": {
+          "created": 16,
+          "terminated": 16,
+          "live": 0,
+          "progress": 244,
+          "listeners": 0,
+          "longTasks": [
+            63
+          ]
+        }
+      },
+      {
+        "elapsed": 27.34662500000013,
+        "beforeGC": 11588040,
+        "afterGC": 9992492,
+        "worker": {
+          "created": 17,
+          "terminated": 17,
+          "live": 0,
+          "progress": 245,
+          "listeners": 0,
+          "longTasks": [
+            63
+          ]
+        }
+      },
+      {
+        "elapsed": 26.14720800000032,
+        "beforeGC": 11604096,
+        "afterGC": 10009584,
+        "worker": {
+          "created": 18,
+          "terminated": 18,
+          "live": 0,
+          "progress": 246,
+          "listeners": 0,
+          "longTasks": [
+            63
+          ]
+        }
+      },
+      {
+        "elapsed": 26.1215830000001,
+        "beforeGC": 12132668,
+        "afterGC": 10033492,
+        "worker": {
+          "created": 19,
+          "terminated": 19,
+          "live": 0,
+          "progress": 247,
+          "listeners": 0,
+          "longTasks": [
+            63
+          ]
+        }
+      },
+      {
+        "elapsed": 45.18162500000017,
+        "beforeGC": 12207924,
+        "afterGC": 10047160,
+        "worker": {
+          "created": 20,
+          "terminated": 20,
+          "live": 0,
+          "progress": 250,
+          "listeners": 0,
+          "longTasks": [
+            63
+          ]
+        }
+      },
+      {
+        "elapsed": 42.11224999999922,
+        "beforeGC": 12209024,
+        "afterGC": 10067092,
+        "worker": {
+          "created": 21,
+          "terminated": 21,
+          "live": 0,
+          "progress": 253,
+          "listeners": 0,
+          "longTasks": [
+            63
+          ]
+        }
+      },
+      {
+        "elapsed": 45.060874999999214,
+        "beforeGC": 12143840,
+        "afterGC": 10071032,
+        "worker": {
+          "created": 22,
+          "terminated": 22,
+          "live": 0,
+          "progress": 256,
+          "listeners": 0,
+          "longTasks": [
+            63
+          ]
+        }
+      }
+    ],
+    "editors": [
+      {
+        "saveMs": 60.19916700000067,
+        "editHeap": 14106180,
+        "beforeGC": 21368176,
+        "afterGC": 16248992,
+        "worker": {
+          "created": 23,
+          "terminated": 23,
+          "live": 0,
+          "progress": 276,
+          "listeners": 0,
+          "longTasks": [
+            63
+          ]
+        }
+      },
+      {
+        "saveMs": 65.8312079999996,
+        "editHeap": 23821220,
+        "beforeGC": 31535124,
+        "afterGC": 16301208,
+        "worker": {
+          "created": 24,
+          "terminated": 24,
+          "live": 0,
+          "progress": 296,
+          "listeners": 0,
+          "longTasks": [
+            63
+          ]
+        }
+      },
+      {
+        "saveMs": 66.75879200000054,
+        "editHeap": 23920700,
+        "beforeGC": 31612204,
+        "afterGC": 16394896,
+        "worker": {
+          "created": 25,
+          "terminated": 25,
+          "live": 0,
+          "progress": 316,
+          "listeners": 0,
+          "longTasks": [
+            63
+          ]
+        }
+      },
+      {
+        "saveMs": 60.09679200000028,
+        "editHeap": 23869472,
+        "beforeGC": 31583556,
+        "afterGC": 16435544,
+        "worker": {
+          "created": 26,
+          "terminated": 26,
+          "live": 0,
+          "progress": 336,
+          "listeners": 0,
+          "longTasks": [
+            63
+          ]
+        }
+      },
+      {
+        "saveMs": 63.07500000000073,
+        "editHeap": 23951048,
+        "beforeGC": 31665860,
+        "afterGC": 16491912,
+        "worker": {
+          "created": 27,
+          "terminated": 27,
+          "live": 0,
+          "progress": 356,
+          "listeners": 0,
+          "longTasks": [
+            63
+          ]
+        }
+      },
+      {
+        "saveMs": 63.44808399999965,
+        "editHeap": 24023932,
+        "beforeGC": 31764748,
+        "afterGC": 16569152,
+        "worker": {
+          "created": 28,
+          "terminated": 28,
+          "live": 0,
+          "progress": 376,
+          "listeners": 0,
+          "longTasks": [
+            63
+          ]
+        }
+      },
+      {
+        "saveMs": 63.406582999999955,
+        "editHeap": 24096460,
+        "beforeGC": 31828912,
+        "afterGC": 16601884,
+        "worker": {
+          "created": 29,
+          "terminated": 29,
+          "live": 0,
+          "progress": 396,
+          "listeners": 0,
+          "longTasks": [
+            63
+          ]
+        }
+      },
+      {
+        "saveMs": 63.52066600000035,
+        "editHeap": 24100608,
+        "beforeGC": 31880684,
+        "afterGC": 16616928,
+        "worker": {
+          "created": 30,
+          "terminated": 30,
+          "live": 0,
+          "progress": 416,
+          "listeners": 0,
+          "longTasks": [
+            63
+          ]
+        }
+      },
+      {
+        "saveMs": 63.25029100000029,
+        "editHeap": 24138012,
+        "beforeGC": 31876252,
+        "afterGC": 16655820,
+        "worker": {
+          "created": 31,
+          "terminated": 31,
+          "live": 0,
+          "progress": 436,
+          "listeners": 0,
+          "longTasks": [
+            63
+          ]
+        }
+      },
+      {
+        "saveMs": 65.94779099999869,
+        "editHeap": 24120944,
+        "beforeGC": 31855716,
+        "afterGC": 16666692,
+        "worker": {
+          "created": 32,
+          "terminated": 32,
+          "live": 0,
+          "progress": 456,
+          "listeners": 0,
+          "longTasks": [
+            63
+          ]
+        }
+      }
+    ],
+    "cleanup": {
+      "beforeGC": 16683152,
+      "afterGC": 16666692,
+      "worker": {
+        "created": 32,
+        "terminated": 32,
+        "live": 0,
+        "progress": 456,
+        "listeners": 0,
+        "longTasks": [
+          63
+        ]
+      }
+    },
+    "navigation": {
+      "beforeGC": 20154400,
+      "afterGC": 3372140,
+      "worker": {
+        "created": 0,
+        "terminated": 0,
+        "live": 0,
+        "progress": 0,
+        "listeners": 0,
+        "longTasks": []
+      }
+    }
+  },
+  "largeCandidate": {
+    "browser-large": {
+      "browser": "159.0.8154.6",
+      "scope": "real production Worker and UI, observational node-side click timers, no per-phase clone/React estimates",
+      "results": [
+        {
+          "size": "1",
+          "recipeExportBytes": 6330,
+          "job": {
+            "ordinal": 1,
+            "startSent": 1,
+            "ready": 1,
+            "progress": 20,
+            "result": "success",
+            "terminated": 1,
+            "latestWork": 5983
+          },
+          "shownRooms": 1,
+          "clickToObservedMs": 155.34900000000005,
+          "timings": "起動\n28.3 ms\nRecipe検証\n1.6 ms\nContext構築\n1.8 ms\n統合生成\n26.8 ms\nDocument組み立て検証\n2.7 ms\n受信後の再検証\n13.7 ms\n転送と応答待ち\n2.5 ms\n全体\n77.6 ms",
+          "pageRendererHeapUsedBytes": 10373172
+        },
+        {
+          "size": "10",
+          "recipeExportBytes": 6335,
+          "job": {
+            "ordinal": 2,
+            "startSent": 1,
+            "ready": 1,
+            "progress": 31,
+            "result": "success",
+            "terminated": 1,
+            "latestWork": 4501675
+          },
+          "shownRooms": 10,
+          "clickToObservedMs": 1895.4718329999998,
+          "timings": "起動\n15.2 ms\nRecipe検証\n1.6 ms\nContext構築\n1.8 ms\n統合生成\n894.1 ms\nDocument組み立て検証\n5.0 ms\n受信後の再検証\n81.5 ms\n転送と応答待ち\n4.6 ms\n全体\n1004.0 ms",
+          "pageRendererHeapUsedBytes": 16453436
+        },
+        {
+          "size": "40",
+          "recipeExportBytes": 6335,
+          "job": {
+            "ordinal": 3,
+            "startSent": 1,
+            "ready": 1,
+            "progress": 20,
+            "result": "success",
+            "terminated": 1,
+            "latestWork": 2348925
+          },
+          "shownRooms": 40,
+          "clickToObservedMs": 888.700542,
+          "timings": "起動\n16.2 ms\nRecipe検証\n1.6 ms\nContext構築\n1.7 ms\n統合生成\n603.0 ms\nDocument組み立て検証\n11.4 ms\n受信後の再検証\n130.5 ms\n転送と応答待ち\n10.4 ms\n全体\n775.2 ms",
+          "pageRendererHeapUsedBytes": 14519292
+        },
+        {
+          "size": "100",
+          "recipeExportBytes": 6340,
+          "job": {
+            "ordinal": 4,
+            "startSent": 1,
+            "ready": 1,
+            "progress": 20,
+            "result": "budget-exceeded",
+            "terminated": 1,
+            "latestWork": 8000001
+          },
+          "shownRooms": 40,
+          "clickToObservedMs": 1907.8987500000003,
+          "timings": null,
+          "pageRendererHeapUsedBytes": 22730580
+        },
+        {
+          "size": "200",
+          "recipeExportBytes": 6340,
+          "job": {
+            "ordinal": 5,
+            "startSent": 1,
+            "ready": 1,
+            "progress": 18,
+            "result": "budget-exceeded",
+            "terminated": 1,
+            "latestWork": 8000001
+          },
+          "shownRooms": 40,
+          "clickToObservedMs": 1914.4484580000008,
+          "timings": null,
+          "pageRendererHeapUsedBytes": 35022696
+        },
+        {
+          "size": "catalog",
+          "recipeExportBytes": 19047342,
+          "job": {
+            "ordinal": 6,
+            "startSent": 1,
+            "ready": 1,
+            "progress": 20,
+            "result": "success",
+            "terminated": 1,
+            "latestWork": 42251
+          },
+          "shownRooms": 1,
+          "clickToObservedMs": 1158.8445420000007,
+          "timings": "起動\n16.7 ms\nRecipe検証\n217.8 ms\nContext構築\n236.8 ms\n統合生成\n192.5 ms\nDocument組み立て検証\n2.1 ms\n受信後の再検証\n416.2 ms\n転送と応答待ち\n48.2 ms\n全体\n1130.6 ms",
+          "pageRendererHeapUsedBytes": 291873920
+        },
+        {
+          "size": "40",
+          "recipeExportBytes": 6335,
+          "job": {
+            "ordinal": 7,
+            "startSent": 1,
+            "ready": 1,
+            "progress": 20,
+            "result": "success",
+            "terminated": 1,
+            "latestWork": 2348925
+          },
+          "shownRooms": 40,
+          "clickToObservedMs": 890.1117919999997,
+          "timings": "起動\n16.4 ms\nRecipe検証\n1.4 ms\nContext構築\n1.7 ms\n統合生成\n601.8 ms\nDocument組み立て検証\n11.4 ms\n受信後の再検証\n129.4 ms\n転送と応答待ち\n9.2 ms\n全体\n771.6 ms",
+          "pageRendererHeapUsedBytes": 306909168
+        }
+      ],
+      "saveMs": 79.87858299999971,
+      "savedRooms": 40,
+      "heapSupport": [
+        {
+          "workerTarget": true,
+          "workerCdPHeap": {
+            "usedSize": 431516,
+            "totalSize": 1048576,
+            "embedderHeapUsedSize": 773712,
+            "backingStorageSize": 322554
+          },
+          "workerPerformanceMemory": null,
+          "reason": ""
+        },
+        {
+          "workerTarget": true,
+          "workerCdPHeap": {
+            "usedSize": 431904,
+            "totalSize": 1048576,
+            "embedderHeapUsedSize": 773712,
+            "backingStorageSize": 322554
+          },
+          "workerPerformanceMemory": null,
+          "reason": ""
+        },
+        {
+          "workerTarget": true,
+          "workerCdPHeap": {
+            "usedSize": 431904,
+            "totalSize": 1048576,
+            "embedderHeapUsedSize": 773712,
+            "backingStorageSize": 322554
+          },
+          "workerPerformanceMemory": null,
+          "reason": ""
+        },
+        {
+          "workerTarget": true,
+          "workerCdPHeap": {
+            "usedSize": 431516,
+            "totalSize": 1048576,
+            "embedderHeapUsedSize": 773712,
+            "backingStorageSize": 322554
+          },
+          "workerPerformanceMemory": null,
+          "reason": ""
+        },
+        {
+          "workerTarget": true,
+          "workerCdPHeap": {
+            "usedSize": 431904,
+            "totalSize": 1048576,
+            "embedderHeapUsedSize": 773712,
+            "backingStorageSize": 322554
+          },
+          "workerPerformanceMemory": null,
+          "reason": ""
+        },
+        {
+          "workerTarget": true,
+          "workerCdPHeap": {
+            "usedSize": 431516,
+            "totalSize": 1048576,
+            "embedderHeapUsedSize": 773712,
+            "backingStorageSize": 322554
+          },
+          "workerPerformanceMemory": null,
+          "reason": ""
+        },
+        {
+          "workerTarget": true,
+          "workerCdPHeap": {
+            "usedSize": 431516,
+            "totalSize": 1048576,
+            "embedderHeapUsedSize": 773712,
+            "backingStorageSize": 322554
+          },
+          "workerPerformanceMemory": null,
+          "reason": ""
+        }
+      ],
+      "longTasks": [
+        87,
+        143,
+        669,
+        482,
+        457,
+        141
+      ],
+      "pageErrors": []
+    },
+    "sizes": {
+      "limit": 33554432,
+      "method": "Node protocol byte boundary and genuine large catalog generation, synthetic ASCII data",
+      "boundary": [
+        {
+          "target": 33554431,
+          "protocol": "accept",
+          "rejection": null,
+          "semantic": "reject non-candidate shape"
+        },
+        {
+          "target": 33554432,
+          "protocol": "accept",
+          "rejection": null,
+          "semantic": "reject non-candidate shape"
+        },
+        {
+          "target": 33554433,
+          "protocol": "reject",
+          "rejection": "Error: JSONは32 MiBまでです。",
+          "semantic": "not reached"
+        }
+      ],
+      "sample": {
+        "records": 190,
+        "perRecordMarkdownChars": 100000,
+        "seed": "phase08-catalog-190",
+        "status": "success",
+        "recipeBytes": 19047342,
+        "resultBytes": 19099207,
+        "restored": 1,
+        "error": null
+      }
+    },
+    "candidates": [
+      {
+        "rooms": 1,
+        "seed": "phase08-linear-1",
+        "topology": "linear",
+        "status": "success",
+        "elapsedMs": 32.29991699999999,
+        "work": 5983,
+        "payloadBytes": 58213,
+        "lastStage": "document-validation",
+        "diagnostics": []
+      },
+      {
+        "rooms": 10,
+        "seed": "phase08-linear-10",
+        "topology": "linear",
+        "status": "success",
+        "elapsedMs": 1119.772959,
+        "work": 4501675,
+        "payloadBytes": 232858,
+        "lastStage": "document-validation",
+        "diagnostics": []
+      },
+      {
+        "rooms": 40,
+        "seed": "phase08-linear-40",
+        "topology": "linear",
+        "status": "success",
+        "elapsedMs": 742.8515830000001,
+        "work": 2348925,
+        "payloadBytes": 691976,
+        "lastStage": "document-validation",
+        "diagnostics": []
+      },
+      {
+        "rooms": 100,
+        "seed": "phase08-linear-100",
+        "topology": "linear",
+        "status": "budget-exceeded",
+        "elapsedMs": 1312.0880419999999,
+        "work": 8000003,
+        "payloadBytes": 42759,
+        "lastStage": "routing",
+        "diagnostics": [
+          "GENERATION_DOWNSTREAM_RESERVE"
+        ]
+      },
+      {
+        "rooms": 200,
+        "seed": "phase08-linear-200",
+        "topology": "linear",
+        "status": "budget-exceeded",
+        "elapsedMs": 1352.5939589999998,
+        "work": 8000003,
+        "payloadBytes": 18727,
+        "lastStage": "placement",
+        "diagnostics": [
+          "GENERATION_DOWNSTREAM_RESERVE"
+        ]
+      }
+    ]
+  },
+  "productionNodeTimingSample": [
+    {
+      "label": "size-1",
+      "seed": "city-1-0",
+      "status": "success",
+      "prepareMs": 2.7289999999993597,
+      "stageMs": {
+        "composition": 0.4677080000001297,
+        "graph": 0.8446249999997235,
+        "placement": 1.3613329999989219,
+        "routing": 1.3973749999986467,
+        "faction": 1.8125419999996666,
+        "encounter-entity": 4.983125000000655,
+        "scenario": 6.225916999999754,
+        "integrated-validation": 7.438833000000159,
+        "document-assembly": 0.8360830000001442,
+        "document-validation": 1.1167910000003758
+      },
+      "totalMs": 32.28412500000013,
+      "work": 10791,
+      "retries": 0,
+      "processHeapUsed": 39787432
+    },
+    {
+      "label": "size-8",
+      "seed": "city-8-0",
+      "status": "success",
+      "prepareMs": 2.7428749999999127,
+      "stageMs": {
+        "composition": 2.4490420000001905,
+        "graph": 5.0740420000001905,
+        "placement": 48.8844169999993,
+        "routing": 44.41658300000017,
+        "faction": 60.049958000001425,
+        "encounter-entity": 84.30983299999934,
+        "scenario": 109.21899999999914,
+        "integrated-validation": 128.56850000000122,
+        "document-assembly": 1.4649170000011509,
+        "document-validation": 5.140250000000378
+      },
+      "totalMs": 500.1672920000001,
+      "work": 1942471,
+      "retries": 0,
+      "processHeapUsed": 64980800
+    },
+    {
+      "label": "size-32",
+      "seed": "city-32-0",
+      "status": "budget-exceeded",
+      "prepareMs": 3.2793339999989257,
+      "stageMs": {
+        "composition": 7.687291999998706,
+        "graph": 23.139374999998836,
+        "placement": 253.35571000000346,
+        "routing": 846.6311260000002
+      },
+      "totalMs": 1137.1619589999973,
+      "work": 8000003,
+      "retries": 5,
+      "processHeapUsed": 55323680
+    },
+    {
+      "label": "size-96",
+      "seed": "city-96-0",
+      "status": "budget-exceeded",
+      "prepareMs": 2.7363750000004075,
+      "stageMs": {
+        "composition": 21.06866699999955,
+        "graph": 69.15712500000154,
+        "placement": 553.6517910000039,
+        "routing": 780.898500000003
+      },
+      "totalMs": 1430.5149999999994,
+      "work": 8000003,
+      "retries": 3,
+      "processHeapUsed": 85287368
+    },
+    {
+      "label": "size-200",
+      "seed": "city-200-0",
+      "status": "budget-exceeded",
+      "prepareMs": 5.847624999998516,
+      "stageMs": {
+        "composition": 49.19112500000119,
+        "graph": 364.3403330000001,
+        "placement": 1037.518333
+      },
+      "totalMs": 1459.8881249999977,
+      "work": 8000002,
+      "retries": 4,
+      "processHeapUsed": 151251312
+    }
+  ],
+  "limitations": [
+    "Playwright headless engine coverage only",
+    "Single trials on the large-candidate series and CDP near-startup isolates only",
+    "Close/GC samples do not establish retaining paths or long-duration behavior",
+    "32 MiB test is a structural parser control, distinct from the 19 MB valid candidate"
+  ]
+}

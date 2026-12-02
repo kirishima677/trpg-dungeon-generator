@@ -60,3 +60,7 @@ AUDIT-001のCAS/DB v8/旧writer隔離/未保存編集保護は回帰対象とし
 AUDIT-002-F1は指摘された経路についてResolved。Encounter/Optional draw 4件、Entry欠落2件、Skip理由3件の最初の診断とWorkを固定し、6つの独立変異で検出を確認した。F2はPartial。readonlyとownerの書込の型検査を維持。順序の完全保証は後続へ残す。[検証結果](tooling-refactor/results.md)
 
 AUDIT-005はauthored Coverageの採用済み範囲と分母を確認。AUDIT-006はCIの集約条件、必須groupとReportの証拠を補強。AUDIT-007は全体型検査の既存59件中6件を修正。AUDIT-008は公開型とCLI等の候補分類、AUDIT-009は案内と歴史記録の差を評価した。[設備と前後比較](tooling-refactor/equipment.md)
+
+## Phase 3.5-08の最終評価
+
+[全Findingの最終状態](final-assessment/assurance-and-phase-4.md#findingの最終評価)と[残存リスク](final-assessment/assurance-and-phase-4.md#残存リスク)を参照。AUDIT-001はFixedを維持。F1は指摘対象でResolved、F2はPartially Addressed。大規模候補と転送は、有効な40室・約19 MBの候補を実Worker経由で確認し、100・200室の有効結果、32 MiB近傍の実容量、長期資源を追跡する。
