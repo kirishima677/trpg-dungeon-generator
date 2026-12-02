@@ -13,7 +13,7 @@ Phase 3.5-02で品質基盤を先行する利用者の仕様に合わせた計�
 | 3.5-07 | Test・Fixture・Tooling整理 | 旧05の残り | [検証結果](../../audits/phase-3.5/tooling-refactor/results.md)。F1・Report/CI証拠・解析Goldenを検証、既存型を6件解消。F2の順序保証等は追跡 |
 | 3.5-08 | 全体回帰・定量比較 | 旧06 | [最終評価と判定B](../../audits/phase-3.5/final-assessment/README.md)。105 Golden、3エンジン、同条件比較、残存リスク |
 | 3.5-08-A | 品質管理設備の構造監査 | 08補足 | [監査結果](../../audits/phase-3.5/tooling-complexity-review/README.md)。範囲をそろえた工程比較、証拠と保守上の負担、限定改善案 |
-| 3.5-08-B | 限定的な簡素化・再適格性確認（提案） | 08-Aの後続 | [AUDIT-015/016を優先](../../audits/phase-3.5/tooling-complexity-review/improvement.md)。Phase 4と並行可能。実施範囲は利用者が判断 |
+| 3.5-08-B | 設備の限定的な簡素化と再適格性確認 | 08-Aの後続 | [実装と検証](../../audits/phase-3.5/tooling-simplification/README.md)。AUDIT-015を修正、016を限定整理。017は部分対応、018は今後の変更時に再評価。 |
 | Phase 4 | 実用評価・UX・Library | 後続 | [移行判定B・引継ぎ](../../audits/phase-3.5/final-assessment/assurance-and-phase-4.md)。現行上限内から進め、対象境界の変更時に再評価 |
 
 AUDIT-001は新Phase 3.5-03でDocument CAS、原子的transaction、別Window、Markdown部分保存、競合通知、再試行、未保存編集の保護を実装しました。[対応状態](../../audits/phase-3.5/finding-status.md)と回帰結果を確認してから3.5-04へ進みます。

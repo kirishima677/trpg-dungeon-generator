@@ -2,7 +2,7 @@ name: CI
 on:
   pull_request:
   push:
-    branches: [master, codex/quality-tooling-and-architecture-governance, codex/fix-document-lost-update, codex/domain-generator-refactoring, codex/refactor-application-and-repository, codex/refactor-react-store-worker-lifecycle, codex/refactor-test-fixture-tooling, codex/phase-3.5-final-assessment]
+    branches: [master, codex/quality-tooling-and-architecture-governance, codex/fix-document-lost-update, codex/domain-generator-refactoring, codex/refactor-application-and-repository, codex/refactor-react-store-worker-lifecycle, codex/refactor-test-fixture-tooling, codex/phase-3.5-final-assessment, codex/tooling-simplification-and-requalification]
   merge_group:
   workflow_dispatch:
 permissions:

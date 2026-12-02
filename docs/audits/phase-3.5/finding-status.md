@@ -75,3 +75,7 @@ AUDIT-005はauthored Coverageの採用済み範囲と分母を確認。AUDIT-006
 | AUDIT-018 | Open / Low / Confirmed | 文書検査の責務集中。文書契約の変更時に局所化を評価 |
 
 [Findingの証拠、発生条件と08-B案](tooling-complexity-review/improvement.md)を参照。検査契約はADR-0023、Phase 4移行はReady with Follow-upを継続する。
+
+## Phase 3.5-08-Bの対応結果
+
+AUDIT-015はFixed。成功・比較可能で対象パスを確認できた検査の解消だけを報告する。AUDIT-016はAddressed。選択と期待結果の契約を局所化し、静的CI検査、実行結果、集約を独立に確認する。AUDIT-017はPartial。複雑度比較のAfterを1度検証し、Worker依存の重複走査は追跡する。AUDIT-018はOpen。文書検査契約の変更時に見直す。外部Report消費側の利用状況は未確定。[変更と検証](tooling-simplification/README.md)
