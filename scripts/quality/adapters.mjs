@@ -4,7 +4,7 @@ import ts from 'typescript';
 import { workerEdges } from './worker-edges.mjs';
 import { architectureRules } from '../../tools/quality/configs/dependencies.mjs';
 import { mkdirSync, readFileSync, existsSync, rmSync } from 'node:fs';
-import { resolve } from 'node:path';
+import { isAbsolute, resolve } from 'node:path';
 import {
   root,
   bin,
@@ -27,6 +27,7 @@ export function compiler(project = 'tsconfig.quality.json', id = 'typescript') {
     '--noEmit',
     '--pretty',
     'false',
+    '--listFiles',
   ]);
   const rows = [
     ...r.stdout.matchAll(/^(.+?)\((\d+),(\d+)\): error (TS\d+): (.+)$/gm),
@@ -43,11 +44,14 @@ export function compiler(project = 'tsconfig.quality.json', id = 'typescript') {
       gate: id === 'typescript' ? 'mandatory' : 'advisory',
     }),
   );
-  const configurationError = /error TS\d+:/.test(r.stdout) && !rows.length;
+  const configurationError = /^error TS\d+:/m.test(r.stdout);
+  const authoredPaths = new Set(filesFor(/\.(?:tsx?|[cm]?js)$/));
+  const evaluatedPaths = r.stdout.split(/\r?\n/).filter(isAbsolute).map(local).filter(path => authoredPaths.has(path));
   return result(r, {
     findings,
     mode: id === 'typescript' ? 'mandatory' : 'advisory',
     version: version('typescript'),
+    evaluatedPaths,
     status: configurationError
       ? 'configuration-error'
       : statusOf(r, rows.length ? [0, 2] : [0]),
@@ -107,6 +111,7 @@ export function eslint(metrics = false) {
     mode: metrics ? 'advisory' : 'mandatory',
     version: version(metrics ? 'eslint-plugin-sonarjs' : 'eslint'),
     status: fatal ? 'configuration-error' : statusOf(r, [0, 1]),
+    evaluatedPaths: metrics ? undefined : parsed.map(f => local(f.filePath)),
     metrics: metrics
       ? complexityMetricOutput(findings)
       : {

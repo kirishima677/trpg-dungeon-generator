@@ -11,8 +11,9 @@ export type ToolEvidence = {
   version?: string | null;
   metrics?: Record<string, unknown>;
   error?: string | null;
+  evaluatedPaths?: string[];
 };
-type ToolReport = { id: string; mode: string; status: string; version?: string | null; metrics: Record<string, unknown> };
+type ToolReport = Pick<ToolEvidence, 'id' | 'mode' | 'status' | 'version' | 'evaluatedPaths'> & { metrics: Record<string, unknown> };
 
 function record(value: unknown): value is Record<string, unknown> {
   return value !== null && typeof value === 'object' && !Array.isArray(value);
@@ -41,6 +42,7 @@ export function checkedBaseline(value: unknown) {
 function tool(value: unknown): value is ToolReport {
   return record(value) && nonEmpty(value.id) && nonEmpty(value.mode)
     && nonEmpty(value.status) && record(value.metrics)
+    && (value.evaluatedPaths === undefined || (Array.isArray(value.evaluatedPaths) && value.evaluatedPaths.every(nonEmpty)))
     && (value.version === undefined || value.version === null || nonEmpty(value.version));
 }
 

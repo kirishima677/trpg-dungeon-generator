@@ -28,6 +28,7 @@ test('comparison separates measured zero from broken, unsupported, partial and d
     null, {}, { ...source, schemaVersion: 2 }, { ...source, findings: null },
     { ...source, tools: [] }, { ...source, tools: [tool, tool] },
     { ...source, tools: [{ ...tool, metrics: null }] },
+    { ...source, tools: [{ ...tool, evaluatedPaths: [null] }] },
   ]) {
     assert.throws(() => checkedComparisonReport(invalid), /quality report/i);
   }
@@ -37,7 +38,8 @@ test('tool evidence must be complete before the runner can publish success', () 
   const complete = { ...tool, elapsedMs: 0, findings: [] };
   assert.deepEqual(checkedToolResults(complete), [complete]);
   for (const invalid of [null, [], tool, { ...complete, elapsedMs: -1 },
-    { ...complete, elapsedMs: NaN }, { ...complete, findings: [{ fingerprint: '' }] }]) {
+    { ...complete, elapsedMs: NaN }, { ...complete, findings: [{ fingerprint: '' }] },
+    { ...complete, evaluatedPaths: 'README.md' }]) {
     assert.throws(() => checkedToolResults(invalid), /incomplete evidence/);
   }
 });

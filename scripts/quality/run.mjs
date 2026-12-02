@@ -33,6 +33,7 @@ import {
   report,
   configuration,
   compareFindings,
+  findingResolutionScope,
   metricChanges,
 } from './core.mjs';
 
@@ -301,7 +302,7 @@ if (mode === 'baseline') {
     const a = checkedComparisonReport(read(before));
     const b = checkedComparisonReport(read(after));
     const comparable = compatibleMeasurements(a, b);
-    const diff = comparable ? compareFindings(b.findings, a.findings) : null;
+    const diff = comparable ? compareFindings(b.findings, a.findings, findingResolutionScope(b.tools, true)) : null;
     save('comparison.json', {
       comparable,
       changedMetrics: comparable ? metricChanges(

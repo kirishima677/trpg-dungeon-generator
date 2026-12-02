@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {
   compareFindings,
   evaluateGate,
+  findingResolutionScope,
   statusOf,
   finding,
   result,
@@ -14,6 +15,7 @@ const f = (fingerprint, gate = 'mandatory', severity = 'high') => ({
   gate,
   severity,
   path: 'src/example.ts',
+  tool: 'test',
   ruleId: 'example',
 });
 const tool = (findings = [], status = 'success', mode = 'mandatory') => ({
@@ -21,6 +23,7 @@ const tool = (findings = [], status = 'success', mode = 'mandatory') => ({
   status,
   mode,
   findings,
+  evaluatedPaths: ['src/example.ts'],
 });
 /** @param {unknown[]} findings */
 const baseline = (findings) => ({
@@ -66,6 +69,47 @@ test('existing identities pass; resolved and changed severity are explicit; dupl
       .length,
     1,
   );
+});
+test('only successful unique evidence for the applicable paths can resolve baseline findings', () => {
+  const old = f('observed');
+  const otherPath = { ...f('excluded'), path: 'src/excluded.ts' };
+  const otherTool = { ...f('unrun'), tool: 'markdownlint', path: 'README.md' };
+  const input = baseline([old, old, otherPath, otherTool]);
+  const gate = evaluateGate([tool([old], 'findings-detected')], input, 'config');
+  assert.equal(gate.passed, true);
+  assert.equal(gate.findings[0].baselineStatus, 'existing');
+  assert.deepEqual(gate.resolved.map(finding => finding.fingerprint), ['observed']);
+  assert.deepEqual(evaluateGate([tool()], input, 'config').resolved.map(finding => finding.fingerprint), ['observed', 'observed']);
+
+  for (const tools of [
+    [],
+    [tool([], 'execution-error')],
+    [tool([], 'configuration-error')],
+    [tool([], 'timeout')],
+    [tool([], 'unavailable')],
+    [{ ...tool(), evaluatedPaths: undefined }],
+    [{ ...tool(), evaluatedPaths: [] }],
+    [tool(), tool()],
+  ]) {
+    assert.deepEqual(evaluateGate(tools, input, 'config').resolved, [], JSON.stringify(tools));
+  }
+  const incompatible = evaluateGate([tool([old], 'findings-detected')], input, 'changed');
+  assert.equal(incompatible.passed, false);
+  assert.equal(incompatible.findings[0].baselineStatus, 'unknown');
+  assert.deepEqual(incompatible.resolved, []);
+});
+test('saved report comparison requires current file evidence from the correct producer', () => {
+  const tsFinding = { ...f('strict'), gate: 'advisory', tool: 'typescript' };
+  const docFinding = { ...f('doc'), tool: 'markdownlint', path: 'README.md' };
+  const before = [tsFinding, docFinding];
+  const compiler = { ...tool(), id: 'typescript' };
+  const markdown = { ...tool(), id: 'markdownlint', evaluatedPaths: undefined };
+  assert.deepEqual(compareFindings([], before, findingResolutionScope([compiler, markdown], true)).resolved, []);
+  const resolved = compareFindings([], before, findingResolutionScope([
+    { ...compiler, id: 'strict-options-probe', mode: 'advisory' },
+    { ...markdown, evaluatedPaths: ['README.md'] },
+  ], true)).resolved;
+  assert.deepEqual(resolved.map(finding => finding.fingerprint), ['strict', 'doc']);
 });
 test('advisory findings and optional tool failure never change mandatory verdict but stay visible', () => {
   const r = evaluateGate(
@@ -261,4 +305,10 @@ test('real child process failures preserve executable, timeout, signal and exit 
     status: statusOf(findings, [0, 1]), findings: [f('detected')],
   });
   assert.equal(classified.status, 'findings-detected');
+  for (const failed of [missing, timeout, signal]) {
+    const evidence = result(failed, { evaluatedPaths: ['src/example.ts'] });
+    assert.equal(evidence.evaluatedPaths, undefined);
+    const gate = evaluateGate([{ ...evidence, id: 'test' }], baseline([f('observed')]), 'config');
+    assert.deepEqual(gate.resolved, []);
+  }
 });
