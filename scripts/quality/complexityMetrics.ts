@@ -58,8 +58,7 @@ function populations(value: unknown) {
   return { cyclomatic: measurements(value.cyclomatic), cognitive: measurements(value.cognitiveAboveZero) };
 }
 
-export function summarizeComplexity(value: unknown) {
-  const { cyclomatic, cognitive } = populations(value);
+function summarizePopulations({ cyclomatic, cognitive }: ReturnType<typeof populations>) {
   const grouped: Partial<Record<string, ReturnType<typeof scopeSummary>>> = {};
   for (const [name, includes] of scopes)
     grouped[name] = scopeSummary(cyclomatic.filter(row => includes(row.path)), cognitive.filter(row => includes(row.path)));
@@ -75,6 +74,10 @@ export function summarizeComplexity(value: unknown) {
     },
     scopes: grouped,
   };
+}
+
+export function summarizeComplexity(value: unknown) {
+  return summarizePopulations(populations(value));
 }
 
 function delta(before: number | null, after: number | null) {
@@ -110,12 +113,14 @@ function compareScope(
 }
 
 export function compareComplexity(before: unknown, after: unknown) {
-  const b = summarizeComplexity(before), a = summarizeComplexity(after), afterRows = populations(after).cyclomatic;
+  const b = summarizeComplexity(before);
+  const afterRows = populations(after);
+  const a = summarizePopulations(afterRows);
   const comparison: Record<string, ReturnType<typeof compareScope>> = {};
   for (const [name, includes] of scopes) {
     const left = b.scopes[name], right = a.scopes[name];
     if (!left || !right) throw new Error('Complexity scope is unavailable');
-    comparison[name] = compareScope(left, right, afterRows, includes);
+    comparison[name] = compareScope(left, right, afterRows.cyclomatic, includes);
   }
   return { schemaVersion: 1, scopes: comparison, lineage: { status: 'not-evaluated', reason: 'Use path/line/column, Git and AST evidence; summaries do not establish function identity.' } };
 }
