@@ -55,6 +55,8 @@ Phase 3.5-01の`audit:codebase`/`audit:baseline`/`audit:generation`/`audit:compa
 
 旧履歴検証の差分を消すために過去Baselineや期待値を書き換えません。
 
+編集箇所の即時確認には該当のテスト・解析・文書入口を利用できます。コミット前の `quality:fast` はcodeと全Nodeを実行し、PR前の完全 `quality:gate` にも同じ検査が含まれます。歴史用の調査では対象Refと当時のlockを合わせます。現行の生成回帰は `audit:generation` を必須で使います。[実行費用と履歴再生](../../audits/phase-3.5/tooling-rationalization/README.md)
+
 ## 複雑度の補助集計と比較
 
 `analyze:complexity`の`tools/complexity.json`は既存のcyclomatic / cognitiveAboveZeroを保ち、lineとcolumn、scope別summaryを追加する。Production/Application/Repository/Generator/Test/Toolingを分け、Function数、CC総和、Adjusted、分布、nearest-rank順位・分位点、strict >15の件数/割合を記録する。Cognitiveは正値母集団のみで全関数統計はnull。`filesWithFunctions`は解析対象全file数ではない。
