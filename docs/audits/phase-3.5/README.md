@@ -57,3 +57,5 @@ Phase 3.5-06は[改善結果・マージ評価](react-worker/results.md)、[実�
 Phase 3.5-07の[結果](tooling-refactor/results.md)、[検出能力と計測](tooling-refactor/equipment.md)、[再現手順](tooling-refactor/reproduction.md)を追加。F1の拒否経路、品質証拠と解析Goldenを確認した。F2の残存範囲は後続で再評価する。
 
 Phase 3.5-08の[最終評価](final-assessment/README.md)で、初期と最終の同条件比較、製品回帰、容量と実行時、各Finding、Phase 4の移行条件を確認できる。
+
+Phase 3.5-08-Aの[品質設備の構造監査](tooling-complexity-review/README.md)は、設備の工程別計測、証拠と判断の状態、限定簡素化案とPhase 4への影響を記録しています。
