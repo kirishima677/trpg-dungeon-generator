@@ -4,6 +4,8 @@ H1は [C2-01 / C3-01](../tooling-retirement-h1/README.md) で退役しました�
 
 H2は [C2-02 / C3-02](../tooling-retirement-h2/README.md) で任意一括から分離し、初期工程の履歴集計を退役しました。現行の静的6出力と独立監査テストを使用します。
 
+D1の現行維持、R1・P1の保留の根拠と再評価条件は [最終判断](../tooling-rationalization-closure/candidate-decisions.md) に記録しました。
+
 範囲はC1の証拠に基づく提案。選定・実装は利用者の承認後。Markdown・JSON・YAMLへの移動は削減と数えず、61 JS/TSファイルに含まれない設定・外部依存・旧読者の費用も見る。Prioritiesは採用順で、欠陥のseverityとは別。
 
 ## 削減候補

@@ -67,3 +67,5 @@ Phase 3.5-08-C1の[設備の必要性と縮退候補](tooling-rationalization/RE
 Phase 3.5-08-C2-01 / C3-01の[H1退役と再適格性](tooling-retirement-h1/README.md)に、旧4入口の退役、固定Refからの旧CLI再現、現行検査の確認結果を記録しています。
 
 Phase 3.5-08-C2-02 / C3-02の[H2縮退と再適格性](tooling-retirement-h2/README.md)に、旧ASTの個別実行への分離、初期履歴集計の退役、現行の独立検証と旧レポートの再現方法を記録しています。
+
+Phase 3.5-08-C2-03 / C3-03の[設備合理化の最終判断](tooling-rationalization-closure/README.md)に、残存3候補の採否、最終検証、Phase 3.5の終結評価とPhase 4への引継ぎを記録しています。
