@@ -1,6 +1,6 @@
 # Phase 3.5-08-C2-01 / C3-01 旧監査設備H1の退役
 
-C1で承認された方針に沿って、初回監査専用の4ファイル・4入口を退役した。保存済みReportと固定Git Refを使って当時の実行を再現する。開始はPR #49マージ後の `17854d24e1f1917ae3ba38b015284dbdf0606ac0`。同SHAの [master CI](https://github.com/kirishima677/trpg-dungeon-generator/actions/runs/46998962969) で全7ジョブ成功を確認した。
+C1の評価を受けて承認された選択的縮退方針に沿って、初回監査専用の4ファイル・4入口を退役した。保存済みReportと固定Git Refを使って当時の実行を再現する。開始はPR #49マージ後の `17854d24e1f1917ae3ba38b015284dbdf0606ac0`。同SHAの [master CI](https://github.com/kirishima677/trpg-dungeon-generator/actions/runs/46998962969) で全7ジョブ成功を確認した。
 
 | ファイル・入口 | 現行の利用関係と移行先 | 履歴再現 | 判定 |
 |---|---|---|---|
@@ -12,6 +12,16 @@ C1で承認された方針に沿って、初回監査専用の4ファイル・4�
 依存閉包はnpm scripts、内部import・dynamic import・子process、CI、Node/設備テスト、fixture、Golden、Benchmarks、Report生成、ADR・運用文書・Skillを確認。H1のコード依存は旧baselineから旧reporterと、H1側から共通監査や製品への参照。現行経路がH1へ到達する参照は確認されなかった。型・Lintの全体対象にあった4ファイルは同じ設定でソースの削除に伴って母集団から外れる。旧リンクは固定Refへ向け、実行手順は [固定Ref再現](history.md) へ案内した。
 
 外部配布用のnpm packageではない。リポジトリ外の手動操作、AIや外部Scriptの実行頻度は取得できない。既知の現行利用者による保留は0件。旧入口の利用が後から判明した場合は、固定Refへの移行を案内する。必須検出や重大な履歴再現性が欠ける場合は、退役PRをGitでrevertする。復旧後は `quality:gate` とCI全7ジョブを確認する。
+
+## 判定
+
+| 項目 | 評価 |
+|---|---|
+| マージ評価 | B · Merge with Follow-up。リポジトリ外の旧入口利用は未確認。利用が判明した場合に固定Refへの移行を案内 |
+| 設備縮退 | Established。旧4ファイル・4入口を退役、純削減529 SLOC。保留0 |
+| 設備再適格性 | Established。現行の完全ゲート、同じ正負例、保存済みEvidenceの読取りと同一Ref比較で確認。最終SHAのリモート結果はcommit checksで照合 |
+| 履歴再現 | 固定Refで旧baseline、Chromium、Native Coverage、文書、保存probeを確認。旧OS・他ブラウザ・将来の依存配布は未確認 |
+| Phase 4移行 | B · Ready with Follow-up。既存の大規模候補や資源境界の課題を引き継ぐ |
 
 ## H2・H3と次の判断
 
