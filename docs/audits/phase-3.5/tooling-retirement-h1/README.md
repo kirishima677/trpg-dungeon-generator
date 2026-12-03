@@ -25,6 +25,8 @@ C1の評価を受けて承認された選択的縮退方針に沿って、初回
 
 ## H2・H3と次の判断
 
+この節はH1終了時点の記録です。旧ASTの後続の分離・退役範囲は [H2の結果](../tooling-retirement-h2/README.md) を参照してください。
+
 `audit:codebase` と `analyze:all` の `custom-audit` を継続する。独立監査の `tests/auditTooling.test.ts` はWorker URL・alias・資産・SCC・診断分母を検証し、Coverage分母と旧Report比較も確認する。H1から `common.ts` / `coverage.ts` に向かう利用が減り、H2からの参照と通常テスト、現行Goldenの `generation.ts`、`bundle.ts`、`compare.ts` は残る。
 
 H2の候補本体はC1実測の1,179 SLOC、Adjusted CC 263、Cognitive正値合計315。任意一括から `custom-audit` を個別に呼ぶ構成は次工程で評価できる。旧静的7種の履歴再生を利用しつつ、通常テストと外部の旧JSON読者、alias・Worker・資産・SCC・未測定の分母を保護し、任意解析とその負対照を再実行する必要がある。H2、D1、R1、P1はそれぞれ別の承認事項。

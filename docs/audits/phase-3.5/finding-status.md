@@ -94,3 +94,7 @@ AUDIT-015はFixed。成功・比較可能で対象パスを確認できた検査
 ## Phase 3.5-08-C2-01 / C3-01のH1退役
 
 初期監査専用のH1を退役し、旧Reportと固定Refによる再現へ移行した。AUDIT-015はFixed、016はAddressed、017はPartial、018はOpen。退役対象をLintや型の解消件数へ算入しない観測範囲、必須Groupの独立検証、現行文書検査を引き継ぐ。[退役と再適格性](tooling-retirement-h1/README.md)
+
+## Phase 3.5-08-C2-02 / C3-02のH2縮退
+
+旧ASTの一括起動を分離し、初期の工程別履歴集計を固定Refへ移した。AUDIT-015はFixed、016はAddressed、017はPartial、018はOpen。新旧一括ReportはTool集合の差を比較不能として扱う。現行の独立依存検査、観測範囲による解消、必須Groupと文書検査を引き継ぐ。[縮退と再適格性](tooling-retirement-h2/README.md)
