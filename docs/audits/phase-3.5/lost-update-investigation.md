@@ -1,6 +1,6 @@
 # AUDIT-001: Lost Update調査記録
 
-調査開始: 2026-12-01。基準commit: `0894a98`（Phase 3.5-02を取り込んだmaster）。開始時の作業ツリーはclean。元の[Finding](findings.md#audit-001)と[監査probe](../../../scripts/audit/probes.ts)を一次情報とし、過去の監査結果は変更しない。
+調査開始: 2026-12-01。基準commit: `0894a98`（Phase 3.5-02を取り込んだmaster）。開始時の作業ツリーはclean。元の[Finding](findings.md#audit-001)と[当時の監査probe](https://github.com/kirishima677/trpg-dungeon-generator/blob/0894a98415f66ff93074fb9611a5116d2a693e2a/scripts/audit/probes.ts)を一次情報とした。旧入口を使う再調査は[固定Refの履歴再現](tooling-retirement-h1/history.md)を参照。
 
 ## 修正前の再現
 

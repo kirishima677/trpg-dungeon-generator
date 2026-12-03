@@ -95,7 +95,7 @@ CC p95の順位は168→777。CC≤5は170→755で、最終の777番目は8だ�
 | `unused` / [adapters.mjs](../../../../scripts/quality/adapters.mjs#L348) 348:8 / 348:17 | 12位・18 | 11位・18 | 57 | 機能別 |
 | `eslint` / [adapters.mjs](../../../../scripts/quality/adapters.mjs#L57) 57:8 / 57:17 | 13位・15 | 15位・14 | 62 | 機能別 |
 | `externalLinks` / [analyses.mjs](../../../../scripts/quality/analyses.mjs#L294) 294:8 / 294:17 | 14位・15 | 9位・19 | 72 | 任意 |
-| `report` / [test-reporter.mjs](../../../../scripts/audit/test-reporter.mjs#L2) 2:16 | 15位・14 | 10 | 29 | 監査/共通 |
+| `report` / [test-reporter.mjs](https://github.com/kirishima677/trpg-dungeon-generator/blob/c76d149c2e229f00dd60e1b721ebc8b74acb16e9/scripts/audit/test-reporter.mjs#L2) 2:16 | 15位・14 | 10 | 29 | 監査/共通 |
 | `semgrep` / [adapters.mjs](../../../../scripts/quality/adapters.mjs#L461) 461:8 | 16位・14 | 7 | 63 | 機能別 |
 | `collectAnalysis/addEdge` / [analyze.ts](../../../../scripts/audit/analyze.ts#L36) 36:3 / 36:12 | 17位・13 | 14位・14 | 63 | 監査/共通 |
 | `measureDuplicates` / [duplicates.ts](../../../../scripts/audit/duplicates.ts#L3) 3:8 / 3:17 | 18位・13 | 8位・19 | 103 | 監査/共通 |

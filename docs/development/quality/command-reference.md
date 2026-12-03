@@ -42,7 +42,7 @@
 
 副作用はignored cacheへの出力、buildのdist生成、Playwrightの管理用fake DB/ブラウザ検証、隔離fixtureの一時directoryです。実ユーザーのブラウザDBを監査scriptから操作しません。CodeQL DB、HTML、全rawはGitへ追加しません。
 
-Phase 3.5-01の`audit:codebase`/`audit:baseline`/`audit:generation`/`audit:compare`等の名前とJSON読み込みは維持しています。Quality側の`analyze:coverage`は新しい正式source方式で、`audit:coverage`の過去Native形式を黙って変更しません。JSDOM型だけを正式なdev dependencyへ移行しました。
+Phase 3.5-01の `audit:codebase`、`audit:generation`、`audit:compare` は現行入口です。旧baseline・Native Coverage・文書検証・保存probeはH1で退役しました。旧レポートを比較・再現する場合は[固定Refの手順](../../audits/phase-3.5/tooling-retirement-h1/history.md)を参照してください。
 
 ## 既存コマンドとの対応
 
@@ -50,8 +50,10 @@ Phase 3.5-01の`audit:codebase`/`audit:baseline`/`audit:generation`/`audit:compa
 |---|---|---|
 | `audit:codebase` / `audit:compare` | Git blob分析・旧JSON比較を維持 | 併用する |
 | `audit:generation` | 105 Goldenとhashの契約を維持 | quality:gate regressionから同じcheckを呼ぶ |
-| `audit:coverage` | 過去Native方式とpartial形式を維持 | 正式source率はanalyze:coverage |
-| `audit:verify` | Phase 3.5-01の固定基準と保護対象差分の検査を維持。今回の意図したlock/型設定変更も差として報告する | 現行文書の必須検証はdocs:check |
+| `audit:baseline` | 旧環境と当時の入力を固定Refで再生 | `quality:gate`、個別group、任意の `analyze:security` |
+| `audit:coverage` | 旧Nativeのpartial形式を固定Refで再生 | 元TS/TSXの計測は `analyze:coverage` |
+| `audit:verify` | 初期資料・固定基準を固定Refで検証 | `docs:check`、`quality:gate -- --group docs` |
+| `audit:probes` | 初期とCAS修正後の期待値を各Refで確認 | 保存CAS・旧DB・実ブラウザの回帰は `quality:gate` |
 
 旧履歴検証の差分を消すために過去Baselineや期待値を書き換えません。
 

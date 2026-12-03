@@ -50,7 +50,7 @@ Library Repositoryは`definitionRepository.ts#createDefinitionRepository`でCAS�
 
 MarkdownはDocumentのmarkdownだけをpatchし、通常構造保存は既存Markdownを保持します。ただし両方ともDocument単位CASで、外部更新後の古いTokenは拒否します。通知による本文の無条件置換は廃止し、dirty・保存中・競合・削除・storage failureを区別します。詳細なRepository契約、Migration、旧writer隔離、Window/Storeの状態遷移は[Document保存](document-persistence.md)へ集約しています。`snapshotWithSavedMarkdown`による出版Snapshotの保存済み本文読取は維持しています。
 
-コード: [dungeonRepository](../../src/repository/dungeonRepository.ts)、[definitionRepository](../../src/repository/definitionRepository.ts)、[DB](../../src/db/db.ts)、[assembly](../../src/application/generation/assembly/assembler.ts)、[MarkdownEditorWindow](../../src/components/markdown/MarkdownEditorWindow.tsx)。検証: [generationPersistence](../../tests/generationPersistence.test.ts)、[integratedApply](../../tests/integratedPersistence.test.ts)、[監査probe](../../scripts/audit/probes.ts)。
+コード: [dungeonRepository](../../src/repository/dungeonRepository.ts)、[definitionRepository](../../src/repository/definitionRepository.ts)、[DB](../../src/db/db.ts)、[assembly](../../src/application/generation/assembly/assembler.ts)、[MarkdownEditorWindow](../../src/components/markdown/MarkdownEditorWindow.tsx)。検証: [generationPersistence](../../tests/generationPersistence.test.ts)、[integratedApply](../../tests/integratedPersistence.test.ts)、[保存CAS](../../tests/dungeonConcurrency.test.ts)。過去の保存probeは[固定Refの履歴再現](../audits/phase-3.5/tooling-retirement-h1/history.md)を参照してください。
 
 関連: [全体索引](README.md) / [変更ガイド](change-guide.md)。制約: 将来のサーバー、Tauri、プラグインは実装済みとして扱いません。
 
