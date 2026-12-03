@@ -1,7 +1,6 @@
 import { tokens, comments, lines } from "./lexical";
 import { functionNode, line, analyzeFunction } from "./functionMetrics";
 import { measureDuplicates } from "./duplicates";
-import { collectHistory } from "./history";
 import {
   ts,
   root,
@@ -773,7 +772,6 @@ if (
 ) {
   const reports = collectAnalysis(readTree());
   for (const [name, value] of Object.entries(reports)) write(name, value);
-  write("history.json", collectHistory());
   const metrics = reports["metrics.json"] as { parseDiagnostics: unknown[] };
   if (metrics.parseDiagnostics.length) process.exitCode = 1;
   process.stdout.write(

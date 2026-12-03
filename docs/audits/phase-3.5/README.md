@@ -65,3 +65,5 @@ Phase 3.5-08-Bの[設備の限定的簡素化と再適格性](tooling-simplifica
 Phase 3.5-08-C1の[設備の必要性と縮退候補](tooling-rationalization/README.md)は、品質要求、実行費用、歴史再生、置換の限界を照合した監査です。履歴用入口を最初の候補とし、C2の個別承認とC3の再適格性条件を記録しています。
 
 Phase 3.5-08-C2-01 / C3-01の[H1退役と再適格性](tooling-retirement-h1/README.md)に、旧4入口の退役、固定Refからの旧CLI再現、現行検査の確認結果を記録しています。
+
+Phase 3.5-08-C2-02 / C3-02の[H2縮退と再適格性](tooling-retirement-h2/README.md)に、旧ASTの個別実行への分離、初期履歴集計の退役、現行の独立検証と旧レポートの再現方法を記録しています。

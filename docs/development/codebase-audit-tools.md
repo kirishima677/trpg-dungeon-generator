@@ -6,6 +6,8 @@
 
 静的集計・比較、生成Golden、Bundle計測は既存のNode、tsx、TypeScript Compiler API、Git、Vite、zlibを利用します。初期baseline、Native Coverage、文書検証、保存probeは[H1で退役](../audits/phase-3.5/tooling-retirement-h1/README.md)しました。旧版の再実行は[固定Refとlockfile](../audits/phase-3.5/tooling-retirement-h1/history.md)を使います。
 
+H2では現行の静的集計を個別の `audit:codebase` にしました。初期工程の履歴集計が必要な場合は、[旧静的7種の固定Ref再現](../audits/phase-3.5/tooling-retirement-h2/history.md)を使ってください。
+
 **通常出力先は`node_modules/.cache/codebase-audit/reports`です。** committed baselineの`reports/audit`を暗黙に更新しません。`--out`で別の保存先を選べます。tracked reportの上書きは拒否し、意図的に更新するときだけ`--replace`を明示します。Goldenには既存ファイルの追加ガードもあります。
 
 ```sh
@@ -59,7 +61,7 @@ Production/Test LOC、files、500行超の製品ファイル、CC、SCC、重複
 - importはtype/static/dynamic/Worker、barrel、alias、test、externalを区別。SCCはruntime/type/combinedを別集計。Fan-in/outとmodule couplingを記録します。
 - 完全一致token窓は50 token、cross-fileのみ。識別子を保ち、rolling hashの衝突はtoken比較で除去。被覆unionを使い、重なる窓を合算しません。意味的重複率とは呼びません。
 - 未使用export/file/asset/packageは候補です。public API、computed import、implicit types、外部利用を確認せず削除しません。
-- 履歴はfirst-parent delta。merged branchを再度加えず、branch名で対応の分からないものは未分類へ残します。
+- 初期の工程別履歴はfirst-parent deltaです。固定Refの旧版を使うと、当時のbranch名による工程分類で再現できます。
 - CCは1+if/loop/case/catch/三項/&&/||/??。nested関数は別計測。Cognitive Complexityの正式値は未測定です。
 
 ## Coverage
@@ -76,7 +78,7 @@ Production/Test LOC、files、500行超の製品ファイル、CC、SCC、重複
 
 ## レポートschemaと量
 
-JSONはschemaVersion=1、対象commit、日時、tool versions、条件/limitationsを持ちます。`metrics`、`symbols`、`complexity`、`dependencies`、`duplicates`、`history`、`packages`、`baseline-manifest`、`coverage`、`generation-baseline`、`generation-comparison`、`generation-performance`、`bundle`、`compatibility`、`probes`、`validation`を用途別に保存します。
+個別の `audit:codebase` は `metrics`、`symbols`、`complexity`、`dependencies`、`duplicates`、`packages` の6 JSONを出力します。旧 `history.json` は固定Refから生成します。再利用した出力先に残る旧ファイルの取得元Refは個別に確認し、現在の出力は新しいディレクトリと実行時の `outputs` を照合します。Golden、Bundle、保存済みの初期レポートは各手順を参照してください。
 
 全graph/関数索引の大きなJSONはcompactで保存し、詳細な手動評価はMarkdownに置きます。duplicate例は100件、遅いテストは30件へ制限し、総数やunion集計は全対象から計算します。NPM path等はrepo-relativeへ正規化します。生のcoverage、全Planや巨大browser成果物を無制限にGit登録しません。
 
