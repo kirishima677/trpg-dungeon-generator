@@ -1,0 +1,743 @@
+{
+  "schemaVersion": 1,
+  "analysisRef": "623cb68fc6a0ee7ca9480da321c97be8fc967970",
+  "h2FinalRef": "f19b101f0b9e463aa46a8a54d88c75c8b5dc4365",
+  "masterMandatoryCi": {
+    "runId": 47046195423,
+    "headSha": "623cb68fc6a0ee7ca9480da321c97be8fc967970",
+    "successfulJobs": 7
+  },
+  "configurationFingerprint": "2c0a42fb54e18a8babfa1f4a20cac1a696b061406af2a26d1306923414e7a3c1",
+  "lockSha256": "f0d356e42661ebc7e75e0569f01a7936625d32b7d0ffbe16ae67f070fbcd69c0",
+  "candidateDecisions": {
+    "D1": {
+      "decision": "Retain",
+      "base": "623cb68fc6a0ee7ca9480da321c97be8fc967970",
+      "normal": [
+        {
+          "variant": "current",
+          "case": "regular",
+          "trial": 1,
+          "exit": 0,
+          "wallSeconds": 2.56,
+          "userSeconds": 4.47,
+          "sysSeconds": 0.25,
+          "rssBytes": 405045248,
+          "scans": [
+            {
+              "paths": 360,
+              "ms": 126.89045899999996
+            },
+            {
+              "paths": 360,
+              "ms": 84.9183750000002
+            }
+          ]
+        },
+        {
+          "variant": "shared",
+          "case": "regular",
+          "trial": 1,
+          "exit": 0,
+          "wallSeconds": 2.43,
+          "userSeconds": 4.29,
+          "sysSeconds": 0.24,
+          "rssBytes": 405258240,
+          "scans": [
+            {
+              "paths": 360,
+              "ms": 127.78874999999994
+            }
+          ]
+        },
+        {
+          "variant": "shared",
+          "case": "regular",
+          "trial": 2,
+          "exit": 0,
+          "wallSeconds": 2.42,
+          "userSeconds": 4.25,
+          "sysSeconds": 0.23,
+          "rssBytes": 416301056,
+          "scans": [
+            {
+              "paths": 360,
+              "ms": 126.71299999999997
+            }
+          ]
+        },
+        {
+          "variant": "current",
+          "case": "regular",
+          "trial": 2,
+          "exit": 0,
+          "wallSeconds": 2.53,
+          "userSeconds": 4.46,
+          "sysSeconds": 0.24,
+          "rssBytes": 434454528,
+          "scans": [
+            {
+              "paths": 360,
+              "ms": 127.55408299999999
+            },
+            {
+              "paths": 360,
+              "ms": 85.09837500000003
+            }
+          ]
+        },
+        {
+          "variant": "current",
+          "case": "regular",
+          "trial": 3,
+          "exit": 0,
+          "wallSeconds": 2.57,
+          "userSeconds": 4.49,
+          "sysSeconds": 0.24,
+          "rssBytes": 405258240,
+          "scans": [
+            {
+              "paths": 360,
+              "ms": 136.20745799999986
+            },
+            {
+              "paths": 360,
+              "ms": 90.55716600000005
+            }
+          ]
+        },
+        {
+          "variant": "shared",
+          "case": "regular",
+          "trial": 3,
+          "exit": 0,
+          "wallSeconds": 2.45,
+          "userSeconds": 4.31,
+          "sysSeconds": 0.23,
+          "rssBytes": 404586496,
+          "scans": [
+            {
+              "paths": 360,
+              "ms": 130.565292
+            }
+          ]
+        },
+        {
+          "variant": "shared",
+          "case": "regular",
+          "trial": 4,
+          "exit": 0,
+          "wallSeconds": 2.46,
+          "userSeconds": 4.34,
+          "sysSeconds": 0.23,
+          "rssBytes": 420806656,
+          "scans": [
+            {
+              "paths": 360,
+              "ms": 130.181417
+            }
+          ]
+        },
+        {
+          "variant": "current",
+          "case": "regular",
+          "trial": 4,
+          "exit": 0,
+          "wallSeconds": 2.55,
+          "userSeconds": 4.49,
+          "sysSeconds": 0.24,
+          "rssBytes": 411090944,
+          "scans": [
+            {
+              "paths": 360,
+              "ms": 134.83987500000012
+            },
+            {
+              "paths": 360,
+              "ms": 84.82108299999982
+            }
+          ]
+        }
+      ],
+      "sameNativeAndDerivedBytes": true,
+      "sameFindingsAndMetrics": true,
+      "unresolvedWorkerDetectedInBoth": true,
+      "failureControls": [
+        {
+          "variant": "current",
+          "case": "first",
+          "trial": 1,
+          "exit": 0,
+          "wallSeconds": 2.46,
+          "userSeconds": 4.32,
+          "sysSeconds": 0.23,
+          "rssBytes": 418103296,
+          "scans": [
+            {
+              "paths": 360,
+              "ms": 0.021625000000085493
+            },
+            {
+              "paths": 360,
+              "ms": 131.76533300000028
+            }
+          ]
+        },
+        {
+          "variant": "shared",
+          "case": "first",
+          "trial": 1,
+          "exit": 0,
+          "wallSeconds": 2.51,
+          "userSeconds": 4.41,
+          "sysSeconds": 0.23,
+          "rssBytes": 408813568,
+          "scans": [
+            {
+              "paths": 360,
+              "ms": 0.03570799999988594
+            },
+            {
+              "paths": 360,
+              "ms": 135.14475000000039
+            }
+          ]
+        },
+        {
+          "variant": "current",
+          "case": "always",
+          "trial": 1,
+          "exit": 0,
+          "wallSeconds": 2.36,
+          "userSeconds": 4.05,
+          "sysSeconds": 0.22,
+          "rssBytes": 421347328,
+          "scans": [
+            {
+              "paths": 360,
+              "ms": 0.023750000000063665
+            },
+            {
+              "paths": 360,
+              "ms": 0.020958000000064203
+            }
+          ]
+        },
+        {
+          "variant": "shared",
+          "case": "always",
+          "trial": 1,
+          "exit": 0,
+          "wallSeconds": 2.37,
+          "userSeconds": 4.02,
+          "sysSeconds": 0.24,
+          "rssBytes": 437764096,
+          "scans": [
+            {
+              "paths": 360,
+              "ms": 0.030708999999887965
+            },
+            {
+              "paths": 360,
+              "ms": 0.020874999999705324
+            }
+          ]
+        },
+        {
+          "variant": "current",
+          "case": "always",
+          "trial": 2,
+          "exit": 1,
+          "wallSeconds": 25.15,
+          "userSeconds": 40.86,
+          "sysSeconds": 2.38,
+          "rssBytes": 2335195136,
+          "scans": [
+            {
+              "paths": 360,
+              "ms": 0.025042000001121778
+            },
+            {
+              "paths": 360,
+              "ms": 0.01824999999735155
+            },
+            {
+              "paths": 1,
+              "ms": 0.009875000000192813
+            }
+          ]
+        },
+        {
+          "variant": "shared",
+          "case": "always",
+          "trial": 2,
+          "exit": 1,
+          "wallSeconds": 24.83,
+          "userSeconds": 40.63,
+          "sysSeconds": 2.3,
+          "rssBytes": 2328690688,
+          "scans": [
+            {
+              "paths": 360,
+              "ms": 0.020583000001352048
+            },
+            {
+              "paths": 360,
+              "ms": 0.024416000000201166
+            },
+            {
+              "paths": 1,
+              "ms": 0.0097499999997126
+            }
+          ]
+        }
+      ],
+      "prototypeLineDelta": 6,
+      "prototypeEditedFileComplexity": {
+        "current": {
+          "units": 96,
+          "adjusted": 138,
+          "cognitivePositive": 93
+        },
+        "shared": {
+          "units": 98,
+          "adjusted": 140,
+          "cognitivePositive": 93
+        }
+      }
+    },
+    "R1": {
+      "decision": "Hold",
+      "csv": {
+        "ref": "f19b101f0b9e463aa46a8a54d88c75c8b5dc4365",
+        "rowsEqualIncludingOrder": 2887,
+        "currentRows": 2471,
+        "resolvedRows": 416
+      },
+      "graphs": {
+        "ref": "f19b101f0b9e463aa46a8a54d88c75c8b5dc4365",
+        "sizes": {
+          "csv": 621050,
+          "dotAndMatrices": 440735
+        },
+        "observations": [
+          {
+            "id": "architecture",
+            "workerEdges": 1,
+            "sourceEdges": 2196,
+            "matrixEqual": true,
+            "dotBytesEqual": true,
+            "nativeAloneEqual": false
+          },
+          {
+            "id": "runtime-dependencies",
+            "workerEdges": 1,
+            "sourceEdges": 1349,
+            "matrixEqual": true,
+            "dotBytesEqual": true,
+            "nativeAloneEqual": false
+          }
+        ]
+      },
+      "externalReadersConfirmed": false
+    },
+    "P1": {
+      "decision": "Hold",
+      "removedDirectDevDependencies": 1,
+      "removedTransitiveEntries": 8,
+      "removedConfigFiles": 1,
+      "remainingDependencyEntriesEqual": true,
+      "cachedArchiveBytes": 211915,
+      "removedPackages": {
+        "node_modules/@bcoe/v8-coverage": {
+          "version": "1.0.2",
+          "cachedArchiveBytes": 7184
+        },
+        "node_modules/@types/istanbul-lib-coverage": {
+          "version": "2.0.6",
+          "cachedArchiveBytes": 2155
+        },
+        "node_modules/c8": {
+          "version": "12.0.0",
+          "cachedArchiveBytes": 12914
+        },
+        "node_modules/foreground-child": {
+          "version": "3.3.1",
+          "cachedArchiveBytes": 12526
+        },
+        "node_modules/signal-exit": {
+          "version": "4.1.0",
+          "cachedArchiveBytes": 13369
+        },
+        "node_modules/test-exclude": {
+          "version": "8.0.0",
+          "cachedArchiveBytes": 4195
+        },
+        "node_modules/test-exclude/node_modules/minimatch": {
+          "version": "10.2.6",
+          "cachedArchiveBytes": 117068
+        },
+        "node_modules/v8-to-istanbul": {
+          "version": "9.3.0",
+          "cachedArchiveBytes": 13891
+        },
+        "node_modules/yargs-parser": {
+          "version": "21.1.1",
+          "cachedArchiveBytes": 28613
+        }
+      },
+      "trialConfigurationFingerprint": "d59f955b62e0634efd6475d1c7a76e2618579ba3cfa3c0e1b473e9bcfd984e03",
+      "sourceCoverageMetricsEqual": true,
+      "codeExit": 1,
+      "coverageExit": 0,
+      "baselineComparable": false,
+      "approvalNeededForApplication": true
+    }
+  },
+  "implementationChanges": {
+    "files": 0,
+    "slocAdded": 0,
+    "slocDeleted": 0,
+    "slocNetReduction": 0,
+    "exports": 0,
+    "npmEntrypoints": 0,
+    "dependencies": 0,
+    "settings": 0
+  },
+  "sourceToolingPopulation": {
+    "files": 56,
+    "sloc": 10747,
+    "exports": 110,
+    "cyclomatic": {
+      "count": 806,
+      "total": 1990,
+      "mean": 2.468982630272953,
+      "median": 1,
+      "p75": {
+        "rank": 605,
+        "value": 2
+      },
+      "p90": {
+        "rank": 726,
+        "value": 4
+      },
+      "p95": {
+        "rank": 766,
+        "value": 8
+      },
+      "p99": {
+        "rank": 798,
+        "value": 19
+      },
+      "max": 75,
+      "aboveThreshold": {
+        "threshold": 15,
+        "count": 13,
+        "percentage": 1.6129032258064515
+      },
+      "distribution": [
+        {
+          "band": "1",
+          "count": 530
+        },
+        {
+          "band": "2-5",
+          "count": 214
+        },
+        {
+          "band": "6-10",
+          "count": 35
+        },
+        {
+          "band": "11-15",
+          "count": 14
+        },
+        {
+          "band": "16-20",
+          "count": 5
+        },
+        {
+          "band": "21-30",
+          "count": 4
+        },
+        {
+          "band": "31-50",
+          "count": 1
+        },
+        {
+          "band": "51-100",
+          "count": 3
+        },
+        {
+          "band": "101+",
+          "count": 0
+        }
+      ],
+      "adjustedTotal": 1184
+    },
+    "cognitivePositive": {
+      "count": 218,
+      "total": 1137,
+      "mean": 5.215596330275229,
+      "median": 1,
+      "p75": {
+        "rank": 164,
+        "value": 4
+      },
+      "p90": {
+        "rank": 197,
+        "value": 10
+      },
+      "p95": {
+        "rank": 208,
+        "value": 18
+      },
+      "p99": {
+        "rank": 216,
+        "value": 101
+      },
+      "max": 143,
+      "aboveThreshold": {
+        "threshold": 15,
+        "count": 12,
+        "percentage": 5.504587155963303
+      },
+      "distribution": [
+        {
+          "band": "1",
+          "count": 125
+        },
+        {
+          "band": "2-5",
+          "count": 55
+        },
+        {
+          "band": "6-10",
+          "count": 18
+        },
+        {
+          "band": "11-15",
+          "count": 8
+        },
+        {
+          "band": "16-20",
+          "count": 5
+        },
+        {
+          "band": "21-30",
+          "count": 1
+        },
+        {
+          "band": "31-50",
+          "count": 2
+        },
+        {
+          "band": "51-100",
+          "count": 1
+        },
+        {
+          "band": "101+",
+          "count": 3
+        }
+      ]
+    }
+  },
+  "sourceToolingDependencies": {
+    "runtime": 50,
+    "includingTypes": 51,
+    "runtimeScc": 0
+  },
+  "historicalToolingEvidence": {
+    "initial": {
+      "ref": "211d2218f24e4244bb0134c2b7437443150abf3f",
+      "sloc": 4480,
+      "functions": 176,
+      "adjustedCc": 105
+    },
+    "phase08": {
+      "ref": "c76d149c2e229f00dd60e1b721ebc8b74acb16e9",
+      "sloc": 11276,
+      "functions": 817,
+      "adjustedCc": 1196
+    },
+    "cumulativeReductionAfter08B": {
+      "sloc": 660,
+      "files": 5,
+      "npmEntrypoints": 4,
+      "units": 31,
+      "adjustedCc": 35,
+      "cognitivePositiveTotal": 19,
+      "runtimePairs": 6,
+      "typeInclusivePairs": 6,
+      "exports": 2
+    }
+  },
+  "operatingTimings": {
+    "fast": {
+      "ref": "f19b101f0b9e463aa46a8a54d88c75c8b5dc4365",
+      "wallSeconds": 41.67,
+      "userSeconds": 170.55,
+      "sysSeconds": 12.43,
+      "rssBytes": 1900331008
+    },
+    "gate": {
+      "ref": "f19b101f0b9e463aa46a8a54d88c75c8b5dc4365",
+      "wallSeconds": 94.87,
+      "userSeconds": 228.77,
+      "sysSeconds": 17.24,
+      "rssBytes": 2368651264
+    },
+    "fixtures": {
+      "ref": "f19b101f0b9e463aa46a8a54d88c75c8b5dc4365",
+      "wallSeconds": 16.39,
+      "userSeconds": 42.14,
+      "sysSeconds": 5.32,
+      "rssBytes": 2417278976
+    },
+    "complexity": {
+      "ref": "f19b101f0b9e463aa46a8a54d88c75c8b5dc4365",
+      "wallSeconds": 10.58,
+      "userSeconds": 13.94,
+      "sysSeconds": 0.77,
+      "rssBytes": 1810464768
+    },
+    "all": {
+      "ref": "f19b101f0b9e463aa46a8a54d88c75c8b5dc4365",
+      "wallSeconds": 84.04,
+      "userSeconds": 422.59,
+      "sysSeconds": 34.97,
+      "rssBytes": 4940480512
+    },
+    "individual": {
+      "ref": "f19b101f0b9e463aa46a8a54d88c75c8b5dc4365",
+      "wallSeconds": 5.63,
+      "userSeconds": 5.7,
+      "sysSeconds": 0.95,
+      "rssBytes": 722337792
+    },
+    "docs": {
+      "ref": "f19b101f0b9e463aa46a8a54d88c75c8b5dc4365",
+      "wallSeconds": 2.51,
+      "userSeconds": 3.71,
+      "sysSeconds": 0.42,
+      "rssBytes": 698597376
+    },
+    "node": {
+      "ref": "f7781142d606a0f54024790a87714f0686e6e61c",
+      "wallSeconds": 16.26,
+      "userSeconds": 129.08,
+      "sysSeconds": 10.16,
+      "rssBytes": 712114176
+    },
+    "full": {
+      "ref": "623cb68fc6a0ee7ca9480da321c97be8fc967970",
+      "wallSeconds": 187.39,
+      "userSeconds": 671.66,
+      "sysSeconds": 55.29,
+      "rssBytes": 4907532288
+    }
+  },
+  "localFullAudit": {
+    "ref": "623cb68fc6a0ee7ca9480da321c97be8fc967970",
+    "exitCode": 0,
+    "gatePassed": true,
+    "mandatoryResults": 15,
+    "optionalResults": 20,
+    "externalLinks": {
+      "status": "success",
+      "exitCode": 0,
+      "version": "lychee 0.24.2",
+      "counts": {
+        "total": 1324,
+        "unique": 587,
+        "successful": 50,
+        "unknown": 0,
+        "unsupported": 0,
+        "timeouts": 0,
+        "redirects": 0,
+        "remaps": 0,
+        "excludes": 1274,
+        "errors": 0,
+        "cached": 0,
+        "detailed_stats": false
+      }
+    },
+    "staleLegacyOutputIgnored": true,
+    "sourceCoverageTotals": {
+      "lines": {
+        "total": 12133,
+        "covered": 10570,
+        "skipped": 0,
+        "pct": 87.11
+      },
+      "statements": {
+        "total": 16386,
+        "covered": 13917,
+        "skipped": 0,
+        "pct": 84.93
+      },
+      "functions": {
+        "total": 4291,
+        "covered": 3486,
+        "skipped": 0,
+        "pct": 81.23
+      },
+      "branches": {
+        "total": 11950,
+        "covered": 9598,
+        "skipped": 0,
+        "pct": 80.31
+      },
+      "branchesTrue": {
+        "total": 0,
+        "covered": 0,
+        "skipped": 0,
+        "pct": "Unknown"
+      }
+    },
+    "toolStatuses": {
+      "source-typecheck": "success",
+      "typescript": "findings-detected",
+      "oxlint": "success",
+      "eslint": "findings-detected",
+      "architecture": "success",
+      "runtime-dependencies": "success",
+      "quality-unit-tests": "success",
+      "quality-fixtures": "success",
+      "tests": "success",
+      "compatibility": "success",
+      "determinism": "success",
+      "build": "success",
+      "e2e": "success",
+      "markdownlint": "findings-detected",
+      "documents": "success",
+      "strict-options-probe": "findings-detected",
+      "complexity": "findings-detected",
+      "madge": "success",
+      "knip": "findings-detected",
+      "jscpd-src": "findings-detected",
+      "jscpd-tests": "findings-detected",
+      "semgrep": "findings-detected",
+      "codeql": "findings-detected",
+      "cloc-src": "success",
+      "tokei-src": "success",
+      "cloc-tests": "success",
+      "tokei-tests": "success",
+      "cloc-docs": "success",
+      "tokei-docs": "success",
+      "coverage": "success",
+      "bundle": "success",
+      "git-hotspots": "success",
+      "npm-audit": "findings-detected",
+      "textlint": "findings-detected",
+      "lychee": "success"
+    }
+  },
+  "remoteFullAudit": {
+    "conclusion": "",
+    "databaseId": 47046585083,
+    "headSha": "623cb68fc6a0ee7ca9480da321c97be8fc967970",
+    "status": "in_progress",
+    "url": "https://github.com/kirishima677/trpg-dungeon-generator/actions/runs/47046585083"
+  }
+}

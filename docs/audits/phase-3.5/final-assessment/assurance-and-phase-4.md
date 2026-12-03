@@ -1,5 +1,7 @@
 # Assurance Case・Finding・Phase 4引継ぎ
 
+本資料は08時点の製品評価です。設備縮退後の終結判断と継続運用は [C2-03 / C3-03のPhase 4引継ぎ](../tooling-rationalization-closure/phase-4-handover.md) を参照してください。
+
 対象は[最終製品Ref](../../../../reports/quality/final-assessment/refs.json)。Establishedは表の適用範囲で成立、Partialは追加の証拠や統制が必要な状態。製品の全入力・全環境への保証や認証は扱わない。
 
 ## Assurance Case

@@ -20,6 +20,7 @@ Phase 3.5-02で導入した品質基盤の入口です。製品コード、Gener
 | 他プロジェクトへ導入 | [移植ガイド](migration-guide.md) |
 | 原理を学ぶ | [技術資料](concepts/README.md) |
 | 実測と制約 | [Phase 3.5-02結果](../../audits/phase-3.5/quality-02/README.md) |
+| 継続運用と残存リスク | [Phase 4への引継ぎ](../../audits/phase-3.5/tooling-rationalization-closure/phase-4-handover.md) |
 
 <!-- code-ref: scripts/quality/core.mjs#evaluateGate -->
 

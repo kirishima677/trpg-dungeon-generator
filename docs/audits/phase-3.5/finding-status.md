@@ -98,3 +98,7 @@ AUDIT-015はFixed。成功・比較可能で対象パスを確認できた検査
 ## Phase 3.5-08-C2-02 / C3-02のH2縮退
 
 旧ASTの一括起動を分離し、初期の工程別履歴集計を固定Refへ移した。AUDIT-015はFixed、016はAddressed、017はPartial、018はOpen。新旧一括ReportはTool集合の差を比較不能として扱う。現行の独立依存検査、観測範囲による解消、必須Groupと文書検査を引き継ぐ。[縮退と再適格性](tooling-retirement-h2/README.md)
+
+## Phase 3.5-08-C2-03 / C3-03の終結評価
+
+AUDIT-015はFixed、016はAddressed。現行の観測範囲による解消と独立の必須Groupを回帰で確認した。017はPartial。D1の共有は費用対効果を測定して見送り、補助走査の費用が問題になった場合に再評価。018はOpen。文書検査契約・不具合・測定された費用に変更が生じるまで維持する。R1の外部利用は未確認、P1はFingerprintの移行を要する。[候補の判断と証拠](tooling-rationalization-closure/candidate-decisions.md)・[残存リスク](tooling-rationalization-closure/phase-4-handover.md)
