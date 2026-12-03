@@ -10,8 +10,8 @@
 | `quality:compare` | JSON前後比較 | Optional / explicit operation | 通常なし |
 | `quality:verify-tools` | 正常/違反fixtureの検出能力 | Mandatory | 通常なし |
 | `quality:test` | 正規化・ratchet・状態のUnit | Mandatory | 通常なし |
-| `analyze:all` | 全任意解析と共通レポート | Optional / explicit operation | あり: registry/URL |
-| `audit:full` | 必須+詳細の全体監査 | Optional / explicit operation | あり: registry/URL |
+| `analyze:all` | 現行の任意解析一括と共通レポート | Optional / explicit operation | あり: registry/URL |
+| `audit:full` | 必須ゲートと現行の任意解析、外部リンク | Optional / explicit operation | あり: registry/URL |
 | `analyze:dependencies` | dependenciesの個別検証 | Optional / explicit operation | 通常なし |
 | `analyze:madge` | madgeの個別検証 | Optional / explicit operation | 通常なし |
 | `analyze:unused` | unusedの個別検証 | Optional / explicit operation | 通常なし |
@@ -35,6 +35,8 @@
 | `docs:textlint` | textlintの個別検証 | Optional / explicit operation | 通常なし |
 
 通常出力は`node_modules/.cache/quality`です。`QUALITY_OUT`を設定すると報告先を切り替えます。quality:gateのCI groupは`--group code|tests|regression|build|browser|docs`で個別に実行できます。すべてのgroupが成功することが通常の完了条件です。
+
+`analyze:all` と `audit:full` の旧AST（`custom-audit`）は個別の `audit:codebase` に分離しました。計測対象は現在の `quality-report.json` の `tools` を確認してください。再利用した出力先の `custom/` や `tools/custom-audit.json` は過去の実行結果です。Tool集合が異なる新旧一括レポートを `quality:compare` で比較すると、比較不能になります。[個別監査CLI](../codebase-audit-tools.md)
 
 終了コードは、必須成功0/失敗1、任意分析の実行不能・不正設定等2を基本とします。Findingを正常に取得したAdvisoryは0です。Tool固有のraw exit codeとstatusはJSONへ残し、候補ありとTool失敗を混同しません。docs個別コマンドは同じBaseline/policyで新規違反をFailとします。
 

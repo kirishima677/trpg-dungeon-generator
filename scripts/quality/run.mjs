@@ -221,13 +221,6 @@ async function analyses() {
   await add(npmAudit);
   await add(prose);
   if (mode === 'full') await add(externalLinks);
-  await add(() =>
-    command(
-      'custom-audit',
-      ['npm', 'run', 'audit:codebase', '--', '--out', resolve(cache, 'custom')],
-      'metrics',
-    ),
-  );
 }
 let baseline = readFileSafe(baselinePath);
 if (mode === 'baseline') {
