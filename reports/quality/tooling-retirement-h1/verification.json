@@ -1,0 +1,559 @@
+{
+  "schemaVersion": 1,
+  "beforeRef": "17854d24e1f1917ae3ba38b015284dbdf0606ac0",
+  "implementationRef": "be757fb3c8024b10dd393e32cb520fadbfb9aad0",
+  "configurationFingerprint": "2c0a42fb54e18a8babfa1f4a20cac1a696b061406af2a26d1306923414e7a3c1",
+  "lockSha256": "f0d356e42661ebc7e75e0569f01a7936625d32b7d0ffbe16ae67f070fbcd69c0",
+  "environment": {
+    "os": "macOS 26.6.2",
+    "arch": "arm64",
+    "node": "26.13.1",
+    "npm": "11.20.0",
+    "typescript": "6.0.3",
+    "eslint": "10.16.0",
+    "sonarjs": "4.2.3",
+    "dependencyCruiser": "18.9.0",
+    "semgrep": "1.187.0",
+    "chromiumBuild": 1255
+  },
+  "toolingPopulation": {
+    "before": {
+      "files": 61,
+      "sloc": 11407,
+      "units": 837,
+      "ccTotal": 2056,
+      "adjustedCc": 1219,
+      "ccP95": {
+        "rank": 796,
+        "value": 8
+      },
+      "ccP99": {
+        "rank": 829,
+        "value": 19
+      },
+      "ccMax": 75,
+      "ccAbove15": 13,
+      "cognitivePositiveTotal": 1156,
+      "cognitiveMax": 143,
+      "exports": 112
+    },
+    "after": {
+      "files": 57,
+      "sloc": 10878,
+      "units": 819,
+      "ccTotal": 2013,
+      "adjustedCc": 1194,
+      "ccP95": {
+        "rank": 779,
+        "value": 8
+      },
+      "ccP99": {
+        "rank": 811,
+        "value": 19
+      },
+      "ccMax": 75,
+      "ccAbove15": 13,
+      "cognitivePositiveTotal": 1140,
+      "cognitiveMax": 143,
+      "exports": 111
+    },
+    "allRetainedCoordinatesAndValuesEqual": true,
+    "repeatAllCoordinatesAndValuesEqual": true
+  },
+  "removedFiles": {
+    "scripts/audit/baseline.ts": {
+      "sloc": 238,
+      "units": 6,
+      "adjustedCc": 6,
+      "cognitivePositiveTotal": 1,
+      "exports": []
+    },
+    "scripts/audit/probes.ts": {
+      "sloc": 77,
+      "units": 0,
+      "adjustedCc": 0,
+      "cognitivePositiveTotal": 0,
+      "exports": []
+    },
+    "scripts/audit/test-reporter.mjs": {
+      "sloc": 29,
+      "units": 2,
+      "adjustedCc": 15,
+      "cognitivePositiveTotal": 10,
+      "exports": [
+        "default"
+      ]
+    },
+    "scripts/audit/validate.ts": {
+      "sloc": 185,
+      "units": 10,
+      "adjustedCc": 4,
+      "cognitivePositiveTotal": 5,
+      "exports": []
+    }
+  },
+  "addedImplementationSloc": 0,
+  "removedNpmScripts": [
+    "audit:baseline",
+    "audit:coverage",
+    "audit:probes",
+    "audit:verify"
+  ],
+  "internalDependencies": {
+    "before": {
+      "runtimePairs": 56,
+      "typeInclusivePairs": 57,
+      "runtimeScc": 0
+    },
+    "after": {
+      "runtimePairs": 52,
+      "typeInclusivePairs": 53,
+      "runtimeScc": 0
+    },
+    "removedTypeInclusivePairs": [
+      [
+        "scripts/audit/baseline.ts",
+        "scripts/audit/common.ts"
+      ],
+      [
+        "scripts/audit/baseline.ts",
+        "scripts/audit/coverage.ts"
+      ],
+      [
+        "scripts/audit/probes.ts",
+        "scripts/audit/common.ts"
+      ],
+      [
+        "scripts/audit/validate.ts",
+        "scripts/audit/common.ts"
+      ]
+    ],
+    "removedSubprocessInvocation": {
+      "caller": "scripts/audit/baseline.ts",
+      "reporter": "scripts/audit/test-reporter.mjs",
+      "callSites": 3
+    }
+  },
+  "singleSerialRunTimings": {
+    "node": {
+      "before": {
+        "exitCode": 0,
+        "wallSeconds": 18.74,
+        "userSeconds": 144.84,
+        "sysSeconds": 12.78,
+        "maximumRssBytes": 751157248
+      },
+      "after": {
+        "exitCode": 0,
+        "wallSeconds": 17.19,
+        "userSeconds": 132.11,
+        "sysSeconds": 10.5,
+        "maximumRssBytes": 707444736
+      }
+    },
+    "fast": {
+      "before": {
+        "exitCode": 0,
+        "wallSeconds": 46.76,
+        "userSeconds": 187.09,
+        "sysSeconds": 14.49,
+        "maximumRssBytes": 1818132480
+      },
+      "after": {
+        "exitCode": 0,
+        "wallSeconds": 43.87,
+        "userSeconds": 178.72,
+        "sysSeconds": 13.29,
+        "maximumRssBytes": 2367127552
+      }
+    },
+    "gate": {
+      "before": {
+        "exitCode": 0,
+        "wallSeconds": 98.37,
+        "userSeconds": 246.49,
+        "sysSeconds": 18.89,
+        "maximumRssBytes": 2379497472
+      },
+      "after": {
+        "exitCode": 0,
+        "wallSeconds": 98.09,
+        "userSeconds": 243.16,
+        "sysSeconds": 18.51,
+        "maximumRssBytes": 2372763648
+      }
+    },
+    "fixtures": {
+      "before": {
+        "exitCode": 0,
+        "wallSeconds": 17.74,
+        "userSeconds": 43.0,
+        "sysSeconds": 5.72,
+        "maximumRssBytes": 2539814912
+      },
+      "after": {
+        "exitCode": 0,
+        "wallSeconds": 16.3,
+        "userSeconds": 44.16,
+        "sysSeconds": 5.19,
+        "maximumRssBytes": 2573959168
+      }
+    },
+    "complexity": {
+      "before": {
+        "exitCode": 0,
+        "wallSeconds": 10.99,
+        "userSeconds": 14.58,
+        "sysSeconds": 0.87,
+        "maximumRssBytes": 1899708416
+      },
+      "after": {
+        "exitCode": 0,
+        "wallSeconds": 11.42,
+        "userSeconds": 14.82,
+        "sysSeconds": 0.96,
+        "maximumRssBytes": 1825177600
+      }
+    },
+    "docs": {
+      "before": {
+        "exitCode": 0,
+        "wallSeconds": 2.52,
+        "userSeconds": 3.73,
+        "sysSeconds": 0.38,
+        "maximumRssBytes": 706904064
+      },
+      "after": {
+        "exitCode": 0,
+        "wallSeconds": 2.5,
+        "userSeconds": 3.73,
+        "sysSeconds": 0.38,
+        "maximumRssBytes": 695910400
+      }
+    }
+  },
+  "initialBeforeFixtureFailure": {
+    "reason": "Stale interpreter symlink in local Semgrep cache",
+    "failed": "security",
+    "measurement": {
+      "exitCode": 1,
+      "wallSeconds": 15.04,
+      "userSeconds": 43.09,
+      "sysSeconds": 4.66,
+      "maximumRssBytes": 2437087232
+    }
+  },
+  "checks": {
+    "fastPassed": true,
+    "completeGatePassed": true,
+    "mandatoryResults": 15,
+    "nodePassed": 1339,
+    "compatibilityPassed": 129,
+    "chromiumPassed": 7,
+    "goldenCases": 105,
+    "fixed100Success": 84,
+    "fixed100Failure": 16,
+    "goldenFingerprint": "9f33e72f5db513db41499e2ee15f64f25fdc3dad337f74a2d9d8449522fcf871",
+    "equipmentUnitPassed": 32,
+    "allFixturesPassed": 19,
+    "mandatoryFixturesPassed": 12,
+    "findingMultisetOnRetainedPathsEqual": true,
+    "removedFilesIncorrectlyResolved": 0,
+    "fastMarkdownIncorrectlyResolved": 0,
+    "auditToolingTestsPassed": 7,
+    "advisoryTools": [
+      {
+        "id": "strict-options-probe",
+        "status": "findings-detected",
+        "exitCode": 2
+      },
+      {
+        "id": "complexity",
+        "status": "findings-detected",
+        "exitCode": 1
+      },
+      {
+        "id": "madge",
+        "status": "success",
+        "exitCode": 0
+      },
+      {
+        "id": "knip",
+        "status": "findings-detected",
+        "exitCode": 1
+      },
+      {
+        "id": "jscpd-src",
+        "status": "findings-detected",
+        "exitCode": 0
+      },
+      {
+        "id": "jscpd-tests",
+        "status": "findings-detected",
+        "exitCode": 0
+      },
+      {
+        "id": "semgrep",
+        "status": "findings-detected",
+        "exitCode": 0
+      },
+      {
+        "id": "codeql",
+        "status": "findings-detected",
+        "exitCode": 0
+      },
+      {
+        "id": "cloc-src",
+        "status": "success",
+        "exitCode": 0
+      },
+      {
+        "id": "tokei-src",
+        "status": "success",
+        "exitCode": 0
+      },
+      {
+        "id": "cloc-tests",
+        "status": "success",
+        "exitCode": 0
+      },
+      {
+        "id": "tokei-tests",
+        "status": "success",
+        "exitCode": 0
+      },
+      {
+        "id": "cloc-docs",
+        "status": "success",
+        "exitCode": 0
+      },
+      {
+        "id": "tokei-docs",
+        "status": "success",
+        "exitCode": 0
+      },
+      {
+        "id": "coverage",
+        "status": "success",
+        "exitCode": 0
+      },
+      {
+        "id": "bundle",
+        "status": "success",
+        "exitCode": 0
+      },
+      {
+        "id": "git-hotspots",
+        "status": "success",
+        "exitCode": 0
+      },
+      {
+        "id": "npm-audit",
+        "status": "findings-detected",
+        "exitCode": 1
+      },
+      {
+        "id": "textlint",
+        "status": "findings-detected",
+        "exitCode": 1
+      },
+      {
+        "id": "custom-audit",
+        "status": "success",
+        "exitCode": 0
+      }
+    ],
+    "authoredCoverageExitCode": 0,
+    "optionalAllExitCode": 0
+  },
+  "negativeControls": {
+    "ref": "be757fb3c8024b10dd393e32cb520fadbfb9aad0",
+    "controls": [
+      {
+        "case": "snapshot-shape",
+        "exitCode": 1,
+        "expectedEvidence": "AssertionError"
+      },
+      {
+        "case": "partial-analysis",
+        "exitCode": 1,
+        "expectedEvidence": "AssertionError"
+      },
+      {
+        "case": "stale-golden",
+        "exitCode": 1,
+        "expectedEvidence": "AssertionError"
+      },
+      {
+        "case": "missing-mandatory",
+        "exitCode": 1,
+        "expectedEvidence": "AssertionError"
+      },
+      {
+        "case": "duplicate-mandatory",
+        "exitCode": 1,
+        "expectedEvidence": "AssertionError"
+      },
+      {
+        "case": "unobserved-resolution",
+        "exitCode": 1,
+        "expectedEvidence": "AssertionError"
+      },
+      {
+        "case": "failed-resolution",
+        "exitCode": 1,
+        "expectedEvidence": "AssertionError"
+      },
+      {
+        "case": "incomparable-resolution",
+        "exitCode": 1,
+        "expectedEvidence": "AssertionError"
+      },
+      {
+        "case": "shared-registry-omission",
+        "exitCode": 1,
+        "expectedEvidence": "Incomplete mandatory stage registry",
+        "staticCiChecker": "missing-required-group"
+      },
+      {
+        "case": "encounter-record",
+        "exitCode": 1,
+        "expectedEvidence": "AssertionError",
+        "expectedDiagnostic": "Encounter抽選記録・希望数・実現数が不正です。",
+        "incorrectlyAccepted": false
+      },
+      {
+        "case": "encounter-chance",
+        "exitCode": 1,
+        "expectedEvidence": "AssertionError",
+        "expectedDiagnostic": "Encounter発生確率・有効設定・希望数に矛盾があります。",
+        "incorrectlyAccepted": false
+      },
+      {
+        "case": "optional-record",
+        "exitCode": 1,
+        "expectedEvidence": "AssertionError",
+        "expectedDiagnostic": "Optional抽選記録が不正です。",
+        "incorrectlyAccepted": true
+      },
+      {
+        "case": "optional-chance",
+        "exitCode": 1,
+        "expectedEvidence": "AssertionError",
+        "expectedDiagnostic": "Optionalの発生確率・設定・希望数に矛盾があります。",
+        "incorrectlyAccepted": true
+      },
+      {
+        "case": "missing-",
+        "exitCode": 1,
+        "expectedEvidence": "AssertionError",
+        "expectedDiagnostic": "Encounter Entryが欠落しています。",
+        "incorrectlyAccepted": false
+      },
+      {
+        "case": "invalid-skip-",
+        "exitCode": 1,
+        "expectedEvidence": "AssertionError",
+        "expectedDiagnostic": "任意Entryのスキップ理由が不正です。",
+        "incorrectlyAccepted": false
+      }
+    ],
+    "aggregateExitCodes": {
+      "success": 0,
+      "failure": 1,
+      "cancelled": 1,
+      "skipped": 1
+    },
+    "artifactExitCodes": {
+      "missing": 1,
+      "empty": 1,
+      "present": 0
+    }
+  },
+  "historicalReplay": {
+    "fixedRefReachabilityFromRetiredBranch": true,
+    "staticReportsEqualExceptMeasuredAt": [
+      "metrics.json",
+      "symbols.json",
+      "complexity.json",
+      "dependencies.json",
+      "duplicates.json",
+      "packages.json",
+      "history.json"
+    ],
+    "initialLockSha256": "a55f961e67d68ab1c20cf967a43d4c5b3e6e4c6f31d8718efb8624378299a473",
+    "casLockSha256": "f0d356e42661ebc7e75e0569f01a7936625d32b7d0ffbe16ae67f070fbcd69c0",
+    "initialRuntime": {
+      "initialNodePassed": 1287,
+      "compatibilityPassed": 129,
+      "chromiumPassed": 4,
+      "mermaidParsed": 18,
+      "packageExitCodes": {
+        "package-tree": 0,
+        "npm-audit": 0,
+        "npm-outdated": 1
+      },
+      "nativeCoverage": {
+        "authoredLineCoverage": null,
+        "sourceCodeFiles": 337,
+        "uniqueReportedPaths": 315,
+        "instrumentedModuleUrls": 1227,
+        "duplicatePathOccurrences": 912
+      }
+    },
+    "probes": [
+      {
+        "ref": "211d2218f24e4244bb0134c2b7437443150abf3f",
+        "source": "src/repository/dungeonRepository.ts#saveMainEditorSnapshot",
+        "snapshotAAfterSaveX": 10,
+        "staleSnapshotBAfterSaveX": 0,
+        "earlierRoomMoveLost": true,
+        "newMarkdownPreserved": true,
+        "conflictSignalled": false,
+        "strictTypecheckExitCode": 0,
+        "strictTypecheckDiagnostics": [],
+        "createOnlyApply": {
+          "result": "conflict",
+          "existingNameAfterAttempt": "editor-B"
+        }
+      },
+      {
+        "ref": "eafa189f38bb2deb667102b63d35186e6be6a07d",
+        "source": "src/repository/dungeonRepository.ts#saveMainEditorSnapshot",
+        "snapshotAAfterSaveX": 10,
+        "staleSnapshotBAfterSaveX": 10,
+        "earlierRoomMoveLost": false,
+        "newMarkdownPreserved": true,
+        "conflictSignalled": true,
+        "strictTypecheckExitCode": 2,
+        "strictTypecheckDiagnostics": [
+          "src/components/markdown/MarkdownEditorWindow.tsx(178,31): error TS2554: Expected 4 arguments, but got 3."
+        ],
+        "createOnlyApply": {
+          "result": "conflict",
+          "existingNameAfterAttempt": "audit-only"
+        }
+      },
+      {
+        "ref": "c48a327259ede0e8378d62543ffd82fd34323c4c",
+        "source": "src/repository/dungeonRepository.ts#saveMainEditorSnapshot",
+        "snapshotAAfterSaveX": 10,
+        "staleSnapshotBAfterSaveX": 10,
+        "earlierRoomMoveLost": false,
+        "newMarkdownPreserved": true,
+        "conflictSignalled": true,
+        "strictTypecheckExitCode": 0,
+        "strictTypecheckDiagnostics": [],
+        "createOnlyApply": {
+          "result": "conflict",
+          "existingNameAfterAttempt": "audit-only"
+        }
+      }
+    ]
+  },
+  "beforeRemoteCi": {
+    "headSha": "17854d24e1f1917ae3ba38b015284dbdf0606ac0",
+    "workflowRunId": 46998962969,
+    "successfulJobs": 7
+  }
+}

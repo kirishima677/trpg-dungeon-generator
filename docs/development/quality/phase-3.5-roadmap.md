@@ -15,7 +15,8 @@ Phase 3.5-02で品質基盤を先行する利用者の仕様に合わせた計�
 | 3.5-08-A | 品質管理設備の構造監査 | 08補足 | [監査結果](../../audits/phase-3.5/tooling-complexity-review/README.md)。範囲をそろえた工程比較、証拠と保守上の負担、限定改善案 |
 | 3.5-08-B | 設備の限定的な簡素化と再適格性確認 | 08-Aの後続 | [実装と検証](../../audits/phase-3.5/tooling-simplification/README.md)。AUDIT-015を修正、016を限定整理。017は部分対応、018は今後の変更時に再評価。 |
 | 3.5-08-C1 | 設備の必要性再評価 | 08-Bの後続 | [評価Bと縮退候補](../../audits/phase-3.5/tooling-rationalization/README.md)。履歴再生、代替比較、実行費用、要求と検査の対応を記録 |
-| 3.5-08-C2 / C3 | 個別承認後の縮退と再適格性 | 提案 | [移行と受入条件](../../audits/phase-3.5/tooling-rationalization/candidates-and-plan.md)。履歴専用入口から検討し、必須検出・負例・Evidence・リモートCIを確認 |
+| 3.5-08-C2-01 / C3-01 | H1退役と同工程の再適格性確認 | 個別承認済み | [H1退役と再適格性](../../audits/phase-3.5/tooling-retirement-h1/README.md)。固定Ref・旧Coverage・保存probeの再現、現行回帰と証拠を検証 |
+| 3.5-08-C2以降 / C3 | H2・D1・R1・P1の個別判断 | 提案 | [移行と受入条件](../../audits/phase-3.5/tooling-rationalization/candidates-and-plan.md)。H1の結果を踏まえ各候補の承認後に進む |
 | Phase 4 | 実用評価・UX・Library | 後続 | [移行判定B・引継ぎ](../../audits/phase-3.5/final-assessment/assurance-and-phase-4.md)。現行上限内から進め、対象境界の変更時に再評価 |
 
 AUDIT-001は新Phase 3.5-03でDocument CAS、原子的transaction、別Window、Markdown部分保存、競合通知、再試行、未保存編集の保護を実装しました。[対応状態](../../audits/phase-3.5/finding-status.md)と回帰結果を確認してから3.5-04へ進みます。

@@ -90,3 +90,7 @@ AUDIT-015はFixed。成功・比較可能で対象パスを確認できた検査
 | AUDIT-018 | Open | 文書検査の参照・図・ADR・CIの役割を確認。旧入口の隔離と現行の文書契約を分けて追跡 |
 
 08-Bの300秒timeoutは今回の同一入力の直列実行では未再現。端末負荷等の時系列がなく原因は未確定。C1の候補と外部利用未確認を新たな欠陥や解消として登録しない。[評価と後続判断](tooling-rationalization/README.md)
+
+## Phase 3.5-08-C2-01 / C3-01のH1退役
+
+初期監査専用のH1を退役し、旧Reportと固定Refによる再現へ移行した。AUDIT-015はFixed、016はAddressed、017はPartial、018はOpen。退役対象をLintや型の解消件数へ算入しない観測範囲、必須Groupの独立検証、現行文書検査を引き継ぐ。[退役と再適格性](tooling-retirement-h1/README.md)

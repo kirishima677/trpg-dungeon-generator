@@ -4,7 +4,7 @@
 
 ## 実行環境と出力の保護
 
-既存Node、tsx、TypeScript Compiler API、Git、Vite、Node zlibを利用します。project dependencyとlockfileの更新はありません。Node 26.13.1、TypeScript 6.0.3で実行確認しました。ブラウザE2Eには既存Playwright、Mermaidの構文検証だけには任意のローカルparserを使います。
+静的集計・比較、生成Golden、Bundle計測は既存のNode、tsx、TypeScript Compiler API、Git、Vite、zlibを利用します。初期baseline、Native Coverage、文書検証、保存probeは[H1で退役](../audits/phase-3.5/tooling-retirement-h1/README.md)しました。旧版の再実行は[固定Refとlockfile](../audits/phase-3.5/tooling-retirement-h1/history.md)を使います。
 
 **通常出力先は`node_modules/.cache/codebase-audit/reports`です。** committed baselineの`reports/audit`を暗黙に更新しません。`--out`で別の保存先を選べます。tracked reportの上書きは拒否し、意図的に更新するときだけ`--replace`を明示します。Goldenには既存ファイルの追加ガードもあります。
 
@@ -15,18 +15,16 @@ npm run audit:codebase
 # 特定commitの規模/依存を分析（checkoutは変更しない）
 npm run audit:codebase -- --ref 211d221 --out node_modules/.cache/audit-before
 
-# 重い動作検証は別コマンド
-npm run audit:baseline -- --mode quality
-npm run audit:baseline -- --mode compatibility
-npm run audit:coverage
+# 現行の動作検証と元TS/TSXのCoverage
 npx playwright install chromium
-npm run audit:baseline -- --mode e2e
+npm run quality:gate
+npm run analyze:coverage
+npm run docs:check
 npm run audit:bundle
-npm run audit:probes
 npm run audit:typecheck
 ```
 
-Quality/生成/Probe/Bundleは実際のworking treeのコードを実行します。`--ref`はcheckoutの代用ではありません。Qualityと生成ではsrc/既存fixture等の対象差分を検出して誤ったcommitラベル付けを防ぎます。Qualityのテスト集合は対象commitの`tests/*.test.ts`から取得します。基準`211d221`では元の1,287件、今回追加した監査テストを含む現在の`npm test`では7件分増えます。全ての現在テストを確認する最終手順は`npm test`です。
+生成・Bundleと現行ゲートは作業ツリーのコードを実行します。過去の製品動作を確認するときは対象の履歴に対応するcheckoutが必要です。初期 `211d221` のNode 1,287件と、以降の通常Nodeテストの件数は各Refの記録を参照してください。
 
 ## Golden: captureとcheckを分ける
 
@@ -66,28 +64,15 @@ Production/Test LOC、files、500行超の製品ファイル、CC、SCC、重複
 
 ## Coverage
 
-Native Nodeを監査専用reporterで実行します。現在のtsx/Worker構成では複数module URLが同一source pathへ対応するため、raw分母をauthored source率にしません。`coverage.json`はpartial、sourceの率はnullで、native値・重複・欠測を残します。raw logはcacheにだけ保持し、16 MiB規模の詳細をGitへ追加しません。全Node結果とE2Eのブラウザ実行範囲も区別します。
+初期監査ではNative Nodeを専用reporterで実行しました。tsx/Workerの複数module URLが同じsource pathに対応するため、保存済み `coverage.json` はpartialで、元TSの率はnullです。現行の計測は `analyze:coverage` と[Coverageの定義](quality/concepts/coverage.md)を参照してください。
 
 ## Packageネットワーク監査
 
-```sh
-npm run audit:baseline -- --mode packages
-```
-
-`npm ls --all --json`、`npm audit --json`、`npm outdated --json`の取得日時・exit code・JSONを保存します。outdatedのexit 1は更新候補を意味する場合があります。通信/JSONエラーを「脆弱性0」と読み替えません。audit fixやdependency更新はしません。送信は通常のregistryへのpackage metadataで、ソースコードやGMデータを外部解析サービスへ送る処理はありません。ライセンスはlock metadataのinventoryです。
+初期版は `npm ls`、`npm audit`、`npm outdated` の取得日時・子コマンド終了コード・JSONを保存しました。現行の任意検査は `analyze:security` を使います。outdatedのexit 1は更新候補、通信・JSONエラーは未評価として記録します。
 
 ## 図と文書の検証
 
-通常の監査CLIは追加packageなしで動きます。Mermaidを実parserで確認する場合は、製品manifestを変えずcacheへ導入します。
-
-```sh
-npm --prefix node_modules/.cache/audit-mermaid install --no-audit --no-fund mermaid
-npm run audit:verify
-```
-
-今回のparserはMermaid 12.4.0、MIT。採用理由はMermaid fenceの構文検査です。実moduleをローカルJSDOMでparseし、図を外部サービスへ送信しません。parserがなければ未検証/失敗を出し、成功扱いしません。Phase 3.5-01時点では小さな型宣言を利用しました。Phase 3.5-02からは開発依存`@types/jsdom`を利用し、既存コマンドを維持しています。
-
-新資料のrelative file target、code path、JSON構文、Mermaid parse、集計整合と製品差分を検査します。全GitHub anchor・remote URLや図の全ブラウザlayoutの見栄えは保証しません。code Symbol名は実装調査と索引を併用します。
+現行文書の必須検証は `docs:check` とgateのdocs groupです。ローカル参照・図・コード参照・ADR・Workflowの検査範囲は[Documentation Policy](quality/documentation-policy.md)を参照してください。初期資料の集計と保護差分を再検証する場合は、[固定Refの手順](../audits/phase-3.5/tooling-retirement-h1/history.md)で旧Mermaid parserを含めて実行します。
 
 ## レポートschemaと量
 

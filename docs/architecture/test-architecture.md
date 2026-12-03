@@ -39,7 +39,7 @@ Phase 3.5-02では`analyze:coverage`で、元TS/TSXをIstanbulでinstrumentし�
 
 `quality:gate`とGitHub Actionsで型・Lint・依存・Unit/Integration/E2E・互換性・105 Golden・公開分離・Build・文書を確認します。全TS scopeの既存診断は個別Baselineに限定し、新しい診断を検出します。既存期待値は変更しません。[Quality Gate](../development/quality/quality-gates.md)と[CI設定の実有効化](../development/quality/ci-workflows.md)は別に確認します。
 
-コード: [package.json](../../package.json)、[playwright config](../../playwright.config.ts)、[fixtures](../../tests/fixtures)、[baseline runner](../../scripts/audit/baseline.ts)、[独立oracle例](../../tests/corridorGenerationOracle.test.ts)。
+コード: [package.json](../../package.json)、[playwright config](../../playwright.config.ts)、[fixtures](../../tests/fixtures)、[現行gate runner](../../scripts/quality/run.mjs)、[独立oracle例](../../tests/corridorGenerationOracle.test.ts)。初期baselineは[固定Refの履歴再現](../audits/phase-3.5/tooling-retirement-h1/history.md)を参照してください。
 
 関連: [Architecture索引](README.md) / [制約](../audits/phase-3.5/limitations.md)。
 
