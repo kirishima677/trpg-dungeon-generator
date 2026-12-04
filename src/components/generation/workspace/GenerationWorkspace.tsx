@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useStore } from "zustand";
 import { useShallow } from "zustand/shallow";
 import { createGenerationWorkspace } from "../../../generation/workspace/store";
@@ -17,6 +17,7 @@ import {
   exportIntegratedDebugJson,
 } from "../../../model/generation/integrated";
 import { GenerationJobControls } from "./GenerationJobControls";
+import { GenerationStart, GenerationSteps, readSampleRecipe } from "./GenerationStart";
 
 export function GenerationWorkspaceWindow() {
   const [controller, setController] =
@@ -60,10 +61,13 @@ export function GenerationWorkspace({
       navigationError: state.navigationError,
       failureReport: state.failureReport,
       history: state.history,
+      hasInputError: state.diagnostics.some((d) => d.severity === "error"),
+      hasRun: state.jobId !== null || state.progress !== null,
     }))),
     { actions } = controller,
     [audience, setAudience] = useState<"gm" | "player">("gm"),
-    [error, setError] = useState("");
+    [error, setError] = useState(""),
+    recipeFile = useRef<HTMLInputElement>(null);
   const busy = actions.busy(),
     entry = s.entries.find((_, index) => index === s.selected),
     candidate = entry?.candidate,
@@ -76,15 +80,11 @@ export function GenerationWorkspace({
       setError(e instanceof Error ? e.message : "操作に失敗しました。");
     }
   };
-  const focusSettings = () =>
-    document
-      .getElementById("generation-settings")
-      ?.scrollIntoView?.({ behavior: "smooth" });
+  const focusSettings = () => document.getElementById("generation-settings")?.focus();
   return (
     <main className="generation-workspace">
       <header>
         <div>
-          <p className="generation-eyebrow">DUNGEON GENERATOR</p>
           <h1>ダンジョン自動生成</h1>
           <p>
             生成結果を確認し、新しいダンジョンとして保存します。プレビューは読み取り専用です。
@@ -111,14 +111,33 @@ export function GenerationWorkspace({
           </button>
         </div>
       </header>
+      {gm && (
+        <>
+          <GenerationSteps
+            status={s.status}
+            hasCandidate={!!candidate}
+            hasInputError={s.hasInputError}
+            hasRun={s.hasRun}
+            saved={entry?.save?.status === "saved" || entry?.save?.status === "already-applied"}
+          />
+          <GenerationStart
+            busy={busy}
+            loadSample={(id) => {
+              void execute(() => actions.importRecipe((signal) => readSampleRecipe(id, signal)));
+              document.getElementById("generation-check")?.focus();
+            }}
+            chooseFile={() => recipeFile.current?.click()}
+          />
+        </>
+      )}
       {gm ? (
         <div className="generation-workspace-layout">
           <GenerationSettings controller={controller} />
           <div className="generation-workspace-main">
-            <GenerationJobControls controller={controller} error={error} execute={execute} />
+            <GenerationJobControls controller={controller} error={error} execute={execute} recipeFile={recipeFile} />
             {candidate && (
               <>
-                <section aria-label="生成候補の比較">
+                <section aria-label="生成候補の比較" id="generation-review" tabIndex={-1}>
                   <h2>生成候補</h2>
                   <p>
                     現在と直前の成功候補を保持します。設定変更や生成失敗で候補を書き換えません。
@@ -230,6 +249,8 @@ export function GenerationWorkspace({
                 <section
                   className="generation-save"
                   aria-label="新規Document保存"
+                  id="generation-save"
+                  tabIndex={-1}
                 >
                   <h2>新しいダンジョンとして保存</h2>
                   <p>

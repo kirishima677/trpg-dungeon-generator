@@ -1,0 +1,1085 @@
+{
+  "schemaVersion": "1.0.0",
+  "type": "generation-recipe",
+  "recipe": {
+    "schemaVersion": "1.0.0",
+    "seed": "ruins-0",
+    "randomVersion": {
+      "algorithm": "xoshiro128ss-v1",
+      "seedDerivation": "seed-derivation-v1",
+      "sampling": "sampling-v1"
+    },
+    "generatorVersion": "generation-input-v1-dev",
+    "inputFingerprint": {
+      "algorithm": "sha256",
+      "canonicalVersion": "generation-canonical-v1",
+      "value": "c3dd7aa93f458e553312f8bb0121308dc717ac6fbbc3b382007d41c85e4a991d"
+    },
+    "inputSnapshot": {
+      "schemaVersion": "1.0.0",
+      "profileSnapshot": {
+        "id": "composition-profile",
+        "name": "構成検証",
+        "summary": "",
+        "description": "",
+        "tags": [],
+        "scale": {
+          "roomCount": {
+            "min": 5,
+            "max": 5
+          },
+          "maxMapWidthCells": 24,
+          "maxMapHeightCells": 24
+        },
+        "topology": {
+          "style": "linear",
+          "requireConnected": true,
+          "maxRoomDegree": 4,
+          "additionalConnectionCount": {
+            "min": 1,
+            "max": 1
+          },
+          "branchingPreference": 0.5,
+          "deadEndPreference": 0.5,
+          "connectionTypeWeights": {
+            "corridor": 1,
+            "door": 1,
+            "secret": 100
+          }
+        },
+        "roomComposition": {
+          "defaultRoomThemeWeight": 1,
+          "roomThemeRules": [],
+          "allowUnthemedRooms": false,
+          "unthemedRoomWeight": 1,
+          "adjacencyRules": []
+        },
+        "placement": {
+          "defaultPieceWeight": 1,
+          "pieceWeights": [],
+          "allowedRotations": [
+            0,
+            90,
+            180,
+            270
+          ],
+          "roomClearanceCells": 1,
+          "placementPreference": "balanced"
+        },
+        "routing": {
+          "allowCorridorMerging": true,
+          "preferShortRoutes": true
+        },
+        "factions": {
+          "enabled": false,
+          "factionCount": {
+            "min": 1,
+            "max": 2
+          },
+          "defaultFactionWeight": 1,
+          "factionWeights": [],
+          "allowUnclaimedRooms": true,
+          "allowContestedRooms": false,
+          "territoryPreference": "compact"
+        },
+        "encounters": {
+          "enabled": true,
+          "roomEncounterChance": 0.6,
+          "encountersPerSelectedRoom": {
+            "min": 1,
+            "max": 1
+          },
+          "defaultEncounterWeight": 1,
+          "encounterWeights": [],
+          "allowRepeatedTemplates": false
+        },
+        "contents": {
+          "placeRequiredRoomContents": true,
+          "generateOptionalContents": false,
+          "optionalContentsByKind": {
+            "monster": {
+              "enabled": true,
+              "chancePerRoom": 0.25,
+              "groupsPerSelectedRoom": {
+                "min": 1,
+                "max": 1
+              },
+              "quantityPerGroup": {
+                "min": 1,
+                "max": 1
+              },
+              "defaultWeight": 1,
+              "allowRepeatedDefinitions": false
+            },
+            "treasure": {
+              "enabled": true,
+              "chancePerRoom": 0.25,
+              "groupsPerSelectedRoom": {
+                "min": 1,
+                "max": 1
+              },
+              "quantityPerGroup": {
+                "min": 1,
+                "max": 1
+              },
+              "defaultWeight": 1,
+              "allowRepeatedDefinitions": false
+            },
+            "trap": {
+              "enabled": true,
+              "chancePerRoom": 0.25,
+              "groupsPerSelectedRoom": {
+                "min": 1,
+                "max": 1
+              },
+              "quantityPerGroup": {
+                "min": 1,
+                "max": 1
+              },
+              "defaultWeight": 1,
+              "allowRepeatedDefinitions": false
+            },
+            "object": {
+              "enabled": true,
+              "chancePerRoom": 0.25,
+              "groupsPerSelectedRoom": {
+                "min": 1,
+                "max": 1
+              },
+              "quantityPerGroup": {
+                "min": 1,
+                "max": 1
+              },
+              "defaultWeight": 1,
+              "allowRepeatedDefinitions": false
+            },
+            "npc": {
+              "enabled": true,
+              "chancePerRoom": 0.25,
+              "groupsPerSelectedRoom": {
+                "min": 1,
+                "max": 1
+              },
+              "quantityPerGroup": {
+                "min": 1,
+                "max": 1
+              },
+              "defaultWeight": 1,
+              "allowRepeatedDefinitions": false
+            },
+            "event": {
+              "enabled": true,
+              "chancePerRoom": 0.25,
+              "groupsPerSelectedRoom": {
+                "min": 1,
+                "max": 1
+              },
+              "quantityPerGroup": {
+                "min": 1,
+                "max": 1
+              },
+              "defaultWeight": 1,
+              "allowRepeatedDefinitions": false
+            }
+          },
+          "contentWeights": []
+        },
+        "limits": {
+          "maxGenerationAttempts": 10,
+          "maxCompositionAttempts": 100,
+          "maxGraphAttempts": 200,
+          "maxPlacementAttempts": 10000,
+          "maxBacktrackSteps": 5000,
+          "maxRoutingAttempts": 5000,
+          "maxFactionAttempts": 500,
+          "maxEncounterAttempts": 1000,
+          "maxTotalEntities": 500,
+          "maxTotalWorkUnits": 1000000
+        },
+        "createdAt": "2026-11-29T00:00:00.000Z",
+        "updatedAt": "2026-11-29T00:00:00.000Z"
+      },
+      "effectiveSettings": {
+        "scale": {
+          "roomCount": {
+            "min": 5,
+            "max": 5
+          },
+          "maxMapWidthCells": 24,
+          "maxMapHeightCells": 24
+        },
+        "topology": {
+          "style": "linear",
+          "requireConnected": true,
+          "maxRoomDegree": 4,
+          "additionalConnectionCount": {
+            "min": 1,
+            "max": 1
+          },
+          "branchingPreference": 0.5,
+          "deadEndPreference": 0.5,
+          "connectionTypeWeights": {
+            "corridor": 1,
+            "door": 1,
+            "secret": 100
+          }
+        },
+        "roomComposition": {
+          "defaultRoomThemeWeight": 1,
+          "roomThemeRules": [],
+          "allowUnthemedRooms": false,
+          "unthemedRoomWeight": 1,
+          "adjacencyRules": []
+        },
+        "placement": {
+          "defaultPieceWeight": 1,
+          "pieceWeights": [],
+          "allowedRotations": [
+            0,
+            90,
+            180,
+            270
+          ],
+          "roomClearanceCells": 1,
+          "placementPreference": "balanced"
+        },
+        "routing": {
+          "allowCorridorMerging": true,
+          "preferShortRoutes": true
+        },
+        "factions": {
+          "enabled": false,
+          "factionCount": {
+            "min": 1,
+            "max": 2
+          },
+          "defaultFactionWeight": 1,
+          "factionWeights": [],
+          "allowUnclaimedRooms": true,
+          "allowContestedRooms": false,
+          "territoryPreference": "compact"
+        },
+        "encounters": {
+          "enabled": true,
+          "roomEncounterChance": 0.6,
+          "encountersPerSelectedRoom": {
+            "min": 1,
+            "max": 1
+          },
+          "defaultEncounterWeight": 1,
+          "encounterWeights": [],
+          "allowRepeatedTemplates": false
+        },
+        "contents": {
+          "placeRequiredRoomContents": true,
+          "generateOptionalContents": false,
+          "optionalContentsByKind": {
+            "monster": {
+              "enabled": true,
+              "chancePerRoom": 0.25,
+              "groupsPerSelectedRoom": {
+                "min": 1,
+                "max": 1
+              },
+              "quantityPerGroup": {
+                "min": 1,
+                "max": 1
+              },
+              "defaultWeight": 1,
+              "allowRepeatedDefinitions": false
+            },
+            "treasure": {
+              "enabled": true,
+              "chancePerRoom": 0.25,
+              "groupsPerSelectedRoom": {
+                "min": 1,
+                "max": 1
+              },
+              "quantityPerGroup": {
+                "min": 1,
+                "max": 1
+              },
+              "defaultWeight": 1,
+              "allowRepeatedDefinitions": false
+            },
+            "trap": {
+              "enabled": true,
+              "chancePerRoom": 0.25,
+              "groupsPerSelectedRoom": {
+                "min": 1,
+                "max": 1
+              },
+              "quantityPerGroup": {
+                "min": 1,
+                "max": 1
+              },
+              "defaultWeight": 1,
+              "allowRepeatedDefinitions": false
+            },
+            "object": {
+              "enabled": true,
+              "chancePerRoom": 0.25,
+              "groupsPerSelectedRoom": {
+                "min": 1,
+                "max": 1
+              },
+              "quantityPerGroup": {
+                "min": 1,
+                "max": 1
+              },
+              "defaultWeight": 1,
+              "allowRepeatedDefinitions": false
+            },
+            "npc": {
+              "enabled": true,
+              "chancePerRoom": 0.25,
+              "groupsPerSelectedRoom": {
+                "min": 1,
+                "max": 1
+              },
+              "quantityPerGroup": {
+                "min": 1,
+                "max": 1
+              },
+              "defaultWeight": 1,
+              "allowRepeatedDefinitions": false
+            },
+            "event": {
+              "enabled": true,
+              "chancePerRoom": 0.25,
+              "groupsPerSelectedRoom": {
+                "min": 1,
+                "max": 1
+              },
+              "quantityPerGroup": {
+                "min": 1,
+                "max": 1
+              },
+              "defaultWeight": 1,
+              "allowRepeatedDefinitions": false
+            }
+          },
+          "contentWeights": []
+        },
+        "limits": {
+          "maxGenerationAttempts": 10,
+          "maxCompositionAttempts": 100,
+          "maxGraphAttempts": 200,
+          "maxPlacementAttempts": 10000,
+          "maxBacktrackSteps": 5000,
+          "maxRoutingAttempts": 5000,
+          "maxFactionAttempts": 500,
+          "maxEncounterAttempts": 1000,
+          "maxTotalEntities": 500,
+          "maxTotalWorkUnits": 1000000
+        }
+      },
+      "dungeonThemeSnapshot": {
+        "id": "dungeon-composition",
+        "name": "地下遺跡",
+        "genre": "",
+        "category": "",
+        "summary": "",
+        "description": "",
+        "gmNotes": "",
+        "tags": [],
+        "encounterSelection": {
+          "mode": "all",
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          },
+          "includeEncounterIds": [],
+          "excludeEncounterIds": []
+        },
+        "pieceSelection": {
+          "mode": "all",
+          "includePieceIds": [],
+          "excludePieceIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "contentSelection": {
+          "monster": {
+            "mode": "all",
+            "includeContentIds": [],
+            "excludeContentIds": [],
+            "tags": {
+              "allOf": [],
+              "anyOf": [],
+              "noneOf": []
+            }
+          },
+          "treasure": {
+            "mode": "all",
+            "includeContentIds": [],
+            "excludeContentIds": [],
+            "tags": {
+              "allOf": [],
+              "anyOf": [],
+              "noneOf": []
+            }
+          },
+          "trap": {
+            "mode": "all",
+            "includeContentIds": [],
+            "excludeContentIds": [],
+            "tags": {
+              "allOf": [],
+              "anyOf": [],
+              "noneOf": []
+            }
+          },
+          "object": {
+            "mode": "all",
+            "includeContentIds": [],
+            "excludeContentIds": [],
+            "tags": {
+              "allOf": [],
+              "anyOf": [],
+              "noneOf": []
+            }
+          },
+          "npc": {
+            "mode": "all",
+            "includeContentIds": [],
+            "excludeContentIds": [],
+            "tags": {
+              "allOf": [],
+              "anyOf": [],
+              "noneOf": []
+            }
+          },
+          "event": {
+            "mode": "all",
+            "includeContentIds": [],
+            "excludeContentIds": [],
+            "tags": {
+              "allOf": [],
+              "anyOf": [],
+              "noneOf": []
+            }
+          }
+        },
+        "factionSelection": {
+          "mode": "none",
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          },
+          "includeFactionIds": [],
+          "excludeFactionIds": []
+        },
+        "roomThemeSelection": {
+          "mode": "all",
+          "includeRoomThemeIds": [],
+          "excludeRoomThemeIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "createdAt": "2026-11-29T00:00:00.000Z",
+        "updatedAt": "2026-11-29T00:00:00.000Z"
+      },
+      "pieces": [
+        {
+          "id": "ruins-room",
+          "name": "屈曲した遺跡区画",
+          "shape": "custom",
+          "cells": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 1,
+              "y": 0
+            },
+            {
+              "x": 2,
+              "y": 0
+            },
+            {
+              "x": 0,
+              "y": 1
+            },
+            {
+              "x": 0,
+              "y": 2
+            }
+          ],
+          "connectors": [
+            {
+              "id": "ruins-port-0",
+              "direction": "north",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 0,
+                "y": 0
+              }
+            },
+            {
+              "id": "ruins-port-1",
+              "direction": "north",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 1,
+                "y": 0
+              }
+            },
+            {
+              "id": "ruins-port-2",
+              "direction": "north",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 2,
+                "y": 0
+              }
+            },
+            {
+              "id": "ruins-port-3",
+              "direction": "west",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 0,
+                "y": 0
+              }
+            },
+            {
+              "id": "ruins-port-4",
+              "direction": "west",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 0,
+                "y": 1
+              }
+            },
+            {
+              "id": "ruins-port-5",
+              "direction": "west",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 0,
+                "y": 2
+              }
+            },
+            {
+              "id": "ruins-port-6",
+              "direction": "east",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 2,
+                "y": 0
+              }
+            },
+            {
+              "id": "ruins-port-7",
+              "direction": "south",
+              "kind": "door",
+              "width": 1,
+              "position": {
+                "x": 0,
+                "y": 2
+              }
+            }
+          ],
+          "tags": []
+        }
+      ],
+      "contents": [
+        {
+          "id": "content-altar",
+          "kind": "object",
+          "name": "祭壇",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "attributes": {},
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        {
+          "id": "content-event",
+          "kind": "event",
+          "name": "content-event",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "attributes": {},
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        {
+          "id": "content-monster",
+          "kind": "monster",
+          "name": "遺跡の守護者",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "attributes": {},
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        {
+          "id": "content-npc",
+          "kind": "npc",
+          "name": "content-npc",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "attributes": {},
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        {
+          "id": "content-object",
+          "kind": "object",
+          "name": "content-object",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "attributes": {},
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        {
+          "id": "content-trap",
+          "kind": "trap",
+          "name": "床の仕掛け",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "attributes": {},
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        {
+          "id": "content-treasure",
+          "kind": "treasure",
+          "name": "刻印のある祭具",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "attributes": {},
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        }
+      ],
+      "roomThemes": [
+        {
+          "id": "a",
+          "name": "古代の広間",
+          "genre": "",
+          "category": "",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "encounterSelection": {
+            "mode": "all",
+            "tags": {
+              "allOf": [],
+              "anyOf": [],
+              "noneOf": []
+            },
+            "includeEncounterIds": [],
+            "excludeEncounterIds": []
+          },
+          "pieceSelection": {
+            "mode": "all",
+            "includePieceIds": [],
+            "excludePieceIds": [],
+            "tags": {
+              "allOf": [],
+              "anyOf": [],
+              "noneOf": []
+            }
+          },
+          "contentSelection": {
+            "monster": {
+              "mode": "all",
+              "includeContentIds": [],
+              "excludeContentIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            },
+            "treasure": {
+              "mode": "all",
+              "includeContentIds": [],
+              "excludeContentIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            },
+            "trap": {
+              "mode": "all",
+              "includeContentIds": [],
+              "excludeContentIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            },
+            "object": {
+              "mode": "all",
+              "includeContentIds": [],
+              "excludeContentIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            },
+            "npc": {
+              "mode": "all",
+              "includeContentIds": [],
+              "excludeContentIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            },
+            "event": {
+              "mode": "all",
+              "includeContentIds": [],
+              "excludeContentIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            }
+          },
+          "purpose": "",
+          "pieceConstraints": {},
+          "requiredContents": [],
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        {
+          "id": "b",
+          "name": "崩壊区画",
+          "genre": "",
+          "category": "",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "encounterSelection": {
+            "mode": "all",
+            "tags": {
+              "allOf": [],
+              "anyOf": [],
+              "noneOf": []
+            },
+            "includeEncounterIds": [],
+            "excludeEncounterIds": []
+          },
+          "pieceSelection": {
+            "mode": "all",
+            "includePieceIds": [],
+            "excludePieceIds": [],
+            "tags": {
+              "allOf": [],
+              "anyOf": [],
+              "noneOf": []
+            }
+          },
+          "contentSelection": {
+            "monster": {
+              "mode": "all",
+              "includeContentIds": [],
+              "excludeContentIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            },
+            "treasure": {
+              "mode": "all",
+              "includeContentIds": [],
+              "excludeContentIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            },
+            "trap": {
+              "mode": "all",
+              "includeContentIds": [],
+              "excludeContentIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            },
+            "object": {
+              "mode": "all",
+              "includeContentIds": [],
+              "excludeContentIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            },
+            "npc": {
+              "mode": "all",
+              "includeContentIds": [],
+              "excludeContentIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            },
+            "event": {
+              "mode": "all",
+              "includeContentIds": [],
+              "excludeContentIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            }
+          },
+          "purpose": "",
+          "pieceConstraints": {},
+          "requiredContents": [],
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        },
+        {
+          "id": "c",
+          "name": "保管室",
+          "genre": "",
+          "category": "",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "encounterSelection": {
+            "mode": "all",
+            "tags": {
+              "allOf": [],
+              "anyOf": [],
+              "noneOf": []
+            },
+            "includeEncounterIds": [],
+            "excludeEncounterIds": []
+          },
+          "pieceSelection": {
+            "mode": "all",
+            "includePieceIds": [],
+            "excludePieceIds": [],
+            "tags": {
+              "allOf": [],
+              "anyOf": [],
+              "noneOf": []
+            }
+          },
+          "contentSelection": {
+            "monster": {
+              "mode": "all",
+              "includeContentIds": [],
+              "excludeContentIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            },
+            "treasure": {
+              "mode": "all",
+              "includeContentIds": [],
+              "excludeContentIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            },
+            "trap": {
+              "mode": "all",
+              "includeContentIds": [],
+              "excludeContentIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            },
+            "object": {
+              "mode": "all",
+              "includeContentIds": [],
+              "excludeContentIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            },
+            "npc": {
+              "mode": "all",
+              "includeContentIds": [],
+              "excludeContentIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            },
+            "event": {
+              "mode": "all",
+              "includeContentIds": [],
+              "excludeContentIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            }
+          },
+          "purpose": "",
+          "pieceConstraints": {},
+          "requiredContents": [],
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        }
+      ],
+      "factions": [],
+      "encounters": [
+        {
+          "id": "patrol",
+          "name": "遺跡の守護者",
+          "genre": "",
+          "category": "",
+          "summary": "",
+          "description": "",
+          "gmNotes": "",
+          "tags": [],
+          "applicability": {
+            "dungeonThemeSelection": {
+              "mode": "all",
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              },
+              "includeDungeonThemeIds": [],
+              "excludeDungeonThemeIds": []
+            },
+            "roomThemeSelection": {
+              "mode": "all",
+              "includeRoomThemeIds": [],
+              "excludeRoomThemeIds": [],
+              "tags": {
+                "allOf": [],
+                "anyOf": [],
+                "noneOf": []
+              }
+            },
+            "allowedControlStatuses": []
+          },
+          "factionRoles": [],
+          "factionRelations": [],
+          "entries": [
+            {
+              "id": "guardian",
+              "label": "guardian",
+              "kind": "monster",
+              "source": {
+                "mode": "fixed",
+                "contentId": "content-monster"
+              },
+              "required": true,
+              "quantity": {
+                "min": 2,
+                "max": 4
+              },
+              "customName": "",
+              "publicDescription": "",
+              "gmNotes": "",
+              "visibility": "gm-only"
+            },
+            {
+              "id": "treasure",
+              "label": "treasure",
+              "kind": "treasure",
+              "source": {
+                "mode": "fixed",
+                "contentId": "content-treasure"
+              },
+              "required": false,
+              "quantity": {
+                "min": 2,
+                "max": 4
+              },
+              "customName": "",
+              "publicDescription": "",
+              "gmNotes": "",
+              "visibility": "gm-only"
+            },
+            {
+              "id": "trap",
+              "label": "trap",
+              "kind": "trap",
+              "source": {
+                "mode": "fixed",
+                "contentId": "content-trap"
+              },
+              "required": false,
+              "quantity": {
+                "min": 2,
+                "max": 4
+              },
+              "customName": "",
+              "publicDescription": "",
+              "gmNotes": "",
+              "visibility": "gm-only"
+            }
+          ],
+          "situation": "",
+          "objectives": "",
+          "publicDescription": "",
+          "createdAt": "2026-11-29T00:00:00.000Z",
+          "updatedAt": "2026-11-29T00:00:00.000Z"
+        }
+      ]
+    },
+    "sourceProfileId": "composition-profile",
+    "sourceDungeonThemeId": "dungeon-composition"
+  }
+}

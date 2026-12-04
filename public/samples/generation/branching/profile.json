@@ -1,0 +1,186 @@
+{
+  "schemaVersion": "1.0.0",
+  "type": "generation-profile",
+  "profile": {
+    "id": "7552b025-0a05-4d42-b11b-2fd46ba2f3b0",
+    "name": "Branching Dungeon",
+    "summary": "",
+    "description": "",
+    "tags": [],
+    "scale": {
+      "roomCount": {
+        "min": 7,
+        "max": 7
+      },
+      "maxMapWidthCells": 32,
+      "maxMapHeightCells": 32
+    },
+    "topology": {
+      "style": "branching",
+      "requireConnected": true,
+      "maxRoomDegree": 3,
+      "additionalConnectionCount": {
+        "min": 1,
+        "max": 1
+      },
+      "branchingPreference": 0.5,
+      "deadEndPreference": 0.5,
+      "connectionTypeWeights": {
+        "corridor": 1,
+        "door": 1,
+        "secret": 0
+      }
+    },
+    "roomComposition": {
+      "defaultRoomThemeWeight": 1,
+      "roomThemeRules": [],
+      "allowUnthemedRooms": true,
+      "unthemedRoomWeight": 1,
+      "adjacencyRules": []
+    },
+    "placement": {
+      "defaultPieceWeight": 1,
+      "pieceWeights": [],
+      "allowedRotations": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "roomClearanceCells": 1,
+      "placementPreference": "balanced"
+    },
+    "routing": {
+      "allowCorridorMerging": true,
+      "preferShortRoutes": true
+    },
+    "factions": {
+      "enabled": false,
+      "factionCount": {
+        "min": 0,
+        "max": 0
+      },
+      "defaultFactionWeight": 1,
+      "factionWeights": [],
+      "allowUnclaimedRooms": true,
+      "allowContestedRooms": false,
+      "territoryPreference": "compact"
+    },
+    "encounters": {
+      "enabled": false,
+      "roomEncounterChance": 0.5,
+      "encountersPerSelectedRoom": {
+        "min": 1,
+        "max": 1
+      },
+      "defaultEncounterWeight": 1,
+      "encounterWeights": [],
+      "allowRepeatedTemplates": false
+    },
+    "contents": {
+      "placeRequiredRoomContents": true,
+      "generateOptionalContents": false,
+      "optionalContentsByKind": {
+        "monster": {
+          "enabled": true,
+          "chancePerRoom": 0.25,
+          "groupsPerSelectedRoom": {
+            "min": 1,
+            "max": 1
+          },
+          "quantityPerGroup": {
+            "min": 1,
+            "max": 1
+          },
+          "defaultWeight": 1,
+          "allowRepeatedDefinitions": false
+        },
+        "treasure": {
+          "enabled": true,
+          "chancePerRoom": 0.25,
+          "groupsPerSelectedRoom": {
+            "min": 1,
+            "max": 1
+          },
+          "quantityPerGroup": {
+            "min": 1,
+            "max": 1
+          },
+          "defaultWeight": 1,
+          "allowRepeatedDefinitions": false
+        },
+        "trap": {
+          "enabled": true,
+          "chancePerRoom": 0.25,
+          "groupsPerSelectedRoom": {
+            "min": 1,
+            "max": 1
+          },
+          "quantityPerGroup": {
+            "min": 1,
+            "max": 1
+          },
+          "defaultWeight": 1,
+          "allowRepeatedDefinitions": false
+        },
+        "object": {
+          "enabled": true,
+          "chancePerRoom": 0.25,
+          "groupsPerSelectedRoom": {
+            "min": 1,
+            "max": 1
+          },
+          "quantityPerGroup": {
+            "min": 1,
+            "max": 1
+          },
+          "defaultWeight": 1,
+          "allowRepeatedDefinitions": false
+        },
+        "npc": {
+          "enabled": true,
+          "chancePerRoom": 0.25,
+          "groupsPerSelectedRoom": {
+            "min": 1,
+            "max": 1
+          },
+          "quantityPerGroup": {
+            "min": 1,
+            "max": 1
+          },
+          "defaultWeight": 1,
+          "allowRepeatedDefinitions": false
+        },
+        "event": {
+          "enabled": true,
+          "chancePerRoom": 0.25,
+          "groupsPerSelectedRoom": {
+            "min": 1,
+            "max": 1
+          },
+          "quantityPerGroup": {
+            "min": 1,
+            "max": 1
+          },
+          "defaultWeight": 1,
+          "allowRepeatedDefinitions": false
+        }
+      },
+      "contentWeights": []
+    },
+    "limits": {
+      "maxGenerationAttempts": 10,
+      "maxCompositionAttempts": 100,
+      "maxGraphAttempts": 200,
+      "maxPlacementAttempts": 10000,
+      "maxBacktrackSteps": 5000,
+      "maxRoutingAttempts": 5000,
+      "maxFactionAttempts": 500,
+      "maxEncounterAttempts": 1000,
+      "maxTotalEntities": 500,
+      "maxTotalWorkUnits": 1000000
+    },
+    "createdAt": "2026-11-30T00:00:00.000Z",
+    "updatedAt": "2026-11-30T00:00:00.000Z"
+  }
+}

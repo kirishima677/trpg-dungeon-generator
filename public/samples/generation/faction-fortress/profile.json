@@ -1,0 +1,269 @@
+{
+  "schemaVersion": "1.0.0",
+  "type": "generation-profile",
+  "profile": {
+    "id": "6384af56-daf0-459e-92fc-1d1b9c997813",
+    "name": "Faction Fortress",
+    "summary": "",
+    "description": "",
+    "tags": [],
+    "scale": {
+      "roomCount": {
+        "min": 8,
+        "max": 8
+      },
+      "maxMapWidthCells": 32,
+      "maxMapHeightCells": 32
+    },
+    "topology": {
+      "style": "branching",
+      "requireConnected": true,
+      "maxRoomDegree": 4,
+      "additionalConnectionCount": {
+        "min": 2,
+        "max": 2
+      },
+      "branchingPreference": 0.5,
+      "deadEndPreference": 0.5,
+      "connectionTypeWeights": {
+        "corridor": 1,
+        "door": 1,
+        "secret": 100
+      }
+    },
+    "roomComposition": {
+      "defaultRoomThemeWeight": 1,
+      "roomThemeRules": [
+        {
+          "id": "15412e6b-7f7e-4e3e-9158-91db895c5d2f",
+          "roomThemeId": "chapel",
+          "minCount": 1,
+          "maxCount": 1,
+          "weight": 5
+        },
+        {
+          "id": "4652aceb-9798-4c92-91b8-dde689b03577",
+          "roomThemeId": "treasury",
+          "minCount": 1,
+          "maxCount": 1,
+          "weight": 0
+        },
+        {
+          "id": "69824815-8de2-4bc9-96b6-9561b1152b51",
+          "roomThemeId": "guard",
+          "minCount": 1,
+          "maxCount": 1,
+          "weight": 20
+        },
+        {
+          "id": "6fc6d059-e9c5-402a-b3fd-15d8de9b277f",
+          "roomThemeId": "barracks",
+          "minCount": 1,
+          "maxCount": 1,
+          "weight": 20
+        },
+        {
+          "id": "74a5667a-1686-411d-b952-fa0854ee31a9",
+          "roomThemeId": "canteen",
+          "minCount": 1,
+          "maxCount": 1,
+          "weight": 15
+        },
+        {
+          "id": "7cdaef9a-b609-49cb-b163-a23487244f2e",
+          "roomThemeId": "prison",
+          "minCount": 1,
+          "maxCount": 1,
+          "weight": 10
+        },
+        {
+          "id": "a2607bf3-70c6-4fd9-91e3-878a87700fd7",
+          "roomThemeId": "storage",
+          "minCount": 1,
+          "maxCount": 1,
+          "weight": 30
+        },
+        {
+          "id": "b409b269-a6ca-41eb-846c-3041735fb9c0",
+          "roomThemeId": "entrance",
+          "minCount": 1,
+          "maxCount": 1,
+          "weight": 0
+        }
+      ],
+      "allowUnthemedRooms": false,
+      "unthemedRoomWeight": 1,
+      "adjacencyRules": [
+        {
+          "id": "2636d3e5-5bd3-460c-a033-c612d5b5c808",
+          "sourceRoomThemeId": "prison",
+          "targetRoomThemeId": "guard",
+          "relation": "required"
+        },
+        {
+          "id": "6f0ed1f4-7713-4746-8435-4534c5d08b19",
+          "sourceRoomThemeId": "entrance",
+          "targetRoomThemeId": "treasury",
+          "relation": "forbidden"
+        },
+        {
+          "id": "89b32032-f485-4f45-9dea-f1189d170199",
+          "sourceRoomThemeId": "treasury",
+          "targetRoomThemeId": "guard",
+          "relation": "required"
+        },
+        {
+          "id": "f133424e-e76b-43a4-859b-a958a4fd1067",
+          "sourceRoomThemeId": "canteen",
+          "targetRoomThemeId": "storage",
+          "relation": "preferred",
+          "preferenceWeight": 2
+        }
+      ]
+    },
+    "placement": {
+      "defaultPieceWeight": 1,
+      "pieceWeights": [],
+      "allowedRotations": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "roomClearanceCells": 1,
+      "placementPreference": "balanced"
+    },
+    "routing": {
+      "allowCorridorMerging": true,
+      "preferShortRoutes": true
+    },
+    "factions": {
+      "enabled": true,
+      "factionCount": {
+        "min": 3,
+        "max": 3
+      },
+      "defaultFactionWeight": 1,
+      "factionWeights": [],
+      "allowUnclaimedRooms": false,
+      "allowContestedRooms": true,
+      "territoryPreference": "compact"
+    },
+    "encounters": {
+      "enabled": true,
+      "roomEncounterChance": 1,
+      "encountersPerSelectedRoom": {
+        "min": 1,
+        "max": 1
+      },
+      "defaultEncounterWeight": 1,
+      "encounterWeights": [],
+      "allowRepeatedTemplates": false
+    },
+    "contents": {
+      "placeRequiredRoomContents": true,
+      "generateOptionalContents": false,
+      "optionalContentsByKind": {
+        "monster": {
+          "enabled": true,
+          "chancePerRoom": 0.25,
+          "groupsPerSelectedRoom": {
+            "min": 1,
+            "max": 1
+          },
+          "quantityPerGroup": {
+            "min": 1,
+            "max": 1
+          },
+          "defaultWeight": 1,
+          "allowRepeatedDefinitions": false
+        },
+        "treasure": {
+          "enabled": true,
+          "chancePerRoom": 0.25,
+          "groupsPerSelectedRoom": {
+            "min": 1,
+            "max": 1
+          },
+          "quantityPerGroup": {
+            "min": 1,
+            "max": 1
+          },
+          "defaultWeight": 1,
+          "allowRepeatedDefinitions": false
+        },
+        "trap": {
+          "enabled": true,
+          "chancePerRoom": 0.25,
+          "groupsPerSelectedRoom": {
+            "min": 1,
+            "max": 1
+          },
+          "quantityPerGroup": {
+            "min": 1,
+            "max": 1
+          },
+          "defaultWeight": 1,
+          "allowRepeatedDefinitions": false
+        },
+        "object": {
+          "enabled": true,
+          "chancePerRoom": 0.25,
+          "groupsPerSelectedRoom": {
+            "min": 1,
+            "max": 1
+          },
+          "quantityPerGroup": {
+            "min": 1,
+            "max": 1
+          },
+          "defaultWeight": 1,
+          "allowRepeatedDefinitions": false
+        },
+        "npc": {
+          "enabled": true,
+          "chancePerRoom": 0.25,
+          "groupsPerSelectedRoom": {
+            "min": 1,
+            "max": 1
+          },
+          "quantityPerGroup": {
+            "min": 1,
+            "max": 1
+          },
+          "defaultWeight": 1,
+          "allowRepeatedDefinitions": false
+        },
+        "event": {
+          "enabled": true,
+          "chancePerRoom": 0.25,
+          "groupsPerSelectedRoom": {
+            "min": 1,
+            "max": 1
+          },
+          "quantityPerGroup": {
+            "min": 1,
+            "max": 1
+          },
+          "defaultWeight": 1,
+          "allowRepeatedDefinitions": false
+        }
+      },
+      "contentWeights": []
+    },
+    "limits": {
+      "maxGenerationAttempts": 10,
+      "maxCompositionAttempts": 100,
+      "maxGraphAttempts": 200,
+      "maxPlacementAttempts": 10000,
+      "maxBacktrackSteps": 5000,
+      "maxRoutingAttempts": 5000,
+      "maxFactionAttempts": 500,
+      "maxEncounterAttempts": 1000,
+      "maxTotalEntities": 500,
+      "maxTotalWorkUnits": 1000000
+    },
+    "createdAt": "2026-11-30T00:00:00.000Z",
+    "updatedAt": "2026-11-30T00:00:00.000Z"
+  }
+}

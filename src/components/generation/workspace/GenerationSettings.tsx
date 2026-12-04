@@ -25,6 +25,7 @@ import {
 import { useGenerationMaterials } from "../useGenerationMaterials";
 import { openEditorWindow } from "../../../editor/editorWindows";
 import { generateRandomSeed } from "../../../model/random";
+import { GenerationSettingsHelp } from "./GenerationSettingsHelp";
 export function GenerationSettings({
   controller,
 }: {
@@ -105,9 +106,10 @@ export function GenerationSettings({
       className="generation-settings"
       aria-label="生成設定"
       id="generation-settings"
+      tabIndex={-1}
     >
       <h2>生成設定</h2>
-      <p>変更は今回の生成だけに適用します。</p>
+      <p>Profileは生成条件のひな形です。ここでの変更は今回の生成だけに適用します。</p>
       {JSON.stringify(s.form) !== JSON.stringify(toProfileForm(s.baseline)) && (
         <p role="status">
           選択したProfileから一時変更しています。今回の上限は{" "}
@@ -121,6 +123,7 @@ export function GenerationSettings({
       <label>
         Generation Profile
         <select
+          id="generation-profile"
           aria-label="Generation Profile"
           value={s.baseline.id}
           onChange={(e) => {
@@ -147,6 +150,7 @@ export function GenerationSettings({
       <div className="generation-actions">
         <button onClick={() => actions.reset()}>保存済み設定に戻す</button>
         <button
+          id="generation-profile-manager"
           onClick={() =>
             open("generation-profile-editor", "generationProfileEditor")
           }
@@ -213,6 +217,7 @@ export function GenerationSettings({
           ))}
         </select>
       </label>
+      <small>使用できる部屋のテーマや素材を絞ります。指定なしなら利用可能な素材全体から選びます。</small>
       <label>
         シード
         <input
@@ -223,6 +228,7 @@ export function GenerationSettings({
           onChange={(e) => actions.edit({ seed: e.target.value })}
         />
       </label>
+      <small>同じ入力を再現するときに使います。素材も一緒に残すにはRecipeを保存します。</small>
       <div className="generation-actions">
         <button onClick={() => actions.edit({ seed: generateRandomSeed() })}>
           ランダムなシード
@@ -296,7 +302,7 @@ export function GenerationSettings({
       </div>
       <details>
         <summary>利用可能な素材</summary>
-        <p>
+        <p id="generation-materials" tabIndex={-1}>
           Piece {materials.values.pieces.length} / Room Theme{" "}
           {materials.values.roomThemes.length} / Faction{" "}
           {materials.values.factions.length} / Encounter{" "}
@@ -320,6 +326,7 @@ export function GenerationSettings({
           </button>
         ))}
       </details>
+      <GenerationSettingsHelp />
       {(error || materials.error) && (
         <p role="alert">{error || materials.error}</p>
       )}

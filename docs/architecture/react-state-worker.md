@@ -94,7 +94,8 @@ cancelメッセージを送るだけでは、同期探索中のWorkerは処理�
 | リソース | 生成・所有者 | 正常・例外時の解放 | 確認と観測限界 |
 |---|---|---|---|
 | Worker、3 listener、起動timeout | 一回のrunを所有するWorker client | readyでtimeoutを解除。結果受信、起動失敗、通信失敗、中断でdetach/terminate。復元中はAbortSignalを使用 | Nodeのcontrolled Workerと実ブラウザのlive/terminate/listenerカウント。全Browser timer数とWorker heapは未計測 |
-| Workspace Storeとpagehide listener | GenerationWorkspaceWindowのeffect。StrictModeでsetup/cleanupごとにControllerを所有 | pagehideはcancel、React cleanupではlistener解除・dispose。Disposeはticketを進め、候補/Recipe/Report/履歴の参照を破棄 | StrictMode、遅いprepare/result、候補上限2・履歴20をテスト |
+| Workspace Storeとpagehide listener | GenerationWorkspaceWindowのeffect。StrictModeでsetup/cleanupごとにControllerを所有 | pagehideはcancel、React cleanupではlistener解除・dispose。Disposeはticketを進め、配布Recipeの取得を中断し、候補/Recipe/Report/履歴の参照を破棄 | StrictMode、遅いprepare/result、候補上限2・履歴20をテスト |
+| 配布Recipe・ローカルファイルの非同期読込み | Workspace Storeが既存の事前検証ticketを所有。配布Recipeの取得はAbortSignalを受け取る | parse・Context構築へ合流。中断・disposeはticket無効化と取得の中止。ローカルFile.textの遅延完了も破棄 | 遅延返信・競合する読込み・再試行と既存候補の保持を検証 |
 | 生成画面のStore購読・設定のchannel | useStoreの部品と設定effect。SettingsのProfileと素材購読は別 | Reactの購読cleanup。設定はfocus解除とchannel.close。素材hookはversionを失効。プロフィール旧読込の成功側はversion確認 | Profilerは設定のcommitを観測。全購読数や設定の遅延失敗順は未計測 |
 | 編集・Markdown・出版のpopup登録 | openerのeditorWindows Map。名前は固定管理窓またはDocument/発行token別 | 次のopenでclosedを除去。liveは同名focus、closeによる再openは保存データを読込。opener終了でもMap寿命終了 | 別名12件の負対照、実Chromiumで10反復と未保存保持。openを再度行わない場合のclosed参照は残る |
 | Canvas、Editor keydown、Piece参照 | GridCanvas wheel、EditorのResizeObserver/keyboard/参照登録 | cleanupでwheel・keydown解除、observer disconnect。非同期の参照登録は終了後に届いてもstop | Zoom/Pan/操作と既存参照テスト。ブラウザ全体のlistener/DOM保持量は未測定 |

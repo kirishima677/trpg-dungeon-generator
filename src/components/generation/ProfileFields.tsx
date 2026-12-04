@@ -41,16 +41,17 @@ const OPTION_LABELS: Record<string, string> = {
   discouraged: "隣接を避ける",
 };
 export const BASIC_FIELDS: FieldSpec[] = [
-  spec("scale.roomCount.min", "最小部屋数"),
+  spec("scale.roomCount.min", "最小部屋数", "number", "1〜200部屋。固定したい場合は最小と最大を同じ値にします。"),
   spec("scale.roomCount.max", "最大部屋数"),
   {
     path: "topology.style",
     label: "ダンジョン構造",
     options: ["linear", "branching", "loop-rich", "hub-and-spoke", "mixed"],
+    help: "接続の好みです。ループには詳細設定で追加接続が必要です。",
   },
   spec("factions.enabled", "勢力を生成", "boolean"),
   spec("encounters.enabled", "Encounterを生成", "boolean"),
-  spec("encounters.roomEncounterChance", "部屋ごとのEncounter確率"),
+  spec("encounters.roomEncounterChance", "部屋ごとのEncounter確率", "number", "0〜1。素材と条件が揃った部屋で候補を選ぶ確率です。"),
   spec("contents.generateOptionalContents", "任意コンテンツを追加", "boolean"),
 ];
 export const ADVANCED_FIELDS: Record<string, FieldSpec[]> = {
@@ -64,7 +65,7 @@ export const ADVANCED_FIELDS: Record<string, FieldSpec[]> = {
     },
   ],
   topology: [
-    spec("topology.maxRoomDegree", "最大接続次数"),
+    spec("topology.maxRoomDegree", "最大接続次数", "number", "部屋ごとの論理接続数の上限。実際の接続口はPieceに依存します。"),
     spec("topology.additionalConnectionCount.min", "追加接続の最小数"),
     spec("topology.additionalConnectionCount.max", "追加接続の最大数"),
     spec("topology.branchingPreference", "分岐の好み（0〜1）"),
@@ -158,6 +159,10 @@ export const ADVANCED_FIELDS: Record<string, FieldSpec[]> = {
           maxTotalWorkUnits: "全体の処理単位上限",
         } as Record<string, string>
       )[k],
+      "number",
+      k === "maxTotalWorkUnits"
+        ? "1〜10,000,000 Work。探索や検証で使う処理量の上限です。"
+        : undefined,
     ),
   ),
 };

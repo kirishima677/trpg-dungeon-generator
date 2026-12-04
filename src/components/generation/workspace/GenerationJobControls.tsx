@@ -1,10 +1,12 @@
-import { useRef } from "react";
+import type { RefObject } from "react";
 import { useStore } from "zustand";
 import { useShallow } from "zustand/shallow";
-import type { GenerationWorkspaceController } from "../../../generation/workspace/store";
+import type { GenerationWorkspaceController, WorkspaceState } from "../../../generation/workspace/store";
 import { STAGE_LABELS, PHASE_LABELS } from "../../../generation/workspace/labels";
 import { buildRecipeExport } from "../../../model/generation/recipe";
 import { GENERATION_LIMITS } from "../../../model/generation/profile";
+import { GenerationInputError } from "../../../model/generation/errors";
+import type { GenerationDiagnostic } from "../../../model/generation/preflight";
 import { downloadJson } from "../../../utils/exportImport";
 
 const STATUS_LABELS = {
@@ -24,9 +26,72 @@ type JobControlsProps = {
   controller: GenerationWorkspaceController;
   error: string;
   execute: (action: () => void | Promise<void>) => Promise<void>;
+  recipeFile: RefObject<HTMLInputElement | null>;
+};
+type JobStatus = Pick<WorkspaceState, "status" | "preparedRevision" | "diagnostics"> & {
+  hasFailureReport: boolean;
+  lastStatus?: string;
 };
 
-export function GenerationJobControls({ controller, error, execute }: JobControlsProps) {
+const MATERIAL_CODES = new Set([
+  "MISSING_PIECE",
+  "MISSING_ROOM_THEME",
+  "MISSING_FACTION",
+  "MISSING_ENCOUNTER",
+  "MISSING_CONTENT",
+  "ADJACENCY_TARGET_UNAVAILABLE",
+  "INSUFFICIENT_FACTION_CANDIDATES",
+  "FACTION_ROOM_THEME_UNAVAILABLE",
+  "ENCOUNTER_REQUIRED_CONTENT_UNAVAILABLE",
+  "INSUFFICIENT_ENCOUNTER_CANDIDATES",
+  "EMPTY_OPTIONAL_CONTENT",
+]);
+const WORKER_FAILURES = new Set([
+  "WORKER_LOAD_OR_RUNTIME_FAILED",
+  "WORKER_MESSAGE_CLONE_FAILED",
+  "WORKER_PROTOCOL_OR_RESULT_INVALID",
+  "WORKER_START_TIMEOUT",
+  "WORKER_UNAVAILABLE",
+  "WORKER_EXECUTION_FAILED",
+]);
+
+function DiagnosticAction({ diagnostic: d }: { diagnostic: GenerationDiagnostic }) {
+  if (d.code === "SAMPLE_RECIPE_UNAVAILABLE")
+    return <a href="#generation-start-title">サンプル一覧へ戻る</a>;
+  if (MATERIAL_CODES.has(d.code))
+    return <>素材を確認してください。 <a href="#generation-materials">素材の一覧と管理</a></>;
+  if (d.code === "ZERO_TOTAL_WEIGHT")
+    return <>候補の素材と設定した重みを確認してください。 <a href="#generation-materials">素材の一覧と管理</a></>;
+  if (d.state === "PROVEN_IMPOSSIBLE")
+    return <>必須数や接続条件を見直してください。 <a href="#generation-settings">生成設定へ</a></>;
+  if (d.stage === "input-preparation" && d.severity === "error")
+    return <>形式やバージョンを確認してください。 <a href="#generation-settings-reference">設定項目リファレンス</a></>;
+  if (d.severity === "error")
+    return <a href="#generation-settings">生成設定を確認する</a>;
+  return null;
+}
+
+function GenerationJobStatus({ status, preparedRevision, diagnostics, hasFailureReport, lastStatus }: JobStatus) {
+  const workerFailed = status === "failed" && !hasFailureReport &&
+    !diagnostics.some((d) => d.severity === "error") && WORKER_FAILURES.has(lastStatus ?? "");
+  return (
+    <>
+      <p role="status" aria-live="polite">
+        {STATUS_LABELS[status]}
+        {status === "ready" && preparedRevision === null && "（読み込んだRecipeの固定素材を使用）"}
+      </p>
+      {status === "ready" && <p>事前検証が完了しました。「生成開始」で探索します。</p>}
+      {(status === "succeeded" || status === "applied") && (
+        <p><a href="#generation-review">結果を確認</a>し、必要なら<a href="#generation-save">保存・編集</a>に進めます。</p>
+      )}
+      {status === "cancelled" && <p>再開するときは設定を確認するか、Recipeを読み込み直してください。</p>}
+      {workerFailed && <p>生成用Workerに問題が発生しました。入力を確認して再試行し、繰り返す場合は画面を開き直してください。</p>}
+      {status === "failed" && hasFailureReport && <p><a href="#generation-failure">失敗の理由と対応を見る</a></p>}
+    </>
+  );
+}
+
+export function GenerationJobControls({ controller, error, execute, recipeFile }: JobControlsProps) {
   const s = useStore(controller.store, useShallow(state => ({
     status: state.status,
     recipe: state.recipe,
@@ -34,27 +99,26 @@ export function GenerationJobControls({ controller, error, execute }: JobControl
     preparedRevision: state.preparedRevision,
     diagnostics: state.diagnostics,
     error: state.error,
+    hasFailureReport: state.failureReport !== null,
+    lastStatus: state.history[0]?.status,
   })));
   const { actions } = controller;
   const { recipe } = s;
   const busy = actions.busy();
-  const file = useRef<HTMLInputElement>(null);
+  const canRun = s.status === "ready" && recipe &&
+    (s.preparedRevision === null || s.preparedRevision === s.revision);
   return (
-    <section className="generation-job" aria-label="生成操作">
+    <section className="generation-job" aria-label="生成操作" id="generation-check" tabIndex={-1}>
       <h2>入力を確認して生成</h2>
+      <p>設定を使う場合は事前検証で素材を固定します。Recipeを読み込んだ場合は、検証が済んだらそのまま生成できます。</p>
       <div className="generation-actions">
-        <button disabled={busy} onClick={() => void actions.prepare()}>
+        <button className={canRun ? undefined : "generation-primary"} disabled={busy} onClick={() => void execute(actions.prepare)}>
           設定を確認・最新素材でRecipe作成
         </button>
         <button
-          className="generation-primary"
-          disabled={
-            busy ||
-            s.status !== "ready" ||
-            !s.recipe ||
-            (s.preparedRevision !== null &&
-              s.preparedRevision !== s.revision)
-          }
+          id="generation-run"
+          className={canRun ? "generation-primary" : undefined}
+          disabled={busy || !canRun}
           onClick={() => void actions.run()}
         >
           生成開始
@@ -65,7 +129,7 @@ export function GenerationJobControls({ controller, error, execute }: JobControl
         >
           中断
         </button>
-        <button disabled={busy} onClick={() => file.current?.click()}>
+        <button disabled={busy} onClick={() => recipeFile.current?.click()}>
           Recipe JSONを読み込む
         </button>
         <button
@@ -86,25 +150,26 @@ export function GenerationJobControls({ controller, error, execute }: JobControl
         hidden
         type="file"
         accept=".json,application/json"
-        ref={file}
+        ref={recipeFile}
         aria-label="Recipe JSONファイル"
         onChange={(e) => {
           const f = e.target.files?.[0];
           e.target.value = "";
           if (f)
-            void execute(async () => {
+            void execute(() => actions.importRecipe(async () => {
               if (f.size > GENERATION_LIMITS.recipeBytes)
-                throw new Error("Recipeは32 MiBまでです。");
-              await actions.importRecipe(await f.text());
-            });
+                throw new GenerationInputError("RECIPE_SIZE_LIMIT_EXCEEDED", "Recipeは32 MiBまでです。");
+              return f.text();
+            }));
         }}
       />
-      <p role="status" aria-live="polite">
-        {STATUS_LABELS[s.status]}
-        {s.status === "ready" && s.preparedRevision === null
-          ? "（読み込んだRecipeの固定素材を使用）"
-          : ""}
-      </p>
+      <GenerationJobStatus
+        status={s.status}
+        preparedRevision={s.preparedRevision}
+        diagnostics={s.diagnostics}
+        hasFailureReport={s.hasFailureReport}
+        lastStatus={s.lastStatus}
+      />
       {s.recipe && (
         <details>
           <summary>準備したRecipe・確定設定</summary>
@@ -145,6 +210,7 @@ export function GenerationJobControls({ controller, error, execute }: JobControl
                       : "情報"}
               </strong>{" "}
               {d.message} <code>{d.code}</code>
+              <small><DiagnosticAction diagnostic={d} /></small>
             </li>
           ))}
         </ul>

@@ -20,6 +20,8 @@ Phase 3.5-02で品質基盤を先行する利用者の仕様に合わせた計�
 | 3.5-08-C2-03 / C3-03 | D1・R1・P1の最終判断と再適格性 | 評価済み・正式終結は利用者判断 | [終結評価](../../audits/phase-3.5/tooling-rationalization-closure/README.md)。D1は現行維持、R1とP1は保留、残存事項を引継ぎ |
 | Phase 4 | 実用評価・UX・Library | B · Ready with Follow-up・移行は利用者判断 | [品質方針と残存リスク](../../audits/phase-3.5/tooling-rationalization-closure/phase-4-handover.md)。現行上限内から進め、対象境界の変更時に再評価 |
 
+Phase 4-01/02の生成画面と配布サンプルは[使い方](../../generation/quick-start.md)と[検証記録](../../generation/generation-ux-verification.md)を参照してください。次の機能改善では、初回利用者による操作評価と応用Profileの素材準備にかかる作業を確認します。
+
 AUDIT-001は新Phase 3.5-03でDocument CAS、原子的transaction、別Window、Markdown部分保存、競合通知、再試行、未保存編集の保護を実装しました。[対応状態](../../audits/phase-3.5/finding-status.md)と回帰結果を確認してから3.5-04へ進みます。
 
 後続工程では`quality:gate`、必要な個別解析、Before/After、関連ADR、Documentation Policyを使います。Generatorの意味が変わった差をrefactorとして隠さず、Coverageの率だけを上げるための無意味なテストや期待値の自動更新を行いません。

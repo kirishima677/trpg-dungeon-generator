@@ -324,3 +324,147 @@ test("production preview capacity: validated 1,10,40,100,200 room fixtures", asy
     fullPage: true,
   });
 });
+
+test("production: start from the editor, generate Basic, save it and replay the downloaded Recipe in a clean context", async ({ page, browser, context }) => {
+  await page.goto("/");
+  const requests: string[] = [];
+  context.on("request", request => {
+    if (request.url().includes("/samples/generation/")) requests.push(request.url());
+  });
+  const popup = context.waitForEvent("page");
+  await page.getByRole("button", { name: "自動生成", exact: true }).click();
+  const workspace = await popup;
+  const currentStep = workspace.getByRole("navigation", { name: "生成の手順" }).locator('[aria-current="step"]');
+  await expect(currentStep).toContainText("設定");
+  await expect(workspace.getByRole("button", { name: "生成開始", exact: true })).toBeDisabled();
+  expect(requests).toHaveLength(0);
+  await workspace.getByRole("button", { name: "Basic Dungeonを試す" }).click();
+  await expect(currentStep).toContainText("生成");
+  await expect(workspace.getByLabel("生成シード", { exact: true })).toHaveValue("");
+  await expect(workspace.locator("[data-room]")).toHaveCount(0);
+  await generate(workspace);
+  await expect(currentStep).toContainText("結果を確認");
+  await expect(workspace.locator("[data-room]")).toHaveCount(7);
+  expect(requests.map(url => new URL(url).pathname)).toEqual(["/samples/generation/basic/recipe.json"]);
+
+  const readPlan = async (target: typeof page) => {
+    const pending = target.waitForEvent("download");
+    await target.getByRole("button", { name: "Plan JSON（GM専用）", exact: true }).click();
+    return JSON.parse(await readFile((await (await pending).path())!, "utf8"));
+  };
+  const direct = await readPlan(workspace);
+  await workspace.getByRole("button", { name: "この候補を新規保存", exact: true }).click();
+  await expect(currentStep).toContainText("保存・編集");
+  await expect(currentStep).toContainText("完了");
+  const reopen = context.waitForEvent("page");
+  await workspace.getByRole("button", { name: "編集画面で開く", exact: true }).click();
+  const saved = await reopen;
+  await expect(saved.getByLabel("ダンジョン名")).not.toHaveValue("");
+  expect(saved.url()).toContain("dungeonId=");
+
+  await workspace.getByText("サンプル・ダウンロード（4種類）", { exact: true }).click();
+  const card = workspace.locator("article").filter({ has: workspace.getByRole("heading", { name: "Basic Dungeon · 7部屋" }) });
+  const pending = workspace.waitForEvent("download");
+  await card.getByRole("link", { name: "Recipe JSONをダウンロード", exact: true }).click();
+  const recipe = await pending;
+  expect(recipe.suggestedFilename()).toBe("basic.recipe.gm.json");
+  const clean = await browser.newContext();
+  try {
+    const replay = await clean.newPage();
+    await replay.goto(new URL("/?generation=1", workspace.url()).href);
+    await replay.getByLabel("Recipe JSONファイル").setInputFiles((await recipe.path())!);
+    await generate(replay);
+    expect(await readPlan(replay)).toEqual(direct);
+  } finally {
+    await clean.close();
+  }
+});
+
+test("production: download a Profile, import, duplicate, edit, save and generate from it", async ({ page, context }) => {
+  await page.goto("/?generation=1");
+  const chooser = page.getByLabel("Generation Profile", { exact: true });
+  await expect(chooser.locator("option")).toHaveCount(4);
+  await page.getByText("サンプル・ダウンロード（4種類）", { exact: true }).click();
+  const card = page.locator("article").filter({ has: page.getByRole("heading", { name: "Basic Dungeon · 7部屋" }) });
+  const pending = page.waitForEvent("download");
+  await card.getByRole("link", { name: "Profile JSONをダウンロード", exact: true }).click();
+  const downloaded = await pending;
+  expect(downloaded.suggestedFilename()).toBe("basic.generation-profile.json");
+  const popup = context.waitForEvent("page");
+  await page.getByRole("button", { name: "Profileを管理", exact: true }).click();
+  const editor = await popup;
+  await editor.getByLabel("生成設定JSONファイル").setInputFiles((await downloaded.path())!);
+  await editor.getByRole("button", { name: "Importを実行", exact: true }).click();
+  await editor.getByRole("button", { name: /^Basic Dungeon/ }).click();
+  await editor.getByRole("button", { name: "複製", exact: true }).click();
+  await editor.getByLabel("設定名", { exact: true }).fill("Basic Dungeon 実用試験");
+  await editor.getByLabel("最小部屋数", { exact: true }).fill("7");
+  await editor.getByRole("button", { name: "保存", exact: true }).click();
+  await expect(editor.getByRole("button", { name: /^Basic Dungeon 実用試験/ })).toBeVisible();
+  await editor.close();
+  await expect(chooser.locator("option")).toHaveCount(6);
+  await chooser.selectOption({ label: "保存済み · Basic Dungeon 実用試験 · 7〜8部屋" });
+  await page.getByLabel("生成シード", { exact: true }).fill("generation-ui-0");
+  await page.getByRole("button", { name: "設定を確認・最新素材でRecipe作成", exact: true }).click();
+  await generate(page);
+  expect(await page.locator("[data-room]").count()).toBeGreaterThanOrEqual(7);
+  await expect(chooser.locator('option[value="builtin-generation-small-linear"]')).toContainText("5〜8部屋");
+});
+
+test("production: recover from unavailable sample, invalid Recipe and Work exhaustion without losing a successful candidate or draft", async ({ page }) => {
+  await page.goto("/?generation=1");
+  const seed = page.getByLabel("生成シード", { exact: true });
+  await seed.fill("my-unsaved-seed");
+  const sample = page.getByRole("button", { name: "Basic Dungeonを試す" });
+  const sampleRoute = "**/samples/generation/basic/recipe.json";
+  await page.route(sampleRoute, route => route.fulfill({ status: 503 }));
+  await sample.click();
+  await expect(page.getByRole("link", { name: "サンプル一覧へ戻る" })).toBeVisible();
+  await page.unroute(sampleRoute);
+  await sample.click();
+  await generate(page);
+  await expect(seed).toHaveValue("my-unsaved-seed");
+
+  const file = page.getByLabel("Recipe JSONファイル");
+  const run = page.getByRole("button", { name: "生成開始", exact: true });
+  await file.setInputFiles({ name: "bad.json", mimeType: "application/json", buffer: Buffer.from("{") });
+  await expect(page.getByText("INVALID_GENERATION_INPUT", { exact: true })).toBeVisible();
+  await expect(run).toBeDisabled();
+  const raw = JSON.parse(await readFile("public/samples/generation/basic/recipe.json", "utf8"));
+  const hash = raw.recipe.inputFingerprint.value;
+  raw.recipe.inputFingerprint.value = "0".repeat(64);
+  await file.setInputFiles({ name: "bad-hash.json", mimeType: "application/json", buffer: Buffer.from(JSON.stringify(raw)) });
+  await expect(page.getByText("INPUT_FINGERPRINT_MISMATCH", { exact: true })).toBeVisible();
+  raw.recipe.inputFingerprint.value = hash;
+  raw.recipe.generatorVersion = "future";
+  await file.setInputFiles({ name: "future.json", mimeType: "application/json", buffer: Buffer.from(JSON.stringify(raw)) });
+  await expect(page.getByText("GENERATOR_VERSION_UNAVAILABLE", { exact: true })).toBeVisible();
+  await expect(run).toBeDisabled();
+  await expect(page.locator("[data-room]")).toHaveCount(7);
+
+  await page.getByLabel("Generation Profile", { exact: true }).selectOption("builtin-generation-standard-branching");
+  const prepare = page.getByRole("button", { name: "設定を確認・最新素材でRecipe作成", exact: true });
+  await prepare.click();
+  await expect(page.getByText("ZERO_TOTAL_WEIGHT", { exact: true })).toBeVisible();
+  const library = page.getByRole("link", { name: "素材の一覧と管理" });
+  await library.click();
+  await expect(page.getByRole("button", { name: "Faction管理", exact: true })).toBeVisible();
+  await page.getByRole("tab", { name: "詳細設定", exact: true }).click();
+  await page.getByLabel("設定の分類", { exact: true }).selectOption("topology");
+  await page.getByLabel("最大接続次数", { exact: true }).fill("1");
+  await prepare.click();
+  await expect(page.getByText("INVALID_GRAPH_CONSTRAINT", { exact: true })).toBeVisible();
+  await expect(run).toBeDisabled();
+
+  const input = await bareExplorationInput();
+  input.profileSnapshot.limits.maxTotalWorkUnits = 1;
+  const { recipe } = await integratedContext(input, "exhausted-sample");
+  await importRecipe(page, await buildRecipeExport(recipe));
+  await run.click();
+  await expect(page.getByText("Work予算を使い切りました", { exact: true })).toBeVisible();
+  await expect(page.locator("[data-room]")).toHaveCount(7);
+  await expect(seed).toHaveValue("my-unsaved-seed");
+  await page.getByRole("button", { name: "同じRecipeで再生成", exact: true }).click();
+  await expect(page.getByLabel("生成候補の比較").locator(".generation-candidates button")).toHaveCount(2);
+  await expect(page.getByText("Work予算を使い切りました", { exact: true })).toHaveCount(0);
+});
