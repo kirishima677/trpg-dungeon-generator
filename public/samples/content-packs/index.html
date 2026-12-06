@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>標準Library・Content Pack</title>
+  <style>
+    :root { font: 16px/1.55 system-ui, sans-serif; color: #0f172a; background: #f1f5f9; }
+    body { margin: 0 auto; max-width: 72rem; padding: 1.25rem; }
+    h1 { margin-block: .35rem .75rem; font-size: clamp(1.5rem, 4vw, 2rem); }
+    h2 { margin: 0; font-size: 1.25rem; }
+    h3 { font-size: 1rem; }
+    section, article { background: #fff; padding: 1rem 1.25rem; border: 1px solid #cbd5e1; border-radius: .65rem; }
+    section { margin-block: 1rem; }
+    .packs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(29rem, 100%), 1fr)); gap: 1rem; }
+    article ul, article ol { padding-inline-start: 1.4rem; }
+    summary { font-weight: 650; cursor: pointer; }
+    a { color: #1d4ed8; text-underline-offset: .16em; }
+    :focus-visible { outline: 3px solid #2563eb; outline-offset: 3px; }
+    .downloads li { margin: .25rem 0; }
+    footer { margin-top: 1.25rem; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <a href="../../?generation=1">自動生成画面へ</a>
+    <h1>標準Library・Content Pack</h1>
+    <p>汎用ファンタジーの制作素材です。Recipeですぐに再現するか、素材とProfileを登録して自分の条件で生成できます。</p>
+    <p>配布版 1.0.0。Recipeの対応生成入力は <code>generation-input-v1-dev</code> です。</p>
+  </header>
+  <section aria-labelledby="import-title">
+    <h2 id="import-title">素材を登録して使う</h2>
+    <ol>
+      <li>Core Fantasy Libraryで使う共通素材を入れ、続けて選んだテーマ別Packの素材を入れます。</li>
+      <li>各管理画面の「Import JSON」を使います。順序はPiece、Content、Room Theme、Faction、Encounter、Dungeon Theme、Profileです。Pieceは1ファイルずつ登録します。Room ThemeとEncounterは相互参照を持つため、すべて登録してから事前検証します。</li>
+      <li>自動生成画面で、同じPackのDungeon ThemeとGeneration Profileを選びます。「設定を確認・最新素材でRecipe作成」で診断を確認し、「生成開始」を押します。</li>
+    </ol>
+    <p>編集中の素材は先に保存してください。定義のImport結果で「スキップ」または「新規ID発行」が1件以上なら、参照先が正しいか確認するまでPackのProfileで生成しないでください。異なる素材が元のIDを保持すると、Packの参照はその素材を指します。各Libraryの登録は個別に確定し、途中で停止すると一部だけ登録済みになる場合があります。</p>
+  </section>
+  <section aria-labelledby="recipe-title">
+    <h2 id="recipe-title">Recipeで試す</h2>
+    <p>Recipe JSONをダウンロードし、自動生成画面の「手元のRecipeを選ぶ」から読み込みます。素材とシードが入っているのでLibraryへの登録は不要です。検証が完了したら「生成開始」を押します。Recipeと素材のJSONはGM向けです。共有にはPlayer用地図を使ってください。</p>
+  </section>
+  <div class="packs">
+    <article id="core-fantasy" aria-labelledby="core-fantasy-title">
+      <h2 id="core-fantasy-title">Core Fantasy Library</h2>
+      <p>汎用の探索・休息・記録。共通PieceとContentを提供します。</p>
+      <h3>素材JSON</h3>
+      <ul class="downloads">
+        <li><details><summary>Piece 16件（1ファイルずつ）</summary><ul>
+          <li><a href="core-fantasy/pieces/guard-post.json" download="core-fantasy-guard-post.piece.json">小門衛所</a></li>
+          <li><a href="core-fantasy/pieces/sentry-cell.json" download="core-fantasy-sentry-cell.piece.json">細長い見張り所</a></li>
+          <li><a href="core-fantasy/pieces/alcove.json" download="core-fantasy-alcove.piece.json">小さな控え室</a></li>
+          <li><a href="core-fantasy/pieces/hall.json" download="core-fantasy-hall.piece.json">集会の方形室</a></li>
+          <li><a href="core-fantasy/pieces/gallery.json" download="core-fantasy-gallery.piece.json">長い展示回廊</a></li>
+          <li><a href="core-fantasy/pieces/vault.json" download="core-fantasy-vault.piece.json">奥行きのある保管室</a></li>
+          <li><a href="core-fantasy/pieces/great-hall.json" download="core-fantasy-great-hall.piece.json">大広間</a></li>
+          <li><a href="core-fantasy/pieces/chapel.json" download="core-fantasy-chapel.piece.json">前室付き礼拝堂</a></li>
+          <li><a href="core-fantasy/pieces/ruin-bend.json" download="core-fantasy-ruin-bend.piece.json">屈曲した遺跡区画</a></li>
+          <li><a href="core-fantasy/pieces/long-bend.json" download="core-fantasy-long-bend.piece.json">縦長の屈曲室</a></li>
+          <li><a href="core-fantasy/pieces/tee.json" download="core-fantasy-tee.piece.json">Ｔ字の交差室</a></li>
+          <li><a href="core-fantasy/pieces/cross.json" download="core-fantasy-cross.piece.json">十字の分配室</a></li>
+          <li><a href="core-fantasy/pieces/annex.json" download="core-fantasy-annex.piece.json">脇張り出し室</a></li>
+          <li><a href="core-fantasy/pieces/crypt.json" download="core-fantasy-crypt.piece.json">奥まった埋葬室</a></li>
+          <li><a href="core-fantasy/pieces/cistern.json" download="core-fantasy-cistern.piece.json">段違いの水場</a></li>
+          <li><a href="core-fantasy/pieces/long-store.json" download="core-fantasy-long-store.piece.json">広い荷捌き場</a></li>
+        </ul></details></li>
+        <li><a href="core-fantasy/contents.json" download="core-fantasy-contents.json">Content JSON（55件）</a></li>
+        <li><a href="core-fantasy/room-themes.json" download="core-fantasy-room-themes.json">Room Theme JSON（7件）</a></li>
+        <li><a href="core-fantasy/dungeon-themes.json" download="core-fantasy-dungeon-themes.json">Dungeon Theme JSON（1件）</a></li>
+        <li><a href="core-fantasy/profiles.json" download="core-fantasy-profiles.json">Profile JSON（1件）</a></li>
+      </ul>
+      <p>ProfileはCore Fantasy Exploration。</p>
+      <h3>再現用Recipeと地図</h3>
+      <p><code>phase403-core-exploration-00</code> で 5部屋・4接続。</p>
+      <ul class="downloads">
+        <li><a href="core-fantasy/recipe.json" download="core-fantasy.recipe.gm.json">Recipe JSON</a></li>
+        <li><a href="core-fantasy/map.svg">生成したPlayer用地図</a></li>
+      </ul>
+    </article>
+    <article id="classic-dungeon" aria-labelledby="classic-dungeon-title">
+      <h2 id="classic-dungeon-title">Classic Dungeon</h2>
+      <p>地下迷宮の物資・財宝・危険。先に<a href="#core-fantasy">Core Fantasy Library</a>のPiece・Content・Room Themeを登録します。</p>
+      <h3>素材JSON</h3>
+      <ul class="downloads">
+        <li><a href="classic-dungeon/contents.json" download="classic-dungeon-contents.json">Content JSON（10件）</a></li>
+        <li><a href="classic-dungeon/room-themes.json" download="classic-dungeon-room-themes.json">Room Theme JSON（6件）</a></li>
+        <li><a href="classic-dungeon/encounters.json" download="classic-dungeon-encounters.json">Encounter JSON（7件）</a></li>
+        <li><a href="classic-dungeon/dungeon-themes.json" download="classic-dungeon-dungeon-themes.json">Dungeon Theme JSON（1件）</a></li>
+        <li><a href="classic-dungeon/profiles.json" download="classic-dungeon-profiles.json">Profile JSON（2件）</a></li>
+      </ul>
+      <p>ProfileはClassic Dungeon Small、Classic Dungeon Branching。</p>
+      <h3>再現用Recipeと地図</h3>
+      <p><code>phase403-classic-small-00</code> で 6部屋・4遭遇。</p>
+      <ul class="downloads">
+        <li><a href="classic-dungeon/recipe.json" download="classic-dungeon.recipe.gm.json">Recipe JSON</a></li>
+        <li><a href="classic-dungeon/map.svg">生成したPlayer用地図</a></li>
+      </ul>
+    </article>
+    <article id="ancient-ruins" aria-labelledby="ancient-ruins-title">
+      <h2 id="ancient-ruins-title">Ancient Ruins</h2>
+      <p>遺跡の刻文・手掛かり・封印。先に<a href="#core-fantasy">Core Fantasy Library</a>のPiece・Content・Room Themeを登録します。</p>
+      <h3>素材JSON</h3>
+      <ul class="downloads">
+        <li><a href="ancient-ruins/contents.json" download="ancient-ruins-contents.json">Content JSON（10件）</a></li>
+        <li><a href="ancient-ruins/room-themes.json" download="ancient-ruins-room-themes.json">Room Theme JSON（6件）</a></li>
+        <li><a href="ancient-ruins/factions.json" download="ancient-ruins-factions.json">Faction JSON（2件）</a></li>
+        <li><a href="ancient-ruins/encounters.json" download="ancient-ruins-encounters.json">Encounter JSON（7件）</a></li>
+        <li><a href="ancient-ruins/dungeon-themes.json" download="ancient-ruins-dungeon-themes.json">Dungeon Theme JSON（1件）</a></li>
+        <li><a href="ancient-ruins/profiles.json" download="ancient-ruins-profiles.json">Profile JSON（2件）</a></li>
+      </ul>
+      <p>ProfileはAncient Ruins Small、Ancient Ruins Exploration。</p>
+      <h3>再現用Recipeと地図</h3>
+      <p><code>phase403-ancient-ruins-small-00</code> で 5部屋・3目的・2手掛かり。</p>
+      <ul class="downloads">
+        <li><a href="ancient-ruins/recipe.json" download="ancient-ruins.recipe.gm.json">Recipe JSON</a></li>
+        <li><a href="ancient-ruins/map.svg">生成したPlayer用地図</a></li>
+      </ul>
+    </article>
+    <article id="faction-fortress" aria-labelledby="faction-fortress-title">
+      <h2 id="faction-fortress-title">Faction Fortress</h2>
+      <p>城塞の警備・交渉・領域争い。先に<a href="#core-fantasy">Core Fantasy Library</a>のPiece・Content・Room Themeを登録します。</p>
+      <h3>素材JSON</h3>
+      <ul class="downloads">
+        <li><a href="faction-fortress/contents.json" download="faction-fortress-contents.json">Content JSON（9件）</a></li>
+        <li><a href="faction-fortress/room-themes.json" download="faction-fortress-room-themes.json">Room Theme JSON（7件）</a></li>
+        <li><a href="faction-fortress/factions.json" download="faction-fortress-factions.json">Faction JSON（4件）</a></li>
+        <li><a href="faction-fortress/encounters.json" download="faction-fortress-encounters.json">Encounter JSON（7件）</a></li>
+        <li><a href="faction-fortress/dungeon-themes.json" download="faction-fortress-dungeon-themes.json">Dungeon Theme JSON（1件）</a></li>
+        <li><a href="faction-fortress/profiles.json" download="faction-fortress-profiles.json">Profile JSON（2件）</a></li>
+      </ul>
+      <p>ProfileはFortress Patrol、Fortress Rival Factions。</p>
+      <h3>再現用Recipeと地図</h3>
+      <p><code>phase403-faction-fortress-rivals-00</code> で 7部屋・3勢力・7遭遇。</p>
+      <ul class="downloads">
+        <li><a href="faction-fortress/recipe.json" download="faction-fortress.recipe.gm.json">Recipe JSON</a></li>
+        <li><a href="faction-fortress/map.svg">生成したPlayer用地図</a></li>
+      </ul>
+    </article>
+  </div>
+  <footer>
+    <p>素材はリポジトリのオリジナル素材です。再配布時は著作権表示と許諾文を添付してください。<a href="LICENSE.txt" download>MITライセンス</a></p>
+    <p>対応版と固定シードで検証しています。プレイ前に、卓に合わせて描写や難易度を調整してください。</p>
+  </footer>
+</main>
+</body>
+</html>

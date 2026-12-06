@@ -1,0 +1,503 @@
+{
+  "schemaVersion": "1.0.0",
+  "type": "generation-profile-library",
+  "profiles": [
+    {
+      "id": "fantasy-ancient-ruins-profile-small",
+      "name": "Ancient Ruins Small",
+      "summary": "封印・拓本・古い器を比較する小規模な探索。",
+      "description": "封印・拓本・古い器を比較する小規模な探索。",
+      "tags": [
+        "ancient-ruins",
+        "fantasy"
+      ],
+      "scale": {
+        "roomCount": {
+          "min": 5,
+          "max": 5
+        },
+        "maxMapWidthCells": 32,
+        "maxMapHeightCells": 32
+      },
+      "topology": {
+        "style": "linear",
+        "requireConnected": true,
+        "maxRoomDegree": 3,
+        "additionalConnectionCount": {
+          "min": 0,
+          "max": 0
+        },
+        "branchingPreference": 0.5,
+        "deadEndPreference": 0.5,
+        "connectionTypeWeights": {
+          "corridor": 2,
+          "door": 3,
+          "secret": 4
+        }
+      },
+      "roomComposition": {
+        "defaultRoomThemeWeight": 0,
+        "roomThemeRules": [
+          {
+            "id": "count-archive",
+            "roomThemeId": "fantasy-ancient-ruins-room-archive",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 3
+          },
+          {
+            "id": "count-crypt",
+            "roomThemeId": "fantasy-ancient-ruins-room-crypt",
+            "minCount": 0,
+            "maxCount": 1,
+            "weight": 2
+          },
+          {
+            "id": "count-fall",
+            "roomThemeId": "fantasy-ancient-ruins-room-fall",
+            "minCount": 0,
+            "maxCount": 1,
+            "weight": 2
+          },
+          {
+            "id": "count-gateway",
+            "roomThemeId": "fantasy-ancient-ruins-room-gateway",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 3
+          },
+          {
+            "id": "count-sanctum",
+            "roomThemeId": "fantasy-ancient-ruins-room-sanctum",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 3
+          },
+          {
+            "id": "count-survey",
+            "roomThemeId": "fantasy-ancient-ruins-room-survey",
+            "minCount": 0,
+            "maxCount": 1,
+            "weight": 2
+          }
+        ],
+        "allowUnthemedRooms": false,
+        "unthemedRoomWeight": 1,
+        "adjacencyRules": [
+          {
+            "id": "archive-by-sanctum",
+            "sourceRoomThemeId": "fantasy-ancient-ruins-room-archive",
+            "targetRoomThemeId": "fantasy-ancient-ruins-room-sanctum",
+            "relation": "required"
+          }
+        ]
+      },
+      "placement": {
+        "defaultPieceWeight": 1,
+        "pieceWeights": [
+          {
+            "definitionId": "fantasy-core-piece-alcove",
+            "weight": 6
+          },
+          {
+            "definitionId": "fantasy-core-piece-guard-post",
+            "weight": 3
+          },
+          {
+            "definitionId": "fantasy-core-piece-ruin-bend",
+            "weight": 4
+          },
+          {
+            "definitionId": "fantasy-core-piece-tee",
+            "weight": 2
+          }
+        ],
+        "allowedRotations": [
+          0,
+          90,
+          180,
+          270
+        ],
+        "roomClearanceCells": 1,
+        "placementPreference": "balanced"
+      },
+      "routing": {
+        "allowCorridorMerging": true,
+        "preferShortRoutes": true
+      },
+      "factions": {
+        "enabled": false,
+        "factionCount": {
+          "min": 0,
+          "max": 0
+        },
+        "defaultFactionWeight": 1,
+        "factionWeights": [],
+        "allowUnclaimedRooms": true,
+        "allowContestedRooms": false,
+        "territoryPreference": "compact"
+      },
+      "encounters": {
+        "enabled": true,
+        "roomEncounterChance": 0.75,
+        "encountersPerSelectedRoom": {
+          "min": 1,
+          "max": 1
+        },
+        "defaultEncounterWeight": 1,
+        "encounterWeights": [],
+        "allowRepeatedTemplates": false
+      },
+      "contents": {
+        "placeRequiredRoomContents": true,
+        "generateOptionalContents": true,
+        "optionalContentsByKind": {
+          "monster": {
+            "enabled": false,
+            "chancePerRoom": 0.25,
+            "groupsPerSelectedRoom": {
+              "min": 1,
+              "max": 1
+            },
+            "quantityPerGroup": {
+              "min": 1,
+              "max": 1
+            },
+            "defaultWeight": 1,
+            "allowRepeatedDefinitions": false
+          },
+          "treasure": {
+            "enabled": false,
+            "chancePerRoom": 0.25,
+            "groupsPerSelectedRoom": {
+              "min": 1,
+              "max": 1
+            },
+            "quantityPerGroup": {
+              "min": 1,
+              "max": 1
+            },
+            "defaultWeight": 1,
+            "allowRepeatedDefinitions": false
+          },
+          "trap": {
+            "enabled": false,
+            "chancePerRoom": 0.25,
+            "groupsPerSelectedRoom": {
+              "min": 1,
+              "max": 1
+            },
+            "quantityPerGroup": {
+              "min": 1,
+              "max": 1
+            },
+            "defaultWeight": 1,
+            "allowRepeatedDefinitions": false
+          },
+          "object": {
+            "enabled": true,
+            "chancePerRoom": 0.16,
+            "groupsPerSelectedRoom": {
+              "min": 1,
+              "max": 1
+            },
+            "quantityPerGroup": {
+              "min": 1,
+              "max": 1
+            },
+            "defaultWeight": 1,
+            "allowRepeatedDefinitions": false
+          },
+          "npc": {
+            "enabled": false,
+            "chancePerRoom": 0.25,
+            "groupsPerSelectedRoom": {
+              "min": 1,
+              "max": 1
+            },
+            "quantityPerGroup": {
+              "min": 1,
+              "max": 1
+            },
+            "defaultWeight": 1,
+            "allowRepeatedDefinitions": false
+          },
+          "event": {
+            "enabled": true,
+            "chancePerRoom": 0.12,
+            "groupsPerSelectedRoom": {
+              "min": 1,
+              "max": 1
+            },
+            "quantityPerGroup": {
+              "min": 1,
+              "max": 1
+            },
+            "defaultWeight": 1,
+            "allowRepeatedDefinitions": false
+          }
+        },
+        "contentWeights": []
+      },
+      "limits": {
+        "maxGenerationAttempts": 10,
+        "maxCompositionAttempts": 100,
+        "maxGraphAttempts": 200,
+        "maxPlacementAttempts": 10000,
+        "maxBacktrackSteps": 5000,
+        "maxRoutingAttempts": 5000,
+        "maxFactionAttempts": 500,
+        "maxEncounterAttempts": 1000,
+        "maxTotalEntities": 500,
+        "maxTotalWorkUnits": 1500000
+      },
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-ancient-ruins-profile-exploration",
+      "name": "Ancient Ruins Exploration",
+      "summary": "番人と調査会の目的が交差する遺跡を歩く。",
+      "description": "番人と調査会の目的が交差する遺跡を歩く。",
+      "tags": [
+        "ancient-ruins",
+        "fantasy"
+      ],
+      "scale": {
+        "roomCount": {
+          "min": 6,
+          "max": 6
+        },
+        "maxMapWidthCells": 32,
+        "maxMapHeightCells": 32
+      },
+      "topology": {
+        "style": "mixed",
+        "requireConnected": true,
+        "maxRoomDegree": 4,
+        "additionalConnectionCount": {
+          "min": 1,
+          "max": 1
+        },
+        "branchingPreference": 0.5,
+        "deadEndPreference": 0.5,
+        "connectionTypeWeights": {
+          "corridor": 2,
+          "door": 3,
+          "secret": 4
+        }
+      },
+      "roomComposition": {
+        "defaultRoomThemeWeight": 0,
+        "roomThemeRules": [
+          {
+            "id": "count-archive",
+            "roomThemeId": "fantasy-ancient-ruins-room-archive",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 3
+          },
+          {
+            "id": "count-crypt",
+            "roomThemeId": "fantasy-ancient-ruins-room-crypt",
+            "minCount": 0,
+            "maxCount": 1,
+            "weight": 2
+          },
+          {
+            "id": "count-fall",
+            "roomThemeId": "fantasy-ancient-ruins-room-fall",
+            "minCount": 0,
+            "maxCount": 1,
+            "weight": 2
+          },
+          {
+            "id": "count-gateway",
+            "roomThemeId": "fantasy-ancient-ruins-room-gateway",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 3
+          },
+          {
+            "id": "count-sanctum",
+            "roomThemeId": "fantasy-ancient-ruins-room-sanctum",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 3
+          },
+          {
+            "id": "count-survey",
+            "roomThemeId": "fantasy-ancient-ruins-room-survey",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 3
+          }
+        ],
+        "allowUnthemedRooms": false,
+        "unthemedRoomWeight": 1,
+        "adjacencyRules": []
+      },
+      "placement": {
+        "defaultPieceWeight": 1,
+        "pieceWeights": [
+          {
+            "definitionId": "fantasy-core-piece-alcove",
+            "weight": 6
+          },
+          {
+            "definitionId": "fantasy-core-piece-guard-post",
+            "weight": 3
+          },
+          {
+            "definitionId": "fantasy-core-piece-ruin-bend",
+            "weight": 4
+          },
+          {
+            "definitionId": "fantasy-core-piece-tee",
+            "weight": 2
+          }
+        ],
+        "allowedRotations": [
+          0,
+          90,
+          180,
+          270
+        ],
+        "roomClearanceCells": 1,
+        "placementPreference": "balanced"
+      },
+      "routing": {
+        "allowCorridorMerging": true,
+        "preferShortRoutes": true
+      },
+      "factions": {
+        "enabled": true,
+        "factionCount": {
+          "min": 2,
+          "max": 2
+        },
+        "defaultFactionWeight": 1,
+        "factionWeights": [],
+        "allowUnclaimedRooms": true,
+        "allowContestedRooms": false,
+        "territoryPreference": "compact"
+      },
+      "encounters": {
+        "enabled": true,
+        "roomEncounterChance": 0.75,
+        "encountersPerSelectedRoom": {
+          "min": 1,
+          "max": 1
+        },
+        "defaultEncounterWeight": 1,
+        "encounterWeights": [],
+        "allowRepeatedTemplates": false
+      },
+      "contents": {
+        "placeRequiredRoomContents": true,
+        "generateOptionalContents": true,
+        "optionalContentsByKind": {
+          "monster": {
+            "enabled": false,
+            "chancePerRoom": 0.25,
+            "groupsPerSelectedRoom": {
+              "min": 1,
+              "max": 1
+            },
+            "quantityPerGroup": {
+              "min": 1,
+              "max": 1
+            },
+            "defaultWeight": 1,
+            "allowRepeatedDefinitions": false
+          },
+          "treasure": {
+            "enabled": false,
+            "chancePerRoom": 0.25,
+            "groupsPerSelectedRoom": {
+              "min": 1,
+              "max": 1
+            },
+            "quantityPerGroup": {
+              "min": 1,
+              "max": 1
+            },
+            "defaultWeight": 1,
+            "allowRepeatedDefinitions": false
+          },
+          "trap": {
+            "enabled": false,
+            "chancePerRoom": 0.25,
+            "groupsPerSelectedRoom": {
+              "min": 1,
+              "max": 1
+            },
+            "quantityPerGroup": {
+              "min": 1,
+              "max": 1
+            },
+            "defaultWeight": 1,
+            "allowRepeatedDefinitions": false
+          },
+          "object": {
+            "enabled": true,
+            "chancePerRoom": 0.16,
+            "groupsPerSelectedRoom": {
+              "min": 1,
+              "max": 1
+            },
+            "quantityPerGroup": {
+              "min": 1,
+              "max": 1
+            },
+            "defaultWeight": 1,
+            "allowRepeatedDefinitions": false
+          },
+          "npc": {
+            "enabled": false,
+            "chancePerRoom": 0.25,
+            "groupsPerSelectedRoom": {
+              "min": 1,
+              "max": 1
+            },
+            "quantityPerGroup": {
+              "min": 1,
+              "max": 1
+            },
+            "defaultWeight": 1,
+            "allowRepeatedDefinitions": false
+          },
+          "event": {
+            "enabled": true,
+            "chancePerRoom": 0.12,
+            "groupsPerSelectedRoom": {
+              "min": 1,
+              "max": 1
+            },
+            "quantityPerGroup": {
+              "min": 1,
+              "max": 1
+            },
+            "defaultWeight": 1,
+            "allowRepeatedDefinitions": false
+          }
+        },
+        "contentWeights": []
+      },
+      "limits": {
+        "maxGenerationAttempts": 10,
+        "maxCompositionAttempts": 100,
+        "maxGraphAttempts": 200,
+        "maxPlacementAttempts": 10000,
+        "maxBacktrackSteps": 5000,
+        "maxRoutingAttempts": 5000,
+        "maxFactionAttempts": 500,
+        "maxEncounterAttempts": 1000,
+        "maxTotalEntities": 500,
+        "maxTotalWorkUnits": 1500000
+      },
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "schemaVersion": "1.0.0",
+  "type": "dungeon-theme-library",
+  "themes": [
+    {
+      "id": "fantasy-ancient-ruins-theme-main",
+      "name": "Ancient Ruins",
+      "genre": "fantasy",
+      "category": "地下施設",
+      "summary": "遺跡の刻文・手掛かり・封印",
+      "description": "遺跡の刻文・手掛かり・封印",
+      "gmNotes": "シナリオの公開情報と、探索後に発見する情報を分ける。",
+      "tags": [
+        "fantasy",
+        "ancient-ruins",
+        "地下施設"
+      ],
+      "encounterSelection": {
+        "mode": "filtered",
+        "tags": {
+          "allOf": [],
+          "anyOf": [
+            "ancient-ruins"
+          ],
+          "noneOf": []
+        },
+        "includeEncounterIds": [],
+        "excludeEncounterIds": []
+      },
+      "pieceSelection": {
+        "mode": "explicit",
+        "includePieceIds": [
+          "fantasy-core-piece-alcove",
+          "fantasy-core-piece-guard-post",
+          "fantasy-core-piece-tee",
+          "fantasy-core-piece-sentry-cell",
+          "fantasy-core-piece-hall",
+          "fantasy-core-piece-vault",
+          "fantasy-core-piece-long-store",
+          "fantasy-core-piece-cross",
+          "fantasy-core-piece-annex",
+          "fantasy-core-piece-cistern",
+          "fantasy-core-piece-gallery",
+          "fantasy-core-piece-crypt",
+          "fantasy-core-piece-ruin-bend",
+          "fantasy-core-piece-chapel",
+          "fantasy-core-piece-long-bend"
+        ],
+        "excludePieceIds": [],
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        }
+      },
+      "contentSelection": {
+        "monster": {
+          "mode": "filtered",
+          "includeContentIds": [],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [
+              "core",
+              "ancient-ruins"
+            ],
+            "noneOf": []
+          }
+        },
+        "treasure": {
+          "mode": "filtered",
+          "includeContentIds": [],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [
+              "core",
+              "ancient-ruins"
+            ],
+            "noneOf": []
+          }
+        },
+        "trap": {
+          "mode": "filtered",
+          "includeContentIds": [],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [
+              "core",
+              "ancient-ruins"
+            ],
+            "noneOf": []
+          }
+        },
+        "object": {
+          "mode": "filtered",
+          "includeContentIds": [],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [
+              "core",
+              "ancient-ruins"
+            ],
+            "noneOf": []
+          }
+        },
+        "npc": {
+          "mode": "filtered",
+          "includeContentIds": [],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [
+              "core",
+              "ancient-ruins"
+            ],
+            "noneOf": []
+          }
+        },
+        "event": {
+          "mode": "filtered",
+          "includeContentIds": [],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [
+              "core",
+              "ancient-ruins"
+            ],
+            "noneOf": []
+          }
+        }
+      },
+      "factionSelection": {
+        "mode": "filtered",
+        "tags": {
+          "allOf": [],
+          "anyOf": [
+            "ancient-ruins"
+          ],
+          "noneOf": []
+        },
+        "includeFactionIds": [],
+        "excludeFactionIds": []
+      },
+      "roomThemeSelection": {
+        "mode": "filtered",
+        "includeRoomThemeIds": [],
+        "excludeRoomThemeIds": [],
+        "tags": {
+          "allOf": [],
+          "anyOf": [
+            "core",
+            "ancient-ruins"
+          ],
+          "noneOf": []
+        }
+      },
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    }
+  ]
+}

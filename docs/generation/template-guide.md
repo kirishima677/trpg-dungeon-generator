@@ -16,6 +16,8 @@
 | Ruined Temple | `ruins-0` | 5部屋、目的3・手掛かり2・遭遇3 | 77,995 |
 | Faction Fortress | `castle-5` | 8部屋、3勢力、支配7部屋・係争1部屋、遭遇7・Entity 22群 | 167,707 |
 
+旧応用サンプルをもとに自分の設定で生成する場合は、Ancient RuinsまたはFaction Fortressの[標準Libraryと新しいProfile](../content-packs/README.md)を使えます。配布済みの旧Recipeは引き続きそのまま実行できます。
+
 ## Recipeで再現する
 
 Recipeにはシード、Profile、実効設定、使用する素材のSnapshot、版、Fingerprintが入っています。画面で明示的に読み込んだ後、「生成開始」を押します。ダウンロードしたファイルは「手元のRecipeを選ぶ」から同じ手順で利用できます。読み込んだRecipeの素材は、その生成に使います。現在のライブラリへ素材を登録する操作は別です。

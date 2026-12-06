@@ -1,0 +1,157 @@
+{
+  "schemaVersion": "1.0.0",
+  "type": "content-library",
+  "contents": [
+    {
+      "id": "fantasy-faction-fortress-content-tower-patrol",
+      "kind": "monster",
+      "name": "塔の巡回兵",
+      "summary": "足音をそろえて歩く武装した巡回者。",
+      "description": "足音をそろえて歩く武装した巡回者。",
+      "gmNotes": "交代までの時間を気にしており、伝令の用件なら話を聞く。",
+      "tags": [
+        "fantasy",
+        "faction-fortress",
+        "guard"
+      ],
+      "attributes": {},
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-faction-fortress-content-yard-scout",
+      "kind": "monster",
+      "name": "裏庭の斥候",
+      "summary": "薄い外套を着た見張りが出口を渡り歩く。",
+      "description": "薄い外套を着た見張りが出口を渡り歩く。",
+      "gmNotes": "一人で追わず経路を報告する。明かされた抜け道に興味を示す。",
+      "tags": [
+        "fantasy",
+        "faction-fortress",
+        "guard"
+      ],
+      "attributes": {},
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-faction-fortress-content-silver-tray",
+      "kind": "treasure",
+      "name": "装飾された銀盆",
+      "summary": "片方の取っ手に修理跡がある銀の盆。",
+      "description": "片方の取っ手に修理跡がある銀の盆。",
+      "gmNotes": "どの勢力が備品を持ち出したか、修理記録に手掛かりがある。",
+      "tags": [
+        "fantasy",
+        "faction-fortress",
+        "trade",
+        "supply"
+      ],
+      "attributes": {},
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-faction-fortress-content-warning-bell",
+      "kind": "trap",
+      "name": "物音を伝える鐘",
+      "summary": "梁から吊った小さな鐘が細紐につながっている。",
+      "description": "梁から吊った小さな鐘が細紐につながっている。",
+      "gmNotes": "鐘は周辺に知らせる用途。警備反応は残存人員に合わせる。",
+      "tags": [
+        "fantasy",
+        "faction-fortress",
+        "hazard",
+        "guard"
+      ],
+      "attributes": {},
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-faction-fortress-content-shift-board",
+      "kind": "object",
+      "name": "当直表",
+      "summary": "交代時刻を木札で組み替える板。",
+      "description": "交代時刻を木札で組み替える板。",
+      "gmNotes": "書き換えられた札は勤務の空白を示す。",
+      "tags": [
+        "fantasy",
+        "faction-fortress",
+        "guard",
+        "record"
+      ],
+      "attributes": {},
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-faction-fortress-content-signal-flags",
+      "kind": "object",
+      "name": "合図旗",
+      "summary": "縁を色の違う糸で縫い合わせた旗。",
+      "description": "縁を色の違う糸で縫い合わせた旗。",
+      "gmNotes": "自分の所属を明かしたくない交渉相手には目印になる。",
+      "tags": [
+        "fantasy",
+        "faction-fortress",
+        "guard",
+        "trade"
+      ],
+      "attributes": {},
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-faction-fortress-content-fortress-visitor",
+      "kind": "npc",
+      "name": "停戦の使者",
+      "summary": "小さく折り畳んだ合図旗を持つ訪問者。",
+      "description": "小さく折り畳んだ合図旗を持つ訪問者。",
+      "gmNotes": "双方が引き下がれる短い交替時間を提案する。",
+      "tags": [
+        "fantasy",
+        "faction-fortress",
+        "guard",
+        "trade"
+      ],
+      "attributes": {},
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-faction-fortress-content-detained-runner",
+      "kind": "npc",
+      "name": "拘束された伝令",
+      "summary": "格子の奥で門の開閉音を数えている。",
+      "description": "格子の奥で門の開閉音を数えている。",
+      "gmNotes": "助けを求めるが、届ける文書の内容は伏せる。",
+      "tags": [
+        "fantasy",
+        "faction-fortress",
+        "record",
+        "trade"
+      ],
+      "attributes": {},
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-faction-fortress-content-watch-change",
+      "kind": "event",
+      "name": "門衛の交代",
+      "summary": "門の外と内から同じ短い合図が聞こえる。",
+      "description": "門の外と内から同じ短い合図が聞こえる。",
+      "gmNotes": "警備に空白を作るか、交渉相手が入れ替わる節目として扱う。",
+      "tags": [
+        "fantasy",
+        "faction-fortress",
+        "guard",
+        "trade"
+      ],
+      "attributes": {},
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    }
+  ]
+}

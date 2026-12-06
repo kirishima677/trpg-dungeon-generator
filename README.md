@@ -25,6 +25,7 @@ Phase 3-10までに、シード付き乱数、生成設定・Recipeによる入�
 
 初回は「Basic Dungeonを試す」から、追加の素材登録なしで検証済みの7部屋を再現できます。4種類のサンプルでRecipeと編集用Profileを個別にダウンロードできます。
 
+- [標準Library・Content Pack](docs/content-packs/README.md) · 共通素材と地下迷宮・遺跡・城塞を既存Libraryへ登録できます。
 - [クイックスタート](docs/generation/quick-start.md)・[テンプレートガイド](docs/generation/template-guide.md)・[設定項目リファレンス](docs/generation/generation-settings-reference.md)
 - [使い方・入力固定・公開範囲・保存・実装境界](docs/generation/generation-ui.md)
 - [本番ビルドの実Worker・1〜200部屋の描画計測・既知の制限](docs/generation/generation-ui-performance.md)

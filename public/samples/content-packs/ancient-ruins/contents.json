@@ -1,0 +1,175 @@
+{
+  "schemaVersion": "1.0.0",
+  "type": "content-library",
+  "contents": [
+    {
+      "id": "fantasy-ancient-ruins-content-stone-keeper",
+      "kind": "monster",
+      "name": "石刻の守護者",
+      "summary": "欠けた刻印を持つ像が封印の前で止まる。",
+      "description": "欠けた刻印を持つ像が封印の前で止まる。",
+      "gmNotes": "失われた刻印は記録室の拓本で補える。話しかける余地を残す。",
+      "tags": [
+        "fantasy",
+        "ancient-ruins",
+        "relic",
+        "guard"
+      ],
+      "attributes": {},
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-ancient-ruins-content-dust-echo",
+      "kind": "monster",
+      "name": "砂の名残",
+      "summary": "足音のあとに人型へまとまる砂埃。",
+      "description": "足音のあとに人型へまとまる砂埃。",
+      "gmNotes": "同じ道を逆順に歩くと砂は古い道順を描いて崩れる。",
+      "tags": [
+        "fantasy",
+        "ancient-ruins",
+        "relic"
+      ],
+      "attributes": {},
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-ancient-ruins-content-etched-vessel",
+      "kind": "treasure",
+      "name": "刻印のある祭具",
+      "summary": "薄い石に三つの円を刻んだ儀式用の器。",
+      "description": "薄い石に三つの円を刻んだ儀式用の器。",
+      "gmNotes": "器は秘宝の証明ではなく、古い文を読む順番の手掛かりになる。",
+      "tags": [
+        "fantasy",
+        "ancient-ruins",
+        "trade",
+        "relic"
+      ],
+      "attributes": {},
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-ancient-ruins-content-burial-beads",
+      "kind": "treasure",
+      "name": "弔いの連玉",
+      "summary": "淡い石を数珠状につないだ飾り。",
+      "description": "淡い石を数珠状につないだ飾り。",
+      "gmNotes": "副葬品として扱われた場所の特定が、その価値より役立つ。",
+      "tags": [
+        "fantasy",
+        "ancient-ruins",
+        "trade",
+        "relic"
+      ],
+      "attributes": {},
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-ancient-ruins-content-ritual-seal",
+      "kind": "trap",
+      "name": "祭壇の警告環",
+      "summary": "円周の文字が入口から読める形で刻まれている。",
+      "description": "円周の文字が入口から読める形で刻まれている。",
+      "gmNotes": "記録室に警告の写しがある。先に調べると選択肢が増える。",
+      "tags": [
+        "fantasy",
+        "ancient-ruins",
+        "hazard",
+        "relic"
+      ],
+      "attributes": {},
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-ancient-ruins-content-burial-dust",
+      "kind": "trap",
+      "name": "納骨棚の崩れ",
+      "summary": "棚の隙間から細かな石が落ちてくる。",
+      "description": "棚の隙間から細かな石が落ちてくる。",
+      "gmNotes": "棚には二重の支えがあり、何を動かすかが重要になる。",
+      "tags": [
+        "fantasy",
+        "ancient-ruins",
+        "hazard",
+        "relic"
+      ],
+      "attributes": {},
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-ancient-ruins-content-inscription-rubbing",
+      "kind": "object",
+      "name": "石碑の拓本",
+      "summary": "紙に写し取られた複数の古い刻印。",
+      "description": "紙に写し取られた複数の古い刻印。",
+      "gmNotes": "誤読された一文字が、封印室で起きた出来事と対応する。",
+      "tags": [
+        "fantasy",
+        "ancient-ruins",
+        "relic",
+        "record"
+      ],
+      "attributes": {},
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-ancient-ruins-content-plaster-statue",
+      "kind": "object",
+      "name": "覆いを掛けた像",
+      "summary": "彫像を薄い布で包み込んである。",
+      "description": "彫像を薄い布で包み込んである。",
+      "gmNotes": "台座の向きが変わっており、布を外さずに調べられる。",
+      "tags": [
+        "fantasy",
+        "ancient-ruins",
+        "relic",
+        "record"
+      ],
+      "attributes": {},
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-ancient-ruins-content-ruin-surveyor",
+      "kind": "npc",
+      "name": "遺跡の測量係",
+      "summary": "石の縁に測り縄を当てて記録している。",
+      "description": "石の縁に測り縄を当てて記録している。",
+      "gmNotes": "区画を保存しながら調べたい。危険な部屋への同行は断る。",
+      "tags": [
+        "fantasy",
+        "ancient-ruins",
+        "relic",
+        "record"
+      ],
+      "attributes": {},
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-ancient-ruins-content-echo-discovery",
+      "kind": "event",
+      "name": "異なる響きの壁",
+      "summary": "石壁の一角だけ音の余韻が長い。",
+      "description": "石壁の一角だけ音の余韻が長い。",
+      "gmNotes": "調べると別室との位置関係が分かる。秘密接続の自動追加は行わない。",
+      "tags": [
+        "fantasy",
+        "ancient-ruins",
+        "relic",
+        "record"
+      ],
+      "attributes": {},
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    }
+  ]
+}

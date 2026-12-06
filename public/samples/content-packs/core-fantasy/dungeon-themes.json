@@ -1,0 +1,151 @@
+{
+  "schemaVersion": "1.0.0",
+  "type": "dungeon-theme-library",
+  "themes": [
+    {
+      "id": "fantasy-core-theme-main",
+      "name": "Core Fantasy Library",
+      "genre": "fantasy",
+      "category": "地下施設",
+      "summary": "汎用の探索・休息・記録",
+      "description": "汎用の探索・休息・記録",
+      "gmNotes": "シナリオの公開情報と、探索後に発見する情報を分ける。",
+      "tags": [
+        "fantasy",
+        "core",
+        "地下施設"
+      ],
+      "encounterSelection": {
+        "mode": "none",
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        },
+        "includeEncounterIds": [],
+        "excludeEncounterIds": []
+      },
+      "pieceSelection": {
+        "mode": "explicit",
+        "includePieceIds": [
+          "fantasy-core-piece-alcove",
+          "fantasy-core-piece-guard-post",
+          "fantasy-core-piece-tee",
+          "fantasy-core-piece-sentry-cell",
+          "fantasy-core-piece-hall",
+          "fantasy-core-piece-vault",
+          "fantasy-core-piece-long-store",
+          "fantasy-core-piece-cross",
+          "fantasy-core-piece-annex",
+          "fantasy-core-piece-cistern",
+          "fantasy-core-piece-gallery",
+          "fantasy-core-piece-crypt"
+        ],
+        "excludePieceIds": [],
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        }
+      },
+      "contentSelection": {
+        "monster": {
+          "mode": "filtered",
+          "includeContentIds": [],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [
+              "core"
+            ],
+            "noneOf": []
+          }
+        },
+        "treasure": {
+          "mode": "filtered",
+          "includeContentIds": [],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [
+              "core"
+            ],
+            "noneOf": []
+          }
+        },
+        "trap": {
+          "mode": "filtered",
+          "includeContentIds": [],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [
+              "core"
+            ],
+            "noneOf": []
+          }
+        },
+        "object": {
+          "mode": "filtered",
+          "includeContentIds": [],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [
+              "core"
+            ],
+            "noneOf": []
+          }
+        },
+        "npc": {
+          "mode": "filtered",
+          "includeContentIds": [],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [
+              "core"
+            ],
+            "noneOf": []
+          }
+        },
+        "event": {
+          "mode": "filtered",
+          "includeContentIds": [],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [
+              "core"
+            ],
+            "noneOf": []
+          }
+        }
+      },
+      "factionSelection": {
+        "mode": "none",
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        },
+        "includeFactionIds": [],
+        "excludeFactionIds": []
+      },
+      "roomThemeSelection": {
+        "mode": "filtered",
+        "includeRoomThemeIds": [],
+        "excludeRoomThemeIds": [],
+        "tags": {
+          "allOf": [],
+          "anyOf": [
+            "core"
+          ],
+          "noneOf": []
+        }
+      },
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    }
+  ]
+}

@@ -1,0 +1,888 @@
+{
+  "schemaVersion": "1.0.0",
+  "type": "room-theme-library",
+  "themes": [
+    {
+      "id": "fantasy-classic-room-gate",
+      "name": "石段の入口",
+      "genre": "fantasy",
+      "category": "探索区画",
+      "summary": "浅い石の階段が古い通路に続く。",
+      "description": "浅い石の階段が古い通路に続く。",
+      "gmNotes": "入った者の跡と出た者の跡を区別する。",
+      "tags": [
+        "fantasy",
+        "classic",
+        "guard",
+        "wild"
+      ],
+      "encounterSelection": {
+        "mode": "explicit",
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        },
+        "includeEncounterIds": [
+          "fantasy-classic-encounter-tracks",
+          "fantasy-classic-encounter-lost-delver"
+        ],
+        "excludeEncounterIds": []
+      },
+      "pieceSelection": {
+        "mode": "explicit",
+        "includePieceIds": [
+          "fantasy-core-piece-guard-post",
+          "fantasy-core-piece-tee",
+          "fantasy-core-piece-alcove"
+        ],
+        "excludePieceIds": [],
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        }
+      },
+      "contentSelection": {
+        "monster": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-tunnel-rat",
+            "fantasy-core-content-thread-spider",
+            "fantasy-core-content-pale-bat",
+            "fantasy-core-content-stone-crawler",
+            "fantasy-core-content-blind-newt",
+            "fantasy-core-content-cave-moth",
+            "fantasy-core-content-shell-beast",
+            "fantasy-core-content-spore-herd",
+            "fantasy-core-content-bone-sentinel",
+            "fantasy-core-content-hollow-armor",
+            "fantasy-classic-content-scrap-goblin",
+            "fantasy-classic-content-cellar-hunter",
+            "fantasy-classic-content-moss-crab"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "treasure": {
+          "mode": "none",
+          "includeContentIds": [],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "trap": {
+          "mode": "none",
+          "includeContentIds": [],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "object": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-rack",
+            "fantasy-core-content-lantern",
+            "fantasy-core-content-grating",
+            "fantasy-core-content-iron-key"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "npc": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-tired-sentry",
+            "fantasy-core-content-tunnel-guide",
+            "fantasy-core-content-injured-delver"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "event": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-short-knock",
+            "fantasy-core-content-fading-footprints",
+            "fantasy-core-content-lantern-pause"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        }
+      },
+      "purpose": "浅い石の階段が古い通路に続く。",
+      "pieceConstraints": {
+        "minCells": 4,
+        "minConnectors": 2
+      },
+      "requiredContents": [
+        {
+          "id": "fixture",
+          "contentId": "fantasy-core-content-lantern",
+          "expectedKind": "object",
+          "quantity": 1,
+          "customName": "",
+          "publicDescription": "細い穴から帯状に光を通す灯籠。",
+          "gmNotes": "",
+          "visibility": "public"
+        }
+      ],
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-classic-room-den",
+      "name": "地下生物の巣",
+      "genre": "fantasy",
+      "category": "探索区画",
+      "summary": "土と枯れ草が壁際に寄せられている。",
+      "description": "土と枯れ草が壁際に寄せられている。",
+      "gmNotes": "住みかの主を追い払わず進める道を描写する。",
+      "tags": [
+        "fantasy",
+        "classic",
+        "wild",
+        "hazard"
+      ],
+      "encounterSelection": {
+        "mode": "explicit",
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        },
+        "includeEncounterIds": [
+          "fantasy-classic-encounter-tracks",
+          "fantasy-classic-encounter-stock",
+          "fantasy-classic-encounter-dripping"
+        ],
+        "excludeEncounterIds": []
+      },
+      "pieceSelection": {
+        "mode": "explicit",
+        "includePieceIds": [
+          "fantasy-core-piece-ruin-bend",
+          "fantasy-core-piece-alcove",
+          "fantasy-core-piece-long-bend"
+        ],
+        "excludePieceIds": [],
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        }
+      },
+      "contentSelection": {
+        "monster": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-tunnel-rat",
+            "fantasy-core-content-thread-spider",
+            "fantasy-core-content-pale-bat",
+            "fantasy-core-content-stone-crawler",
+            "fantasy-core-content-blind-newt",
+            "fantasy-core-content-cave-moth",
+            "fantasy-core-content-shell-beast",
+            "fantasy-core-content-spore-herd",
+            "fantasy-classic-content-scrap-goblin",
+            "fantasy-classic-content-cellar-hunter",
+            "fantasy-classic-content-moss-crab"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "treasure": {
+          "mode": "none",
+          "includeContentIds": [],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "trap": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-loose-flagstone",
+            "fantasy-core-content-sinking-step",
+            "fantasy-core-content-cracked-arch",
+            "fantasy-core-content-dust-screen",
+            "fantasy-core-content-flood-sill",
+            "fantasy-core-content-falling-plaster",
+            "fantasy-classic-content-false-bottom"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "object": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-classic-content-food-sacks"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "npc": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-tunnel-guide",
+            "fantasy-core-content-injured-delver"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "event": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-short-knock",
+            "fantasy-core-content-creaking-beam",
+            "fantasy-core-content-fading-footprints"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        }
+      },
+      "purpose": "土と枯れ草が壁際に寄せられている。",
+      "pieceConstraints": {
+        "minCells": 4,
+        "minConnectors": 2
+      },
+      "requiredContents": [],
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-classic-room-cellar",
+      "name": "地下の食料庫",
+      "genre": "fantasy",
+      "category": "探索区画",
+      "summary": "土の冷気がこもる場所に古い食料がある。",
+      "description": "土の冷気がこもる場所に古い食料がある。",
+      "gmNotes": "袋を荒らした小動物と持ち出した人の痕跡を分ける。",
+      "tags": [
+        "fantasy",
+        "classic",
+        "supply",
+        "rest"
+      ],
+      "encounterSelection": {
+        "mode": "explicit",
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        },
+        "includeEncounterIds": [
+          "fantasy-classic-encounter-stock",
+          "fantasy-classic-encounter-labels",
+          "fantasy-classic-encounter-quiet-pause"
+        ],
+        "excludeEncounterIds": []
+      },
+      "pieceSelection": {
+        "mode": "explicit",
+        "includePieceIds": [
+          "fantasy-core-piece-vault",
+          "fantasy-core-piece-guard-post",
+          "fantasy-core-piece-long-store"
+        ],
+        "excludePieceIds": [],
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        }
+      },
+      "contentSelection": {
+        "monster": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-classic-content-scrap-goblin"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "treasure": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-coin-pouch",
+            "fantasy-core-content-rolled-silk",
+            "fantasy-core-content-seed-case",
+            "fantasy-classic-content-smugglers-cache"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "trap": {
+          "mode": "none",
+          "includeContentIds": [],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "object": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-crate",
+            "fantasy-core-content-barrel",
+            "fantasy-core-content-cot",
+            "fantasy-core-content-rack",
+            "fantasy-core-content-ledger",
+            "fantasy-core-content-lantern",
+            "fantasy-core-content-grating",
+            "fantasy-core-content-handmill",
+            "fantasy-core-content-water-jar",
+            "fantasy-core-content-bench",
+            "fantasy-core-content-plumb-line",
+            "fantasy-classic-content-food-sacks",
+            "fantasy-classic-content-mining-cart"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "npc": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-injured-delver",
+            "fantasy-core-content-quiet-trader",
+            "fantasy-classic-content-cellar-runner"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "event": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-lantern-pause",
+            "fantasy-classic-content-ration-dispute"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        }
+      },
+      "purpose": "土の冷気がこもる場所に古い食料がある。",
+      "pieceConstraints": {
+        "minCells": 4,
+        "minConnectors": 2
+      },
+      "requiredContents": [
+        {
+          "id": "fixture",
+          "contentId": "fantasy-classic-content-food-sacks",
+          "expectedKind": "object",
+          "quantity": 1,
+          "customName": "",
+          "publicDescription": "口紐の結び方がばらばらな穀物袋。",
+          "gmNotes": "",
+          "visibility": "public"
+        }
+      ],
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-classic-room-cache",
+      "name": "隠し荷の倉",
+      "genre": "fantasy",
+      "category": "探索区画",
+      "summary": "取り外された荷札が幾つも見つかる。",
+      "description": "取り外された荷札が幾つも見つかる。",
+      "gmNotes": "積荷を回収するか持ち主を探すかをプレイヤーに委ねる。",
+      "tags": [
+        "fantasy",
+        "classic",
+        "supply",
+        "trade"
+      ],
+      "encounterSelection": {
+        "mode": "explicit",
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        },
+        "includeEncounterIds": [
+          "fantasy-classic-encounter-labels",
+          "fantasy-classic-encounter-false-floor"
+        ],
+        "excludeEncounterIds": []
+      },
+      "pieceSelection": {
+        "mode": "explicit",
+        "includePieceIds": [
+          "fantasy-core-piece-vault",
+          "fantasy-core-piece-alcove",
+          "fantasy-core-piece-long-bend"
+        ],
+        "excludePieceIds": [],
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        }
+      },
+      "contentSelection": {
+        "monster": {
+          "mode": "none",
+          "includeContentIds": [],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "treasure": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-coin-pouch",
+            "fantasy-core-content-amber-beads",
+            "fantasy-core-content-copper-signet",
+            "fantasy-core-content-rolled-silk",
+            "fantasy-core-content-blue-flake",
+            "fantasy-core-content-bronze-bowl",
+            "fantasy-core-content-carved-buckle",
+            "fantasy-core-content-map-cylinder",
+            "fantasy-core-content-glass-ink",
+            "fantasy-core-content-seed-case",
+            "fantasy-classic-content-smugglers-cache",
+            "fantasy-classic-content-mosaic-chip"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "trap": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-classic-content-false-bottom"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "object": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-crate",
+            "fantasy-core-content-barrel",
+            "fantasy-core-content-rack",
+            "fantasy-core-content-ledger",
+            "fantasy-core-content-grating",
+            "fantasy-core-content-handmill",
+            "fantasy-core-content-water-jar",
+            "fantasy-core-content-plumb-line",
+            "fantasy-classic-content-food-sacks",
+            "fantasy-classic-content-mining-cart"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "npc": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-tunnel-guide",
+            "fantasy-core-content-letter-courier",
+            "fantasy-core-content-quiet-trader",
+            "fantasy-classic-content-cellar-runner"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "event": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-classic-content-ration-dispute",
+            "fantasy-core-content-creaking-beam"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        }
+      },
+      "purpose": "取り外された荷札が幾つも見つかる。",
+      "pieceConstraints": {
+        "minCells": 4,
+        "minConnectors": 2
+      },
+      "requiredContents": [],
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-classic-room-drop",
+      "name": "崩れた床",
+      "genre": "fantasy",
+      "category": "探索区画",
+      "summary": "床が大きく歪み、渡れる縁が続く。",
+      "description": "床が大きく歪み、渡れる縁が続く。",
+      "gmNotes": "迂回、助け合い、調査の複数の選択を促す。",
+      "tags": [
+        "fantasy",
+        "classic",
+        "hazard",
+        "wild"
+      ],
+      "encounterSelection": {
+        "mode": "explicit",
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        },
+        "includeEncounterIds": [
+          "fantasy-classic-encounter-tracks",
+          "fantasy-classic-encounter-dripping",
+          "fantasy-classic-encounter-false-floor",
+          "fantasy-classic-encounter-lost-delver"
+        ],
+        "excludeEncounterIds": []
+      },
+      "pieceSelection": {
+        "mode": "explicit",
+        "includePieceIds": [
+          "fantasy-core-piece-cistern",
+          "fantasy-core-piece-tee",
+          "fantasy-core-piece-ruin-bend"
+        ],
+        "excludePieceIds": [],
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        }
+      },
+      "contentSelection": {
+        "monster": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-tunnel-rat",
+            "fantasy-core-content-thread-spider",
+            "fantasy-core-content-pale-bat",
+            "fantasy-core-content-stone-crawler",
+            "fantasy-core-content-blind-newt",
+            "fantasy-core-content-cave-moth",
+            "fantasy-core-content-shell-beast",
+            "fantasy-core-content-spore-herd",
+            "fantasy-classic-content-scrap-goblin",
+            "fantasy-classic-content-cellar-hunter",
+            "fantasy-classic-content-moss-crab"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "treasure": {
+          "mode": "none",
+          "includeContentIds": [],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "trap": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-loose-flagstone",
+            "fantasy-core-content-sinking-step",
+            "fantasy-core-content-cracked-arch",
+            "fantasy-core-content-dust-screen",
+            "fantasy-core-content-flood-sill",
+            "fantasy-core-content-falling-plaster",
+            "fantasy-classic-content-false-bottom"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "object": {
+          "mode": "none",
+          "includeContentIds": [],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "npc": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-tunnel-guide",
+            "fantasy-core-content-injured-delver"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "event": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-short-knock",
+            "fantasy-core-content-creaking-beam",
+            "fantasy-core-content-fading-footprints"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        }
+      },
+      "purpose": "床が大きく歪み、渡れる縁が続く。",
+      "pieceConstraints": {
+        "minCells": 4,
+        "minConnectors": 2
+      },
+      "requiredContents": [],
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-classic-room-market",
+      "name": "荷待ちの広間",
+      "genre": "fantasy",
+      "category": "探索区画",
+      "summary": "地面に荷を置いた長方形の跡が並ぶ。",
+      "description": "地面に荷を置いた長方形の跡が並ぶ。",
+      "gmNotes": "交渉の場所にもできる。手荷物を床に置く人物を選ぶ。",
+      "tags": [
+        "fantasy",
+        "classic",
+        "trade",
+        "supply",
+        "rest"
+      ],
+      "encounterSelection": {
+        "mode": "explicit",
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        },
+        "includeEncounterIds": [
+          "fantasy-classic-encounter-labels",
+          "fantasy-classic-encounter-quiet-pause",
+          "fantasy-classic-encounter-lost-delver"
+        ],
+        "excludeEncounterIds": []
+      },
+      "pieceSelection": {
+        "mode": "explicit",
+        "includePieceIds": [
+          "fantasy-core-piece-hall",
+          "fantasy-core-piece-gallery",
+          "fantasy-core-piece-annex"
+        ],
+        "excludePieceIds": [],
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        }
+      },
+      "contentSelection": {
+        "monster": {
+          "mode": "none",
+          "includeContentIds": [],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "treasure": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-coin-pouch",
+            "fantasy-core-content-amber-beads",
+            "fantasy-core-content-copper-signet",
+            "fantasy-core-content-rolled-silk",
+            "fantasy-core-content-blue-flake",
+            "fantasy-core-content-bronze-bowl",
+            "fantasy-core-content-carved-buckle",
+            "fantasy-core-content-map-cylinder",
+            "fantasy-core-content-glass-ink",
+            "fantasy-core-content-seed-case",
+            "fantasy-classic-content-smugglers-cache",
+            "fantasy-classic-content-mosaic-chip"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "trap": {
+          "mode": "none",
+          "includeContentIds": [],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "object": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-crate",
+            "fantasy-core-content-barrel",
+            "fantasy-core-content-cot",
+            "fantasy-core-content-rack",
+            "fantasy-core-content-ledger",
+            "fantasy-core-content-lantern",
+            "fantasy-core-content-grating",
+            "fantasy-core-content-handmill",
+            "fantasy-core-content-water-jar",
+            "fantasy-core-content-bench",
+            "fantasy-core-content-plumb-line",
+            "fantasy-classic-content-food-sacks",
+            "fantasy-classic-content-mining-cart"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "npc": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-tunnel-guide",
+            "fantasy-core-content-letter-courier",
+            "fantasy-core-content-injured-delver",
+            "fantasy-core-content-quiet-trader",
+            "fantasy-classic-content-cellar-runner"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "event": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-lantern-pause",
+            "fantasy-classic-content-ration-dispute",
+            "fantasy-core-content-fading-footprints"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        }
+      },
+      "purpose": "地面に荷を置いた長方形の跡が並ぶ。",
+      "pieceConstraints": {
+        "minCells": 4,
+        "minConnectors": 2
+      },
+      "requiredContents": [],
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    }
+  ]
+}

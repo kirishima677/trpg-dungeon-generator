@@ -1,0 +1,984 @@
+{
+  "schemaVersion": "1.0.0",
+  "type": "room-theme-library",
+  "themes": [
+    {
+      "id": "fantasy-core-room-entry",
+      "name": "地下入口",
+      "genre": "fantasy",
+      "category": "探索区画",
+      "summary": "風が入る。外からの足跡を見比べられる。",
+      "description": "風が入る。外からの足跡を見比べられる。",
+      "gmNotes": "入口にいる人が何を見たかを先に決める。",
+      "tags": [
+        "fantasy",
+        "core",
+        "guard",
+        "record"
+      ],
+      "encounterSelection": {
+        "mode": "none",
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        },
+        "includeEncounterIds": [],
+        "excludeEncounterIds": []
+      },
+      "pieceSelection": {
+        "mode": "explicit",
+        "includePieceIds": [
+          "fantasy-core-piece-alcove",
+          "fantasy-core-piece-guard-post",
+          "fantasy-core-piece-tee"
+        ],
+        "excludePieceIds": [],
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        }
+      },
+      "contentSelection": {
+        "monster": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-bone-sentinel",
+            "fantasy-core-content-hollow-armor"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "treasure": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-glass-ink"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "trap": {
+          "mode": "none",
+          "includeContentIds": [],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "object": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-rack",
+            "fantasy-core-content-ledger",
+            "fantasy-core-content-stone-tablet",
+            "fantasy-core-content-lantern",
+            "fantasy-core-content-grating",
+            "fantasy-core-content-bench",
+            "fantasy-core-content-bookcase",
+            "fantasy-core-content-iron-key",
+            "fantasy-core-content-plumb-line"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "npc": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-tired-sentry",
+            "fantasy-core-content-letter-courier",
+            "fantasy-core-content-stone-scholar"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "event": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-short-knock",
+            "fantasy-core-content-fading-footprints",
+            "fantasy-core-content-lantern-pause"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        }
+      },
+      "purpose": "風が入る。外からの足跡を見比べられる。",
+      "pieceConstraints": {
+        "minCells": 4,
+        "minConnectors": 2
+      },
+      "requiredContents": [
+        {
+          "id": "fixture",
+          "contentId": "fantasy-core-content-lantern",
+          "expectedKind": "object",
+          "quantity": 1,
+          "customName": "",
+          "publicDescription": "細い穴から帯状に光を通す灯籠。",
+          "gmNotes": "",
+          "visibility": "public"
+        }
+      ],
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-core-room-rest",
+      "name": "静かな控え室",
+      "genre": "fantasy",
+      "category": "探索区画",
+      "summary": "人工の音が遠く、荷を下ろす余地がある。",
+      "description": "人工の音が遠く、荷を下ろす余地がある。",
+      "gmNotes": "一息つける安全を示し、休息の可否は周辺の状況で判断する。",
+      "tags": [
+        "fantasy",
+        "core",
+        "rest",
+        "supply"
+      ],
+      "encounterSelection": {
+        "mode": "none",
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        },
+        "includeEncounterIds": [],
+        "excludeEncounterIds": []
+      },
+      "pieceSelection": {
+        "mode": "explicit",
+        "includePieceIds": [
+          "fantasy-core-piece-sentry-cell",
+          "fantasy-core-piece-alcove",
+          "fantasy-core-piece-hall"
+        ],
+        "excludePieceIds": [],
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        }
+      },
+      "contentSelection": {
+        "monster": {
+          "mode": "none",
+          "includeContentIds": [],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "treasure": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-coin-pouch",
+            "fantasy-core-content-rolled-silk",
+            "fantasy-core-content-seed-case"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "trap": {
+          "mode": "none",
+          "includeContentIds": [],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "object": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-crate",
+            "fantasy-core-content-barrel",
+            "fantasy-core-content-cot",
+            "fantasy-core-content-rack",
+            "fantasy-core-content-ledger",
+            "fantasy-core-content-lantern",
+            "fantasy-core-content-grating",
+            "fantasy-core-content-handmill",
+            "fantasy-core-content-water-jar",
+            "fantasy-core-content-bench",
+            "fantasy-core-content-plumb-line"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "npc": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-injured-delver",
+            "fantasy-core-content-quiet-trader"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "event": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-lantern-pause"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        }
+      },
+      "purpose": "人工の音が遠く、荷を下ろす余地がある。",
+      "pieceConstraints": {
+        "minCells": 4,
+        "minConnectors": 2
+      },
+      "requiredContents": [
+        {
+          "id": "fixture",
+          "contentId": "fantasy-core-content-cot",
+          "expectedKind": "object",
+          "quantity": 1,
+          "customName": "",
+          "publicDescription": "薄い敷布を張った古い簡易寝台。",
+          "gmNotes": "",
+          "visibility": "public"
+        }
+      ],
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-core-room-store",
+      "name": "物資庫",
+      "genre": "fantasy",
+      "category": "探索区画",
+      "summary": "運搬の向きが床の擦れに残る。",
+      "description": "運搬の向きが床の擦れに残る。",
+      "gmNotes": "空き箱を調べても元の荷主の手掛かりを得られる。",
+      "tags": [
+        "fantasy",
+        "core",
+        "supply",
+        "trade"
+      ],
+      "encounterSelection": {
+        "mode": "none",
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        },
+        "includeEncounterIds": [],
+        "excludeEncounterIds": []
+      },
+      "pieceSelection": {
+        "mode": "explicit",
+        "includePieceIds": [
+          "fantasy-core-piece-vault",
+          "fantasy-core-piece-guard-post",
+          "fantasy-core-piece-long-store"
+        ],
+        "excludePieceIds": [],
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        }
+      },
+      "contentSelection": {
+        "monster": {
+          "mode": "none",
+          "includeContentIds": [],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "treasure": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-coin-pouch",
+            "fantasy-core-content-amber-beads",
+            "fantasy-core-content-copper-signet",
+            "fantasy-core-content-rolled-silk",
+            "fantasy-core-content-blue-flake",
+            "fantasy-core-content-bronze-bowl",
+            "fantasy-core-content-carved-buckle",
+            "fantasy-core-content-map-cylinder",
+            "fantasy-core-content-glass-ink",
+            "fantasy-core-content-seed-case"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "trap": {
+          "mode": "none",
+          "includeContentIds": [],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "object": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-crate",
+            "fantasy-core-content-barrel",
+            "fantasy-core-content-rack",
+            "fantasy-core-content-ledger",
+            "fantasy-core-content-grating",
+            "fantasy-core-content-handmill",
+            "fantasy-core-content-water-jar",
+            "fantasy-core-content-plumb-line"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "npc": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-tunnel-guide",
+            "fantasy-core-content-letter-courier",
+            "fantasy-core-content-quiet-trader"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "event": {
+          "mode": "none",
+          "includeContentIds": [],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        }
+      },
+      "purpose": "運搬の向きが床の擦れに残る。",
+      "pieceConstraints": {
+        "minCells": 4,
+        "minConnectors": 2
+      },
+      "requiredContents": [
+        {
+          "id": "fixture",
+          "contentId": "fantasy-core-content-crate",
+          "expectedKind": "object",
+          "quantity": 1,
+          "customName": "",
+          "publicDescription": "札を貼り替えた跡のある木箱。",
+          "gmNotes": "",
+          "visibility": "public"
+        }
+      ],
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-core-room-crossing",
+      "name": "中央の道標",
+      "genre": "fantasy",
+      "category": "探索区画",
+      "summary": "複数の方角から同じ石の標を見られる。",
+      "description": "複数の方角から同じ石の標を見られる。",
+      "gmNotes": "分岐を見せ、踏み入る前に出口の特徴を描写する。",
+      "tags": [
+        "fantasy",
+        "core",
+        "record",
+        "guard"
+      ],
+      "encounterSelection": {
+        "mode": "none",
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        },
+        "includeEncounterIds": [],
+        "excludeEncounterIds": []
+      },
+      "pieceSelection": {
+        "mode": "explicit",
+        "includePieceIds": [
+          "fantasy-core-piece-tee",
+          "fantasy-core-piece-cross",
+          "fantasy-core-piece-hall"
+        ],
+        "excludePieceIds": [],
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        }
+      },
+      "contentSelection": {
+        "monster": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-bone-sentinel",
+            "fantasy-core-content-hollow-armor"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "treasure": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-glass-ink"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "trap": {
+          "mode": "none",
+          "includeContentIds": [],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "object": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-rack",
+            "fantasy-core-content-ledger",
+            "fantasy-core-content-stone-tablet",
+            "fantasy-core-content-lantern",
+            "fantasy-core-content-grating",
+            "fantasy-core-content-bench",
+            "fantasy-core-content-bookcase",
+            "fantasy-core-content-iron-key",
+            "fantasy-core-content-plumb-line"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "npc": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-tired-sentry",
+            "fantasy-core-content-letter-courier",
+            "fantasy-core-content-stone-scholar"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "event": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-short-knock",
+            "fantasy-core-content-fading-footprints",
+            "fantasy-core-content-lantern-pause"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        }
+      },
+      "purpose": "複数の方角から同じ石の標を見られる。",
+      "pieceConstraints": {
+        "minCells": 4,
+        "minConnectors": 2
+      },
+      "requiredContents": [],
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-core-room-workshop",
+      "name": "手入れ場",
+      "genre": "fantasy",
+      "category": "探索区画",
+      "summary": "道具を手に取れる高さで作業台が据わる。",
+      "description": "道具を手に取れる高さで作業台が据わる。",
+      "gmNotes": "食料容器の修理跡と職人の癖を結びつけられる。",
+      "tags": [
+        "fantasy",
+        "core",
+        "rest",
+        "record"
+      ],
+      "encounterSelection": {
+        "mode": "none",
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        },
+        "includeEncounterIds": [],
+        "excludeEncounterIds": []
+      },
+      "pieceSelection": {
+        "mode": "explicit",
+        "includePieceIds": [
+          "fantasy-core-piece-annex",
+          "fantasy-core-piece-hall",
+          "fantasy-core-piece-alcove"
+        ],
+        "excludePieceIds": [],
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        }
+      },
+      "contentSelection": {
+        "monster": {
+          "mode": "none",
+          "includeContentIds": [],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "treasure": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-glass-ink"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "trap": {
+          "mode": "none",
+          "includeContentIds": [],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "object": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-barrel",
+            "fantasy-core-content-cot",
+            "fantasy-core-content-ledger",
+            "fantasy-core-content-stone-tablet",
+            "fantasy-core-content-lantern",
+            "fantasy-core-content-handmill",
+            "fantasy-core-content-water-jar",
+            "fantasy-core-content-bench",
+            "fantasy-core-content-bookcase",
+            "fantasy-core-content-plumb-line"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "npc": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-letter-courier",
+            "fantasy-core-content-injured-delver",
+            "fantasy-core-content-quiet-trader",
+            "fantasy-core-content-stone-scholar"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "event": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-fading-footprints",
+            "fantasy-core-content-lantern-pause"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        }
+      },
+      "purpose": "道具を手に取れる高さで作業台が据わる。",
+      "pieceConstraints": {
+        "minCells": 4,
+        "minConnectors": 2
+      },
+      "requiredContents": [
+        {
+          "id": "fixture",
+          "contentId": "fantasy-core-content-bench",
+          "expectedKind": "object",
+          "quantity": 1,
+          "customName": "",
+          "publicDescription": "表面に刃物で刻んだ細かい目盛りがある。",
+          "gmNotes": "",
+          "visibility": "public"
+        }
+      ],
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-core-room-junction",
+      "name": "貯水区画",
+      "genre": "fantasy",
+      "category": "探索区画",
+      "summary": "水のたまる場所に線を引いている。",
+      "description": "水のたまる場所に線を引いている。",
+      "gmNotes": "水位や湿気が他の部屋の状態を知らせる。",
+      "tags": [
+        "fantasy",
+        "core",
+        "rest",
+        "hazard"
+      ],
+      "encounterSelection": {
+        "mode": "none",
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        },
+        "includeEncounterIds": [],
+        "excludeEncounterIds": []
+      },
+      "pieceSelection": {
+        "mode": "explicit",
+        "includePieceIds": [
+          "fantasy-core-piece-cistern",
+          "fantasy-core-piece-annex"
+        ],
+        "excludePieceIds": [],
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        }
+      },
+      "contentSelection": {
+        "monster": {
+          "mode": "none",
+          "includeContentIds": [],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "treasure": {
+          "mode": "none",
+          "includeContentIds": [],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "trap": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-loose-flagstone",
+            "fantasy-core-content-sinking-step",
+            "fantasy-core-content-cracked-arch",
+            "fantasy-core-content-dust-screen",
+            "fantasy-core-content-flood-sill",
+            "fantasy-core-content-falling-plaster"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "object": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-barrel",
+            "fantasy-core-content-cot",
+            "fantasy-core-content-lantern",
+            "fantasy-core-content-handmill",
+            "fantasy-core-content-water-jar",
+            "fantasy-core-content-bench"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "npc": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-injured-delver",
+            "fantasy-core-content-quiet-trader"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "event": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-creaking-beam",
+            "fantasy-core-content-lantern-pause"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        }
+      },
+      "purpose": "水のたまる場所に線を引いている。",
+      "pieceConstraints": {
+        "minCells": 4,
+        "minConnectors": 2
+      },
+      "requiredContents": [],
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-core-room-reading",
+      "name": "小さな書庫",
+      "genre": "fantasy",
+      "category": "探索区画",
+      "summary": "端の棚だけ目立つほど空いている。",
+      "description": "端の棚だけ目立つほど空いている。",
+      "gmNotes": "資料の内容より、持ち去られたものから探し物を特定できる。",
+      "tags": [
+        "fantasy",
+        "core",
+        "record",
+        "relic"
+      ],
+      "encounterSelection": {
+        "mode": "none",
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        },
+        "includeEncounterIds": [],
+        "excludeEncounterIds": []
+      },
+      "pieceSelection": {
+        "mode": "explicit",
+        "includePieceIds": [
+          "fantasy-core-piece-alcove",
+          "fantasy-core-piece-gallery",
+          "fantasy-core-piece-crypt"
+        ],
+        "excludePieceIds": [],
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        }
+      },
+      "contentSelection": {
+        "monster": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-bone-sentinel",
+            "fantasy-core-content-clay-servitor",
+            "fantasy-core-content-hollow-armor",
+            "fantasy-core-content-chalk-walker",
+            "fantasy-core-content-lamplight-wisp"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "treasure": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-amber-beads",
+            "fantasy-core-content-copper-signet",
+            "fantasy-core-content-blue-flake",
+            "fantasy-core-content-bronze-bowl",
+            "fantasy-core-content-map-cylinder",
+            "fantasy-core-content-glass-ink"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "trap": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-dust-screen"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "object": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-ledger",
+            "fantasy-core-content-stone-tablet",
+            "fantasy-core-content-altar",
+            "fantasy-core-content-bench",
+            "fantasy-core-content-bookcase",
+            "fantasy-core-content-iron-key",
+            "fantasy-core-content-sarcophagus",
+            "fantasy-core-content-plumb-line"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "npc": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-letter-courier",
+            "fantasy-core-content-stone-scholar"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "event": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-fading-footprints"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        }
+      },
+      "purpose": "端の棚だけ目立つほど空いている。",
+      "pieceConstraints": {
+        "minCells": 4,
+        "minConnectors": 2
+      },
+      "requiredContents": [
+        {
+          "id": "fixture",
+          "contentId": "fantasy-core-content-bookcase",
+          "expectedKind": "object",
+          "quantity": 1,
+          "customName": "",
+          "publicDescription": "棚板に資料の厚みに合わせた溝がある。",
+          "gmNotes": "",
+          "visibility": "public"
+        }
+      ],
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    }
+  ]
+}

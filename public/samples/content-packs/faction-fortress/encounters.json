@@ -1,0 +1,673 @@
+{
+  "schemaVersion": "1.0.0",
+  "type": "encounter-template-library",
+  "templates": [
+    {
+      "id": "fantasy-faction-fortress-encounter-patrol",
+      "name": "巡回者と訪問者",
+      "genre": "fantasy",
+      "category": "巡回",
+      "summary": "巡回兵が出口を見渡し、別の合図旗を持つ人が近づく。",
+      "description": "巡回兵が出口を見渡し、別の合図旗を持つ人が近づく。",
+      "gmNotes": "互いの関係はInstanceから確認し、決まっていなければ交渉の余地を残す。",
+      "tags": [
+        "fantasy",
+        "faction-fortress",
+        "巡回"
+      ],
+      "applicability": {
+        "dungeonThemeSelection": {
+          "mode": "explicit",
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          },
+          "includeDungeonThemeIds": [
+            "fantasy-faction-fortress-theme-main"
+          ],
+          "excludeDungeonThemeIds": []
+        },
+        "roomThemeSelection": {
+          "mode": "explicit",
+          "includeRoomThemeIds": [
+            "fantasy-faction-fortress-room-gatehouse",
+            "fantasy-faction-fortress-room-barracks",
+            "fantasy-faction-fortress-room-court"
+          ],
+          "excludeRoomThemeIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "allowedControlStatuses": [
+          "controlled",
+          "contested"
+        ],
+        "minRoomCells": 4,
+        "minConnectedRooms": 1
+      },
+      "factionRoles": [
+        {
+          "id": "controller",
+          "name": "巡回を担当する勢力",
+          "required": true,
+          "bindingType": "room-controller",
+          "factionSelection": {
+            "mode": "filtered",
+            "tags": {
+              "allOf": [],
+              "anyOf": [
+                "faction-fortress"
+              ],
+              "noneOf": []
+            },
+            "includeFactionIds": [],
+            "excludeFactionIds": []
+          }
+        },
+        {
+          "id": "visitor",
+          "name": "訪問する勢力",
+          "required": true,
+          "bindingType": "any-faction",
+          "factionSelection": {
+            "mode": "filtered",
+            "tags": {
+              "allOf": [],
+              "anyOf": [
+                "faction-fortress"
+              ],
+              "noneOf": []
+            },
+            "includeFactionIds": [],
+            "excludeFactionIds": []
+          }
+        }
+      ],
+      "factionRelations": [],
+      "primaryFactionRoleId": "controller",
+      "entries": [
+        {
+          "id": "main",
+          "label": "塔の巡回兵",
+          "kind": "monster",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-faction-fortress-content-tower-patrol"
+          },
+          "required": true,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "factionRoleId": "controller",
+          "customName": "",
+          "publicDescription": "",
+          "gmNotes": "互いの関係はInstanceから確認し、決まっていなければ交渉の余地を残す。 交代までの時間を気にしており、伝令の用件なら話を聞く。",
+          "visibility": "gm-only"
+        },
+        {
+          "id": "extra",
+          "label": "停戦の使者",
+          "kind": "npc",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-faction-fortress-content-fortress-visitor"
+          },
+          "required": true,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "factionRoleId": "visitor",
+          "customName": "",
+          "publicDescription": "",
+          "gmNotes": "互いの関係はInstanceから確認し、決まっていなければ交渉の余地を残す。 双方が引き下がれる短い交替時間を提案する。",
+          "visibility": "gm-only"
+        }
+      ],
+      "situation": "互いの関係はInstanceから確認し、決まっていなければ交渉の余地を残す。",
+      "objectives": "",
+      "publicDescription": "巡回兵が出口を見渡し、別の合図旗を持つ人が近づく。",
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-faction-fortress-encounter-watch",
+      "name": "当直の交替",
+      "genre": "fantasy",
+      "category": "状況変化",
+      "summary": "呼びかけに応えて、別の番が近づいてくる。",
+      "description": "呼びかけに応えて、別の番が近づいてくる。",
+      "gmNotes": "当直表の空白を探ると交代の意味が分かる。",
+      "tags": [
+        "fantasy",
+        "faction-fortress",
+        "状況変化"
+      ],
+      "applicability": {
+        "dungeonThemeSelection": {
+          "mode": "explicit",
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          },
+          "includeDungeonThemeIds": [
+            "fantasy-faction-fortress-theme-main"
+          ],
+          "excludeDungeonThemeIds": []
+        },
+        "roomThemeSelection": {
+          "mode": "explicit",
+          "includeRoomThemeIds": [
+            "fantasy-faction-fortress-room-gatehouse",
+            "fantasy-faction-fortress-room-barracks"
+          ],
+          "excludeRoomThemeIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "allowedControlStatuses": [],
+        "minRoomCells": 4,
+        "minConnectedRooms": 1
+      },
+      "factionRoles": [],
+      "factionRelations": [],
+      "entries": [
+        {
+          "id": "main",
+          "label": "門衛の交代",
+          "kind": "event",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-faction-fortress-content-watch-change"
+          },
+          "required": true,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "門の外と内から同じ短い合図が聞こえる。",
+          "gmNotes": "当直表の空白を探ると交代の意味が分かる。 警備に空白を作るか、交渉相手が入れ替わる節目として扱う。",
+          "visibility": "public"
+        },
+        {
+          "id": "extra",
+          "label": "当直表",
+          "kind": "object",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-faction-fortress-content-shift-board"
+          },
+          "required": false,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "",
+          "gmNotes": "当直表の空白を探ると交代の意味が分かる。 書き換えられた札は勤務の空白を示す。",
+          "visibility": "gm-only"
+        }
+      ],
+      "situation": "当直表の空白を探ると交代の意味が分かる。",
+      "objectives": "",
+      "publicDescription": "呼びかけに応えて、別の番が近づいてくる。",
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-faction-fortress-encounter-parley",
+      "name": "退路を確かめる使者",
+      "genre": "fantasy",
+      "category": "交渉",
+      "summary": "使者が双方から見える位置に合図旗を置く。",
+      "description": "使者が双方から見える位置に合図旗を置く。",
+      "gmNotes": "退路と面会の条件を決めてから会話を始める。",
+      "tags": [
+        "fantasy",
+        "faction-fortress",
+        "交渉"
+      ],
+      "applicability": {
+        "dungeonThemeSelection": {
+          "mode": "explicit",
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          },
+          "includeDungeonThemeIds": [
+            "fantasy-faction-fortress-theme-main"
+          ],
+          "excludeDungeonThemeIds": []
+        },
+        "roomThemeSelection": {
+          "mode": "explicit",
+          "includeRoomThemeIds": [
+            "fantasy-faction-fortress-room-court",
+            "fantasy-faction-fortress-room-chapel"
+          ],
+          "excludeRoomThemeIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "allowedControlStatuses": [],
+        "minRoomCells": 4,
+        "minConnectedRooms": 1
+      },
+      "factionRoles": [],
+      "factionRelations": [],
+      "entries": [
+        {
+          "id": "main",
+          "label": "停戦の使者",
+          "kind": "npc",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-faction-fortress-content-fortress-visitor"
+          },
+          "required": true,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "小さく折り畳んだ合図旗を持つ訪問者。",
+          "gmNotes": "退路と面会の条件を決めてから会話を始める。 双方が引き下がれる短い交替時間を提案する。",
+          "visibility": "public"
+        },
+        {
+          "id": "extra",
+          "label": "合図旗",
+          "kind": "object",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-faction-fortress-content-signal-flags"
+          },
+          "required": false,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "",
+          "gmNotes": "退路と面会の条件を決めてから会話を始める。 自分の所属を明かしたくない交渉相手には目印になる。",
+          "visibility": "gm-only"
+        }
+      ],
+      "situation": "退路と面会の条件を決めてから会話を始める。",
+      "objectives": "",
+      "publicDescription": "使者が双方から見える位置に合図旗を置く。",
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-faction-fortress-encounter-prisoner",
+      "name": "文書を守る捕虜",
+      "genre": "fantasy",
+      "category": "救出",
+      "summary": "格子の奥から、次の交替まで静かにしてほしいと声がする。",
+      "description": "格子の奥から、次の交替まで静かにしてほしいと声がする。",
+      "gmNotes": "助けることと文書を得ることを別々に交渉できる。",
+      "tags": [
+        "fantasy",
+        "faction-fortress",
+        "救出"
+      ],
+      "applicability": {
+        "dungeonThemeSelection": {
+          "mode": "explicit",
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          },
+          "includeDungeonThemeIds": [
+            "fantasy-faction-fortress-theme-main"
+          ],
+          "excludeDungeonThemeIds": []
+        },
+        "roomThemeSelection": {
+          "mode": "explicit",
+          "includeRoomThemeIds": [
+            "fantasy-faction-fortress-room-cell"
+          ],
+          "excludeRoomThemeIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "allowedControlStatuses": [],
+        "minRoomCells": 4,
+        "minConnectedRooms": 1
+      },
+      "factionRoles": [],
+      "factionRelations": [],
+      "entries": [
+        {
+          "id": "main",
+          "label": "拘束された伝令",
+          "kind": "npc",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-faction-fortress-content-detained-runner"
+          },
+          "required": true,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "格子の奥で門の開閉音を数えている。",
+          "gmNotes": "助けることと文書を得ることを別々に交渉できる。 助けを求めるが、届ける文書の内容は伏せる。",
+          "visibility": "public"
+        },
+        {
+          "id": "extra",
+          "label": "鉄の鍵",
+          "kind": "object",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-core-content-iron-key"
+          },
+          "required": false,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "",
+          "gmNotes": "助けることと文書を得ることを別々に交渉できる。 用途は一室の閂に限る。複数の扉へ使い回せるとは限らない。",
+          "visibility": "gm-only"
+        }
+      ],
+      "situation": "助けることと文書を得ることを別々に交渉できる。",
+      "objectives": "",
+      "publicDescription": "格子の奥から、次の交替まで静かにしてほしいと声がする。",
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-faction-fortress-encounter-docket",
+      "name": "ずれた受領記録",
+      "genre": "fantasy",
+      "category": "物資管理",
+      "summary": "受領日と荷札の日付がわずかにずれている。",
+      "description": "受領日と荷札の日付がわずかにずれている。",
+      "gmNotes": "何を誰が持ち出したかを調査する機会にする。",
+      "tags": [
+        "fantasy",
+        "faction-fortress",
+        "物資管理"
+      ],
+      "applicability": {
+        "dungeonThemeSelection": {
+          "mode": "explicit",
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          },
+          "includeDungeonThemeIds": [
+            "fantasy-faction-fortress-theme-main"
+          ],
+          "excludeDungeonThemeIds": []
+        },
+        "roomThemeSelection": {
+          "mode": "explicit",
+          "includeRoomThemeIds": [
+            "fantasy-faction-fortress-room-supply",
+            "fantasy-faction-fortress-room-archive"
+          ],
+          "excludeRoomThemeIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "allowedControlStatuses": [],
+        "minRoomCells": 4,
+        "minConnectedRooms": 1
+      },
+      "factionRoles": [],
+      "factionRelations": [],
+      "entries": [
+        {
+          "id": "main",
+          "label": "保管台帳",
+          "kind": "object",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-core-content-ledger"
+          },
+          "required": true,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "箱の記号と搬入日が並ぶ冊子。",
+          "gmNotes": "何を誰が持ち出したかを調査する機会にする。 欠けたページは封蝋の付いた紙で補える。",
+          "visibility": "public"
+        },
+        {
+          "id": "extra",
+          "label": "装飾された銀盆",
+          "kind": "treasure",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-faction-fortress-content-silver-tray"
+          },
+          "required": false,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "",
+          "gmNotes": "何を誰が持ち出したかを調査する機会にする。 どの勢力が備品を持ち出したか、修理記録に手掛かりがある。",
+          "visibility": "gm-only"
+        }
+      ],
+      "situation": "何を誰が持ち出したかを調査する機会にする。",
+      "objectives": "",
+      "publicDescription": "受領日と荷札の日付がわずかにずれている。",
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-faction-fortress-encounter-alarm",
+      "name": "鈴が聞こえる通路",
+      "genre": "fantasy",
+      "category": "危険",
+      "summary": "頭上の梁に、通行に合わせて揺れる紐が見える。",
+      "description": "頭上の梁に、通行に合わせて揺れる紐が見える。",
+      "gmNotes": "鐘が鳴ったときの反応は周囲の支配者と勤務状況から決める。",
+      "tags": [
+        "fantasy",
+        "faction-fortress",
+        "危険"
+      ],
+      "applicability": {
+        "dungeonThemeSelection": {
+          "mode": "explicit",
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          },
+          "includeDungeonThemeIds": [
+            "fantasy-faction-fortress-theme-main"
+          ],
+          "excludeDungeonThemeIds": []
+        },
+        "roomThemeSelection": {
+          "mode": "explicit",
+          "includeRoomThemeIds": [
+            "fantasy-faction-fortress-room-gatehouse",
+            "fantasy-faction-fortress-room-archive",
+            "fantasy-faction-fortress-room-cell"
+          ],
+          "excludeRoomThemeIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "allowedControlStatuses": [],
+        "minRoomCells": 4,
+        "minConnectedRooms": 1
+      },
+      "factionRoles": [],
+      "factionRelations": [],
+      "entries": [
+        {
+          "id": "main",
+          "label": "物音を伝える鐘",
+          "kind": "trap",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-faction-fortress-content-warning-bell"
+          },
+          "required": true,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "",
+          "gmNotes": "鐘が鳴ったときの反応は周囲の支配者と勤務状況から決める。 鐘は周辺に知らせる用途。警備反応は残存人員に合わせる。",
+          "visibility": "gm-only"
+        },
+        {
+          "id": "extra",
+          "label": "門衛の交代",
+          "kind": "event",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-faction-fortress-content-watch-change"
+          },
+          "required": false,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "",
+          "gmNotes": "鐘が鳴ったときの反応は周囲の支配者と勤務状況から決める。 警備に空白を作るか、交渉相手が入れ替わる節目として扱う。",
+          "visibility": "gm-only"
+        }
+      ],
+      "situation": "鐘が鳴ったときの反応は周囲の支配者と勤務状況から決める。",
+      "objectives": "",
+      "publicDescription": "頭上の梁に、通行に合わせて揺れる紐が見える。",
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-faction-fortress-encounter-respite",
+      "name": "礼拝室の休戦",
+      "genre": "fantasy",
+      "category": "休息",
+      "summary": "水甕の前の守衛が、自分も少しだけ休もうとしている。",
+      "description": "水甕の前の守衛が、自分も少しだけ休もうとしている。",
+      "gmNotes": "争いを続けた場合と短い休止を取った場合の違いを示す。",
+      "tags": [
+        "fantasy",
+        "faction-fortress",
+        "休息"
+      ],
+      "applicability": {
+        "dungeonThemeSelection": {
+          "mode": "explicit",
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          },
+          "includeDungeonThemeIds": [
+            "fantasy-faction-fortress-theme-main"
+          ],
+          "excludeDungeonThemeIds": []
+        },
+        "roomThemeSelection": {
+          "mode": "explicit",
+          "includeRoomThemeIds": [
+            "fantasy-faction-fortress-room-chapel",
+            "fantasy-faction-fortress-room-barracks"
+          ],
+          "excludeRoomThemeIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "allowedControlStatuses": [],
+        "minRoomCells": 4,
+        "minConnectedRooms": 1
+      },
+      "factionRoles": [],
+      "factionRelations": [],
+      "entries": [
+        {
+          "id": "main",
+          "label": "疲れた守衛",
+          "kind": "npc",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-core-content-tired-sentry"
+          },
+          "required": true,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "古い腰掛けに座り、交代を待つ守衛。",
+          "gmNotes": "争いを続けた場合と短い休止を取った場合の違いを示す。 話が通じる。疲れと責任感が判断を揺らしている。",
+          "visibility": "public"
+        },
+        {
+          "id": "extra",
+          "label": "水甕",
+          "kind": "object",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-core-content-water-jar"
+          },
+          "required": false,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "",
+          "gmNotes": "争いを続けた場合と短い休止を取った場合の違いを示す。 水をくみに来る住民の安全な経路を示せる。",
+          "visibility": "gm-only"
+        }
+      ],
+      "situation": "争いを続けた場合と短い休止を取った場合の違いを示す。",
+      "objectives": "",
+      "publicDescription": "水甕の前の守衛が、自分も少しだけ休もうとしている。",
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    }
+  ]
+}

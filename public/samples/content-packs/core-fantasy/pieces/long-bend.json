@@ -1,0 +1,102 @@
+{
+  "formatId": "trpg-dungeon-piece",
+  "schemaVersion": "1.0.0",
+  "piece": {
+    "id": "fantasy-core-piece-long-bend",
+    "name": "縦長の屈曲室",
+    "shape": "custom",
+    "cells": [
+      {
+        "x": 0,
+        "y": 0
+      },
+      {
+        "x": 1,
+        "y": 0
+      },
+      {
+        "x": 2,
+        "y": 0
+      },
+      {
+        "x": 3,
+        "y": 0
+      },
+      {
+        "x": 4,
+        "y": 0
+      },
+      {
+        "x": 0,
+        "y": 1
+      },
+      {
+        "x": 1,
+        "y": 1
+      },
+      {
+        "x": 0,
+        "y": 2
+      },
+      {
+        "x": 1,
+        "y": 2
+      },
+      {
+        "x": 0,
+        "y": 3
+      },
+      {
+        "x": 1,
+        "y": 3
+      }
+    ],
+    "connectors": [
+      {
+        "id": "port-1",
+        "direction": "north",
+        "kind": "door",
+        "width": 1,
+        "position": {
+          "x": 2,
+          "y": 0
+        }
+      },
+      {
+        "id": "port-2",
+        "direction": "east",
+        "kind": "door",
+        "width": 1,
+        "position": {
+          "x": 1,
+          "y": 2
+        }
+      },
+      {
+        "id": "port-3",
+        "direction": "south",
+        "kind": "door",
+        "width": 1,
+        "position": {
+          "x": 4,
+          "y": 0
+        }
+      },
+      {
+        "id": "port-4",
+        "direction": "west",
+        "kind": "door",
+        "width": 1,
+        "position": {
+          "x": 0,
+          "y": 2
+        }
+      }
+    ],
+    "tags": [
+      "core",
+      "fantasy",
+      "long-bend"
+    ]
+  }
+}

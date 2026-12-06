@@ -2,7 +2,8 @@ import type { WorkspaceStatus } from "../../../generation/workspace/store";
 import { GenerationInputError } from "../../../model/generation/errors";
 import { GENERATION_LIMITS } from "../../../model/generation/profile";
 
-const sampleRoot = `${import.meta.env?.BASE_URL ?? "/"}samples/generation/`;
+const samplesRoot = `${import.meta.env?.BASE_URL ?? "/"}samples/`;
+const sampleRoot = `${samplesRoot}generation/`;
 const samples = [
   {
     id: "basic",
@@ -168,6 +169,11 @@ export function GenerationStart({
           対応する素材をLibraryで用意し、生成設定でDungeon Themeを選んでください。
         </p>
       </details>
+      <p>
+        <a href={`${samplesRoot}content-packs/index.html`} target="_blank" rel="noreferrer">
+          標準Library・Content Packをダウンロード
+        </a>
+      </p>
     </section>
   );
 }
