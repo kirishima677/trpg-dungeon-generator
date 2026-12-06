@@ -9,6 +9,16 @@ import { encounterDisplayName } from "../../../model/encounter/state";
 import { renderMarkdownToHtml } from "../../../editor/markdown/markdownRender";
 import { STAGE_LABELS } from "../../../generation/workspace/labels";
 import type { ScenarioReference } from "../../../model/generation/scenario";
+import type { GenerationStatus } from "../../../model/generation/integrated";
+const REPORT_OUTCOMES = {
+  "invalid-input": ["入力の検証に失敗", "Recipeの内容やバージョンを確認し、もう一度読み込んでください。"],
+  "proven-impossible": ["制約を同時に満たせません", "必須数、適格な素材、接続口の制約を確認してください。"],
+  "search-exhausted": ["試行した範囲で候補が見つかりませんでした", "再試行の上限や部屋数、追加接続数を確認してください。別のシードを試すこともできます。"],
+  "budget-exceeded": ["Work予算を使い切りました", "詳細設定のWork予算や部屋数、追加接続数を確認してください。"],
+  cancelled: ["利用者が中断", "設定を確認するか、Recipeを読み込み直すと再試行できます。"],
+  "validation-failed": ["生成結果の検証に失敗", "最終診断を確認してください。再現する場合はRecipeと生成レポートを控えてください。"],
+} satisfies Record<Exclude<GenerationStatus, "success">, readonly [string, string]>;
+
 export function ScenarioMarkdown({ markdown }: { markdown: string }) {
   const html = useMemo(() => renderMarkdownToHtml(markdown, true), [markdown]);
   return (
@@ -25,12 +35,12 @@ export function GenerationReportPanel({
   report: GenerationReport;
   onSettings?: () => void;
 }) {
-  const failed = report.status !== "success";
+  const outcome = report.status === "success" ? null : REPORT_OUTCOMES[report.status];
   return (
-    <section aria-label="生成レポート">
+    <section aria-label="生成レポート" id={outcome ? "generation-failure" : undefined} tabIndex={outcome ? -1 : undefined}>
       <h2>生成レポート（GM専用）</h2>
       <p>
-        {failed ? `最終結果: ${report.status}` : "成功：Documentまで検証済み"}
+        {outcome ? <><strong>{outcome[0]}</strong> <code>{report.status}</code></> : "成功：Documentまで検証済み"}
       </p>
       <p>
         処理量 {report.budget.used.toLocaleString()} /{" "}
@@ -38,19 +48,13 @@ export function GenerationReportPanel({
         {report.retries.length}回 · 再利用 {report.checkpointReuseCount}回
       </p>
       <p>過去の失敗試行は履歴です。予算消費率は完成率ではありません。</p>
-      {failed && (
+      {outcome && (
         <p>
-          探索上限による失敗は解の不存在を意味しません。
-          {report.status === "budget-exceeded"
-            ? "探索上限や部屋数・追加接続数を確認してください。"
-            : report.status === "proven-impossible"
-              ? "必須数、適格な素材、接続口の制約を確認してください。"
-              : "診断の対象と素材の制約を確認してください。"}
-          <button onClick={onSettings}>設定を確認</button>{" "}
-          制約は自動で緩和しません。
+          {outcome[1]}{" "}
+          <button onClick={onSettings}>設定を確認</button>
         </p>
       )}
-      {failed && (
+      {outcome && (
         <p>
           最終診断:{" "}
           {report.diagnostics.filter((d) => d.severity === "error").at(-1)

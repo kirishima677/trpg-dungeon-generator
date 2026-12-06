@@ -15,7 +15,7 @@ import {
   parseRecipeJson,
   createGenerationRecipe,
 } from "../../model/generation/recipe";
-import { buildGenerationContext } from "../../model/generation/context";
+import { buildGenerationContext, inputFailure } from "../../model/generation/context";
 import { generateRandomSeed } from "../../model/random";
 import { prepareGeneration } from "../../application/generation/prepareGeneration";
 import type { GenerationInputReader } from "../../model/generation/request";
@@ -120,6 +120,7 @@ export function createGenerationWorkspace(deps: {
   }));
   let ticket = 0,
     active: ReturnType<typeof runGenerationWorker> | null = null,
+    recipeLoad: AbortController | null = null,
     disposed = false;
   const busy = () =>
     ["preparing", "starting", "running", "cancelling", "applying"].includes(
@@ -175,7 +176,7 @@ export function createGenerationWorkspace(deps: {
       if (busy() || disposed) return;
       const id = ++ticket,
         s = store.getState();
-      store.setState({ status: "preparing", error: "", diagnostics: [] });
+      store.setState({ status: "preparing", error: "", diagnostics: [], progress: null, failureReport: null });
       try {
         const profile = normalizeProfile({
           ...fromProfileForm(s.form),
@@ -215,14 +216,17 @@ export function createGenerationWorkspace(deps: {
         });
       } catch (e) {
         if (!disposed && id === ticket)
-          store.setState({ status: "failed", error: errorText(e) });
+          store.setState({ status: "failed", diagnostics: inputFailure(e).diagnostics, error: "設定を確認してください。" });
       }
     },
-    async importRecipe(text: string) {
+    async importRecipe(source: string | ((signal: AbortSignal) => Promise<string>)) {
       if (busy() || disposed) return;
-      const id = ++ticket;
-      store.setState({ status: "preparing", error: "" });
+      const id = ++ticket, load = new AbortController();
+      recipeLoad = load;
+      store.setState({ status: "preparing", error: "", diagnostics: [], progress: null, failureReport: null });
       try {
+        const text = typeof source === "string" ? source : await source(load.signal);
+        if (disposed || id !== ticket) return;
         const recipe = await parseRecipeJson(text),
           prepared = await buildGenerationContext(recipe);
         if (disposed || id !== ticket) return;
@@ -239,7 +243,9 @@ export function createGenerationWorkspace(deps: {
         });
       } catch (e) {
         if (!disposed && id === ticket)
-          store.setState({ status: "failed", error: errorText(e) });
+          store.setState({ status: "failed", diagnostics: inputFailure(e).diagnostics, error: "Recipeを読み込めませんでした。" });
+      } finally {
+        if (recipeLoad === load) recipeLoad = null;
       }
     },
     async run(recipe?: GenerationRecipe) {
@@ -351,15 +357,17 @@ export function createGenerationWorkspace(deps: {
       await actions.run(recipe);
     },
     cancel() {
-      if (active) {
-        store.setState({ status: "cancelling" });
-        active.cancel();
-      } else if (store.getState().status === "preparing") {
+      if (store.getState().status === "preparing") {
         ticket++;
+        recipeLoad?.abort();
+        recipeLoad = null;
         store.setState({
           status: "cancelled",
-          error: "事前検証を中断しました。",
+          error: "入力の確認を中断しました。",
         });
+      } else if (active) {
+        store.setState({ status: "cancelling" });
+        active.cancel();
       }
     },
     async save() {
@@ -422,6 +430,8 @@ export function createGenerationWorkspace(deps: {
     dispose() {
       disposed = true;
       ticket++;
+      recipeLoad?.abort();
+      recipeLoad = null;
       active?.cancel();
       active = null;
       store.setState({

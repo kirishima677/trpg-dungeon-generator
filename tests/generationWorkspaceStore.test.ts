@@ -222,3 +222,55 @@ test("repeated completed jobs retain only two full candidates and twenty lightwe
   assert.ok(c.workers.every((w) => w.terminated === 1 && w.count() === 0));
   c.actions.dispose();
 });
+function holdRecipe() {
+  let resolve!: (text: string) => void;
+  const promise = new Promise<string>((finish) => {
+    resolve = finish;
+  });
+  return { promise, resolve };
+}
+
+test("cancels a delayed Recipe read, ignores its late reply and preserves the edited draft and candidate", async () => {
+  const c = await setup(), [x] = await fixtures;
+  await succeed(c);
+  c.actions.edit({ seed: "unsaved-user-seed" });
+  const { entries, form, revision } = c.store.getState();
+  const first = holdRecipe();
+  let signal: AbortSignal | undefined;
+  const loading = c.actions.importRecipe((s) => {
+    signal = s;
+    return first.promise;
+  });
+  assert.equal(c.store.getState().status, "preparing");
+  await c.actions.prepare();
+  await c.actions.importRecipe("unexpected competing import");
+  assert.equal(c.store.getState().status, "preparing");
+  c.actions.cancel();
+  assert.equal(signal?.aborted, true);
+  assert.equal(c.store.getState().status, "cancelled");
+  const text = JSON.stringify(await buildRecipeExport(x.candidate.recipe));
+  await c.actions.importRecipe(async () => text);
+  const after = c.store.getState();
+  assert.equal(after.status, "ready");
+  first.resolve("obsolete invalid reply");
+  await loading;
+  assert.equal(c.store.getState(), after);
+  assert.equal(after.form, form);
+  assert.equal(after.revision, revision);
+  assert.equal(after.seed, "unsaved-user-seed");
+  assert.equal(after.entries, entries);
+  assert.equal(c.workers.length, 1);
+  assert.equal(c.writes(), 0);
+
+  const second = holdRecipe();
+  const disposing = c.actions.importRecipe((s) => {
+    signal = s;
+    return second.promise;
+  });
+  c.actions.dispose();
+  const disposed = c.store.getState();
+  assert.equal(signal?.aborted, true);
+  second.resolve(text);
+  await disposing;
+  assert.equal(c.store.getState(), disposed);
+});

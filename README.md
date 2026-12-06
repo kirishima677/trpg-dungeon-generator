@@ -23,8 +23,9 @@ Phase 3-10までに、シード付き乱数、生成設定・Recipeによる入�
 
 エディタの「自動生成」から、設定・事前検証・生成・読み取り専用プレビュー・新規保存を操作できます。現在編集中のダンジョンを維持し、保存後は別ウィンドウのエディタで編集を続けられます。GM／Player表示と出力を分離し、現在と前回の成功候補を比較できます。
 
-初回は標準Pieceだけでも試せる32×32マス・500,000 Workの一時設定を表示します。保存済みProfileは更新しません。
+初回は「Basic Dungeonを試す」から、追加の素材登録なしで検証済みの7部屋を再現できます。4種類のサンプルでRecipeと編集用Profileを個別にダウンロードできます。
 
+- [クイックスタート](docs/generation/quick-start.md)・[テンプレートガイド](docs/generation/template-guide.md)・[設定項目リファレンス](docs/generation/generation-settings-reference.md)
 - [使い方・入力固定・公開範囲・保存・実装境界](docs/generation/generation-ui.md)
 - [本番ビルドの実Worker・1〜200部屋の描画計測・既知の制限](docs/generation/generation-ui-performance.md)
 - ブラウザ検証: `npx playwright install chromium` の後に `npm run test:e2e`
