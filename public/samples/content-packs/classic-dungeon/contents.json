@@ -1,0 +1,173 @@
+{
+  "schemaVersion": "1.0.0",
+  "type": "content-library",
+  "contents": [
+    {
+      "id": "fantasy-classic-content-scrap-goblin",
+      "kind": "monster",
+      "name": "拾い物小鬼",
+      "summary": "拾った留め金や針を布袋に集める小鬼。",
+      "description": "拾った留め金や針を布袋に集める小鬼。",
+      "gmNotes": "よく光る留め金と引き換えなら食料庫の場所を話す。",
+      "tags": [
+        "fantasy",
+        "classic",
+        "guard",
+        "wild"
+      ],
+      "attributes": {},
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-classic-content-cellar-hunter",
+      "kind": "monster",
+      "name": "地下蔵の狩り手",
+      "summary": "柱の陰から小動物の動きを見張る獣。",
+      "description": "柱の陰から小動物の動きを見張る獣。",
+      "gmNotes": "追い込まなければ自分の餌場から離れない。",
+      "tags": [
+        "fantasy",
+        "classic",
+        "wild"
+      ],
+      "attributes": {},
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-classic-content-moss-crab",
+      "kind": "monster",
+      "name": "苔殻蟹",
+      "summary": "水のにじむ石の上を横歩きする。",
+      "description": "水のにじむ石の上を横歩きする。",
+      "gmNotes": "脱皮殻だけでも物音がする。見張りの陽動に使える。",
+      "tags": [
+        "fantasy",
+        "classic",
+        "wild"
+      ],
+      "attributes": {},
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-classic-content-smugglers-cache",
+      "kind": "treasure",
+      "name": "運び屋の積荷",
+      "summary": "蝋引き布で厳重に包んだ小箱。",
+      "description": "蝋引き布で厳重に包んだ小箱。",
+      "gmNotes": "取り合いよりも、荷札の欠片を交渉の材料にできる。",
+      "tags": [
+        "fantasy",
+        "classic",
+        "trade",
+        "supply"
+      ],
+      "attributes": {},
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-classic-content-mosaic-chip",
+      "kind": "treasure",
+      "name": "寄せ石の小片",
+      "summary": "模様をつなぐように切られた色石。",
+      "description": "模様をつなぐように切られた色石。",
+      "gmNotes": "地下の地図に似た模様の一部。別の小片と向きを合わせられる。",
+      "tags": [
+        "fantasy",
+        "classic",
+        "trade",
+        "relic"
+      ],
+      "attributes": {},
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-classic-content-false-bottom",
+      "kind": "trap",
+      "name": "底の浅い偽床",
+      "summary": "床の一部だけ音が空洞に響く。",
+      "description": "床の一部だけ音が空洞に響く。",
+      "gmNotes": "落ちた後も声を掛け合える深さにして、道具を使った救出を促す。",
+      "tags": [
+        "fantasy",
+        "classic",
+        "hazard"
+      ],
+      "attributes": {},
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-classic-content-food-sacks",
+      "kind": "object",
+      "name": "穀物袋の山",
+      "summary": "口紐の結び方がばらばらな穀物袋。",
+      "description": "口紐の結び方がばらばらな穀物袋。",
+      "gmNotes": "空の袋には小動物が出入りした跡がある。",
+      "tags": [
+        "fantasy",
+        "classic",
+        "rest",
+        "supply"
+      ],
+      "attributes": {},
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-classic-content-mining-cart",
+      "kind": "object",
+      "name": "小型手押し車",
+      "summary": "片輪の軸だけ新しい手押し車。",
+      "description": "片輪の軸だけ新しい手押し車。",
+      "gmNotes": "探索者が重い荷を動かす選択肢にもなる。",
+      "tags": [
+        "fantasy",
+        "classic",
+        "supply",
+        "trade"
+      ],
+      "attributes": {},
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-classic-content-cellar-runner",
+      "kind": "npc",
+      "name": "地下蔵の運び手",
+      "summary": "運搬用の腰紐に荷札を結んでいる。",
+      "description": "運搬用の腰紐に荷札を結んでいる。",
+      "gmNotes": "倉庫番に見つからず積荷を返したがっている。",
+      "tags": [
+        "fantasy",
+        "classic",
+        "supply",
+        "trade"
+      ],
+      "attributes": {},
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-classic-content-ration-dispute",
+      "kind": "event",
+      "name": "配給をめぐる言い争い",
+      "summary": "食料袋の前で小声の押し問答が続く。",
+      "description": "食料袋の前で小声の押し問答が続く。",
+      "gmNotes": "誰の取り分が少ないかをめぐる場面。口を挟まず観察する余地がある。",
+      "tags": [
+        "fantasy",
+        "classic",
+        "supply",
+        "trade"
+      ],
+      "attributes": {},
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    }
+  ]
+}

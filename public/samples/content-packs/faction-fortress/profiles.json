@@ -1,0 +1,510 @@
+{
+  "schemaVersion": "1.0.0",
+  "type": "generation-profile-library",
+  "profiles": [
+    {
+      "id": "fantasy-faction-fortress-profile-patrol",
+      "name": "Fortress Patrol",
+      "summary": "交代警備と訪問者を追い、護衛と交渉を描く。",
+      "description": "交代警備と訪問者を追い、護衛と交渉を描く。",
+      "tags": [
+        "faction-fortress",
+        "fantasy"
+      ],
+      "scale": {
+        "roomCount": {
+          "min": 6,
+          "max": 6
+        },
+        "maxMapWidthCells": 32,
+        "maxMapHeightCells": 32
+      },
+      "topology": {
+        "style": "linear",
+        "requireConnected": true,
+        "maxRoomDegree": 3,
+        "additionalConnectionCount": {
+          "min": 0,
+          "max": 0
+        },
+        "branchingPreference": 0.5,
+        "deadEndPreference": 0.5,
+        "connectionTypeWeights": {
+          "corridor": 2,
+          "door": 3,
+          "secret": 4
+        }
+      },
+      "roomComposition": {
+        "defaultRoomThemeWeight": 0,
+        "roomThemeRules": [
+          {
+            "id": "count-archive",
+            "roomThemeId": "fantasy-faction-fortress-room-archive",
+            "minCount": 0,
+            "maxCount": 1,
+            "weight": 2
+          },
+          {
+            "id": "count-barracks",
+            "roomThemeId": "fantasy-faction-fortress-room-barracks",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 3
+          },
+          {
+            "id": "count-cell",
+            "roomThemeId": "fantasy-faction-fortress-room-cell",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 3
+          },
+          {
+            "id": "count-chapel",
+            "roomThemeId": "fantasy-faction-fortress-room-chapel",
+            "minCount": 0,
+            "maxCount": 1,
+            "weight": 2
+          },
+          {
+            "id": "count-court",
+            "roomThemeId": "fantasy-faction-fortress-room-court",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 3
+          },
+          {
+            "id": "count-gatehouse",
+            "roomThemeId": "fantasy-faction-fortress-room-gatehouse",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 3
+          },
+          {
+            "id": "count-supply",
+            "roomThemeId": "fantasy-faction-fortress-room-supply",
+            "minCount": 0,
+            "maxCount": 1,
+            "weight": 2
+          }
+        ],
+        "allowUnthemedRooms": false,
+        "unthemedRoomWeight": 1,
+        "adjacencyRules": []
+      },
+      "placement": {
+        "defaultPieceWeight": 1,
+        "pieceWeights": [
+          {
+            "definitionId": "fantasy-core-piece-alcove",
+            "weight": 4
+          },
+          {
+            "definitionId": "fantasy-core-piece-guard-post",
+            "weight": 6
+          },
+          {
+            "definitionId": "fantasy-core-piece-tee",
+            "weight": 3
+          }
+        ],
+        "allowedRotations": [
+          0,
+          90,
+          180,
+          270
+        ],
+        "roomClearanceCells": 1,
+        "placementPreference": "balanced"
+      },
+      "routing": {
+        "allowCorridorMerging": true,
+        "preferShortRoutes": true
+      },
+      "factions": {
+        "enabled": true,
+        "factionCount": {
+          "min": 2,
+          "max": 2
+        },
+        "defaultFactionWeight": 1,
+        "factionWeights": [],
+        "allowUnclaimedRooms": true,
+        "allowContestedRooms": false,
+        "territoryPreference": "compact"
+      },
+      "encounters": {
+        "enabled": true,
+        "roomEncounterChance": 1,
+        "encountersPerSelectedRoom": {
+          "min": 1,
+          "max": 1
+        },
+        "defaultEncounterWeight": 1,
+        "encounterWeights": [],
+        "allowRepeatedTemplates": false
+      },
+      "contents": {
+        "placeRequiredRoomContents": true,
+        "generateOptionalContents": true,
+        "optionalContentsByKind": {
+          "monster": {
+            "enabled": false,
+            "chancePerRoom": 0.25,
+            "groupsPerSelectedRoom": {
+              "min": 1,
+              "max": 1
+            },
+            "quantityPerGroup": {
+              "min": 1,
+              "max": 1
+            },
+            "defaultWeight": 1,
+            "allowRepeatedDefinitions": false
+          },
+          "treasure": {
+            "enabled": false,
+            "chancePerRoom": 0.25,
+            "groupsPerSelectedRoom": {
+              "min": 1,
+              "max": 1
+            },
+            "quantityPerGroup": {
+              "min": 1,
+              "max": 1
+            },
+            "defaultWeight": 1,
+            "allowRepeatedDefinitions": false
+          },
+          "trap": {
+            "enabled": false,
+            "chancePerRoom": 0.25,
+            "groupsPerSelectedRoom": {
+              "min": 1,
+              "max": 1
+            },
+            "quantityPerGroup": {
+              "min": 1,
+              "max": 1
+            },
+            "defaultWeight": 1,
+            "allowRepeatedDefinitions": false
+          },
+          "object": {
+            "enabled": true,
+            "chancePerRoom": 0.16,
+            "groupsPerSelectedRoom": {
+              "min": 1,
+              "max": 1
+            },
+            "quantityPerGroup": {
+              "min": 1,
+              "max": 1
+            },
+            "defaultWeight": 1,
+            "allowRepeatedDefinitions": false
+          },
+          "npc": {
+            "enabled": false,
+            "chancePerRoom": 0.25,
+            "groupsPerSelectedRoom": {
+              "min": 1,
+              "max": 1
+            },
+            "quantityPerGroup": {
+              "min": 1,
+              "max": 1
+            },
+            "defaultWeight": 1,
+            "allowRepeatedDefinitions": false
+          },
+          "event": {
+            "enabled": true,
+            "chancePerRoom": 0.12,
+            "groupsPerSelectedRoom": {
+              "min": 1,
+              "max": 1
+            },
+            "quantityPerGroup": {
+              "min": 1,
+              "max": 1
+            },
+            "defaultWeight": 1,
+            "allowRepeatedDefinitions": false
+          }
+        },
+        "contentWeights": []
+      },
+      "limits": {
+        "maxGenerationAttempts": 10,
+        "maxCompositionAttempts": 100,
+        "maxGraphAttempts": 200,
+        "maxPlacementAttempts": 10000,
+        "maxBacktrackSteps": 5000,
+        "maxRoutingAttempts": 5000,
+        "maxFactionAttempts": 500,
+        "maxEncounterAttempts": 1000,
+        "maxTotalEntities": 500,
+        "maxTotalWorkUnits": 1500000
+      },
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-faction-fortress-profile-rivals",
+      "name": "Fortress Rival Factions",
+      "summary": "三勢力、交代警備、係争と礼拝室での休止を扱う。",
+      "description": "三勢力、交代警備、係争と礼拝室での休止を扱う。",
+      "tags": [
+        "faction-fortress",
+        "fantasy"
+      ],
+      "scale": {
+        "roomCount": {
+          "min": 7,
+          "max": 7
+        },
+        "maxMapWidthCells": 32,
+        "maxMapHeightCells": 32
+      },
+      "topology": {
+        "style": "branching",
+        "requireConnected": true,
+        "maxRoomDegree": 4,
+        "additionalConnectionCount": {
+          "min": 1,
+          "max": 1
+        },
+        "branchingPreference": 0.5,
+        "deadEndPreference": 0.5,
+        "connectionTypeWeights": {
+          "corridor": 6,
+          "door": 1,
+          "secret": 4
+        }
+      },
+      "roomComposition": {
+        "defaultRoomThemeWeight": 0,
+        "roomThemeRules": [
+          {
+            "id": "count-archive",
+            "roomThemeId": "fantasy-faction-fortress-room-archive",
+            "minCount": 0,
+            "maxCount": 2,
+            "weight": 2
+          },
+          {
+            "id": "count-barracks",
+            "roomThemeId": "fantasy-faction-fortress-room-barracks",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 3
+          },
+          {
+            "id": "count-cell",
+            "roomThemeId": "fantasy-faction-fortress-room-cell",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 3
+          },
+          {
+            "id": "count-chapel",
+            "roomThemeId": "fantasy-faction-fortress-room-chapel",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 3
+          },
+          {
+            "id": "count-court",
+            "roomThemeId": "fantasy-faction-fortress-room-court",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 3
+          },
+          {
+            "id": "count-gatehouse",
+            "roomThemeId": "fantasy-faction-fortress-room-gatehouse",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 3
+          },
+          {
+            "id": "count-supply",
+            "roomThemeId": "fantasy-faction-fortress-room-supply",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 3
+          }
+        ],
+        "allowUnthemedRooms": false,
+        "unthemedRoomWeight": 1,
+        "adjacencyRules": [
+          {
+            "id": "gatehouse-near-court",
+            "sourceRoomThemeId": "fantasy-faction-fortress-room-gatehouse",
+            "targetRoomThemeId": "fantasy-faction-fortress-room-court",
+            "relation": "preferred",
+            "preferenceWeight": 3
+          }
+        ]
+      },
+      "placement": {
+        "defaultPieceWeight": 1,
+        "pieceWeights": [
+          {
+            "definitionId": "fantasy-core-piece-alcove",
+            "weight": 4
+          },
+          {
+            "definitionId": "fantasy-core-piece-guard-post",
+            "weight": 6
+          },
+          {
+            "definitionId": "fantasy-core-piece-tee",
+            "weight": 3
+          }
+        ],
+        "allowedRotations": [
+          0,
+          90,
+          180,
+          270
+        ],
+        "roomClearanceCells": 1,
+        "placementPreference": "balanced"
+      },
+      "routing": {
+        "allowCorridorMerging": true,
+        "preferShortRoutes": true
+      },
+      "factions": {
+        "enabled": true,
+        "factionCount": {
+          "min": 3,
+          "max": 3
+        },
+        "defaultFactionWeight": 1,
+        "factionWeights": [],
+        "allowUnclaimedRooms": true,
+        "allowContestedRooms": true,
+        "territoryPreference": "compact"
+      },
+      "encounters": {
+        "enabled": true,
+        "roomEncounterChance": 1,
+        "encountersPerSelectedRoom": {
+          "min": 1,
+          "max": 1
+        },
+        "defaultEncounterWeight": 1,
+        "encounterWeights": [],
+        "allowRepeatedTemplates": false
+      },
+      "contents": {
+        "placeRequiredRoomContents": true,
+        "generateOptionalContents": true,
+        "optionalContentsByKind": {
+          "monster": {
+            "enabled": false,
+            "chancePerRoom": 0.25,
+            "groupsPerSelectedRoom": {
+              "min": 1,
+              "max": 1
+            },
+            "quantityPerGroup": {
+              "min": 1,
+              "max": 1
+            },
+            "defaultWeight": 1,
+            "allowRepeatedDefinitions": false
+          },
+          "treasure": {
+            "enabled": false,
+            "chancePerRoom": 0.25,
+            "groupsPerSelectedRoom": {
+              "min": 1,
+              "max": 1
+            },
+            "quantityPerGroup": {
+              "min": 1,
+              "max": 1
+            },
+            "defaultWeight": 1,
+            "allowRepeatedDefinitions": false
+          },
+          "trap": {
+            "enabled": false,
+            "chancePerRoom": 0.25,
+            "groupsPerSelectedRoom": {
+              "min": 1,
+              "max": 1
+            },
+            "quantityPerGroup": {
+              "min": 1,
+              "max": 1
+            },
+            "defaultWeight": 1,
+            "allowRepeatedDefinitions": false
+          },
+          "object": {
+            "enabled": true,
+            "chancePerRoom": 0.16,
+            "groupsPerSelectedRoom": {
+              "min": 1,
+              "max": 1
+            },
+            "quantityPerGroup": {
+              "min": 1,
+              "max": 1
+            },
+            "defaultWeight": 1,
+            "allowRepeatedDefinitions": false
+          },
+          "npc": {
+            "enabled": false,
+            "chancePerRoom": 0.25,
+            "groupsPerSelectedRoom": {
+              "min": 1,
+              "max": 1
+            },
+            "quantityPerGroup": {
+              "min": 1,
+              "max": 1
+            },
+            "defaultWeight": 1,
+            "allowRepeatedDefinitions": false
+          },
+          "event": {
+            "enabled": true,
+            "chancePerRoom": 0.12,
+            "groupsPerSelectedRoom": {
+              "min": 1,
+              "max": 1
+            },
+            "quantityPerGroup": {
+              "min": 1,
+              "max": 1
+            },
+            "defaultWeight": 1,
+            "allowRepeatedDefinitions": false
+          }
+        },
+        "contentWeights": []
+      },
+      "limits": {
+        "maxGenerationAttempts": 10,
+        "maxCompositionAttempts": 100,
+        "maxGraphAttempts": 200,
+        "maxPlacementAttempts": 10000,
+        "maxBacktrackSteps": 5000,
+        "maxRoutingAttempts": 5000,
+        "maxFactionAttempts": 500,
+        "maxEncounterAttempts": 1000,
+        "maxTotalEntities": 500,
+        "maxTotalWorkUnits": 2000000
+      },
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    }
+  ]
+}

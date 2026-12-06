@@ -1,0 +1,114 @@
+{
+  "formatId": "trpg-dungeon-piece",
+  "schemaVersion": "1.0.0",
+  "piece": {
+    "id": "fantasy-core-piece-guard-post",
+    "name": "小門衛所",
+    "shape": "custom",
+    "cells": [
+      {
+        "x": 0,
+        "y": 0
+      },
+      {
+        "x": 1,
+        "y": 0
+      },
+      {
+        "x": 0,
+        "y": 1
+      },
+      {
+        "x": 1,
+        "y": 1
+      }
+    ],
+    "connectors": [
+      {
+        "id": "castle-room-port-0",
+        "direction": "north",
+        "kind": "door",
+        "width": 1,
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "id": "castle-room-port-1",
+        "direction": "north",
+        "kind": "door",
+        "width": 1,
+        "position": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      {
+        "id": "castle-room-port-2",
+        "direction": "east",
+        "kind": "door",
+        "width": 1,
+        "position": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      {
+        "id": "castle-room-port-3",
+        "direction": "east",
+        "kind": "door",
+        "width": 1,
+        "position": {
+          "x": 1,
+          "y": 1
+        }
+      },
+      {
+        "id": "castle-room-port-4",
+        "direction": "south",
+        "kind": "door",
+        "width": 1,
+        "position": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      {
+        "id": "castle-room-port-5",
+        "direction": "south",
+        "kind": "door",
+        "width": 1,
+        "position": {
+          "x": 1,
+          "y": 1
+        }
+      },
+      {
+        "id": "castle-room-port-6",
+        "direction": "west",
+        "kind": "door",
+        "width": 1,
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "id": "castle-room-port-7",
+        "direction": "west",
+        "kind": "door",
+        "width": 1,
+        "position": {
+          "x": 0,
+          "y": 1
+        }
+      }
+    ],
+    "tags": [
+      "core",
+      "fantasy",
+      "guard-post"
+    ]
+  }
+}

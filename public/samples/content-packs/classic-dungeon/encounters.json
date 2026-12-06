@@ -1,0 +1,632 @@
+{
+  "schemaVersion": "1.0.0",
+  "type": "encounter-template-library",
+  "templates": [
+    {
+      "id": "fantasy-classic-encounter-tracks",
+      "name": "巣穴へ続く足跡",
+      "genre": "fantasy",
+      "category": "探索",
+      "summary": "小さな足跡が奥へ重なっている。",
+      "description": "小さな足跡が奥へ重なっている。",
+      "gmNotes": "巣を避けて道を選ぶと、住みかを荒らさず先へ進める。",
+      "tags": [
+        "fantasy",
+        "classic",
+        "探索"
+      ],
+      "applicability": {
+        "dungeonThemeSelection": {
+          "mode": "explicit",
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          },
+          "includeDungeonThemeIds": [
+            "fantasy-classic-theme-main"
+          ],
+          "excludeDungeonThemeIds": []
+        },
+        "roomThemeSelection": {
+          "mode": "explicit",
+          "includeRoomThemeIds": [
+            "fantasy-classic-room-gate",
+            "fantasy-classic-room-den",
+            "fantasy-classic-room-drop"
+          ],
+          "excludeRoomThemeIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "allowedControlStatuses": [],
+        "minRoomCells": 4,
+        "minConnectedRooms": 1
+      },
+      "factionRoles": [],
+      "factionRelations": [],
+      "entries": [
+        {
+          "id": "main",
+          "label": "穴掘り大鼠",
+          "kind": "monster",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-core-content-tunnel-rat"
+          },
+          "required": true,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "",
+          "gmNotes": "巣を避けて道を選ぶと、住みかを荒らさず先へ進める。 餌を手前に置けば、人が通れる裏口まで巣穴をたどれる。",
+          "visibility": "gm-only"
+        },
+        {
+          "id": "extra",
+          "label": "短い打音",
+          "kind": "event",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-core-content-short-knock"
+          },
+          "required": false,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "",
+          "gmNotes": "巣を避けて道を選ぶと、住みかを荒らさず先へ進める。 意味は住人の気配に合わせて決める。音を返してもよい。",
+          "visibility": "gm-only"
+        }
+      ],
+      "situation": "巣を避けて道を選ぶと、住みかを荒らさず先へ進める。",
+      "objectives": "",
+      "publicDescription": "小さな足跡が奥へ重なっている。",
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-classic-encounter-stock",
+      "name": "穀物袋の番人",
+      "genre": "fantasy",
+      "category": "取引",
+      "summary": "穀物袋を守る小鬼が入口に顔を出す。",
+      "description": "穀物袋を守る小鬼が入口に顔を出す。",
+      "gmNotes": "物々交換で食料庫の使い方や目印を聞ける。",
+      "tags": [
+        "fantasy",
+        "classic",
+        "取引"
+      ],
+      "applicability": {
+        "dungeonThemeSelection": {
+          "mode": "explicit",
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          },
+          "includeDungeonThemeIds": [
+            "fantasy-classic-theme-main"
+          ],
+          "excludeDungeonThemeIds": []
+        },
+        "roomThemeSelection": {
+          "mode": "explicit",
+          "includeRoomThemeIds": [
+            "fantasy-classic-room-den",
+            "fantasy-classic-room-cellar"
+          ],
+          "excludeRoomThemeIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "allowedControlStatuses": [],
+        "minRoomCells": 4,
+        "minConnectedRooms": 1
+      },
+      "factionRoles": [],
+      "factionRelations": [],
+      "entries": [
+        {
+          "id": "main",
+          "label": "拾い物小鬼",
+          "kind": "monster",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-classic-content-scrap-goblin"
+          },
+          "required": true,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "",
+          "gmNotes": "物々交換で食料庫の使い方や目印を聞ける。 よく光る留め金と引き換えなら食料庫の場所を話す。",
+          "visibility": "gm-only"
+        },
+        {
+          "id": "extra",
+          "label": "穀物袋の山",
+          "kind": "object",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-classic-content-food-sacks"
+          },
+          "required": false,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "",
+          "gmNotes": "物々交換で食料庫の使い方や目印を聞ける。 空の袋には小動物が出入りした跡がある。",
+          "visibility": "gm-only"
+        }
+      ],
+      "situation": "物々交換で食料庫の使い方や目印を聞ける。",
+      "objectives": "",
+      "publicDescription": "穀物袋を守る小鬼が入口に顔を出す。",
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-classic-encounter-dripping",
+      "name": "石を踏む音",
+      "genre": "fantasy",
+      "category": "観察",
+      "summary": "水のある場所で殻の擦れる音がする。",
+      "description": "水のある場所で殻の擦れる音がする。",
+      "gmNotes": "通路を空けるまで見守る選択を示す。",
+      "tags": [
+        "fantasy",
+        "classic",
+        "観察"
+      ],
+      "applicability": {
+        "dungeonThemeSelection": {
+          "mode": "explicit",
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          },
+          "includeDungeonThemeIds": [
+            "fantasy-classic-theme-main"
+          ],
+          "excludeDungeonThemeIds": []
+        },
+        "roomThemeSelection": {
+          "mode": "explicit",
+          "includeRoomThemeIds": [
+            "fantasy-classic-room-den",
+            "fantasy-classic-room-drop"
+          ],
+          "excludeRoomThemeIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "allowedControlStatuses": [],
+        "minRoomCells": 4,
+        "minConnectedRooms": 1
+      },
+      "factionRoles": [],
+      "factionRelations": [],
+      "entries": [
+        {
+          "id": "main",
+          "label": "苔殻蟹",
+          "kind": "monster",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-classic-content-moss-crab"
+          },
+          "required": true,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "",
+          "gmNotes": "通路を空けるまで見守る選択を示す。 脱皮殻だけでも物音がする。見張りの陽動に使える。",
+          "visibility": "gm-only"
+        },
+        {
+          "id": "extra",
+          "label": "溢れた敷居",
+          "kind": "trap",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-core-content-flood-sill"
+          },
+          "required": false,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "",
+          "gmNotes": "通路を空けるまで見守る選択を示す。 増水の周期を読めば通過できる。別入口も使えるようにしておく。",
+          "visibility": "gm-only"
+        }
+      ],
+      "situation": "通路を空けるまで見守る選択を示す。",
+      "objectives": "",
+      "publicDescription": "水のある場所で殻の擦れる音がする。",
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-classic-encounter-labels",
+      "name": "荷札の照合",
+      "genre": "fantasy",
+      "category": "会話",
+      "summary": "運び手が取り違えた荷札を探している。",
+      "description": "運び手が取り違えた荷札を探している。",
+      "gmNotes": "荷札を照合できれば、運び手は積荷を返すつもりだ。",
+      "tags": [
+        "fantasy",
+        "classic",
+        "会話"
+      ],
+      "applicability": {
+        "dungeonThemeSelection": {
+          "mode": "explicit",
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          },
+          "includeDungeonThemeIds": [
+            "fantasy-classic-theme-main"
+          ],
+          "excludeDungeonThemeIds": []
+        },
+        "roomThemeSelection": {
+          "mode": "explicit",
+          "includeRoomThemeIds": [
+            "fantasy-classic-room-cache",
+            "fantasy-classic-room-market",
+            "fantasy-classic-room-cellar"
+          ],
+          "excludeRoomThemeIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "allowedControlStatuses": [],
+        "minRoomCells": 4,
+        "minConnectedRooms": 1
+      },
+      "factionRoles": [],
+      "factionRelations": [],
+      "entries": [
+        {
+          "id": "main",
+          "label": "地下蔵の運び手",
+          "kind": "npc",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-classic-content-cellar-runner"
+          },
+          "required": true,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "運搬用の腰紐に荷札を結んでいる。",
+          "gmNotes": "荷札を照合できれば、運び手は積荷を返すつもりだ。 倉庫番に見つからず積荷を返したがっている。",
+          "visibility": "public"
+        },
+        {
+          "id": "extra",
+          "label": "運び屋の積荷",
+          "kind": "treasure",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-classic-content-smugglers-cache"
+          },
+          "required": false,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "",
+          "gmNotes": "荷札を照合できれば、運び手は積荷を返すつもりだ。 取り合いよりも、荷札の欠片を交渉の材料にできる。",
+          "visibility": "gm-only"
+        }
+      ],
+      "situation": "荷札を照合できれば、運び手は積荷を返すつもりだ。",
+      "objectives": "",
+      "publicDescription": "運び手が取り違えた荷札を探している。",
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-classic-encounter-false-floor",
+      "name": "きしむ偽床",
+      "genre": "fantasy",
+      "category": "危険",
+      "summary": "歩くと板の下から軋みが返る。",
+      "description": "歩くと板の下から軋みが返る。",
+      "gmNotes": "足場を確かめ、助けを呼べる距離を保つ理由を示す。",
+      "tags": [
+        "fantasy",
+        "classic",
+        "危険"
+      ],
+      "applicability": {
+        "dungeonThemeSelection": {
+          "mode": "explicit",
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          },
+          "includeDungeonThemeIds": [
+            "fantasy-classic-theme-main"
+          ],
+          "excludeDungeonThemeIds": []
+        },
+        "roomThemeSelection": {
+          "mode": "explicit",
+          "includeRoomThemeIds": [
+            "fantasy-classic-room-cache",
+            "fantasy-classic-room-drop"
+          ],
+          "excludeRoomThemeIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "allowedControlStatuses": [],
+        "minRoomCells": 4,
+        "minConnectedRooms": 1
+      },
+      "factionRoles": [],
+      "factionRelations": [],
+      "entries": [
+        {
+          "id": "main",
+          "label": "底の浅い偽床",
+          "kind": "trap",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-classic-content-false-bottom"
+          },
+          "required": true,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "",
+          "gmNotes": "足場を確かめ、助けを呼べる距離を保つ理由を示す。 落ちた後も声を掛け合える深さにして、道具を使った救出を促す。",
+          "visibility": "gm-only"
+        },
+        {
+          "id": "extra",
+          "label": "軋む梁",
+          "kind": "event",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-core-content-creaking-beam"
+          },
+          "required": false,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "",
+          "gmNotes": "足場を確かめ、助けを呼べる距離を保つ理由を示す。 差し迫った危険か単なる経年変化かを、床の痕跡で判断できるようにする。",
+          "visibility": "gm-only"
+        }
+      ],
+      "situation": "足場を確かめ、助けを呼べる距離を保つ理由を示す。",
+      "objectives": "",
+      "publicDescription": "歩くと板の下から軋みが返る。",
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-classic-encounter-quiet-pause",
+      "name": "配給のあいだ",
+      "genre": "fantasy",
+      "category": "休息",
+      "summary": "物資の取り分をめぐる小声が途切れ途切れに聞こえる。",
+      "description": "物資の取り分をめぐる小声が途切れ途切れに聞こえる。",
+      "gmNotes": "話し合いの場を確保すれば、補給と休息を提案できる。",
+      "tags": [
+        "fantasy",
+        "classic",
+        "休息"
+      ],
+      "applicability": {
+        "dungeonThemeSelection": {
+          "mode": "explicit",
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          },
+          "includeDungeonThemeIds": [
+            "fantasy-classic-theme-main"
+          ],
+          "excludeDungeonThemeIds": []
+        },
+        "roomThemeSelection": {
+          "mode": "explicit",
+          "includeRoomThemeIds": [
+            "fantasy-classic-room-market",
+            "fantasy-classic-room-cellar"
+          ],
+          "excludeRoomThemeIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "allowedControlStatuses": [],
+        "minRoomCells": 4,
+        "minConnectedRooms": 1
+      },
+      "factionRoles": [],
+      "factionRelations": [],
+      "entries": [
+        {
+          "id": "main",
+          "label": "配給をめぐる言い争い",
+          "kind": "event",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-classic-content-ration-dispute"
+          },
+          "required": true,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "食料袋の前で小声の押し問答が続く。",
+          "gmNotes": "話し合いの場を確保すれば、補給と休息を提案できる。 誰の取り分が少ないかをめぐる場面。口を挟まず観察する余地がある。",
+          "visibility": "public"
+        },
+        {
+          "id": "extra",
+          "label": "声の小さな行商人",
+          "kind": "npc",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-core-content-quiet-trader"
+          },
+          "required": false,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "",
+          "gmNotes": "話し合いの場を確保すれば、補給と休息を提案できる。 交換より品物の出所に関心がある。",
+          "visibility": "gm-only"
+        }
+      ],
+      "situation": "話し合いの場を確保すれば、補給と休息を提案できる。",
+      "objectives": "",
+      "publicDescription": "物資の取り分をめぐる小声が途切れ途切れに聞こえる。",
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-classic-encounter-lost-delver",
+      "name": "怪我をした先客",
+      "genre": "fantasy",
+      "category": "救出",
+      "summary": "壁際から、人が足をかばいながら手招きする。",
+      "description": "壁際から、人が足をかばいながら手招きする。",
+      "gmNotes": "すぐ戦闘に移さず、安全な帰路を尋ねられる場面にする。",
+      "tags": [
+        "fantasy",
+        "classic",
+        "救出"
+      ],
+      "applicability": {
+        "dungeonThemeSelection": {
+          "mode": "explicit",
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          },
+          "includeDungeonThemeIds": [
+            "fantasy-classic-theme-main"
+          ],
+          "excludeDungeonThemeIds": []
+        },
+        "roomThemeSelection": {
+          "mode": "explicit",
+          "includeRoomThemeIds": [
+            "fantasy-classic-room-drop",
+            "fantasy-classic-room-market",
+            "fantasy-classic-room-gate"
+          ],
+          "excludeRoomThemeIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "allowedControlStatuses": [],
+        "minRoomCells": 4,
+        "minConnectedRooms": 1
+      },
+      "factionRoles": [],
+      "factionRelations": [],
+      "entries": [
+        {
+          "id": "main",
+          "label": "足を傷めた探索者",
+          "kind": "npc",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-core-content-injured-delver"
+          },
+          "required": true,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "柱の陰で足に布を巻いている探索者。",
+          "gmNotes": "すぐ戦闘に移さず、安全な帰路を尋ねられる場面にする。 引き返す手助けと引き換えに、危険区画の情報を渡せる。",
+          "visibility": "public"
+        },
+        {
+          "id": "extra",
+          "label": "薄れていく足跡",
+          "kind": "event",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-core-content-fading-footprints"
+          },
+          "required": false,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "",
+          "gmNotes": "すぐ戦闘に移さず、安全な帰路を尋ねられる場面にする。 通行人の向き、滞在時間、荷物の有無から一つを伝える。",
+          "visibility": "gm-only"
+        }
+      ],
+      "situation": "すぐ戦闘に移さず、安全な帰路を尋ねられる場面にする。",
+      "objectives": "",
+      "publicDescription": "壁際から、人が足をかばいながら手招きする。",
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    }
+  ]
+}

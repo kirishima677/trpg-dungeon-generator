@@ -1,0 +1,629 @@
+{
+  "schemaVersion": "1.0.0",
+  "type": "encounter-template-library",
+  "templates": [
+    {
+      "id": "fantasy-ancient-ruins-encounter-watcher",
+      "name": "封印の前の番人",
+      "genre": "fantasy",
+      "category": "対話",
+      "summary": "石像が封印の前に立ち、手のひらを開く。",
+      "description": "石像が封印の前に立ち、手のひらを開く。",
+      "gmNotes": "拓本や祭具を見せれば手掛かりを引き出せる。",
+      "tags": [
+        "fantasy",
+        "ancient-ruins",
+        "対話"
+      ],
+      "applicability": {
+        "dungeonThemeSelection": {
+          "mode": "explicit",
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          },
+          "includeDungeonThemeIds": [
+            "fantasy-ancient-ruins-theme-main"
+          ],
+          "excludeDungeonThemeIds": []
+        },
+        "roomThemeSelection": {
+          "mode": "explicit",
+          "includeRoomThemeIds": [
+            "fantasy-ancient-ruins-room-sanctum",
+            "fantasy-ancient-ruins-room-gateway"
+          ],
+          "excludeRoomThemeIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "allowedControlStatuses": [],
+        "minRoomCells": 4,
+        "minConnectedRooms": 1
+      },
+      "factionRoles": [],
+      "factionRelations": [],
+      "entries": [
+        {
+          "id": "main",
+          "label": "石刻の守護者",
+          "kind": "monster",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-ancient-ruins-content-stone-keeper"
+          },
+          "required": true,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "",
+          "gmNotes": "拓本や祭具を見せれば手掛かりを引き出せる。 失われた刻印は記録室の拓本で補える。話しかける余地を残す。",
+          "visibility": "gm-only"
+        },
+        {
+          "id": "extra",
+          "label": "刻印のある祭具",
+          "kind": "treasure",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-ancient-ruins-content-etched-vessel"
+          },
+          "required": false,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "",
+          "gmNotes": "拓本や祭具を見せれば手掛かりを引き出せる。 器は秘宝の証明ではなく、古い文を読む順番の手掛かりになる。",
+          "visibility": "gm-only"
+        }
+      ],
+      "situation": "拓本や祭具を見せれば手掛かりを引き出せる。",
+      "objectives": "",
+      "publicDescription": "石像が封印の前に立ち、手のひらを開く。",
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-ancient-ruins-encounter-rubbing",
+      "name": "写しを照らし合わせる",
+      "genre": "fantasy",
+      "category": "調査",
+      "summary": "輪郭の違う文字の写しが机に広がる。",
+      "description": "輪郭の違う文字の写しが机に広がる。",
+      "gmNotes": "封印の目的を断定できる証拠はまだない。照合を促す。",
+      "tags": [
+        "fantasy",
+        "ancient-ruins",
+        "調査"
+      ],
+      "applicability": {
+        "dungeonThemeSelection": {
+          "mode": "explicit",
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          },
+          "includeDungeonThemeIds": [
+            "fantasy-ancient-ruins-theme-main"
+          ],
+          "excludeDungeonThemeIds": []
+        },
+        "roomThemeSelection": {
+          "mode": "explicit",
+          "includeRoomThemeIds": [
+            "fantasy-ancient-ruins-room-archive",
+            "fantasy-ancient-ruins-room-survey"
+          ],
+          "excludeRoomThemeIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "allowedControlStatuses": [],
+        "minRoomCells": 4,
+        "minConnectedRooms": 1
+      },
+      "factionRoles": [],
+      "factionRelations": [],
+      "entries": [
+        {
+          "id": "main",
+          "label": "石碑の拓本",
+          "kind": "object",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-ancient-ruins-content-inscription-rubbing"
+          },
+          "required": true,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "紙に写し取られた複数の古い刻印。",
+          "gmNotes": "封印の目的を断定できる証拠はまだない。照合を促す。 誤読された一文字が、封印室で起きた出来事と対応する。",
+          "visibility": "public"
+        },
+        {
+          "id": "extra",
+          "label": "遺跡の測量係",
+          "kind": "npc",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-ancient-ruins-content-ruin-surveyor"
+          },
+          "required": false,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "",
+          "gmNotes": "封印の目的を断定できる証拠はまだない。照合を促す。 区画を保存しながら調べたい。危険な部屋への同行は断る。",
+          "visibility": "gm-only"
+        }
+      ],
+      "situation": "封印の目的を断定できる証拠はまだない。照合を促す。",
+      "objectives": "",
+      "publicDescription": "輪郭の違う文字の写しが机に広がる。",
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-ancient-ruins-encounter-dust",
+      "name": "砂が描く古い道",
+      "genre": "fantasy",
+      "category": "発見",
+      "summary": "歩いた場所で、砂が足元から小さな渦を作る。",
+      "description": "歩いた場所で、砂が足元から小さな渦を作る。",
+      "gmNotes": "砂は所在を語るだけ。追えば前の区画との位置関係がわかる。",
+      "tags": [
+        "fantasy",
+        "ancient-ruins",
+        "発見"
+      ],
+      "applicability": {
+        "dungeonThemeSelection": {
+          "mode": "explicit",
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          },
+          "includeDungeonThemeIds": [
+            "fantasy-ancient-ruins-theme-main"
+          ],
+          "excludeDungeonThemeIds": []
+        },
+        "roomThemeSelection": {
+          "mode": "explicit",
+          "includeRoomThemeIds": [
+            "fantasy-ancient-ruins-room-fall",
+            "fantasy-ancient-ruins-room-crypt"
+          ],
+          "excludeRoomThemeIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "allowedControlStatuses": [],
+        "minRoomCells": 4,
+        "minConnectedRooms": 1
+      },
+      "factionRoles": [],
+      "factionRelations": [],
+      "entries": [
+        {
+          "id": "main",
+          "label": "砂の名残",
+          "kind": "monster",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-ancient-ruins-content-dust-echo"
+          },
+          "required": true,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "",
+          "gmNotes": "砂は所在を語るだけ。追えば前の区画との位置関係がわかる。 同じ道を逆順に歩くと砂は古い道順を描いて崩れる。",
+          "visibility": "gm-only"
+        },
+        {
+          "id": "extra",
+          "label": "納骨棚の崩れ",
+          "kind": "trap",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-ancient-ruins-content-burial-dust"
+          },
+          "required": false,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "",
+          "gmNotes": "砂は所在を語るだけ。追えば前の区画との位置関係がわかる。 棚には二重の支えがあり、何を動かすかが重要になる。",
+          "visibility": "gm-only"
+        }
+      ],
+      "situation": "砂は所在を語るだけ。追えば前の区画との位置関係がわかる。",
+      "objectives": "",
+      "publicDescription": "歩いた場所で、砂が足元から小さな渦を作る。",
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-ancient-ruins-encounter-courtyard-echo",
+      "name": "反響の違う壁",
+      "genre": "fantasy",
+      "category": "手掛かり",
+      "summary": "叩いた場所の音が少し遅れて返る。",
+      "description": "叩いた場所の音が少し遅れて返る。",
+      "gmNotes": "壁の向こうの空間を推理できるが、道の開放はGMが判断する。",
+      "tags": [
+        "fantasy",
+        "ancient-ruins",
+        "手掛かり"
+      ],
+      "applicability": {
+        "dungeonThemeSelection": {
+          "mode": "explicit",
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          },
+          "includeDungeonThemeIds": [
+            "fantasy-ancient-ruins-theme-main"
+          ],
+          "excludeDungeonThemeIds": []
+        },
+        "roomThemeSelection": {
+          "mode": "explicit",
+          "includeRoomThemeIds": [
+            "fantasy-ancient-ruins-room-fall",
+            "fantasy-ancient-ruins-room-sanctum"
+          ],
+          "excludeRoomThemeIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "allowedControlStatuses": [],
+        "minRoomCells": 4,
+        "minConnectedRooms": 1
+      },
+      "factionRoles": [],
+      "factionRelations": [],
+      "entries": [
+        {
+          "id": "main",
+          "label": "異なる響きの壁",
+          "kind": "event",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-ancient-ruins-content-echo-discovery"
+          },
+          "required": true,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "石壁の一角だけ音の余韻が長い。",
+          "gmNotes": "壁の向こうの空間を推理できるが、道の開放はGMが判断する。 調べると別室との位置関係が分かる。秘密接続の自動追加は行わない。",
+          "visibility": "public"
+        },
+        {
+          "id": "extra",
+          "label": "軋む梁",
+          "kind": "event",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-core-content-creaking-beam"
+          },
+          "required": false,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "",
+          "gmNotes": "壁の向こうの空間を推理できるが、道の開放はGMが判断する。 差し迫った危険か単なる経年変化かを、床の痕跡で判断できるようにする。",
+          "visibility": "gm-only"
+        }
+      ],
+      "situation": "壁の向こうの空間を推理できるが、道の開放はGMが判断する。",
+      "objectives": "",
+      "publicDescription": "叩いた場所の音が少し遅れて返る。",
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-ancient-ruins-encounter-warning",
+      "name": "封印の読み順",
+      "genre": "fantasy",
+      "category": "危険",
+      "summary": "入口側からしか読めない短い文字列に気づく。",
+      "description": "入口側からしか読めない短い文字列に気づく。",
+      "gmNotes": "先に警告を読む意味を渡し、解除を正解に固定しない。",
+      "tags": [
+        "fantasy",
+        "ancient-ruins",
+        "危険"
+      ],
+      "applicability": {
+        "dungeonThemeSelection": {
+          "mode": "explicit",
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          },
+          "includeDungeonThemeIds": [
+            "fantasy-ancient-ruins-theme-main"
+          ],
+          "excludeDungeonThemeIds": []
+        },
+        "roomThemeSelection": {
+          "mode": "explicit",
+          "includeRoomThemeIds": [
+            "fantasy-ancient-ruins-room-sanctum",
+            "fantasy-ancient-ruins-room-gateway"
+          ],
+          "excludeRoomThemeIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "allowedControlStatuses": [],
+        "minRoomCells": 4,
+        "minConnectedRooms": 1
+      },
+      "factionRoles": [],
+      "factionRelations": [],
+      "entries": [
+        {
+          "id": "main",
+          "label": "祭壇の警告環",
+          "kind": "trap",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-ancient-ruins-content-ritual-seal"
+          },
+          "required": true,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "",
+          "gmNotes": "先に警告を読む意味を渡し、解除を正解に固定しない。 記録室に警告の写しがある。先に調べると選択肢が増える。",
+          "visibility": "gm-only"
+        },
+        {
+          "id": "extra",
+          "label": "覆いを掛けた像",
+          "kind": "object",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-ancient-ruins-content-plaster-statue"
+          },
+          "required": false,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "",
+          "gmNotes": "先に警告を読む意味を渡し、解除を正解に固定しない。 台座の向きが変わっており、布を外さずに調べられる。",
+          "visibility": "gm-only"
+        }
+      ],
+      "situation": "先に警告を読む意味を渡し、解除を正解に固定しない。",
+      "objectives": "",
+      "publicDescription": "入口側からしか読めない短い文字列に気づく。",
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-ancient-ruins-encounter-funeral",
+      "name": "弔いのかけら",
+      "genre": "fantasy",
+      "category": "発見",
+      "summary": "小さな連玉と細長い筒が別々に置かれている。",
+      "description": "小さな連玉と細長い筒が別々に置かれている。",
+      "gmNotes": "位置関係から儀式の流れを推理できる。持ち出しは任意。",
+      "tags": [
+        "fantasy",
+        "ancient-ruins",
+        "発見"
+      ],
+      "applicability": {
+        "dungeonThemeSelection": {
+          "mode": "explicit",
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          },
+          "includeDungeonThemeIds": [
+            "fantasy-ancient-ruins-theme-main"
+          ],
+          "excludeDungeonThemeIds": []
+        },
+        "roomThemeSelection": {
+          "mode": "explicit",
+          "includeRoomThemeIds": [
+            "fantasy-ancient-ruins-room-crypt",
+            "fantasy-ancient-ruins-room-archive"
+          ],
+          "excludeRoomThemeIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "allowedControlStatuses": [],
+        "minRoomCells": 4,
+        "minConnectedRooms": 1
+      },
+      "factionRoles": [],
+      "factionRelations": [],
+      "entries": [
+        {
+          "id": "main",
+          "label": "弔いの連玉",
+          "kind": "treasure",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-ancient-ruins-content-burial-beads"
+          },
+          "required": true,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "",
+          "gmNotes": "位置関係から儀式の流れを推理できる。持ち出しは任意。 副葬品として扱われた場所の特定が、その価値より役立つ。",
+          "visibility": "gm-only"
+        },
+        {
+          "id": "extra",
+          "label": "地図筒",
+          "kind": "treasure",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-core-content-map-cylinder"
+          },
+          "required": false,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "",
+          "gmNotes": "位置関係から儀式の流れを推理できる。持ち出しは任意。 地図は建設時のもの。新しい崩落箇所は描かれていない。",
+          "visibility": "gm-only"
+        }
+      ],
+      "situation": "位置関係から儀式の流れを推理できる。持ち出しは任意。",
+      "objectives": "",
+      "publicDescription": "小さな連玉と細長い筒が別々に置かれている。",
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-ancient-ruins-encounter-help",
+      "name": "区画の測量",
+      "genre": "fantasy",
+      "category": "協力",
+      "summary": "測り縄を持った調査員が、もう一人手を貸せるか尋ねる。",
+      "description": "測り縄を持った調査員が、もう一人手を貸せるか尋ねる。",
+      "gmNotes": "協力の見返りには、地図の誤りを一つ指摘できる。",
+      "tags": [
+        "fantasy",
+        "ancient-ruins",
+        "協力"
+      ],
+      "applicability": {
+        "dungeonThemeSelection": {
+          "mode": "explicit",
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          },
+          "includeDungeonThemeIds": [
+            "fantasy-ancient-ruins-theme-main"
+          ],
+          "excludeDungeonThemeIds": []
+        },
+        "roomThemeSelection": {
+          "mode": "explicit",
+          "includeRoomThemeIds": [
+            "fantasy-ancient-ruins-room-survey",
+            "fantasy-ancient-ruins-room-archive"
+          ],
+          "excludeRoomThemeIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "allowedControlStatuses": [],
+        "minRoomCells": 4,
+        "minConnectedRooms": 1
+      },
+      "factionRoles": [],
+      "factionRelations": [],
+      "entries": [
+        {
+          "id": "main",
+          "label": "遺跡の測量係",
+          "kind": "npc",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-ancient-ruins-content-ruin-surveyor"
+          },
+          "required": true,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "石の縁に測り縄を当てて記録している。",
+          "gmNotes": "協力の見返りには、地図の誤りを一つ指摘できる。 区画を保存しながら調べたい。危険な部屋への同行は断る。",
+          "visibility": "public"
+        },
+        {
+          "id": "extra",
+          "label": "測り縄",
+          "kind": "object",
+          "source": {
+            "mode": "fixed",
+            "contentId": "fantasy-core-content-plumb-line"
+          },
+          "required": false,
+          "quantity": {
+            "min": 1,
+            "max": 1
+          },
+          "customName": "",
+          "publicDescription": "",
+          "gmNotes": "協力の見返りには、地図の誤りを一つ指摘できる。 寸法の比較から似た部屋を区別する手掛かりになる。",
+          "visibility": "gm-only"
+        }
+      ],
+      "situation": "協力の見返りには、地図の誤りを一つ指摘できる。",
+      "objectives": "",
+      "publicDescription": "測り縄を持った調査員が、もう一人手を貸せるか尋ねる。",
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    }
+  ]
+}

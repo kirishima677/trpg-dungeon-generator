@@ -1,0 +1,981 @@
+{
+  "schemaVersion": "1.0.0",
+  "type": "room-theme-library",
+  "themes": [
+    {
+      "id": "fantasy-ancient-ruins-room-gateway",
+      "name": "刻文の前室",
+      "genre": "fantasy",
+      "category": "探索区画",
+      "summary": "道しるべの刻文が数か所に残る。",
+      "description": "道しるべの刻文が数か所に残る。",
+      "gmNotes": "字の向きを変えて読む必要がある。拓本をヒントにする。",
+      "tags": [
+        "fantasy",
+        "ancient-ruins",
+        "relic",
+        "guard",
+        "record"
+      ],
+      "encounterSelection": {
+        "mode": "explicit",
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        },
+        "includeEncounterIds": [
+          "fantasy-ancient-ruins-encounter-watcher",
+          "fantasy-ancient-ruins-encounter-warning"
+        ],
+        "excludeEncounterIds": []
+      },
+      "pieceSelection": {
+        "mode": "explicit",
+        "includePieceIds": [
+          "fantasy-core-piece-ruin-bend",
+          "fantasy-core-piece-chapel",
+          "fantasy-core-piece-alcove"
+        ],
+        "excludePieceIds": [],
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        }
+      },
+      "contentSelection": {
+        "monster": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-bone-sentinel",
+            "fantasy-core-content-clay-servitor",
+            "fantasy-core-content-hollow-armor",
+            "fantasy-core-content-chalk-walker",
+            "fantasy-core-content-lamplight-wisp",
+            "fantasy-ancient-ruins-content-stone-keeper",
+            "fantasy-ancient-ruins-content-dust-echo"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "treasure": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-amber-beads",
+            "fantasy-core-content-copper-signet",
+            "fantasy-core-content-blue-flake",
+            "fantasy-core-content-bronze-bowl",
+            "fantasy-core-content-map-cylinder",
+            "fantasy-core-content-glass-ink",
+            "fantasy-ancient-ruins-content-etched-vessel",
+            "fantasy-ancient-ruins-content-burial-beads"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "trap": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-dust-screen",
+            "fantasy-ancient-ruins-content-ritual-seal",
+            "fantasy-ancient-ruins-content-burial-dust"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "object": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-rack",
+            "fantasy-core-content-ledger",
+            "fantasy-core-content-stone-tablet",
+            "fantasy-core-content-altar",
+            "fantasy-core-content-lantern",
+            "fantasy-core-content-grating",
+            "fantasy-core-content-bench",
+            "fantasy-core-content-bookcase",
+            "fantasy-core-content-iron-key",
+            "fantasy-core-content-sarcophagus",
+            "fantasy-core-content-plumb-line",
+            "fantasy-ancient-ruins-content-inscription-rubbing",
+            "fantasy-ancient-ruins-content-plaster-statue"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "npc": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-tired-sentry",
+            "fantasy-core-content-letter-courier",
+            "fantasy-core-content-stone-scholar",
+            "fantasy-ancient-ruins-content-ruin-surveyor"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "event": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-short-knock",
+            "fantasy-core-content-fading-footprints",
+            "fantasy-core-content-lantern-pause",
+            "fantasy-ancient-ruins-content-echo-discovery"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        }
+      },
+      "purpose": "道しるべの刻文が数か所に残る。",
+      "pieceConstraints": {
+        "minCells": 4,
+        "minConnectors": 2
+      },
+      "requiredContents": [
+        {
+          "id": "fixture",
+          "contentId": "fantasy-core-content-stone-tablet",
+          "expectedKind": "object",
+          "quantity": 1,
+          "customName": "",
+          "publicDescription": "古い方角の名前が石に深く刻まれている。",
+          "gmNotes": "",
+          "visibility": "public"
+        }
+      ],
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-ancient-ruins-room-archive",
+      "name": "拓本の記録室",
+      "genre": "fantasy",
+      "category": "探索区画",
+      "summary": "古い写しを石の重しが押さえている。",
+      "description": "古い写しを石の重しが押さえている。",
+      "gmNotes": "拓本の誤記に気づけば、封印の来歴に近づける。",
+      "tags": [
+        "fantasy",
+        "ancient-ruins",
+        "relic",
+        "record"
+      ],
+      "encounterSelection": {
+        "mode": "explicit",
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        },
+        "includeEncounterIds": [
+          "fantasy-ancient-ruins-encounter-rubbing",
+          "fantasy-ancient-ruins-encounter-funeral",
+          "fantasy-ancient-ruins-encounter-help"
+        ],
+        "excludeEncounterIds": []
+      },
+      "pieceSelection": {
+        "mode": "explicit",
+        "includePieceIds": [
+          "fantasy-core-piece-ruin-bend",
+          "fantasy-core-piece-gallery",
+          "fantasy-core-piece-crypt"
+        ],
+        "excludePieceIds": [],
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        }
+      },
+      "contentSelection": {
+        "monster": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-bone-sentinel",
+            "fantasy-core-content-clay-servitor",
+            "fantasy-core-content-hollow-armor",
+            "fantasy-core-content-chalk-walker",
+            "fantasy-core-content-lamplight-wisp",
+            "fantasy-ancient-ruins-content-stone-keeper",
+            "fantasy-ancient-ruins-content-dust-echo"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "treasure": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-amber-beads",
+            "fantasy-core-content-copper-signet",
+            "fantasy-core-content-blue-flake",
+            "fantasy-core-content-bronze-bowl",
+            "fantasy-core-content-map-cylinder",
+            "fantasy-core-content-glass-ink",
+            "fantasy-ancient-ruins-content-etched-vessel",
+            "fantasy-ancient-ruins-content-burial-beads"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "trap": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-dust-screen",
+            "fantasy-ancient-ruins-content-ritual-seal",
+            "fantasy-ancient-ruins-content-burial-dust"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "object": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-ledger",
+            "fantasy-core-content-stone-tablet",
+            "fantasy-core-content-altar",
+            "fantasy-core-content-bench",
+            "fantasy-core-content-bookcase",
+            "fantasy-core-content-iron-key",
+            "fantasy-core-content-sarcophagus",
+            "fantasy-core-content-plumb-line",
+            "fantasy-ancient-ruins-content-inscription-rubbing",
+            "fantasy-ancient-ruins-content-plaster-statue"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "npc": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-letter-courier",
+            "fantasy-core-content-stone-scholar",
+            "fantasy-ancient-ruins-content-ruin-surveyor"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "event": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-fading-footprints",
+            "fantasy-ancient-ruins-content-echo-discovery"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        }
+      },
+      "purpose": "古い写しを石の重しが押さえている。",
+      "pieceConstraints": {
+        "minCells": 4,
+        "minConnectors": 2
+      },
+      "requiredContents": [
+        {
+          "id": "fixture",
+          "contentId": "fantasy-ancient-ruins-content-inscription-rubbing",
+          "expectedKind": "object",
+          "quantity": 1,
+          "customName": "",
+          "publicDescription": "紙に写し取られた複数の古い刻印。",
+          "gmNotes": "",
+          "visibility": "public"
+        }
+      ],
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-ancient-ruins-room-sanctum",
+      "name": "封印聖堂",
+      "genre": "fantasy",
+      "category": "探索区画",
+      "summary": "器を置く台の周りに古い封印が巡る。",
+      "description": "器を置く台の周りに古い封印が巡る。",
+      "gmNotes": "正しい置き方を探る場面にする。封印の解除を唯一の出口にしない。",
+      "tags": [
+        "fantasy",
+        "ancient-ruins",
+        "relic",
+        "guard",
+        "hazard"
+      ],
+      "encounterSelection": {
+        "mode": "explicit",
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        },
+        "includeEncounterIds": [
+          "fantasy-ancient-ruins-encounter-watcher",
+          "fantasy-ancient-ruins-encounter-courtyard-echo",
+          "fantasy-ancient-ruins-encounter-warning"
+        ],
+        "excludeEncounterIds": []
+      },
+      "pieceSelection": {
+        "mode": "explicit",
+        "includePieceIds": [
+          "fantasy-core-piece-chapel",
+          "fantasy-core-piece-ruin-bend",
+          "fantasy-core-piece-hall"
+        ],
+        "excludePieceIds": [],
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        }
+      },
+      "contentSelection": {
+        "monster": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-bone-sentinel",
+            "fantasy-core-content-clay-servitor",
+            "fantasy-core-content-hollow-armor",
+            "fantasy-core-content-chalk-walker",
+            "fantasy-core-content-lamplight-wisp",
+            "fantasy-ancient-ruins-content-stone-keeper",
+            "fantasy-ancient-ruins-content-dust-echo"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "treasure": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-amber-beads",
+            "fantasy-core-content-copper-signet",
+            "fantasy-core-content-blue-flake",
+            "fantasy-core-content-bronze-bowl",
+            "fantasy-core-content-map-cylinder",
+            "fantasy-ancient-ruins-content-etched-vessel",
+            "fantasy-ancient-ruins-content-burial-beads"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "trap": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-loose-flagstone",
+            "fantasy-core-content-sinking-step",
+            "fantasy-core-content-cracked-arch",
+            "fantasy-core-content-dust-screen",
+            "fantasy-core-content-flood-sill",
+            "fantasy-core-content-falling-plaster",
+            "fantasy-ancient-ruins-content-ritual-seal",
+            "fantasy-ancient-ruins-content-burial-dust"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "object": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-rack",
+            "fantasy-core-content-stone-tablet",
+            "fantasy-core-content-altar",
+            "fantasy-core-content-lantern",
+            "fantasy-core-content-grating",
+            "fantasy-core-content-iron-key",
+            "fantasy-core-content-sarcophagus",
+            "fantasy-ancient-ruins-content-inscription-rubbing",
+            "fantasy-ancient-ruins-content-plaster-statue"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "npc": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-tired-sentry",
+            "fantasy-core-content-injured-delver",
+            "fantasy-core-content-stone-scholar",
+            "fantasy-ancient-ruins-content-ruin-surveyor"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "event": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-short-knock",
+            "fantasy-core-content-creaking-beam",
+            "fantasy-core-content-lantern-pause",
+            "fantasy-ancient-ruins-content-echo-discovery"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        }
+      },
+      "purpose": "器を置く台の周りに古い封印が巡る。",
+      "pieceConstraints": {
+        "minCells": 4,
+        "minConnectors": 2
+      },
+      "requiredContents": [
+        {
+          "id": "fixture",
+          "contentId": "fantasy-core-content-altar",
+          "expectedKind": "object",
+          "quantity": 1,
+          "customName": "",
+          "publicDescription": "縁に灯皿のくぼみがある低い祭壇。",
+          "gmNotes": "",
+          "visibility": "public"
+        }
+      ],
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-ancient-ruins-room-crypt",
+      "name": "埋葬の小区画",
+      "genre": "fantasy",
+      "category": "探索区画",
+      "summary": "無銘の石棺が壁のくぼみに収まる。",
+      "description": "無銘の石棺が壁のくぼみに収まる。",
+      "gmNotes": "遺骸に触れず、壁の名前だけから調査を進められる。",
+      "tags": [
+        "fantasy",
+        "ancient-ruins",
+        "relic",
+        "hazard"
+      ],
+      "encounterSelection": {
+        "mode": "explicit",
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        },
+        "includeEncounterIds": [
+          "fantasy-ancient-ruins-encounter-dust",
+          "fantasy-ancient-ruins-encounter-funeral"
+        ],
+        "excludeEncounterIds": []
+      },
+      "pieceSelection": {
+        "mode": "explicit",
+        "includePieceIds": [
+          "fantasy-core-piece-crypt",
+          "fantasy-core-piece-ruin-bend",
+          "fantasy-core-piece-alcove"
+        ],
+        "excludePieceIds": [],
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        }
+      },
+      "contentSelection": {
+        "monster": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-bone-sentinel",
+            "fantasy-core-content-clay-servitor",
+            "fantasy-core-content-hollow-armor",
+            "fantasy-core-content-chalk-walker",
+            "fantasy-core-content-lamplight-wisp",
+            "fantasy-ancient-ruins-content-stone-keeper",
+            "fantasy-ancient-ruins-content-dust-echo"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "treasure": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-amber-beads",
+            "fantasy-core-content-copper-signet",
+            "fantasy-core-content-blue-flake",
+            "fantasy-core-content-bronze-bowl",
+            "fantasy-core-content-map-cylinder",
+            "fantasy-ancient-ruins-content-etched-vessel",
+            "fantasy-ancient-ruins-content-burial-beads"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "trap": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-loose-flagstone",
+            "fantasy-core-content-sinking-step",
+            "fantasy-core-content-cracked-arch",
+            "fantasy-core-content-dust-screen",
+            "fantasy-core-content-flood-sill",
+            "fantasy-core-content-falling-plaster",
+            "fantasy-ancient-ruins-content-ritual-seal",
+            "fantasy-ancient-ruins-content-burial-dust"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "object": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-stone-tablet",
+            "fantasy-core-content-altar",
+            "fantasy-core-content-iron-key",
+            "fantasy-core-content-sarcophagus",
+            "fantasy-ancient-ruins-content-inscription-rubbing",
+            "fantasy-ancient-ruins-content-plaster-statue"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "npc": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-injured-delver",
+            "fantasy-core-content-stone-scholar",
+            "fantasy-ancient-ruins-content-ruin-surveyor"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "event": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-creaking-beam",
+            "fantasy-ancient-ruins-content-echo-discovery"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        }
+      },
+      "purpose": "無銘の石棺が壁のくぼみに収まる。",
+      "pieceConstraints": {
+        "minCells": 4,
+        "minConnectors": 2
+      },
+      "requiredContents": [
+        {
+          "id": "fixture",
+          "contentId": "fantasy-core-content-sarcophagus",
+          "expectedKind": "object",
+          "quantity": 1,
+          "customName": "",
+          "publicDescription": "蓋の中央だけ磨かれた無銘の棺。",
+          "gmNotes": "",
+          "visibility": "public"
+        }
+      ],
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-ancient-ruins-room-survey",
+      "name": "調査の足場",
+      "genre": "fantasy",
+      "category": "探索区画",
+      "summary": "石材に仮の目印を置いている。",
+      "description": "石材に仮の目印を置いている。",
+      "gmNotes": "記録を比較する場面にする。連れていける協力者を決める。",
+      "tags": [
+        "fantasy",
+        "ancient-ruins",
+        "relic",
+        "record",
+        "rest"
+      ],
+      "encounterSelection": {
+        "mode": "explicit",
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        },
+        "includeEncounterIds": [
+          "fantasy-ancient-ruins-encounter-rubbing",
+          "fantasy-ancient-ruins-encounter-help"
+        ],
+        "excludeEncounterIds": []
+      },
+      "pieceSelection": {
+        "mode": "explicit",
+        "includePieceIds": [
+          "fantasy-core-piece-annex",
+          "fantasy-core-piece-ruin-bend",
+          "fantasy-core-piece-gallery"
+        ],
+        "excludePieceIds": [],
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        }
+      },
+      "contentSelection": {
+        "monster": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-bone-sentinel",
+            "fantasy-core-content-clay-servitor",
+            "fantasy-core-content-hollow-armor",
+            "fantasy-core-content-chalk-walker",
+            "fantasy-core-content-lamplight-wisp",
+            "fantasy-ancient-ruins-content-stone-keeper",
+            "fantasy-ancient-ruins-content-dust-echo"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "treasure": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-amber-beads",
+            "fantasy-core-content-copper-signet",
+            "fantasy-core-content-blue-flake",
+            "fantasy-core-content-bronze-bowl",
+            "fantasy-core-content-map-cylinder",
+            "fantasy-core-content-glass-ink",
+            "fantasy-ancient-ruins-content-etched-vessel",
+            "fantasy-ancient-ruins-content-burial-beads"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "trap": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-dust-screen",
+            "fantasy-ancient-ruins-content-ritual-seal",
+            "fantasy-ancient-ruins-content-burial-dust"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "object": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-barrel",
+            "fantasy-core-content-cot",
+            "fantasy-core-content-ledger",
+            "fantasy-core-content-stone-tablet",
+            "fantasy-core-content-altar",
+            "fantasy-core-content-lantern",
+            "fantasy-core-content-handmill",
+            "fantasy-core-content-water-jar",
+            "fantasy-core-content-bench",
+            "fantasy-core-content-bookcase",
+            "fantasy-core-content-iron-key",
+            "fantasy-core-content-sarcophagus",
+            "fantasy-core-content-plumb-line",
+            "fantasy-ancient-ruins-content-inscription-rubbing",
+            "fantasy-ancient-ruins-content-plaster-statue"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "npc": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-letter-courier",
+            "fantasy-core-content-injured-delver",
+            "fantasy-core-content-quiet-trader",
+            "fantasy-core-content-stone-scholar",
+            "fantasy-ancient-ruins-content-ruin-surveyor"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "event": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-fading-footprints",
+            "fantasy-core-content-lantern-pause",
+            "fantasy-ancient-ruins-content-echo-discovery"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        }
+      },
+      "purpose": "石材に仮の目印を置いている。",
+      "pieceConstraints": {
+        "minCells": 4,
+        "minConnectors": 2
+      },
+      "requiredContents": [],
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-ancient-ruins-room-fall",
+      "name": "崩落した内陣",
+      "genre": "fantasy",
+      "category": "探索区画",
+      "summary": "段差に細かい破片がたまっている。",
+      "description": "段差に細かい破片がたまっている。",
+      "gmNotes": "崩落前の構造は別室の記録と照合できる。",
+      "tags": [
+        "fantasy",
+        "ancient-ruins",
+        "hazard",
+        "relic"
+      ],
+      "encounterSelection": {
+        "mode": "explicit",
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        },
+        "includeEncounterIds": [
+          "fantasy-ancient-ruins-encounter-dust",
+          "fantasy-ancient-ruins-encounter-courtyard-echo"
+        ],
+        "excludeEncounterIds": []
+      },
+      "pieceSelection": {
+        "mode": "explicit",
+        "includePieceIds": [
+          "fantasy-core-piece-long-bend",
+          "fantasy-core-piece-ruin-bend",
+          "fantasy-core-piece-cistern"
+        ],
+        "excludePieceIds": [],
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        }
+      },
+      "contentSelection": {
+        "monster": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-bone-sentinel",
+            "fantasy-core-content-clay-servitor",
+            "fantasy-core-content-hollow-armor",
+            "fantasy-core-content-chalk-walker",
+            "fantasy-core-content-lamplight-wisp",
+            "fantasy-ancient-ruins-content-stone-keeper",
+            "fantasy-ancient-ruins-content-dust-echo"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "treasure": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-amber-beads",
+            "fantasy-core-content-copper-signet",
+            "fantasy-core-content-blue-flake",
+            "fantasy-core-content-bronze-bowl",
+            "fantasy-core-content-map-cylinder",
+            "fantasy-ancient-ruins-content-etched-vessel",
+            "fantasy-ancient-ruins-content-burial-beads"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "trap": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-loose-flagstone",
+            "fantasy-core-content-sinking-step",
+            "fantasy-core-content-cracked-arch",
+            "fantasy-core-content-dust-screen",
+            "fantasy-core-content-flood-sill",
+            "fantasy-core-content-falling-plaster",
+            "fantasy-ancient-ruins-content-ritual-seal",
+            "fantasy-ancient-ruins-content-burial-dust"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "object": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-stone-tablet",
+            "fantasy-core-content-altar",
+            "fantasy-core-content-iron-key",
+            "fantasy-core-content-sarcophagus",
+            "fantasy-ancient-ruins-content-inscription-rubbing",
+            "fantasy-ancient-ruins-content-plaster-statue"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "npc": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-injured-delver",
+            "fantasy-core-content-stone-scholar",
+            "fantasy-ancient-ruins-content-ruin-surveyor"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "event": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-creaking-beam",
+            "fantasy-ancient-ruins-content-echo-discovery"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        }
+      },
+      "purpose": "段差に細かい破片がたまっている。",
+      "pieceConstraints": {
+        "minCells": 4,
+        "minConnectors": 2
+      },
+      "requiredContents": [],
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    }
+  ]
+}

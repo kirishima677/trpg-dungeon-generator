@@ -1,0 +1,290 @@
+{
+  "schemaVersion": "1.0.0",
+  "type": "faction-library",
+  "factions": [
+    {
+      "id": "fantasy-faction-fortress-faction-gate-watch",
+      "name": "門盾の守備隊",
+      "genre": "fantasy",
+      "category": "勢力",
+      "summary": "城門と避難路を守る。",
+      "description": "城門と避難路を守る。",
+      "gmNotes": "物資の保証を条件に通行を認める余地がある。",
+      "tags": [
+        "fantasy",
+        "faction-fortress",
+        "勢力"
+      ],
+      "encounterSelection": {
+        "mode": "explicit",
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        },
+        "includeEncounterIds": [
+          "fantasy-faction-fortress-encounter-patrol"
+        ],
+        "excludeEncounterIds": []
+      },
+      "objectives": "城門と避難路を守る。",
+      "behavior": "物資の保証を条件に通行を認める余地がある。",
+      "memberSelection": {
+        "monster": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-faction-fortress-content-tower-patrol",
+            "fantasy-faction-fortress-content-yard-scout"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "npc": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-faction-fortress-content-fortress-visitor",
+            "fantasy-core-content-tired-sentry"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        }
+      },
+      "roomThemeSelection": {
+        "mode": "explicit",
+        "includeRoomThemeIds": [
+          "fantasy-faction-fortress-room-gatehouse",
+          "fantasy-faction-fortress-room-barracks"
+        ],
+        "excludeRoomThemeIds": [],
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        }
+      },
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-faction-fortress-faction-west-companions",
+      "name": "西丘の傭兵組合",
+      "genre": "fantasy",
+      "category": "勢力",
+      "summary": "駐屯の対価を受け取り、損失を抑える。",
+      "description": "駐屯の対価を受け取り、損失を抑える。",
+      "gmNotes": "条件が満たされれば警備の範囲を狭める。",
+      "tags": [
+        "fantasy",
+        "faction-fortress",
+        "勢力"
+      ],
+      "encounterSelection": {
+        "mode": "explicit",
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        },
+        "includeEncounterIds": [
+          "fantasy-faction-fortress-encounter-patrol"
+        ],
+        "excludeEncounterIds": []
+      },
+      "objectives": "駐屯の対価を受け取り、損失を抑える。",
+      "behavior": "条件が満たされれば警備の範囲を狭める。",
+      "memberSelection": {
+        "monster": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-faction-fortress-content-tower-patrol",
+            "fantasy-faction-fortress-content-yard-scout"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "npc": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-faction-fortress-content-fortress-visitor",
+            "fantasy-core-content-quiet-trader"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        }
+      },
+      "roomThemeSelection": {
+        "mode": "explicit",
+        "includeRoomThemeIds": [
+          "fantasy-faction-fortress-room-supply",
+          "fantasy-faction-fortress-room-court"
+        ],
+        "excludeRoomThemeIds": [],
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        }
+      },
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-faction-fortress-faction-understairs",
+      "name": "裏階段の搬送衆",
+      "genre": "fantasy",
+      "category": "勢力",
+      "summary": "拘束された仲間と積荷を取り戻す。",
+      "description": "拘束された仲間と積荷を取り戻す。",
+      "gmNotes": "使われていない通路を重視し、正面の衝突は避ける。",
+      "tags": [
+        "fantasy",
+        "faction-fortress",
+        "勢力"
+      ],
+      "encounterSelection": {
+        "mode": "explicit",
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        },
+        "includeEncounterIds": [
+          "fantasy-faction-fortress-encounter-patrol"
+        ],
+        "excludeEncounterIds": []
+      },
+      "objectives": "拘束された仲間と積荷を取り戻す。",
+      "behavior": "使われていない通路を重視し、正面の衝突は避ける。",
+      "memberSelection": {
+        "monster": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-faction-fortress-content-yard-scout",
+            "fantasy-faction-fortress-content-tower-patrol"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "npc": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-faction-fortress-content-fortress-visitor",
+            "fantasy-faction-fortress-content-detained-runner"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        }
+      },
+      "roomThemeSelection": {
+        "mode": "explicit",
+        "includeRoomThemeIds": [
+          "fantasy-faction-fortress-room-cell",
+          "fantasy-faction-fortress-room-archive"
+        ],
+        "excludeRoomThemeIds": [],
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        }
+      },
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-faction-fortress-faction-lamp-choir",
+      "name": "灯持ちの会",
+      "genre": "fantasy",
+      "category": "勢力",
+      "summary": "城の来歴と礼拝室を保存する。",
+      "description": "城の来歴と礼拝室を保存する。",
+      "gmNotes": "文書の明け渡しを拒む相手にも休戦を提案する。",
+      "tags": [
+        "fantasy",
+        "faction-fortress",
+        "勢力"
+      ],
+      "encounterSelection": {
+        "mode": "explicit",
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        },
+        "includeEncounterIds": [
+          "fantasy-faction-fortress-encounter-patrol"
+        ],
+        "excludeEncounterIds": []
+      },
+      "objectives": "城の来歴と礼拝室を保存する。",
+      "behavior": "文書の明け渡しを拒む相手にも休戦を提案する。",
+      "memberSelection": {
+        "monster": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-faction-fortress-content-tower-patrol",
+            "fantasy-faction-fortress-content-yard-scout"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "npc": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-faction-fortress-content-fortress-visitor",
+            "fantasy-core-content-letter-courier"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        }
+      },
+      "roomThemeSelection": {
+        "mode": "explicit",
+        "includeRoomThemeIds": [
+          "fantasy-faction-fortress-room-chapel",
+          "fantasy-faction-fortress-room-archive"
+        ],
+        "excludeRoomThemeIds": [],
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        }
+      },
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    }
+  ]
+}

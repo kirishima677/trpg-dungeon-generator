@@ -1,0 +1,1164 @@
+{
+  "schemaVersion": "1.0.0",
+  "type": "room-theme-library",
+  "themes": [
+    {
+      "id": "fantasy-faction-fortress-room-gatehouse",
+      "name": "城門の詰所",
+      "genre": "fantasy",
+      "category": "探索区画",
+      "summary": "城門の交代時刻を伝える札が並ぶ。",
+      "description": "城門の交代時刻を伝える札が並ぶ。",
+      "gmNotes": "守備の空白を交渉や潜入に使う余地を示す。",
+      "tags": [
+        "fantasy",
+        "faction-fortress",
+        "guard",
+        "trade",
+        "record"
+      ],
+      "encounterSelection": {
+        "mode": "explicit",
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        },
+        "includeEncounterIds": [
+          "fantasy-faction-fortress-encounter-patrol",
+          "fantasy-faction-fortress-encounter-watch",
+          "fantasy-faction-fortress-encounter-alarm"
+        ],
+        "excludeEncounterIds": []
+      },
+      "pieceSelection": {
+        "mode": "explicit",
+        "includePieceIds": [
+          "fantasy-core-piece-guard-post",
+          "fantasy-core-piece-tee",
+          "fantasy-core-piece-alcove"
+        ],
+        "excludePieceIds": [],
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        }
+      },
+      "contentSelection": {
+        "monster": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-bone-sentinel",
+            "fantasy-core-content-hollow-armor",
+            "fantasy-faction-fortress-content-tower-patrol",
+            "fantasy-faction-fortress-content-yard-scout"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "treasure": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-coin-pouch",
+            "fantasy-core-content-amber-beads",
+            "fantasy-core-content-copper-signet",
+            "fantasy-core-content-rolled-silk",
+            "fantasy-core-content-blue-flake",
+            "fantasy-core-content-bronze-bowl",
+            "fantasy-core-content-carved-buckle",
+            "fantasy-core-content-map-cylinder",
+            "fantasy-core-content-glass-ink",
+            "fantasy-core-content-seed-case",
+            "fantasy-faction-fortress-content-silver-tray"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "trap": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-faction-fortress-content-warning-bell"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "object": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-crate",
+            "fantasy-core-content-rack",
+            "fantasy-core-content-ledger",
+            "fantasy-core-content-stone-tablet",
+            "fantasy-core-content-lantern",
+            "fantasy-core-content-grating",
+            "fantasy-core-content-bench",
+            "fantasy-core-content-bookcase",
+            "fantasy-core-content-iron-key",
+            "fantasy-core-content-plumb-line",
+            "fantasy-faction-fortress-content-shift-board",
+            "fantasy-faction-fortress-content-signal-flags"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "npc": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-tired-sentry",
+            "fantasy-core-content-tunnel-guide",
+            "fantasy-core-content-letter-courier",
+            "fantasy-core-content-quiet-trader",
+            "fantasy-core-content-stone-scholar",
+            "fantasy-faction-fortress-content-fortress-visitor",
+            "fantasy-faction-fortress-content-detained-runner"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "event": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-short-knock",
+            "fantasy-core-content-fading-footprints",
+            "fantasy-core-content-lantern-pause",
+            "fantasy-faction-fortress-content-watch-change"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        }
+      },
+      "purpose": "城門の交代時刻を伝える札が並ぶ。",
+      "pieceConstraints": {
+        "minCells": 4,
+        "minConnectors": 2
+      },
+      "requiredContents": [
+        {
+          "id": "fixture",
+          "contentId": "fantasy-faction-fortress-content-shift-board",
+          "expectedKind": "object",
+          "quantity": 1,
+          "customName": "",
+          "publicDescription": "交代時刻を木札で組み替える板。",
+          "gmNotes": "",
+          "visibility": "public"
+        }
+      ],
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-faction-fortress-room-barracks",
+      "name": "交代兵の宿舎",
+      "genre": "fantasy",
+      "category": "探索区画",
+      "summary": "壁際に手入れを待つ装備が集まる。",
+      "description": "壁際に手入れを待つ装備が集まる。",
+      "gmNotes": "疲弊した者と話を聞ける側を分ける。",
+      "tags": [
+        "fantasy",
+        "faction-fortress",
+        "guard",
+        "rest",
+        "supply"
+      ],
+      "encounterSelection": {
+        "mode": "explicit",
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        },
+        "includeEncounterIds": [
+          "fantasy-faction-fortress-encounter-patrol",
+          "fantasy-faction-fortress-encounter-watch",
+          "fantasy-faction-fortress-encounter-respite"
+        ],
+        "excludeEncounterIds": []
+      },
+      "pieceSelection": {
+        "mode": "explicit",
+        "includePieceIds": [
+          "fantasy-core-piece-guard-post",
+          "fantasy-core-piece-hall",
+          "fantasy-core-piece-annex"
+        ],
+        "excludePieceIds": [],
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        }
+      },
+      "contentSelection": {
+        "monster": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-bone-sentinel",
+            "fantasy-core-content-hollow-armor",
+            "fantasy-faction-fortress-content-tower-patrol",
+            "fantasy-faction-fortress-content-yard-scout"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "treasure": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-coin-pouch",
+            "fantasy-core-content-rolled-silk",
+            "fantasy-core-content-seed-case",
+            "fantasy-faction-fortress-content-silver-tray"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "trap": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-faction-fortress-content-warning-bell"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "object": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-crate",
+            "fantasy-core-content-barrel",
+            "fantasy-core-content-cot",
+            "fantasy-core-content-rack",
+            "fantasy-core-content-ledger",
+            "fantasy-core-content-lantern",
+            "fantasy-core-content-grating",
+            "fantasy-core-content-handmill",
+            "fantasy-core-content-water-jar",
+            "fantasy-core-content-bench",
+            "fantasy-core-content-iron-key",
+            "fantasy-core-content-plumb-line",
+            "fantasy-faction-fortress-content-shift-board",
+            "fantasy-faction-fortress-content-signal-flags"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "npc": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-tired-sentry",
+            "fantasy-core-content-injured-delver",
+            "fantasy-core-content-quiet-trader",
+            "fantasy-faction-fortress-content-fortress-visitor"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "event": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-short-knock",
+            "fantasy-core-content-lantern-pause",
+            "fantasy-faction-fortress-content-watch-change"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        }
+      },
+      "purpose": "壁際に手入れを待つ装備が集まる。",
+      "pieceConstraints": {
+        "minCells": 4,
+        "minConnectors": 2
+      },
+      "requiredContents": [
+        {
+          "id": "fixture",
+          "contentId": "fantasy-core-content-rack",
+          "expectedKind": "object",
+          "quantity": 1,
+          "customName": "",
+          "publicDescription": "道具の形に日焼けが残る棚。",
+          "gmNotes": "",
+          "visibility": "public"
+        }
+      ],
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-faction-fortress-room-court",
+      "name": "合議の広間",
+      "genre": "fantasy",
+      "category": "探索区画",
+      "summary": "合図が響く屋内で複数の出口が見える。",
+      "description": "合図が響く屋内で複数の出口が見える。",
+      "gmNotes": "双方の勢力に退路がある場所として扱える。",
+      "tags": [
+        "fantasy",
+        "faction-fortress",
+        "guard",
+        "trade",
+        "record"
+      ],
+      "encounterSelection": {
+        "mode": "explicit",
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        },
+        "includeEncounterIds": [
+          "fantasy-faction-fortress-encounter-patrol",
+          "fantasy-faction-fortress-encounter-parley"
+        ],
+        "excludeEncounterIds": []
+      },
+      "pieceSelection": {
+        "mode": "explicit",
+        "includePieceIds": [
+          "fantasy-core-piece-great-hall",
+          "fantasy-core-piece-guard-post",
+          "fantasy-core-piece-gallery"
+        ],
+        "excludePieceIds": [],
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        }
+      },
+      "contentSelection": {
+        "monster": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-bone-sentinel",
+            "fantasy-core-content-hollow-armor",
+            "fantasy-faction-fortress-content-tower-patrol",
+            "fantasy-faction-fortress-content-yard-scout"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "treasure": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-coin-pouch",
+            "fantasy-core-content-amber-beads",
+            "fantasy-core-content-copper-signet",
+            "fantasy-core-content-rolled-silk",
+            "fantasy-core-content-blue-flake",
+            "fantasy-core-content-bronze-bowl",
+            "fantasy-core-content-carved-buckle",
+            "fantasy-core-content-map-cylinder",
+            "fantasy-core-content-glass-ink",
+            "fantasy-core-content-seed-case",
+            "fantasy-faction-fortress-content-silver-tray"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "trap": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-faction-fortress-content-warning-bell"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "object": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-crate",
+            "fantasy-core-content-rack",
+            "fantasy-core-content-ledger",
+            "fantasy-core-content-stone-tablet",
+            "fantasy-core-content-lantern",
+            "fantasy-core-content-grating",
+            "fantasy-core-content-bench",
+            "fantasy-core-content-bookcase",
+            "fantasy-core-content-iron-key",
+            "fantasy-core-content-plumb-line",
+            "fantasy-faction-fortress-content-shift-board",
+            "fantasy-faction-fortress-content-signal-flags"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "npc": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-tired-sentry",
+            "fantasy-core-content-tunnel-guide",
+            "fantasy-core-content-letter-courier",
+            "fantasy-core-content-quiet-trader",
+            "fantasy-core-content-stone-scholar",
+            "fantasy-faction-fortress-content-fortress-visitor",
+            "fantasy-faction-fortress-content-detained-runner"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "event": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-short-knock",
+            "fantasy-core-content-fading-footprints",
+            "fantasy-core-content-lantern-pause",
+            "fantasy-faction-fortress-content-watch-change"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        }
+      },
+      "purpose": "合図が響く屋内で複数の出口が見える。",
+      "pieceConstraints": {
+        "minCells": 4,
+        "minConnectors": 2
+      },
+      "requiredContents": [],
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-faction-fortress-room-cell",
+      "name": "地下の拘束室",
+      "genre": "fantasy",
+      "category": "探索区画",
+      "summary": "古い格子で区切られた静かな部屋。",
+      "description": "古い格子で区切られた静かな部屋。",
+      "gmNotes": "格子の存在と捕虜がいるかは別々に判断する。",
+      "tags": [
+        "fantasy",
+        "faction-fortress",
+        "guard",
+        "record",
+        "trade"
+      ],
+      "encounterSelection": {
+        "mode": "explicit",
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        },
+        "includeEncounterIds": [
+          "fantasy-faction-fortress-encounter-prisoner",
+          "fantasy-faction-fortress-encounter-alarm"
+        ],
+        "excludeEncounterIds": []
+      },
+      "pieceSelection": {
+        "mode": "explicit",
+        "includePieceIds": [
+          "fantasy-core-piece-guard-post",
+          "fantasy-core-piece-sentry-cell",
+          "fantasy-core-piece-crypt"
+        ],
+        "excludePieceIds": [],
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        }
+      },
+      "contentSelection": {
+        "monster": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-bone-sentinel",
+            "fantasy-core-content-hollow-armor",
+            "fantasy-faction-fortress-content-tower-patrol",
+            "fantasy-faction-fortress-content-yard-scout"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "treasure": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-coin-pouch",
+            "fantasy-core-content-amber-beads",
+            "fantasy-core-content-copper-signet",
+            "fantasy-core-content-rolled-silk",
+            "fantasy-core-content-blue-flake",
+            "fantasy-core-content-bronze-bowl",
+            "fantasy-core-content-carved-buckle",
+            "fantasy-core-content-map-cylinder",
+            "fantasy-core-content-glass-ink",
+            "fantasy-core-content-seed-case",
+            "fantasy-faction-fortress-content-silver-tray"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "trap": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-faction-fortress-content-warning-bell"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "object": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-crate",
+            "fantasy-core-content-rack",
+            "fantasy-core-content-ledger",
+            "fantasy-core-content-stone-tablet",
+            "fantasy-core-content-lantern",
+            "fantasy-core-content-grating",
+            "fantasy-core-content-bench",
+            "fantasy-core-content-bookcase",
+            "fantasy-core-content-iron-key",
+            "fantasy-core-content-plumb-line",
+            "fantasy-faction-fortress-content-shift-board",
+            "fantasy-faction-fortress-content-signal-flags"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "npc": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-tired-sentry",
+            "fantasy-core-content-tunnel-guide",
+            "fantasy-core-content-letter-courier",
+            "fantasy-core-content-quiet-trader",
+            "fantasy-core-content-stone-scholar",
+            "fantasy-faction-fortress-content-fortress-visitor",
+            "fantasy-faction-fortress-content-detained-runner"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "event": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-short-knock",
+            "fantasy-core-content-fading-footprints",
+            "fantasy-core-content-lantern-pause",
+            "fantasy-faction-fortress-content-watch-change"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        }
+      },
+      "purpose": "古い格子で区切られた静かな部屋。",
+      "pieceConstraints": {
+        "minCells": 4,
+        "minConnectors": 2
+      },
+      "requiredContents": [
+        {
+          "id": "fixture",
+          "contentId": "fantasy-core-content-grating",
+          "expectedKind": "object",
+          "quantity": 1,
+          "customName": "",
+          "publicDescription": "摩耗した鉄棒を並べた古い格子。",
+          "gmNotes": "",
+          "visibility": "public"
+        }
+      ],
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-faction-fortress-room-supply",
+      "name": "駐屯物資庫",
+      "genre": "fantasy",
+      "category": "探索区画",
+      "summary": "設備に運搬の日付が残る。",
+      "description": "設備に運搬の日付が残る。",
+      "gmNotes": "不足した物資で勢力間の駆け引きを描ける。",
+      "tags": [
+        "fantasy",
+        "faction-fortress",
+        "guard",
+        "supply",
+        "trade"
+      ],
+      "encounterSelection": {
+        "mode": "explicit",
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        },
+        "includeEncounterIds": [
+          "fantasy-faction-fortress-encounter-docket"
+        ],
+        "excludeEncounterIds": []
+      },
+      "pieceSelection": {
+        "mode": "explicit",
+        "includePieceIds": [
+          "fantasy-core-piece-guard-post",
+          "fantasy-core-piece-vault",
+          "fantasy-core-piece-long-store"
+        ],
+        "excludePieceIds": [],
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        }
+      },
+      "contentSelection": {
+        "monster": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-bone-sentinel",
+            "fantasy-core-content-hollow-armor",
+            "fantasy-faction-fortress-content-tower-patrol",
+            "fantasy-faction-fortress-content-yard-scout"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "treasure": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-coin-pouch",
+            "fantasy-core-content-amber-beads",
+            "fantasy-core-content-copper-signet",
+            "fantasy-core-content-rolled-silk",
+            "fantasy-core-content-blue-flake",
+            "fantasy-core-content-bronze-bowl",
+            "fantasy-core-content-carved-buckle",
+            "fantasy-core-content-map-cylinder",
+            "fantasy-core-content-glass-ink",
+            "fantasy-core-content-seed-case",
+            "fantasy-faction-fortress-content-silver-tray"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "trap": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-faction-fortress-content-warning-bell"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "object": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-crate",
+            "fantasy-core-content-barrel",
+            "fantasy-core-content-rack",
+            "fantasy-core-content-ledger",
+            "fantasy-core-content-lantern",
+            "fantasy-core-content-grating",
+            "fantasy-core-content-handmill",
+            "fantasy-core-content-water-jar",
+            "fantasy-core-content-iron-key",
+            "fantasy-core-content-plumb-line",
+            "fantasy-faction-fortress-content-shift-board",
+            "fantasy-faction-fortress-content-signal-flags"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "npc": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-tired-sentry",
+            "fantasy-core-content-tunnel-guide",
+            "fantasy-core-content-letter-courier",
+            "fantasy-core-content-quiet-trader",
+            "fantasy-faction-fortress-content-fortress-visitor",
+            "fantasy-faction-fortress-content-detained-runner"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "event": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-short-knock",
+            "fantasy-core-content-lantern-pause",
+            "fantasy-faction-fortress-content-watch-change"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        }
+      },
+      "purpose": "設備に運搬の日付が残る。",
+      "pieceConstraints": {
+        "minCells": 4,
+        "minConnectors": 2
+      },
+      "requiredContents": [
+        {
+          "id": "fixture",
+          "contentId": "fantasy-core-content-ledger",
+          "expectedKind": "object",
+          "quantity": 1,
+          "customName": "",
+          "publicDescription": "箱の記号と搬入日が並ぶ冊子。",
+          "gmNotes": "",
+          "visibility": "public"
+        }
+      ],
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-faction-fortress-room-chapel",
+      "name": "城の礼拝室",
+      "genre": "fantasy",
+      "category": "探索区画",
+      "summary": "灯りが消えた祭壇の周囲に座る場所がある。",
+      "description": "灯りが消えた祭壇の周囲に座る場所がある。",
+      "gmNotes": "どちらの勢力も利用してよい休戦場所にできる。",
+      "tags": [
+        "fantasy",
+        "faction-fortress",
+        "guard",
+        "relic",
+        "rest"
+      ],
+      "encounterSelection": {
+        "mode": "explicit",
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        },
+        "includeEncounterIds": [
+          "fantasy-faction-fortress-encounter-parley",
+          "fantasy-faction-fortress-encounter-respite"
+        ],
+        "excludeEncounterIds": []
+      },
+      "pieceSelection": {
+        "mode": "explicit",
+        "includePieceIds": [
+          "fantasy-core-piece-guard-post",
+          "fantasy-core-piece-chapel",
+          "fantasy-core-piece-alcove"
+        ],
+        "excludePieceIds": [],
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        }
+      },
+      "contentSelection": {
+        "monster": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-bone-sentinel",
+            "fantasy-core-content-clay-servitor",
+            "fantasy-core-content-hollow-armor",
+            "fantasy-core-content-chalk-walker",
+            "fantasy-core-content-lamplight-wisp",
+            "fantasy-faction-fortress-content-tower-patrol",
+            "fantasy-faction-fortress-content-yard-scout"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "treasure": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-amber-beads",
+            "fantasy-core-content-copper-signet",
+            "fantasy-core-content-blue-flake",
+            "fantasy-core-content-bronze-bowl",
+            "fantasy-core-content-map-cylinder"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "trap": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-dust-screen",
+            "fantasy-faction-fortress-content-warning-bell"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "object": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-barrel",
+            "fantasy-core-content-cot",
+            "fantasy-core-content-rack",
+            "fantasy-core-content-stone-tablet",
+            "fantasy-core-content-altar",
+            "fantasy-core-content-lantern",
+            "fantasy-core-content-grating",
+            "fantasy-core-content-handmill",
+            "fantasy-core-content-water-jar",
+            "fantasy-core-content-bench",
+            "fantasy-core-content-iron-key",
+            "fantasy-core-content-sarcophagus",
+            "fantasy-faction-fortress-content-shift-board",
+            "fantasy-faction-fortress-content-signal-flags"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "npc": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-tired-sentry",
+            "fantasy-core-content-injured-delver",
+            "fantasy-core-content-quiet-trader",
+            "fantasy-core-content-stone-scholar",
+            "fantasy-faction-fortress-content-fortress-visitor"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "event": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-short-knock",
+            "fantasy-core-content-lantern-pause",
+            "fantasy-faction-fortress-content-watch-change"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        }
+      },
+      "purpose": "灯りが消えた祭壇の周囲に座る場所がある。",
+      "pieceConstraints": {
+        "minCells": 4,
+        "minConnectors": 2
+      },
+      "requiredContents": [
+        {
+          "id": "fixture",
+          "contentId": "fantasy-core-content-altar",
+          "expectedKind": "object",
+          "quantity": 1,
+          "customName": "",
+          "publicDescription": "縁に灯皿のくぼみがある低い祭壇。",
+          "gmNotes": "",
+          "visibility": "public"
+        }
+      ],
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-faction-fortress-room-archive",
+      "name": "城塞の記録庫",
+      "genre": "fantasy",
+      "category": "探索区画",
+      "summary": "偵察で集めた書類が棚に残る。",
+      "description": "偵察で集めた書類が棚に残る。",
+      "gmNotes": "文書を得ることと、公開する相手を選ぶことを分ける。",
+      "tags": [
+        "fantasy",
+        "faction-fortress",
+        "guard",
+        "record",
+        "relic"
+      ],
+      "encounterSelection": {
+        "mode": "explicit",
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        },
+        "includeEncounterIds": [
+          "fantasy-faction-fortress-encounter-docket",
+          "fantasy-faction-fortress-encounter-alarm"
+        ],
+        "excludeEncounterIds": []
+      },
+      "pieceSelection": {
+        "mode": "explicit",
+        "includePieceIds": [
+          "fantasy-core-piece-guard-post",
+          "fantasy-core-piece-gallery",
+          "fantasy-core-piece-long-bend"
+        ],
+        "excludePieceIds": [],
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        }
+      },
+      "contentSelection": {
+        "monster": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-bone-sentinel",
+            "fantasy-core-content-clay-servitor",
+            "fantasy-core-content-hollow-armor",
+            "fantasy-core-content-chalk-walker",
+            "fantasy-core-content-lamplight-wisp",
+            "fantasy-faction-fortress-content-tower-patrol",
+            "fantasy-faction-fortress-content-yard-scout"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "treasure": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-amber-beads",
+            "fantasy-core-content-copper-signet",
+            "fantasy-core-content-blue-flake",
+            "fantasy-core-content-bronze-bowl",
+            "fantasy-core-content-map-cylinder",
+            "fantasy-core-content-glass-ink",
+            "fantasy-faction-fortress-content-silver-tray"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "trap": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-dust-screen",
+            "fantasy-faction-fortress-content-warning-bell"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "object": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-rack",
+            "fantasy-core-content-ledger",
+            "fantasy-core-content-stone-tablet",
+            "fantasy-core-content-altar",
+            "fantasy-core-content-lantern",
+            "fantasy-core-content-grating",
+            "fantasy-core-content-bench",
+            "fantasy-core-content-bookcase",
+            "fantasy-core-content-iron-key",
+            "fantasy-core-content-sarcophagus",
+            "fantasy-core-content-plumb-line",
+            "fantasy-faction-fortress-content-shift-board",
+            "fantasy-faction-fortress-content-signal-flags"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "npc": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-tired-sentry",
+            "fantasy-core-content-letter-courier",
+            "fantasy-core-content-stone-scholar",
+            "fantasy-faction-fortress-content-fortress-visitor",
+            "fantasy-faction-fortress-content-detained-runner"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "event": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-short-knock",
+            "fantasy-core-content-fading-footprints",
+            "fantasy-core-content-lantern-pause",
+            "fantasy-faction-fortress-content-watch-change"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        }
+      },
+      "purpose": "偵察で集めた書類が棚に残る。",
+      "pieceConstraints": {
+        "minCells": 4,
+        "minConnectors": 2
+      },
+      "requiredContents": [
+        {
+          "id": "fixture",
+          "contentId": "fantasy-core-content-bookcase",
+          "expectedKind": "object",
+          "quantity": 1,
+          "customName": "",
+          "publicDescription": "棚板に資料の厚みに合わせた溝がある。",
+          "gmNotes": "",
+          "visibility": "public"
+        }
+      ],
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    }
+  ]
+}

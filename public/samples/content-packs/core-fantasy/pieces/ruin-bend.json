@@ -1,0 +1,118 @@
+{
+  "formatId": "trpg-dungeon-piece",
+  "schemaVersion": "1.0.0",
+  "piece": {
+    "id": "fantasy-core-piece-ruin-bend",
+    "name": "屈曲した遺跡区画",
+    "shape": "custom",
+    "cells": [
+      {
+        "x": 0,
+        "y": 0
+      },
+      {
+        "x": 1,
+        "y": 0
+      },
+      {
+        "x": 2,
+        "y": 0
+      },
+      {
+        "x": 0,
+        "y": 1
+      },
+      {
+        "x": 0,
+        "y": 2
+      }
+    ],
+    "connectors": [
+      {
+        "id": "ruins-port-0",
+        "direction": "north",
+        "kind": "door",
+        "width": 1,
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "id": "ruins-port-1",
+        "direction": "north",
+        "kind": "door",
+        "width": 1,
+        "position": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      {
+        "id": "ruins-port-2",
+        "direction": "north",
+        "kind": "door",
+        "width": 1,
+        "position": {
+          "x": 2,
+          "y": 0
+        }
+      },
+      {
+        "id": "ruins-port-3",
+        "direction": "west",
+        "kind": "door",
+        "width": 1,
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "id": "ruins-port-4",
+        "direction": "west",
+        "kind": "door",
+        "width": 1,
+        "position": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      {
+        "id": "ruins-port-5",
+        "direction": "west",
+        "kind": "door",
+        "width": 1,
+        "position": {
+          "x": 0,
+          "y": 2
+        }
+      },
+      {
+        "id": "ruins-port-6",
+        "direction": "east",
+        "kind": "door",
+        "width": 1,
+        "position": {
+          "x": 2,
+          "y": 0
+        }
+      },
+      {
+        "id": "ruins-port-7",
+        "direction": "south",
+        "kind": "door",
+        "width": 1,
+        "position": {
+          "x": 0,
+          "y": 2
+        }
+      }
+    ],
+    "tags": [
+      "core",
+      "fantasy",
+      "ruin-bend"
+    ]
+  }
+}

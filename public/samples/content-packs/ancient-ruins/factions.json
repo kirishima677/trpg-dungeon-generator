@@ -1,0 +1,142 @@
+{
+  "schemaVersion": "1.0.0",
+  "type": "faction-library",
+  "factions": [
+    {
+      "id": "fantasy-ancient-ruins-faction-seal-keepers",
+      "name": "封緘の番人",
+      "genre": "fantasy",
+      "category": "勢力",
+      "summary": "封印の理由と手順を伝える。",
+      "description": "封印の理由と手順を伝える。",
+      "gmNotes": "危険が去った後は調査の許可を出す。",
+      "tags": [
+        "fantasy",
+        "ancient-ruins",
+        "勢力"
+      ],
+      "encounterSelection": {
+        "mode": "none",
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        },
+        "includeEncounterIds": [],
+        "excludeEncounterIds": []
+      },
+      "objectives": "封印の理由と手順を伝える。",
+      "behavior": "危険が去った後は調査の許可を出す。",
+      "memberSelection": {
+        "monster": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-ancient-ruins-content-stone-keeper",
+            "fantasy-core-content-clay-servitor"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "npc": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-core-content-stone-scholar"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        }
+      },
+      "roomThemeSelection": {
+        "mode": "explicit",
+        "includeRoomThemeIds": [
+          "fantasy-ancient-ruins-room-sanctum",
+          "fantasy-ancient-ruins-room-gateway"
+        ],
+        "excludeRoomThemeIds": [],
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        }
+      },
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "fantasy-ancient-ruins-faction-survey-circle",
+      "name": "石脈調査会",
+      "genre": "fantasy",
+      "category": "勢力",
+      "summary": "遺跡の原状と過去の移動経路を記録する。",
+      "description": "遺跡の原状と過去の移動経路を記録する。",
+      "gmNotes": "刻文の保存を優先する。発見物には記録を残したい。",
+      "tags": [
+        "fantasy",
+        "ancient-ruins",
+        "勢力"
+      ],
+      "encounterSelection": {
+        "mode": "none",
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        },
+        "includeEncounterIds": [],
+        "excludeEncounterIds": []
+      },
+      "objectives": "遺跡の原状と過去の移動経路を記録する。",
+      "behavior": "刻文の保存を優先する。発見物には記録を残したい。",
+      "memberSelection": {
+        "monster": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-ancient-ruins-content-dust-echo"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        },
+        "npc": {
+          "mode": "explicit",
+          "includeContentIds": [
+            "fantasy-ancient-ruins-content-ruin-surveyor",
+            "fantasy-core-content-stone-scholar"
+          ],
+          "excludeContentIds": [],
+          "tags": {
+            "allOf": [],
+            "anyOf": [],
+            "noneOf": []
+          }
+        }
+      },
+      "roomThemeSelection": {
+        "mode": "explicit",
+        "includeRoomThemeIds": [
+          "fantasy-ancient-ruins-room-survey",
+          "fantasy-ancient-ruins-room-archive"
+        ],
+        "excludeRoomThemeIds": [],
+        "tags": {
+          "allOf": [],
+          "anyOf": [],
+          "noneOf": []
+        }
+      },
+      "createdAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    }
+  ]
+}
