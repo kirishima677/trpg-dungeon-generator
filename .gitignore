@@ -24,3 +24,6 @@ Thumbs.db
 # Browser verification artifacts
 test-results/
 playwright-report/
+
+# Release candidates (never commit generated archives)
+/release-artifacts/

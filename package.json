@@ -43,7 +43,9 @@
     "docs:adr": "node scripts/quality/documents.mjs adr",
     "docs:check": "node scripts/quality/check-docs.mjs",
     "docs:external-links": "node scripts/quality/run.mjs external-links",
-    "docs:textlint": "node scripts/quality/run.mjs textlint"
+    "docs:textlint": "node scripts/quality/run.mjs textlint",
+    "release:build": "node scripts/release/build.ts",
+    "release:verify": "node scripts/release/verify.ts"
   },
   "dependencies": {
     "dexie": "^4.0.11",
@@ -97,5 +99,6 @@
     "madge": {
       "typescript": "$typescript"
     }
-  }
+  },
+  "packageManager": "npm@11.20.0"
 }
