@@ -15,6 +15,7 @@ Phase 3.5-02で導入した品質基盤の入口です。製品コード、Gener
 | CI・必須チェック・実有効化 | [CI運用](ci-workflows.md) |
 | 既存負債・Goldenの保護 | [Baseline](baseline-management.md) |
 | 文書・参照・文章品質 | [Documentation Policy](documentation-policy.md) |
+| DB・データの変更と復旧 | [Schema Evolution Policy](schema-evolution-policy.md) |
 | 設計判断の変更 | [ADR運用](adr-workflow.md)、[ADR索引](../../adr/README.md) |
 | 少ないコンテキストで調査 | [AI手順](ai-agent-workflow.md) |
 | 他プロジェクトへ導入 | [移植ガイド](migration-guide.md) |
