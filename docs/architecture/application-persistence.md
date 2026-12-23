@@ -46,6 +46,8 @@ sequenceDiagram
 
 v1はdungeons/pieceLibrary/settings、v2 Content、v3 DungeonTheme、v4 RoomTheme、v5 Faction、v6 Encounter、v7 Profileを追加しています。v8は旧dungeonsを正本dungeonDocumentsへ原子的に移し、競合Metadata storeを追加しました。Documentの旧Schema補完はDB table versionとは別に`normalizeDungeon.ts`等で行います。現行Dungeon JSON 1.8.0は1.0.0〜1.7.0を受理します。Recipe 1.0.0、generator版、PRNG版、Worker版を同じversionとみなしません。
 
+今後のSchema変更と復旧に関する規則は[Schema Evolution Policy](../development/quality/schema-evolution-policy.md)。下位の物理変更はRepository境界で扱い、前方Migrationと移行直前Backupを要求する。現行v8には全store Backup/Restore機構は未実装であり、As-Isの説明と区別する。
+
 Library Repositoryは`definitionRepository.ts#createDefinitionRepository`でCAS・単調な更新時刻・transaction・通知を共有し、各Definition固有の正規化は呼び出し側に残しています。別ウィンドウで更新・削除された定義の保存は拒否できます。通常Documentも`loadVersioned`で取得したOpaque RevisionによるCASを使用します。比較、全体検証、row/Token更新は一つのrw transactionです。createとupdateを分け、更新で消えたDocumentを再作成しません。[AUDIT-001の対応状態](../audits/phase-3.5/finding-status.md)を記録しています。
 
 MarkdownはDocumentのmarkdownだけをpatchし、通常構造保存は既存Markdownを保持します。ただし両方ともDocument単位CASで、外部更新後の古いTokenは拒否します。通知による本文の無条件置換は廃止し、dirty・保存中・競合・削除・storage failureを区別します。詳細なRepository契約、Migration、旧writer隔離、Window/Storeの状態遷移は[Document保存](document-persistence.md)へ集約しています。`snapshotWithSavedMarkdown`による出版Snapshotの保存済み本文読取は維持しています。

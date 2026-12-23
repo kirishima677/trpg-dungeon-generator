@@ -28,6 +28,8 @@ Architecture資料は現在の構造、ADRは判断と再評価条件を扱い�
 | ADR-0022 | [生成画面の購読範囲と編集ウィンドウ登録の寿命](0022-generation-ui-and-popup-lifecycle.md) | Accepted | 2026-12-01 | Contemporary | React / Zustand / Editor Windows | None / None |
 | ADR-0023 | [品質ゲートの証拠と解析Goldenの入力契約](0023-quality-evidence-contract.md) | Accepted | 2026-12-02 | Contemporary | Quality Tooling / CI | None / None |
 
+| ADR-0024 | [前方Schema移行と移行直前Backup](0024-forward-only-schema-evolution.md) | Accepted | 2026-12-24 | Contemporary | Repository / Database / Release | None / None |
+
 Historicalは確認した既存構造の記録であり、過去に承認された議論を意味しません。Acceptedは今回の明示方針の採用です。全ADRの構造は`npm run docs:adr`で検証します。
 
 [テンプレート](template.md) / [Architecture索引](../architecture/README.md) / [品質管理](../development/quality/README.md)。

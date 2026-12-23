@@ -29,6 +29,8 @@ Domain行の内容をMigrationで変更せず、Revisionは最初のversioned読
 
 Dexieの既定versionchangeは旧接続を閉じるが、旧コードが再接続してSchema repairで旧`dungeons`を再作成することを実測した。その書込は新版storeに影響せず、後の読込でも再取り込みしない。旧画面には保存成功が表示される可能性があるため、原稿をExportして全画面を再読込する。blocked状態を独自に無視／強制破棄しない。閉じられない旧画面がある場合は原稿を退避して閉じる。
 
+今後のSchema変更は[ADR-0024](../adr/0024-forward-only-schema-evolution.md)と[Schema Evolution Policy](../development/quality/schema-evolution-policy.md)に従う。DB v8の現行実装に全storeの移行直前Backup/Restoreや全旧版writer停止の保証はまだない。次の対象Schema変更前に実装・検証する。
+
 内部でRepository呼出を別transactionへネストする場合、両Tableを外側scopeに含め、外側のcommitまで成功表示しない。通常UIはRepositoryの独立transaction完了を待つ。
 
 ## 正常保存と競合

@@ -9,7 +9,7 @@
 | Domain/Instance/Snapshot | [Domain Model](../../architecture/domain-model.md) |
 | Module/依存 | [Catalog](../../architecture/module-catalog.md)、[System](../../architecture/system-overview.md) |
 | Generator/Algorithm/Profile/Work | [Generation索引](../../architecture/generation/README.md)、既存の各Generator API資料 |
-| Repository/Schema/Markdown | [永続化](../../architecture/application-persistence.md)、関連の互換性資料 |
+| Repository/Schema/Markdown | [永続化](../../architecture/application-persistence.md)、[Schema Evolution Policy](schema-evolution-policy.md)、関連の互換性資料 |
 | React/Store/Worker | [React・Worker](../../architecture/react-state-worker.md)、操作変更はUser Guide |
 | Publication/Security | [公開境界](../../architecture/publication-security.md) |
 | Tests/開発・品質 | [テスト構造](../../architecture/test-architecture.md)、本ディレクトリ |
