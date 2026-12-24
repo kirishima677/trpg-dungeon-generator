@@ -28,6 +28,7 @@ flowchart TD
 | 情報分離 | `integratedPrivacy`, `entityPublishing`, `scenarioPrivacy`, 出版/ZIP関連テスト。非公開sentinel、件数・開口・属性等 |
 | 保存競合 | `dungeonConcurrency`、`dungeonMigration`、`editingSession`、`dungeonSaveUi`、`e2e/persistence.spec.ts`。二つのDB接続、Atomic CAS、旧writer隔離、Store追加編集、実popupとdebounce |
 | 永続化・移行 | `generationPersistence`, `integratedPersistence`等。fake-indexeddbでtransactionと互換性を検証。実IndexedDBの保存・再読込はE2Eも実施 |
+| Release成果物 | `releaseEngineering`。ZIPの再現性・配信file/Manifestのhash・上書き拒否・改変検知。[Release Engineering](../development/release-engineering.md) |
 | Bundle / 架構 | `architecture`, `windowLoading`。runtime cycle、Domain境界、Worker依存、画面lazy分割 |
 | 本番E2E | `e2e/generation.spec.ts`。実出力Worker、直接実行とのPlan/Report一致、Player出力、保存別窓・reload、1〜200部屋Preview |
 
