@@ -1,6 +1,6 @@
 # Build & Release Engineering
 
-対象は配信候補の作成と検証。設計判断は[ADR-0025](../adr/0025-immutable-release-artifacts.md)。Deploy、Terraform、GitHub Releaseへの公開、認証・署名鍵の管理は別工程であり、現在のコマンドはAWSやGitHubへ書き込まない。
+対象は配信候補の作成と検証。設計判断は[ADR-0025](../adr/0025-immutable-release-artifacts.md)。AWSの試験環境・Deployは[AWS Sandbox Deployment](aws-sandbox-deployment.md)に分離した。GitHub Releaseへの公開、認証・署名鍵の管理は別工程であり、現在のコマンドはAWSやGitHubへ書き込まない。
 
 ## ローカルとCIの共通手順
 
@@ -58,4 +58,4 @@ Build Once, Deploy Manyの原則で、配備環境ごとに再ビルドせず検
 
 [Release Engineeringテスト](../../tests/releaseEngineering.test.ts)ではZIP内容・SHA-256・同一bytes・上書き拒否・危険な入力・改変検知を確認する。既存テスト入口に含まれる。実際の隔離ビルドと成果物比較はツールの検証として別に実施する。
 
-次工程は候補の保管・選択・承認をCI/CDへ連携し、AWSの試験環境と配備コマンドを整備する。Build/Artifact/Infrastructure/Deployの責務は分離したまま、品質結果と成果物のcommitをつなぐ。Public releaseタグ運用、署名/証明、成果物保存期間、環境間の互換性判定・停止手順は運用導入前に具体化する。
+AWSの試験環境と手動配備コマンドは[AWS Sandbox Deployment](aws-sandbox-deployment.md)で定義した。次工程は実環境検証と候補の保管・選択・承認のCI/CD連携とする。Build/Artifact/Infrastructure/Deployの責務は分離したまま、品質結果と成果物のcommitをつなぐ。Public releaseタグ運用、署名/証明、成果物保存期間、環境間の互換性判定・停止手順は運用導入前に具体化する。

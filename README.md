@@ -549,6 +549,8 @@ npm run lint     # Oxlint
 npm test         # 接続・経路・通路セル／描画・履歴・互換性・保存の回帰テスト
 ```
 
+配布候補の作成は[Release Engineering](docs/development/release-engineering.md)、AWS試験環境と配備は[AWS Sandbox Deployment](docs/development/aws-sandbox-deployment.md)を参照してください。
+
 ## データモデル
 
 以下は初期の概略例です。現行の固定経路・Encounter等を含む型と保存契約は、[Domain Model](docs/architecture/domain-model.md)と実コードを参照してください。

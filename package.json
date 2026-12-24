@@ -45,7 +45,9 @@
     "docs:external-links": "node scripts/quality/run.mjs external-links",
     "docs:textlint": "node scripts/quality/run.mjs textlint",
     "release:build": "node scripts/release/build.ts",
-    "release:verify": "node scripts/release/verify.ts"
+    "release:verify": "node scripts/release/verify.ts",
+    "deploy:aws": "node scripts/deploy/aws.ts",
+    "deploy:test": "python3 -m unittest discover -s infra/tests -p test_install_release.py"
   },
   "dependencies": {
     "dexie": "^4.0.11",

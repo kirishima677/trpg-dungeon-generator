@@ -27,3 +27,14 @@ playwright-report/
 
 # Release candidates (never commit generated archives)
 /release-artifacts/
+
+# Terraform local data / account configuration (lockfiles remain tracked)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+backend.hcl
+crash.log
+__pycache__/
