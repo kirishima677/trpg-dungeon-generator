@@ -10,6 +10,7 @@ Phase 3.5-02で導入した品質基盤の入口です。製品コード、Gener
 | 調べたい内容 | 参照先 |
 |---|---|
 | 分類と品質判断 | [品質管理](quality-management.md)、[必須ゲート](quality-gates.md) |
+| ローカル開発環境・AWS配備ツール | [環境セットアップ](../local-environment-setup.md) |
 | 導入・版・ライセンス・外部CLI | [導入手順](tool-installation.md) |
 | コマンド・出力・終了コード | [コマンド一覧](command-reference.md) |
 | CI・必須チェック・実有効化 | [CI運用](ci-workflows.md) |
@@ -17,6 +18,7 @@ Phase 3.5-02で導入した品質基盤の入口です。製品コード、Gener
 | 文書・参照・文章品質 | [Documentation Policy](documentation-policy.md) |
 | DB・データの変更と復旧 | [Schema Evolution Policy](schema-evolution-policy.md) |
 | ビルド・配布候補の作成と検証 | [Release Engineering](../release-engineering.md) |
+| AWS試験環境と配布・切替 | [AWS Sandbox Deployment](../aws-sandbox-deployment.md) |
 | 設計判断の変更 | [ADR運用](adr-workflow.md)、[ADR索引](../../adr/README.md) |
 | 少ないコンテキストで調査 | [AI手順](ai-agent-workflow.md) |
 | 他プロジェクトへ導入 | [移植ガイド](migration-guide.md) |

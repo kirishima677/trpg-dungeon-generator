@@ -1,0 +1,4 @@
+region     = "ap-northeast-1"
+account_id = "000000000000"
+ami_id     = "ami-00000000000000000"
+hostname   = "" # Optional public hostname; requires DNS pointing to the output public_ip.
