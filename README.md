@@ -549,7 +549,7 @@ npm run lint     # Oxlint
 npm test         # 接続・経路・通路セル／描画・履歴・互換性・保存の回帰テスト
 ```
 
-配布候補の作成は[Release Engineering](docs/development/release-engineering.md)、AWS試験環境と配備は[AWS Sandbox Deployment](docs/development/aws-sandbox-deployment.md)を参照してください。
+ツールとAWS認証の準備は[ローカル環境のセットアップ](docs/development/local-environment-setup.md)、配布候補の作成は[Release Engineering](docs/development/release-engineering.md)、AWS試験環境と配備は[AWS Sandbox Deployment](docs/development/aws-sandbox-deployment.md)を参照してください。
 
 ## データモデル
 

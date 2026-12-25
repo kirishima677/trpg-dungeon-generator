@@ -13,7 +13,7 @@
 | React/Store/Worker | [React・Worker](../../architecture/react-state-worker.md)、操作変更はUser Guide |
 | Publication/Security | [公開境界](../../architecture/publication-security.md) |
 | Tests/開発・品質 | [テスト構造](../../architecture/test-architecture.md)、本ディレクトリ |
-| Build/Release/成果物 | [Release Engineering](../release-engineering.md)、[AWS Sandbox Deployment](../aws-sandbox-deployment.md)、関連ADR |
+| 開発環境/Build/Release/成果物 | [ローカル環境のセットアップ](../local-environment-setup.md)、[Release Engineering](../release-engineering.md)、[AWS Sandbox Deployment](../aws-sandbox-deployment.md)、関連ADR |
 | 重要判断/負債 | [ADR](../../adr/README.md)、Finding tracker |
 
 `docs:check`は全Git管理・非ignored新規Markdownの構文、相対リンク、Markdown anchor、URI encoding、パスの大小文字、図、ADR、Workflowを確認します。負のfixtureは通常検証から隔離します。既存Markdownスタイル違反は個別Baselineへ残しますが、壊れたリンク/ADRを新しく許可しません。

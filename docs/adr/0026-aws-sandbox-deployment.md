@@ -7,7 +7,7 @@
 - Subsystem: Infrastructure / Deployment
 - Related Issues: None
 - Related Pull Requests: None
-- Related Documents: [AWS Sandbox Deployment](../development/aws-sandbox-deployment.md)、[ADR-0025](0025-immutable-release-artifacts.md)、[ADR-0024](0024-forward-only-schema-evolution.md)
+- Related Documents: [ローカル環境のセットアップ](../development/local-environment-setup.md)、[AWS Sandbox Deployment](../development/aws-sandbox-deployment.md)、[ADR-0025](0025-immutable-release-artifacts.md)、[ADR-0024](0024-forward-only-schema-evolution.md)
 - Supersedes: None
 - Superseded By: None
 
@@ -47,7 +47,7 @@ Terraform版とprovider版を固定し、state用S3とsandboxを別rootにする
 
 ## Consequences
 
-単一instanceは停止・交換時に配信不能になり得る。AMI/user data変更でinstanceの再作成が起こり得るため、成果物の再配備を用意する。HTTPSにはDNS・外部到達性が必要。public IPv4等に費用がかかる。S3とinstance上の過去成果物は保持し、容量監視・保存期限・回収手順を別途整備する。OS package版・provider lockの確定、署名、AWS疎通、継続監視は残課題。
+単一instanceは停止・交換時に配信不能になり得る。AMI/user data変更でinstanceの再作成が起こり得るため、成果物の再配備を用意する。HTTPSにはDNS・外部到達性が必要。public IPv4等に費用がかかる。S3とinstance上の過去成果物は保持し、容量監視・保存期限・回収手順を別途整備する。OS package版の確定、成果物の署名、AWS疎通、継続監視は残課題。
 
 ## Invariants
 
@@ -55,7 +55,7 @@ Terraform版とprovider版を固定し、state用S3とsandboxを別rootにする
 
 ## Verification
 
-[AWS Sandbox Deployment](../development/aws-sandbox-deployment.md)の手順と、[Installer](../../infra/tests/test_install_release.py)、[CLI](../../tests/deployAws.test.ts)のテストを用いる。Terraform fmt/validate/plan、provider lock生成、実AWS/SSM/Caddy疎通は当該環境では未検証であり、実リソース作成前の確認が必要。
+[AWS Sandbox Deployment](../development/aws-sandbox-deployment.md)の手順と、[Installer](../../infra/tests/test_install_release.py)、[CLI](../../tests/deployAws.test.ts)のテストを用いる。初回実装後にTerraform fmtとprovider初期化・lock生成を確認した。validateは実行環境のUnix socket制限で失敗し、plan、実AWS/SSM/Caddy疎通、停止・再構築の実地試験も未実施である。実リソース作成前の確認が必要。
 
 ## Reconsideration Criteria
 
@@ -69,4 +69,4 @@ Terraform版とprovider版を固定し、state用S3とsandboxを別rootにする
 
 ## Open Questions
 
-実AWS上の検証結果・provider lock、公開DNS、IAM配備者権限の環境別制限、CIの承認とOIDC、監視、artifact署名・保管期限、実運用に向けた旧版Writer隔離を後続工程で扱う。
+実AWS上の検証結果、公開DNS、IAM配備者権限の環境別制限、CIの承認とOIDC、監視、artifact署名・保管期限、実運用に向けた旧版Writer隔離を後続工程で扱う。

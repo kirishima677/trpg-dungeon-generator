@@ -10,6 +10,7 @@ Phase 3.5-02で導入した品質基盤の入口です。製品コード、Gener
 | 調べたい内容 | 参照先 |
 |---|---|
 | 分類と品質判断 | [品質管理](quality-management.md)、[必須ゲート](quality-gates.md) |
+| ローカル開発環境・AWS配備ツール | [環境セットアップ](../local-environment-setup.md) |
 | 導入・版・ライセンス・外部CLI | [導入手順](tool-installation.md) |
 | コマンド・出力・終了コード | [コマンド一覧](command-reference.md) |
 | CI・必須チェック・実有効化 | [CI運用](ci-workflows.md) |
